@@ -1,0 +1,4042 @@
+{
+ "recording": "rec30",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 來日本即將滿七年，Mooly 即將滿三年，兩人趁這個機會聊來日本前後的心境變化。他們先各自分享來日本的契機，Kalan 也回顧了疫情期間的生活。接著兩人比較台灣與日本在稅金、飲食、職場溝通和生活品質上的差異，也聊到在日本怎麼吃到家鄉味。",
+  "points": [
+   "Kalan 原本考慮打工度假，後來聽朋友建議改拿工作簽證來日本，因為排班制的打工在時間和收入上反而不如正職自由。",
+   "Mooly 在 PTT 看到 LINE 福岡徵才後開始想來日本工作，後來在台灣工作一段時間，應徵日本的職缺錄取後來到東京。",
+   "Kalan 2019 年來日本時匯率還是 0.3，疫情期間公司改成全遠端，當時回台灣的長榮班機上不到 10 位乘客。",
+   "兩人認為日本的稅比想像中重，飲食的變化也比台灣少，所以會去台灣料理店、鼎泰豐或 KALDI 找家鄉味。",
+   "Mooly 認為住久了以後，日本變成日常生活，不再有觀光時那種 waku waku 的興奮，反而是回台灣時才有新鮮感。",
+   "Kalan 覺得日本同事比較不願意做決定和承擔責任；兩人也同意日本在交通安全和居住品質上比台灣好。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與來日年數"
+   },
+   {
+    "start": 63.0,
+    "title": "Kalan 來日本的契機"
+   },
+   {
+    "start": 355.0,
+    "title": "Mooly 來日本的契機"
+   },
+   {
+    "start": 489.0,
+    "title": "匯率與疫情時期回顧"
+   },
+   {
+    "start": 835.0,
+    "title": "日本的稅與飲食"
+   },
+   {
+    "start": 1287.0,
+    "title": "在日本取得家鄉味"
+   },
+   {
+    "start": 1594.0,
+    "title": "日本從旅遊地變成日常"
+   },
+   {
+    "start": 1743.0,
+    "title": "職場文化差異"
+   },
+   {
+    "start": 2010.0,
+    "title": "日本生活的優點"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.16,
+   "speaker": "Kalan",
+   "text": "Hello，大家好，我是 Kalan。"
+  },
+  {
+   "start": 2.16,
+   "end": 3.08,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.84,
+   "end": 5.94,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 8.81,
+   "end": 12.67,
+   "speaker": "Kalan",
+   "text": "今天我們要來聊聊什麼呢？"
+  },
+  {
+   "start": 13.59,
+   "end": 17.37,
+   "speaker": "Kalan",
+   "text": "Mooly，你今年是來日本的第幾年啊？"
+  },
+  {
+   "start": 17.37,
+   "end": 19.55,
+   "speaker": "Mooly",
+   "text": "即將滿三年。"
+  },
+  {
+   "start": 20.77,
+   "end": 23.13,
+   "speaker": "Kalan",
+   "text": "哇，我覺得時間過得真快。"
+  },
+  {
+   "start": 24.25,
+   "end": 25.71,
+   "speaker": "Kalan",
+   "text": "我的話呢，"
+  },
+  {
+   "start": 26.31,
+   "end": 30.09,
+   "speaker": "Kalan",
+   "text": "我來日本的時候是 2019 年的 7 月，"
+  },
+  {
+   "start": 30.09,
+   "end": 35.03,
+   "speaker": "Kalan",
+   "text": "所以如果是到現在的話，要滿七年了。"
+  },
+  {
+   "start": 35.03,
+   "end": 35.69,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 36.51,
+   "end": 37.87,
+   "speaker": "Mooly",
+   "text": "真的，七年。"
+  },
+  {
+   "start": 38.53,
+   "end": 39.73,
+   "speaker": "Kalan",
+   "text": "七年。"
+  },
+  {
+   "start": 40.21,
+   "end": 42.35,
+   "speaker": "Kalan",
+   "text": "再三年就要滿十年了。"
+  },
+  {
+   "start": 43.17,
+   "end": 49.95,
+   "speaker": "Mooly",
+   "text": "對，七年已經是念完高中加大學的一個年數了。"
+  },
+  {
+   "start": 49.95,
+   "end": 51.01,
+   "speaker": "Kalan",
+   "text": "喔，對耶。"
+  },
+  {
+   "start": 52.05,
+   "end": 56.39,
+   "speaker": "Kalan",
+   "text": "那我覺得就剛好趁這個機會來聊一聊，"
+  },
+  {
+   "start": 56.39,
+   "end": 61.07,
+   "speaker": "Kalan",
+   "text": "來日本之前跟之後有什麼心境上的變化好了。"
+  },
+  {
+   "start": 62.87,
+   "end": 67.39,
+   "speaker": "Kalan",
+   "text": "先分享一下來日本的契機有哪一些。"
+  },
+  {
+   "start": 68.51,
+   "end": 76.33,
+   "speaker": "Kalan",
+   "text": "我自己的話，原本是大概高中時期就還蠻喜歡動畫，"
+  },
+  {
+   "start": 76.87,
+   "end": 79.77,
+   "speaker": "Kalan",
+   "text": "甚至還會看一些日本的推理小說，"
+  },
+  {
+   "start": 80.31,
+   "end": 84.15,
+   "speaker": "Kalan",
+   "text": "從那個時候開始就想要學日文。"
+  },
+  {
+   "start": 84.77,
+   "end": 85.77,
+   "speaker": "Kalan",
+   "text": "但那個時候，"
+  },
+  {
+   "start": 87.19,
+   "end": 91.93,
+   "speaker": "Kalan",
+   "text": "我就只有想要學日文這個想法跟實際去學而已，"
+  },
+  {
+   "start": 92.4,
+   "end": 95.99,
+   "speaker": "Kalan",
+   "text": "並沒有想說我之後一定要來日本工作怎樣。"
+  },
+  {
+   "start": 96.64,
+   "end": 98.31,
+   "speaker": "Kalan",
+   "text": "是上了大學之後，"
+  },
+  {
+   "start": 102.41,
+   "end": 105.36,
+   "speaker": "Kalan",
+   "text": "才知道打工度假的制度，"
+  },
+  {
+   "start": 105.36,
+   "end": 110.14,
+   "speaker": "Kalan",
+   "text": "我想說好，那不然我就試著用打工度假看看好了。"
+  },
+  {
+   "start": 110.14,
+   "end": 112.72,
+   "speaker": "Kalan",
+   "text": "但那個時候就比較窮一點，"
+  },
+  {
+   "start": 113.39,
+   "end": 114.0,
+   "speaker": "Kalan",
+   "text": "沒有錢，"
+  },
+  {
+   "start": 114.0,
+   "end": 114.8,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 115.58,
+   "end": 117.78,
+   "speaker": "Kalan",
+   "text": "那個想法就暫時擱置。"
+  },
+  {
+   "start": 118.56,
+   "end": 121.7,
+   "speaker": "Kalan",
+   "text": "當時有想過可不可以用留學的方式，"
+  },
+  {
+   "start": 121.7,
+   "end": 127.92,
+   "speaker": "Kalan",
+   "text": "那只是我們之前有提過，就是說大學時期成績並沒有到非常的優異這樣子，"
+  },
+  {
+   "start": 127.92,
+   "end": 130.62,
+   "speaker": "Kalan",
+   "text": "所以留學也暫時擱置這樣。"
+  },
+  {
+   "start": 131.48,
+   "end": 133.44,
+   "speaker": "Kalan",
+   "text": "我自己本身是，"
+  },
+  {
+   "start": 134.06,
+   "end": 139.0,
+   "speaker": "Kalan",
+   "text": "我要有算是十足的把握才敢出手。"
+  },
+  {
+   "start": 139.48,
+   "end": 141.16,
+   "speaker": "Kalan",
+   "text": "就比如說考日檢好了，"
+  },
+  {
+   "start": 141.16,
+   "end": 144.28,
+   "speaker": "Kalan",
+   "text": "因為我不想浪費報名費，"
+  },
+  {
+   "start": 144.28,
+   "end": 150.72,
+   "speaker": "Kalan",
+   "text": "所以我就想說，好，那至少我已經有那個信心，我可以過這樣的標準之後，我再去報名。"
+  },
+  {
+   "start": 152.08,
+   "end": 162.4,
+   "speaker": "Kalan",
+   "text": "那像打工度假，那時候也是因為我的存款真的太少了，所以那時候是連打工度假都沒有辦法負擔。"
+  },
+  {
+   "start": 163.44,
+   "end": 170.3,
+   "speaker": "Kalan",
+   "text": "不過我後來實習、有工作了之後，我就去報名打工度假，"
+  },
+  {
+   "start": 170.3,
+   "end": 172.2,
+   "speaker": "Kalan",
+   "text": "那時候有上了。"
+  },
+  {
+   "start": 172.2,
+   "end": 174.32,
+   "speaker": "Kalan",
+   "text": "這邊可以做一個分享是，"
+  },
+  {
+   "start": 175.92,
+   "end": 178.56,
+   "speaker": "Kalan",
+   "text": "那時候剛好有跟朋友聊到，"
+  },
+  {
+   "start": 178.56,
+   "end": 181.88,
+   "speaker": "Kalan",
+   "text": "就說我到底是要打工度假先來日本玩，"
+  },
+  {
+   "start": 182.46,
+   "end": 186.42,
+   "speaker": "Kalan",
+   "text": "還是說我就直接拿工作簽證來日本？"
+  },
+  {
+   "start": 188.18,
+   "end": 190.58,
+   "speaker": "Kalan",
+   "text": "他給我的建議還蠻不錯的，就是說，"
+  },
+  {
+   "start": 190.58,
+   "end": 198.46,
+   "speaker": "Kalan",
+   "text": "你打工度假在你薪水少的情況下，你可能很大機率是要走排班制的，"
+  },
+  {
+   "start": 199.22,
+   "end": 200.66,
+   "speaker": "Kalan",
+   "text": "就打工嘛，"
+  },
+  {
+   "start": 200.66,
+   "end": 201.28,
+   "speaker": "Kalan",
+   "text": "然後你可能就，"
+  },
+  {
+   "start": 201.86,
+   "end": 203.72,
+   "speaker": "Kalan",
+   "text": "這個月可能是這樣的排班表，"
+  },
+  {
+   "start": 203.72,
+   "end": 205.66,
+   "speaker": "Kalan",
+   "text": "下個月可能是這樣的排班表，"
+  },
+  {
+   "start": 205.66,
+   "end": 208.86,
+   "speaker": "Kalan",
+   "text": "你不像工作是固定週休二日，"
+  },
+  {
+   "start": 209.48,
+   "end": 212.92,
+   "speaker": "Kalan",
+   "text": "你有一個固定的有休、特休，"
+  },
+  {
+   "start": 214.58,
+   "end": 216.72,
+   "speaker": "Kalan",
+   "text": "再跟薪水比較起來，"
+  },
+  {
+   "start": 218.0,
+   "end": 219.62,
+   "speaker": "Kalan",
+   "text": "他的建議是說，"
+  },
+  {
+   "start": 219.62,
+   "end": 223.02,
+   "speaker": "Kalan",
+   "text": "反而你拿工作簽來會比較自由，"
+  },
+  {
+   "start": 223.02,
+   "end": 224.82,
+   "speaker": "Kalan",
+   "text": "除非你已經是那種"
+  },
+  {
+   "start": 225.46,
+   "end": 228.84,
+   "speaker": "Mooly",
+   "text": "不用特別找那種打工就可以生活的話。"
+  },
+  {
+   "start": 229.52,
+   "end": 235.28,
+   "speaker": "Kalan",
+   "text": "如果你可能家裡有資本啊，或者是你有其他的收入管道等等"
+  },
+  {
+   "start": 236.62,
+   "end": 242.42,
+   "speaker": "Kalan",
+   "text": "的話呢，那你當然可以用真的是度假的方式來日本，那我當時不是這樣的情況，"
+  },
+  {
+   "start": 243.16,
+   "end": 251.32,
+   "speaker": "Kalan",
+   "text": "所以我當時就選擇工作簽證。也給大家一個思考方式，你要用打工度假的方式來，還是說你想要用工作簽證的方式來，"
+  },
+  {
+   "start": 251.32,
+   "end": 253.0,
+   "speaker": "Kalan",
+   "text": "這或許會是一個出發點。"
+  },
+  {
+   "start": 253.0,
+   "end": 256.24,
+   "speaker": "Kalan",
+   "text": "因為我的確看過蠻多人在說，"
+  },
+  {
+   "start": 256.24,
+   "end": 261.6,
+   "speaker": "Kalan",
+   "text": "來日本打工度假後，好像存不到什麼錢，也玩不到什麼。"
+  },
+  {
+   "start": 263.27,
+   "end": 268.79,
+   "speaker": "Mooly",
+   "text": "欸，那當初你在想這個的時候，你已經在台灣工作了對不對？"
+  },
+  {
+   "start": 268.79,
+   "end": 270.41,
+   "speaker": "Mooly",
+   "text": "身為一個軟體工程師。"
+  },
+  {
+   "start": 270.41,
+   "end": 273.79,
+   "speaker": "Kalan",
+   "text": "對，我那時候已經有在台灣工作一陣子了。"
+  },
+  {
+   "start": 273.79,
+   "end": 281.29,
+   "speaker": "Mooly",
+   "text": "欸，那如果那個時候你想選打工度假，你原本想的是來日本之後要打什麼類型的工？"
+  },
+  {
+   "start": 282.75,
+   "end": 284.51,
+   "speaker": "Kalan",
+   "text": "我那時候沒有想太多，但"
+  },
+  {
+   "start": 285.15,
+   "end": 286.33,
+   "speaker": "Kalan",
+   "text": "我猜可能就像"
+  },
+  {
+   "start": 287.01,
+   "end": 300.27,
+   "speaker": "Kalan",
+   "text": "一般那種餐廳端盤子的，或者是在百貨公司裡面的那種專櫃，"
+  },
+  {
+   "start": 300.27,
+   "end": 302.97,
+   "speaker": "Mooly",
+   "text": "或是在那種飯店裡面"
+  },
+  {
+   "start": 302.97,
+   "end": 304.29,
+   "speaker": "Kalan",
+   "text": "當接"
+  },
+  {
+   "start": 304.29,
+   "end": 306.01,
+   "speaker": "Mooly",
+   "text": "待櫃台的那種。"
+  },
+  {
+   "start": 307.91,
+   "end": 310.31,
+   "speaker": "Mooly",
+   "text": "確實感覺以那個時候來說，"
+  },
+  {
+   "start": 310.31,
+   "end": 311.97,
+   "speaker": "Mooly",
+   "text": "既然已經是軟體工程師，"
+  },
+  {
+   "start": 311.97,
+   "end": 315.81,
+   "speaker": "Mooly",
+   "text": "日文用 OK 的話，確實好像直接來工作是"
+  },
+  {
+   "start": 315.81,
+   "end": 318.11,
+   "speaker": "Mooly",
+   "text": "比較快的。"
+  },
+  {
+   "start": 318.95,
+   "end": 323.23,
+   "speaker": "Kalan",
+   "text": "我覺得後來真的來工作的時候，"
+  },
+  {
+   "start": 323.23,
+   "end": 325.45,
+   "speaker": "Kalan",
+   "text": "也算是證實了這個說法，"
+  },
+  {
+   "start": 327.47,
+   "end": 329.99,
+   "speaker": "Kalan",
+   "text": "因為的確你週休二日，就是"
+  },
+  {
+   "start": 329.99,
+   "end": 331.57,
+   "speaker": "Kalan",
+   "text": "完整的時間就是你的。"
+  },
+  {
+   "start": 332.37,
+   "end": 335.87,
+   "speaker": "Kalan",
+   "text": "那我有一位朋友，他現在也是在日本工作，"
+  },
+  {
+   "start": 335.87,
+   "end": 337.83,
+   "speaker": "Kalan",
+   "text": "但是他每個月都要排班，"
+  },
+  {
+   "start": 338.49,
+   "end": 341.43,
+   "speaker": "Kalan",
+   "text": "他可以去排說你可能想要休哪幾天，"
+  },
+  {
+   "start": 341.43,
+   "end": 344.79,
+   "speaker": "Kalan",
+   "text": "但是有時候排不一定可以完全"
+  },
+  {
+   "start": 344.79,
+   "end": 345.65,
+   "speaker": "Kalan",
+   "text": "如期，"
+  },
+  {
+   "start": 345.65,
+   "end": 347.29,
+   "speaker": "Kalan",
+   "text": "這段時間就是完全給你休，"
+  },
+  {
+   "start": 347.29,
+   "end": 350.79,
+   "speaker": "Kalan",
+   "text": "你可能還是要有一天去上個班之類的。"
+  },
+  {
+   "start": 353.49,
+   "end": 353.97,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 353.97,
+   "end": 354.45,
+   "speaker": "Kalan",
+   "text": "欸，"
+  },
+  {
+   "start": 354.97,
+   "end": 358.33,
+   "speaker": "Kalan",
+   "text": "Mooly 你要不要分享一下你來日本的契機？"
+  },
+  {
+   "start": 358.93,
+   "end": 363.03,
+   "speaker": "Mooly",
+   "text": "來日本的契機喔，其實我原本，"
+  },
+  {
+   "start": 363.03,
+   "end": 364.65,
+   "speaker": "Mooly",
+   "text": "因為我是來這邊快三年了嘛，"
+  },
+  {
+   "start": 364.65,
+   "end": 369.63,
+   "speaker": "Mooly",
+   "text": "但在那個之前，我本來就有想過要來日本工作，"
+  },
+  {
+   "start": 370.39,
+   "end": 374.03,
+   "speaker": "Mooly",
+   "text": "自從在 PTT 那邊看到那個"
+  },
+  {
+   "start": 374.03,
+   "end": 375.93,
+   "speaker": "Mooly",
+   "text": "LINE 有在徵人之後，"
+  },
+  {
+   "start": 376.41,
+   "end": 379.71,
+   "speaker": "Mooly",
+   "text": "就想說感覺是個好機會，可以去試試看。"
+  },
+  {
+   "start": 379.71,
+   "end": 380.39,
+   "speaker": "Mooly",
+   "text": "我記得我好像"
+  },
+  {
+   "start": 381.25,
+   "end": 386.13,
+   "speaker": "Mooly",
+   "text": "可能在愷愷來日本那個時候，或在那個更之前，可能就有看到，"
+  },
+  {
+   "start": 386.13,
+   "end": 387.55,
+   "speaker": "Mooly",
+   "text": "因為 LINE 那一陣子"
+  },
+  {
+   "start": 387.55,
+   "end": 391.69,
+   "speaker": "Mooly",
+   "text": "剛好在大舉徵才吧，"
+  },
+  {
+   "start": 391.69,
+   "end": 392.59,
+   "speaker": "Mooly",
+   "text": "也不算大舉徵才，"
+  },
+  {
+   "start": 392.59,
+   "end": 395.21,
+   "speaker": "Mooly",
+   "text": "但就有找人要去福岡工作嘛。"
+  },
+  {
+   "start": 395.71,
+   "end": 396.55,
+   "speaker": "Mooly",
+   "text": "然後就覺得喔，"
+  },
+  {
+   "start": 396.55,
+   "end": 396.81,
+   "speaker": "Mooly",
+   "text": "就是"
+  },
+  {
+   "start": 396.81,
+   "end": 400.05,
+   "speaker": "Kalan",
+   "text": "有這樣的曝光，"
+  },
+  {
+   "start": 400.61,
+   "end": 402.71,
+   "speaker": "Mooly",
+   "text": "就感覺特別找到那邊，"
+  },
+  {
+   "start": 402.71,
+   "end": 408.85,
+   "speaker": "Mooly",
+   "text": "然後可以來日本啊，然後好像還提供一些日文教學的資源嘛，"
+  },
+  {
+   "start": 408.85,
+   "end": 412.07,
+   "speaker": "Mooly",
+   "text": "就可能會有補助讓你上日文課什麼的，"
+  },
+  {
+   "start": 412.07,
+   "end": 413.81,
+   "speaker": "Mooly",
+   "text": "然後你不用會講日文也可以去，就說"
+  },
+  {
+   "start": 414.35,
+   "end": 415.39,
+   "speaker": "Mooly",
+   "text": "好像蠻吸引人的。"
+  },
+  {
+   "start": 415.39,
+   "end": 418.03,
+   "speaker": "Mooly",
+   "text": "那反正最後因為種種原因也沒有去投。"
+  },
+  {
+   "start": 418.53,
+   "end": 420.59,
+   "speaker": "Mooly",
+   "text": "那直到後來，"
+  },
+  {
+   "start": 420.59,
+   "end": 423.27,
+   "speaker": "Mooly",
+   "text": "剛好在台灣工作一陣子之後想說，"
+  },
+  {
+   "start": 423.27,
+   "end": 425.99,
+   "speaker": "Mooly",
+   "text": "嗯，可以休息一下，"
+  },
+  {
+   "start": 425.99,
+   "end": 430.29,
+   "speaker": "Mooly",
+   "text": "然後可以去找找看國外的工作，再看一下，"
+  },
+  {
+   "start": 430.29,
+   "end": 434.71,
+   "speaker": "Mooly",
+   "text": "然後剛好看到一個日本工作機會，然後投了就上了，然後就過來了。"
+  },
+  {
+   "start": 434.71,
+   "end": 440.87,
+   "speaker": "Mooly",
+   "text": "所以那時候剛好覺得說，好像又可以去國外工作試試看什麼的。"
+  },
+  {
+   "start": 440.87,
+   "end": 456.01,
+   "speaker": "Mooly",
+   "text": "然後那時候，有些同事可能在思考台灣未來可能的一些戰爭問題，可能也想去其他地方工作，所以就更加深了這個「喔，好像可以先去國外工作試試看」的這個，"
+  },
+  {
+   "start": 456.01,
+   "end": 458.33,
+   "speaker": "Mooly",
+   "text": "所以因緣際會下就，"
+  },
+  {
+   "start": 458.33,
+   "end": 461.17,
+   "speaker": "Mooly",
+   "text": "剛好看到那個日本的，然後就來了日本。"
+  },
+  {
+   "start": 462.51,
+   "end": 466.81,
+   "speaker": "Kalan",
+   "text": "所以最初的契機是在 2018 年，"
+  },
+  {
+   "start": 466.81,
+   "end": 470.21,
+   "speaker": "Kalan",
+   "text": "那時候 LINE 的一些徵才的活動，"
+  },
+  {
+   "start": 470.21,
+   "end": 471.31,
+   "speaker": "Kalan",
+   "text": "剛好有人曝光，"
+  },
+  {
+   "start": 471.31,
+   "end": 472.27,
+   "speaker": "Kalan",
+   "text": "然後你看到，"
+  },
+  {
+   "start": 473.49,
+   "end": 478.71,
+   "speaker": "Mooly",
+   "text": "之後才想到說，原來去日本工作，"
+  },
+  {
+   "start": 479.11,
+   "end": 481.93,
+   "speaker": "Mooly",
+   "text": "不需要會講日文的職缺也是有的，"
+  },
+  {
+   "start": 481.93,
+   "end": 482.71,
+   "speaker": "Mooly",
+   "text": "這樣。"
+  },
+  {
+   "start": 484.91,
+   "end": 485.51,
+   "speaker": "Mooly",
+   "text": "好。"
+  },
+  {
+   "start": 489.23,
+   "end": 494.67,
+   "speaker": "Kalan",
+   "text": "剛好我跟 Mooly 來日本的時間有一些間隔，"
+  },
+  {
+   "start": 494.67,
+   "end": 499.55,
+   "speaker": "Kalan",
+   "text": "所以我覺得我可以分享一下那段間隔，"
+  },
+  {
+   "start": 499.55,
+   "end": 505.51,
+   "speaker": "Kalan",
+   "text": "2019 年到 2023 年這一段，我經歷了哪些事情。"
+  },
+  {
+   "start": 512.02,
+   "end": 515.48,
+   "speaker": "Kalan",
+   "text": "我印象還蠻深刻的，就是 2019 年我來"
+  },
+  {
+   "start": 515.48,
+   "end": 516.84,
+   "speaker": "Kalan",
+   "text": "日本的時候，"
+  },
+  {
+   "start": 516.84,
+   "end": 518.76,
+   "speaker": "Kalan",
+   "text": "那個時候匯率還是 0.3。"
+  },
+  {
+   "start": 519.46,
+   "end": 519.94,
+   "speaker": "Mooly",
+   "text": "哇！"
+  },
+  {
+   "start": 520.76,
+   "end": 523.0,
+   "speaker": "Kalan",
+   "text": "Mooly，你可以想像 0.3 嗎？"
+  },
+  {
+   "start": 523.0,
+   "end": 524.54,
+   "speaker": "Mooly",
+   "text": "0.3，那個時候，"
+  },
+  {
+   "start": 525.28,
+   "end": 528.36,
+   "speaker": "Mooly",
+   "text": "來日本玩的時候差不多就是這個匯率，"
+  },
+  {
+   "start": 528.36,
+   "end": 532.56,
+   "speaker": "Mooly",
+   "text": "然後就會覺得說，日本東西好像沒有那麼便宜呢。"
+  },
+  {
+   "start": 535.18,
+   "end": 535.66,
+   "speaker": "Kalan",
+   "text": "OK。"
+  },
+  {
+   "start": 537.24,
+   "end": 537.72,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 537.72,
+   "end": 539.66,
+   "speaker": "Kalan",
+   "text": "那時候匯率還是 0.3，"
+  },
+  {
+   "start": 539.66,
+   "end": 540.96,
+   "speaker": "Kalan",
+   "text": "我就覺得，哇，"
+  },
+  {
+   "start": 540.96,
+   "end": 543.24,
+   "speaker": "Kalan",
+   "text": "這個時代變得真快，"
+  },
+  {
+   "start": 543.82,
+   "end": 545.2,
+   "speaker": "Kalan",
+   "text": "現在已經回不去了。"
+  },
+  {
+   "start": 547.4,
+   "end": 550.44,
+   "speaker": "Kalan",
+   "text": "因為 2019 年剛好是疫情爆發前，"
+  },
+  {
+   "start": 551.02,
+   "end": 556.7,
+   "speaker": "Kalan",
+   "text": "就你身處在那個當下，你是完全不可能知道說 2020 年會有一個疫情。"
+  },
+  {
+   "start": 558.54,
+   "end": 563.16,
+   "speaker": "Kalan",
+   "text": "那個時候就我每天都會通勤，"
+  },
+  {
+   "start": 563.64,
+   "end": 567.16,
+   "speaker": "Kalan",
+   "text": "很理所當然的，在那個脈絡下，"
+  },
+  {
+   "start": 567.8,
+   "end": 569.62,
+   "speaker": "Kalan",
+   "text": "然後到辦公室上班。"
+  },
+  {
+   "start": 569.62,
+   "end": 573.9,
+   "speaker": "Kalan",
+   "text": "然後我那時候還蠻喜歡自己煮午餐的，"
+  },
+  {
+   "start": 576.02,
+   "end": 580.1,
+   "speaker": "Kalan",
+   "text": "我在前一天晚上會自己煮好午餐，"
+  },
+  {
+   "start": 580.9,
+   "end": 584.68,
+   "speaker": "Kalan",
+   "text": "然後便當盒帶去公司，中午的時候微波吃，這樣子。"
+  },
+  {
+   "start": 587.02,
+   "end": 588.06,
+   "speaker": "Kalan",
+   "text": "後來，"
+  },
+  {
+   "start": 588.06,
+   "end": 593.8,
+   "speaker": "Kalan",
+   "text": "2019 年因為剛來日本，所以幾乎每個月都會往外跑。"
+  },
+  {
+   "start": 594.36,
+   "end": 597.32,
+   "speaker": "Kalan",
+   "text": "剛開始可能是跑一些福岡的近郊，"
+  },
+  {
+   "start": 598.0,
+   "end": 599.24,
+   "speaker": "Kalan",
+   "text": "像比如說糸島、"
+  },
+  {
+   "start": 600.68,
+   "end": 601.64,
+   "speaker": "Kalan",
+   "text": "太宰府、"
+  },
+  {
+   "start": 602.42,
+   "end": 603.2,
+   "speaker": "Kalan",
+   "text": "門司港，"
+  },
+  {
+   "start": 603.92,
+   "end": 604.38,
+   "speaker": "Kalan",
+   "text": "這些。"
+  },
+  {
+   "start": 604.38,
+   "end": 610.48,
+   "speaker": "Kalan",
+   "text": "然後可能再跑更遠一點，可能是這個阿蘇啊、"
+  },
+  {
+   "start": 610.48,
+   "end": 611.4,
+   "speaker": "Kalan",
+   "text": "由布院等等，"
+  },
+  {
+   "start": 611.4,
+   "end": 612.8,
+   "speaker": "Kalan",
+   "text": "就反正就是到處跑啊。"
+  },
+  {
+   "start": 612.8,
+   "end": 614.34,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 614.86,
+   "end": 617.44,
+   "speaker": "Kalan",
+   "text": "好，那 2020 年，"
+  },
+  {
+   "start": 617.99,
+   "end": 620.24,
+   "speaker": "Kalan",
+   "text": "那時候印象還蠻深刻的，"
+  },
+  {
+   "start": 620.24,
+   "end": 623.66,
+   "speaker": "Kalan",
+   "text": "就是那時候剛好是疫情剛爆發，"
+  },
+  {
+   "start": 623.66,
+   "end": 626.34,
+   "speaker": "Kalan",
+   "text": "可能案例數還沒有這麼多的情況下，"
+  },
+  {
+   "start": 626.95,
+   "end": 630.48,
+   "speaker": "Kalan",
+   "text": "那時候公司就叫我們先不要來辦公室了，"
+  },
+  {
+   "start": 630.48,
+   "end": 631.92,
+   "speaker": "Kalan",
+   "text": "就是開始遠端。"
+  },
+  {
+   "start": 633.3,
+   "end": 635.32,
+   "speaker": "Kalan",
+   "text": "具體是什麼時候我有點忘記了，"
+  },
+  {
+   "start": 635.32,
+   "end": 636.94,
+   "speaker": "Kalan",
+   "text": "2020 年 4、5 月的時候，"
+  },
+  {
+   "start": 636.94,
+   "end": 642.5,
+   "speaker": "Kalan",
+   "text": "日本開始做了那個叫什麼，水際政策，"
+  },
+  {
+   "start": 642.5,
+   "end": 645.48,
+   "speaker": "Kalan",
+   "text": "就是說觀光客就不能進來了。"
+  },
+  {
+   "start": 649.6,
+   "end": 652.16,
+   "speaker": "Kalan",
+   "text": "因為身為軟體工程師，所以"
+  },
+  {
+   "start": 653.7,
+   "end": 656.68,
+   "speaker": "Kalan",
+   "text": "我們開始了這個全遠端的制度。"
+  },
+  {
+   "start": 657.8,
+   "end": 660.94,
+   "speaker": "Kalan",
+   "text": "大概一直到了 2023 年吧，"
+  },
+  {
+   "start": 660.94,
+   "end": 662.36,
+   "speaker": "Kalan",
+   "text": "開始解禁了，"
+  },
+  {
+   "start": 663.34,
+   "end": 665.14,
+   "speaker": "Kalan",
+   "text": "可以回來上班，"
+  },
+  {
+   "start": 665.14,
+   "end": 668.42,
+   "speaker": "Kalan",
+   "text": "也就是說可以比較自由了，"
+  },
+  {
+   "start": 669.26,
+   "end": 673.48,
+   "speaker": "Kalan",
+   "text": "觀光客也可以開始回來日本了，"
+  },
+  {
+   "start": 674.32,
+   "end": 675.24,
+   "speaker": "Kalan",
+   "text": "的那個時候。"
+  },
+  {
+   "start": 675.96,
+   "end": 676.54,
+   "speaker": "Kalan",
+   "text": "欸，我，"
+  },
+  {
+   "start": 677.18,
+   "end": 681.16,
+   "speaker": "Kalan",
+   "text": "Mooly 大概就是在那個時期來日本的嗎？還是妳是在更早一點？"
+  },
+  {
+   "start": 682.08,
+   "end": 685.64,
+   "speaker": "Mooly",
+   "text": "差不多，我想一下喔，現在 2026 年 6 月，三年前，"
+  },
+  {
+   "start": 688.22,
+   "end": 689.42,
+   "speaker": "Mooly",
+   "text": "2023，"
+  },
+  {
+   "start": 690.0,
+   "end": 692.54,
+   "speaker": "Mooly",
+   "text": "差不多 2023 年底的時候。"
+  },
+  {
+   "start": 693.23,
+   "end": 695.3,
+   "speaker": "Kalan",
+   "text": "那時候已經是解封的情況下。"
+  },
+  {
+   "start": 695.3,
+   "end": 697.98,
+   "speaker": "Mooly",
+   "text": "那時候大概解封，"
+  },
+  {
+   "start": 698.71,
+   "end": 702.4,
+   "speaker": "Mooly",
+   "text": "嚴格來講是一年左右囉，應該是 2022 年。"
+  },
+  {
+   "start": 703.07,
+   "end": 716.34,
+   "speaker": "Mooly",
+   "text": "我記得 2022 年可能 7、8 月的時候就已經可以來，但是好像不能來太久還是什麼，反正就有一些規則，可能你要戴口罩啊，然後你要怎樣怎樣，但我記得那時候就可以開始慢慢，"
+  },
+  {
+   "start": 716.9,
+   "end": 718.04,
+   "speaker": "Mooly",
+   "text": "慢慢進入了，"
+  },
+  {
+   "start": 719.42,
+   "end": 721.54,
+   "speaker": "Mooly",
+   "text": "到後來才整個開放。"
+  },
+  {
+   "start": 722.16,
+   "end": 723.1,
+   "speaker": "Mooly",
+   "text": "2023，"
+  },
+  {
+   "start": 723.1,
+   "end": 728.72,
+   "speaker": "Mooly",
+   "text": "我有印象是至少 2023 年，比如說 4 月左右的時候，應該就已經完全開放，"
+  },
+  {
+   "start": 728.72,
+   "end": 729.1,
+   "speaker": "Mooly",
+   "text": "就你，"
+  },
+  {
+   "start": 729.1,
+   "end": 730.74,
+   "speaker": "Mooly",
+   "text": "想來就可以來這樣。"
+  },
+  {
+   "start": 731.5,
+   "end": 732.42,
+   "speaker": "Kalan",
+   "text": "喔，OK。"
+  },
+  {
+   "start": 735.2,
+   "end": 735.66,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 736.24,
+   "end": 738.7,
+   "speaker": "Kalan",
+   "text": "我那時候印象蠻深刻的喔，"
+  },
+  {
+   "start": 738.7,
+   "end": 740.94,
+   "speaker": "Kalan",
+   "text": "我那時候因為一些事情要回台灣，"
+  },
+  {
+   "start": 742.52,
+   "end": 744.0,
+   "speaker": "Kalan",
+   "text": "我搭長榮回去，"
+  },
+  {
+   "start": 744.0,
+   "end": 747.58,
+   "speaker": "Kalan",
+   "text": "這好像是波音，"
+  },
+  {
+   "start": 747.58,
+   "end": 748.3,
+   "speaker": "Kalan",
+   "text": "777，"
+  },
+  {
+   "start": 749.24,
+   "end": 750.5,
+   "speaker": "Kalan",
+   "text": "是哪一個型號？"
+  },
+  {
+   "start": 750.5,
+   "end": 752.14,
+   "speaker": "Kalan",
+   "text": "但是就是大台的，"
+  },
+  {
+   "start": 752.94,
+   "end": 756.18,
+   "speaker": "Kalan",
+   "text": "整台飛機上大概不到 10 個人。"
+  },
+  {
+   "start": 757.06,
+   "end": 757.8,
+   "speaker": "Mooly",
+   "text": "這麼少！"
+  },
+  {
+   "start": 760.52,
+   "end": 763.96,
+   "speaker": "Kalan",
+   "text": "回來的時候你還要先做兩個禮拜的隔離。"
+  },
+  {
+   "start": 763.96,
+   "end": 765.36,
+   "speaker": "Mooly",
+   "text": "居家隔離那種嗎？"
+  },
+  {
+   "start": 766.8,
+   "end": 771.16,
+   "speaker": "Kalan",
+   "text": "也不是居家隔離，反正我那時候是要先到飯店去。"
+  },
+  {
+   "start": 773.98,
+   "end": 776.54,
+   "speaker": "Mooly",
+   "text": "你說回日本的時候嗎？還是回台灣的時候？"
+  },
+  {
+   "start": 776.54,
+   "end": 776.9,
+   "speaker": "Kalan",
+   "text": "回台灣。"
+  },
+  {
+   "start": 780.98,
+   "end": 782.44,
+   "speaker": "Kalan",
+   "text": "也不能說懷念，"
+  },
+  {
+   "start": 782.44,
+   "end": 785.06,
+   "speaker": "Kalan",
+   "text": "哇，那個時期原來是那個樣子啊。"
+  },
+  {
+   "start": 785.06,
+   "end": 791.38,
+   "speaker": "Mooly",
+   "text": "對，就很不一樣的時期，就你不管去哪邊，反正你只要回來台灣，你可能就要先隔離，"
+  },
+  {
+   "start": 792.1,
+   "end": 794.1,
+   "speaker": "Mooly",
+   "text": "每一天看新聞，"
+  },
+  {
+   "start": 794.88,
+   "end": 797.08,
+   "speaker": "Mooly",
+   "text": "基本上都不太出門什麼的。"
+  },
+  {
+   "start": 800.34,
+   "end": 806.2,
+   "speaker": "Kalan",
+   "text": "好，anyway，這個就是當時疫情的情況，相信大家多少都有一些感觸。"
+  },
+  {
+   "start": 806.2,
+   "end": 807.36,
+   "speaker": "Kalan",
+   "text": "那我覺得，"
+  },
+  {
+   "start": 807.88,
+   "end": 810.26,
+   "speaker": "Kalan",
+   "text": "可以分享一些來日本後的，"
+  },
+  {
+   "start": 811.94,
+   "end": 814.66,
+   "speaker": "Kalan",
+   "text": "你真實感受到這個在日本，"
+  },
+  {
+   "start": 816.18,
+   "end": 817.58,
+   "speaker": "Kalan",
+   "text": "說你來日本後，"
+  },
+  {
+   "start": 817.58,
+   "end": 822.08,
+   "speaker": "Kalan",
+   "text": "可能你原本就對日本有些想像，跟你可能對日本就有一些認識，"
+  },
+  {
+   "start": 822.08,
+   "end": 825.06,
+   "speaker": "Kalan",
+   "text": "但是當你真的實際體驗過後，"
+  },
+  {
+   "start": 825.06,
+   "end": 827.24,
+   "speaker": "Kalan",
+   "text": "你可能又會有一些不同的想法，"
+  },
+  {
+   "start": 827.24,
+   "end": 830.06,
+   "speaker": "Kalan",
+   "text": "或是說它更加深了，"
+  },
+  {
+   "start": 830.06,
+   "end": 831.3,
+   "speaker": "Kalan",
+   "text": "喔，原來這件事情，"
+  },
+  {
+   "start": 831.3,
+   "end": 834.24,
+   "speaker": "Kalan",
+   "text": "為什麼大家會這樣說的感覺。"
+  },
+  {
+   "start": 835.06,
+   "end": 837.12,
+   "speaker": "Kalan",
+   "text": "好，那我覺得我分享幾點。"
+  },
+  {
+   "start": 837.12,
+   "end": 838.24,
+   "speaker": "Kalan",
+   "text": "第一個就是稅。"
+  },
+  {
+   "start": 839.6,
+   "end": 841.94,
+   "speaker": "Kalan",
+   "text": "我在來日本之前就知道說，"
+  },
+  {
+   "start": 843.28,
+   "end": 845.72,
+   "speaker": "Kalan",
+   "text": "你會有所得稅，你會有住民稅，"
+  },
+  {
+   "start": 845.72,
+   "end": 847.88,
+   "speaker": "Kalan",
+   "text": "然後厚生年金，"
+  },
+  {
+   "start": 848.52,
+   "end": 851.38,
+   "speaker": "Kalan",
+   "text": "反正各種有的沒的名目。"
+  },
+  {
+   "start": 851.38,
+   "end": 856.42,
+   "speaker": "Kalan",
+   "text": "那實際你去看到那個薪資單的時候，你就會發現，哇，"
+  },
+  {
+   "start": 856.96,
+   "end": 858.58,
+   "speaker": "Kalan",
+   "text": "原來扣這麼多啊！"
+  },
+  {
+   "start": 859.7,
+   "end": 860.26,
+   "speaker": "Kalan",
+   "text": "而且，"
+  },
+  {
+   "start": 861.5,
+   "end": 863.46,
+   "speaker": "Kalan",
+   "text": "可能還有一點是因為，"
+  },
+  {
+   "start": 864.32,
+   "end": 866.0,
+   "speaker": "Kalan",
+   "text": "台灣假設，"
+  },
+  {
+   "start": 866.0,
+   "end": 869.36,
+   "speaker": "Kalan",
+   "text": "如果你薪資比較高的話，你是會需要預⋯⋯"
+  },
+  {
+   "start": 870.0,
+   "end": 871.2,
+   "speaker": "Kalan",
+   "text": "怎麼講，預扣嗎？"
+  },
+  {
+   "start": 871.8,
+   "end": 872.66,
+   "speaker": "Mooly",
+   "text": "預扣一部分，"
+  },
+  {
+   "start": 874.42,
+   "end": 876.1,
+   "speaker": "Kalan",
+   "text": "但也不會這麼多，"
+  },
+  {
+   "start": 876.56,
+   "end": 881.06,
+   "speaker": "Kalan",
+   "text": "大部分你都是要在報稅的時候去繳。"
+  },
+  {
+   "start": 882.6,
+   "end": 887.34,
+   "speaker": "Kalan",
+   "text": "所以就會有人覺得說，為什麼好像每次報稅的時候我都要繳一大筆錢？"
+  },
+  {
+   "start": 887.34,
+   "end": 891.3,
+   "speaker": "Kalan",
+   "text": "但實際攤平下來，你會發現那個錢其實不算什麼，"
+  },
+  {
+   "start": 891.3,
+   "end": 893.22,
+   "speaker": "Kalan",
+   "text": "跟日本比起來。"
+  },
+  {
+   "start": 893.22,
+   "end": 894.42,
+   "speaker": "Mooly",
+   "text": "跟日本比起來。"
+  },
+  {
+   "start": 897.5,
+   "end": 898.4,
+   "speaker": "Kalan",
+   "text": "還有什麼？"
+  },
+  {
+   "start": 899.02,
+   "end": 901.92,
+   "speaker": "Kalan",
+   "text": "食物這件事我體會也蠻深的。"
+  },
+  {
+   "start": 901.92,
+   "end": 905.2,
+   "speaker": "Kalan",
+   "text": "就我那時候 2019 年嘛，"
+  },
+  {
+   "start": 905.2,
+   "end": 908.34,
+   "speaker": "Kalan",
+   "text": "那在日本的食物的消費，"
+  },
+  {
+   "start": 908.34,
+   "end": 909.56,
+   "speaker": "Kalan",
+   "text": "就假設你是外食的話，"
+  },
+  {
+   "start": 909.56,
+   "end": 912.4,
+   "speaker": "Kalan",
+   "text": "你的確會有點壓力，"
+  },
+  {
+   "start": 912.4,
+   "end": 915.12,
+   "speaker": "Kalan",
+   "text": "然後就說，你會覺得怎麼好像有點貴這樣子。"
+  },
+  {
+   "start": 916.12,
+   "end": 919.48,
+   "speaker": "Kalan",
+   "text": "那等於說一旦你習慣之後，你回到台灣就覺得，"
+  },
+  {
+   "start": 920.1,
+   "end": 922.88,
+   "speaker": "Kalan",
+   "text": "哇，怎麼什麼東西都很便宜！"
+  },
+  {
+   "start": 922.88,
+   "end": 923.52,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 924.8,
+   "end": 926.82,
+   "speaker": "Kalan",
+   "text": "我是說當時 2019 年，"
+  },
+  {
+   "start": 928.22,
+   "end": 928.66,
+   "speaker": "Kalan",
+   "text": "今年，"
+  },
+  {
+   "start": 929.2,
+   "end": 932.66,
+   "speaker": "Kalan",
+   "text": "你會發現好像台灣的食物是不是也變貴了？"
+  },
+  {
+   "start": 932.66,
+   "end": 933.7,
+   "speaker": "Kalan",
+   "text": "蠻多的。"
+  },
+  {
+   "start": 934.2,
+   "end": 935.14,
+   "speaker": "Mooly",
+   "text": "對，主要看你⋯⋯"
+  },
+  {
+   "start": 935.14,
+   "end": 935.9,
+   "speaker": "Kalan",
+   "text": "你覺得呢？"
+  },
+  {
+   "start": 935.9,
+   "end": 941.28,
+   "speaker": "Mooly",
+   "text": "對，主要看你吃什麼，但基本上確實物價是有上漲沒錯。"
+  },
+  {
+   "start": 943.6,
+   "end": 946.46,
+   "speaker": "Kalan",
+   "text": "欸，我忘記我那時候消費稅是幾趴了耶。"
+  },
+  {
+   "start": 946.46,
+   "end": 948.8,
+   "speaker": "Kalan",
+   "text": "好像開始是 8 趴、10 趴那邊。"
+  },
+  {
+   "start": 950.14,
+   "end": 950.58,
+   "speaker": "Kalan",
+   "text": "哇。"
+  },
+  {
+   "start": 951.76,
+   "end": 952.72,
+   "speaker": "Kalan",
+   "text": "那個時候，"
+  },
+  {
+   "start": 953.88,
+   "end": 959.28,
+   "speaker": "Kalan",
+   "text": "剛開始我來日本的時候，也對日本的食物還蠻喜歡的，"
+  },
+  {
+   "start": 959.28,
+   "end": 959.9,
+   "speaker": "Kalan",
+   "text": "只是說，"
+  },
+  {
+   "start": 960.52,
+   "end": 965.98,
+   "speaker": "Kalan",
+   "text": "你會發現吃久了，好像變化可能沒有像台灣那麼豐富嗎？"
+  },
+  {
+   "start": 965.98,
+   "end": 967.3,
+   "speaker": "Kalan",
+   "text": "就舉例來講好了，"
+  },
+  {
+   "start": 967.3,
+   "end": 969.74,
+   "speaker": "Kalan",
+   "text": "台灣你可以點一個排骨便當，"
+  },
+  {
+   "start": 970.3,
+   "end": 973.04,
+   "speaker": "Kalan",
+   "text": "然後你可能又可以點什麼雞腿便當，"
+  },
+  {
+   "start": 973.04,
+   "end": 977.3,
+   "speaker": "Kalan",
+   "text": "反正便當的主菜，它的變化是相對多樣的。"
+  },
+  {
+   "start": 977.3,
+   "end": 978.24,
+   "speaker": "Kalan",
+   "text": "裡面的配菜，"
+  },
+  {
+   "start": 979.24,
+   "end": 980.58,
+   "speaker": "Kalan",
+   "text": "變化也很多呀。"
+  },
+  {
+   "start": 980.58,
+   "end": 982.06,
+   "speaker": "Kalan",
+   "text": "但是我覺得在日本，"
+  },
+  {
+   "start": 982.72,
+   "end": 985.76,
+   "speaker": "Kalan",
+   "text": "他們可能更習慣的方式是你有一個主食，"
+  },
+  {
+   "start": 985.76,
+   "end": 986.9,
+   "speaker": "Kalan",
+   "text": "然後加飯，"
+  },
+  {
+   "start": 986.9,
+   "end": 987.72,
+   "speaker": "Kalan",
+   "text": "你的菜，"
+  },
+  {
+   "start": 987.72,
+   "end": 988.04,
+   "speaker": "Kalan",
+   "text": "對對。"
+  },
+  {
+   "start": 988.04,
+   "end": 989.12,
+   "speaker": "Kalan",
+   "text": "要嘛就沒了，"
+  },
+  {
+   "start": 989.12,
+   "end": 990.92,
+   "speaker": "Kalan",
+   "text": "要嘛就是給你一個沙拉，"
+  },
+  {
+   "start": 991.46,
+   "end": 994.3,
+   "speaker": "Kalan",
+   "text": "要嘛就是給你一個醃漬物，"
+  },
+  {
+   "start": 994.3,
+   "end": 997.0,
+   "speaker": "Kalan",
+   "text": "比如說醃蘿蔔、"
+  },
+  {
+   "start": 997.0,
+   "end": 1000.7,
+   "speaker": "Kalan",
+   "text": "醃黃瓜什麼的。"
+  },
+  {
+   "start": 1001.46,
+   "end": 1003.68,
+   "speaker": "Kalan",
+   "text": "可能日本人已經習慣這樣的變化，"
+  },
+  {
+   "start": 1003.68,
+   "end": 1005.16,
+   "speaker": "Kalan",
+   "text": "但我覺得對台灣人來講，"
+  },
+  {
+   "start": 1005.92,
+   "end": 1007.94,
+   "speaker": "Kalan",
+   "text": "應該是很難去習慣吧。"
+  },
+  {
+   "start": 1008.98,
+   "end": 1014.56,
+   "speaker": "Mooly",
+   "text": "因為我覺得主要差別在，台灣你吃一種便當，那種便當什麼都有配菜，"
+  },
+  {
+   "start": 1014.56,
+   "end": 1016.86,
+   "speaker": "Mooly",
+   "text": "主要是你可能有三個配菜，"
+  },
+  {
+   "start": 1017.3,
+   "end": 1020.62,
+   "speaker": "Mooly",
+   "text": "要嘛可以選，要嘛他會換，你雖然種類可能都是，"
+  },
+  {
+   "start": 1021.66,
+   "end": 1024.9,
+   "speaker": "Mooly",
+   "text": "就是那幾種，但那幾種可能有十幾種。"
+  },
+  {
+   "start": 1024.9,
+   "end": 1027.42,
+   "speaker": "Mooly",
+   "text": "二十種左右，就跟你去自助餐差不多，"
+  },
+  {
+   "start": 1027.42,
+   "end": 1036.78,
+   "speaker": "Mooly",
+   "text": "就你可能菜都是你看過的，但反而種類其實還是多的，你搭配起來還是蠻多種。但日本就是主菜、飯，"
+  },
+  {
+   "start": 1036.78,
+   "end": 1037.86,
+   "speaker": "Mooly",
+   "text": "醃漬物，"
+  },
+  {
+   "start": 1037.86,
+   "end": 1039.16,
+   "speaker": "Mooly",
+   "text": "就沒了。"
+  },
+  {
+   "start": 1039.16,
+   "end": 1042.46,
+   "speaker": "Mooly",
+   "text": "頂多加價可能再多給你一個沙拉、一個味噌湯，"
+  },
+  {
+   "start": 1042.46,
+   "end": 1047.02,
+   "speaker": "Mooly",
+   "text": "不然你是吃不到更多、更有變化的東西。"
+  },
+  {
+   "start": 1051.96,
+   "end": 1055.68,
+   "speaker": "Kalan",
+   "text": "Mooly，你覺得你會更喜歡哪一邊的食物？"
+  },
+  {
+   "start": 1055.68,
+   "end": 1060.0,
+   "speaker": "Mooly",
+   "text": "我其實現在會更喜歡台灣那邊的食物。"
+  },
+  {
+   "start": 1060.0,
+   "end": 1065.78,
+   "speaker": "Mooly",
+   "text": "所以我有時候在日本如果有點懷念的話，要嘛吃台灣料理，要嘛去吃一些"
+  },
+  {
+   "start": 1065.78,
+   "end": 1067.78,
+   "speaker": "Mooly",
+   "text": "中華料理之類的，"
+  },
+  {
+   "start": 1070.28,
+   "end": 1074.46,
+   "speaker": "Mooly",
+   "text": "味道還是比較熟悉的味道。"
+  },
+  {
+   "start": 1075.0,
+   "end": 1077.84,
+   "speaker": "Kalan",
+   "text": "東京是不是台灣料理店比較多一點？"
+  },
+  {
+   "start": 1078.32,
+   "end": 1080.04,
+   "speaker": "Kalan",
+   "text": "你有吃到你喜歡的嗎？"
+  },
+  {
+   "start": 1080.68,
+   "end": 1081.8,
+   "speaker": "Mooly",
+   "text": "有蠻多的。"
+  },
+  {
+   "start": 1083.5,
+   "end": 1085.82,
+   "speaker": "Mooly",
+   "text": "我吃過那種很道地的排骨飯，"
+  },
+  {
+   "start": 1086.5,
+   "end": 1089.62,
+   "speaker": "Mooly",
+   "text": "排骨上面會灑那種白胡椒鹽的那種。"
+  },
+  {
+   "start": 1092.18,
+   "end": 1095.04,
+   "speaker": "Mooly",
+   "text": "滷肉飯也有，雞肉飯也有，"
+  },
+  {
+   "start": 1095.92,
+   "end": 1099.78,
+   "speaker": "Mooly",
+   "text": "蛋餅好像有，我忘記了，雞排是一定有的，"
+  },
+  {
+   "start": 1099.78,
+   "end": 1104.3,
+   "speaker": "Mooly",
+   "text": "豆花也有。反正東京的很多台灣料理都滿道地的。"
+  },
+  {
+   "start": 1105.14,
+   "end": 1106.94,
+   "speaker": "Kalan",
+   "text": "哇塞，太羨慕了吧！"
+  },
+  {
+   "start": 1107.68,
+   "end": 1109.58,
+   "speaker": "Mooly",
+   "text": "在福岡是不是比較少一點？"
+  },
+  {
+   "start": 1109.58,
+   "end": 1112.02,
+   "speaker": "Kalan",
+   "text": "福岡比較少，"
+  },
+  {
+   "start": 1112.56,
+   "end": 1116.04,
+   "speaker": "Kalan",
+   "text": "應該說我目前還沒有找到很道地的。"
+  },
+  {
+   "start": 1116.86,
+   "end": 1121.42,
+   "speaker": "Kalan",
+   "text": "我之前有去吃一家在北九州，是台灣人開的，"
+  },
+  {
+   "start": 1122.28,
+   "end": 1124.3,
+   "speaker": "Kalan",
+   "text": "他們的排骨飯超好吃的。"
+  },
+  {
+   "start": 1125.04,
+   "end": 1127.74,
+   "speaker": "Mooly",
+   "text": "是喔？一樣是那種道地的排骨飯？"
+  },
+  {
+   "start": 1127.74,
+   "end": 1131.74,
+   "speaker": "Kalan",
+   "text": "對，很道地，還有鹹酥雞，鹹酥雞也超讚，"
+  },
+  {
+   "start": 1133.14,
+   "end": 1135.0,
+   "speaker": "Kalan",
+   "text": "非常推薦大家去吃。"
+  },
+  {
+   "start": 1135.72,
+   "end": 1138.18,
+   "speaker": "Kalan",
+   "text": "我會把它放在說明欄。"
+  },
+  {
+   "start": 1139.06,
+   "end": 1143.12,
+   "speaker": "Mooly",
+   "text": "在日本你想吃台灣料理還是吃得到的。"
+  },
+  {
+   "start": 1143.12,
+   "end": 1144.86,
+   "speaker": "Kalan",
+   "text": "對，還是吃得到的。"
+  },
+  {
+   "start": 1145.38,
+   "end": 1146.36,
+   "speaker": "Kalan",
+   "text": "說到這個，"
+  },
+  {
+   "start": 1146.88,
+   "end": 1149.72,
+   "speaker": "Kalan",
+   "text": "我有時候懷念台灣料理的時候，我會去吃鼎泰豐。"
+  },
+  {
+   "start": 1149.72,
+   "end": 1151.24,
+   "speaker": "Mooly",
+   "text": "喔對，我剛才正想講！"
+  },
+  {
+   "start": 1151.24,
+   "end": 1152.7,
+   "speaker": "Kalan",
+   "text": "哈哈哈哈。"
+  },
+  {
+   "start": 1152.7,
+   "end": 1154.34,
+   "speaker": "Kalan",
+   "text": "喔對，"
+  },
+  {
+   "start": 1155.02,
+   "end": 1155.9,
+   "speaker": "Mooly",
+   "text": "鼎泰豐也不錯。"
+  },
+  {
+   "start": 1156.32,
+   "end": 1157.24,
+   "speaker": "Kalan",
+   "text": "鼎泰豐也不錯。"
+  },
+  {
+   "start": 1160.15,
+   "end": 1163.87,
+   "speaker": "Kalan",
+   "text": "你有聽過鼎泰豐小籠包要 18 摺這個嗎？"
+  },
+  {
+   "start": 1163.87,
+   "end": 1165.41,
+   "speaker": "Mooly",
+   "text": "有，一定要 18 摺嗎？"
+  },
+  {
+   "start": 1165.41,
+   "end": 1167.21,
+   "speaker": "Mooly",
+   "text": "那你吃的時候會檢查嗎？"
+  },
+  {
+   "start": 1167.21,
+   "end": 1168.17,
+   "speaker": "Kalan",
+   "text": "我不會。"
+  },
+  {
+   "start": 1168.17,
+   "end": 1169.47,
+   "speaker": "Mooly",
+   "text": "我也是不會，"
+  },
+  {
+   "start": 1169.47,
+   "end": 1170.41,
+   "speaker": "Kalan",
+   "text": "不會檢查。"
+  },
+  {
+   "start": 1170.97,
+   "end": 1172.01,
+   "speaker": "Kalan",
+   "text": "但我覺得這件事情"
+  },
+  {
+   "start": 1172.77,
+   "end": 1173.93,
+   "speaker": "Kalan",
+   "text": "蠻厲害的，"
+  },
+  {
+   "start": 1175.94,
+   "end": 1179.38,
+   "speaker": "Kalan",
+   "text": "它聽起來是一個你可以去導入制度的東西，"
+  },
+  {
+   "start": 1179.38,
+   "end": 1183.68,
+   "speaker": "Kalan",
+   "text": "但是它好像還是特意保留了這個人工的東西在。"
+  },
+  {
+   "start": 1184.18,
+   "end": 1184.62,
+   "speaker": "Mooly",
+   "text": "喔。"
+  },
+  {
+   "start": 1185.06,
+   "end": 1190.72,
+   "speaker": "Mooly",
+   "text": "但我覺得它更像是一個連鎖餐飲業的品質管理吧，"
+  },
+  {
+   "start": 1191.3,
+   "end": 1194.04,
+   "speaker": "Mooly",
+   "text": "不管去哪個分店，吃起來應該都要差不多。"
+  },
+  {
+   "start": 1194.78,
+   "end": 1195.66,
+   "speaker": "Kalan",
+   "text": "喔對對。"
+  },
+  {
+   "start": 1200.12,
+   "end": 1200.56,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1201.3,
+   "end": 1202.54,
+   "speaker": "Kalan",
+   "text": "欸，那你會覺得……"
+  },
+  {
+   "start": 1203.14,
+   "end": 1206.22,
+   "speaker": "Kalan",
+   "text": "總之，因為我會覺得在日本吃台灣料理的話，"
+  },
+  {
+   "start": 1206.22,
+   "end": 1208.66,
+   "speaker": "Kalan",
+   "text": "普遍價格都會變高。"
+  },
+  {
+   "start": 1208.66,
+   "end": 1209.14,
+   "speaker": "Mooly",
+   "text": "貴是嗎？"
+  },
+  {
+   "start": 1209.14,
+   "end": 1209.62,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1210.14,
+   "end": 1211.18,
+   "speaker": "Kalan",
+   "text": "你覺得呢？"
+  },
+  {
+   "start": 1211.18,
+   "end": 1212.98,
+   "speaker": "Mooly",
+   "text": "這個就沒辦法了。"
+  },
+  {
+   "start": 1212.98,
+   "end": 1215.24,
+   "speaker": "Mooly",
+   "text": "畢竟你在台灣吃日本料理，"
+  },
+  {
+   "start": 1215.24,
+   "end": 1217.54,
+   "speaker": "Mooly",
+   "text": "也是有點貴。"
+  },
+  {
+   "start": 1217.54,
+   "end": 1225.18,
+   "speaker": "Mooly",
+   "text": "那你在日本吃台灣料理，它也是一種異國料理，雖然確實某種程度上你會有那麼一點抗拒，"
+  },
+  {
+   "start": 1225.18,
+   "end": 1227.06,
+   "speaker": "Mooly",
+   "text": "比如你可能在台灣吃個蛋餅，"
+  },
+  {
+   "start": 1228.64,
+   "end": 1231.42,
+   "speaker": "Mooly",
+   "text": "30、40 塊左右你可能就有一個，"
+  },
+  {
+   "start": 1231.42,
+   "end": 1237.08,
+   "speaker": "Mooly",
+   "text": "在日本你可能最低也要 500 塊日幣吧。"
+  },
+  {
+   "start": 1237.08,
+   "end": 1241.32,
+   "speaker": "Mooly",
+   "text": "那你換算台幣已經是 100 塊台幣了，已經是 2 倍的價格了。"
+  },
+  {
+   "start": 1241.32,
+   "end": 1242.56,
+   "speaker": "Mooly",
+   "text": "但沒辦法，"
+  },
+  {
+   "start": 1242.56,
+   "end": 1243.48,
+   "speaker": "Mooly",
+   "text": "畢竟這邊就是"
+  },
+  {
+   "start": 1245.02,
+   "end": 1245.98,
+   "speaker": "Mooly",
+   "text": "外國料理。"
+  },
+  {
+   "start": 1246.34,
+   "end": 1249.3,
+   "speaker": "Mooly",
+   "text": "但如果你真的想要一些別的的話，比如說"
+  },
+  {
+   "start": 1249.3,
+   "end": 1254.42,
+   "speaker": "Mooly",
+   "text": "蛋餅皮我不確定有沒有，但我確定蔥油餅皮"
+  },
+  {
+   "start": 1255.04,
+   "end": 1256.72,
+   "speaker": "Mooly",
+   "text": "在那個 KALDI 有賣，"
+  },
+  {
+   "start": 1257.32,
+   "end": 1259.86,
+   "speaker": "Mooly",
+   "text": "就你可以買到台灣的蔥油餅皮，"
+  },
+  {
+   "start": 1259.86,
+   "end": 1261.6,
+   "speaker": "Mooly",
+   "text": "你也可以自己弄來吃。"
+  },
+  {
+   "start": 1261.6,
+   "end": 1263.02,
+   "speaker": "Kalan",
+   "text": "喔，對，這個"
+  },
+  {
+   "start": 1263.94,
+   "end": 1268.72,
+   "speaker": "Kalan",
+   "text": "KALDI 是台灣人在日本的救星，"
+  },
+  {
+   "start": 1270.24,
+   "end": 1272.12,
+   "speaker": "Kalan",
+   "text": "有很多東西都可以買得到，"
+  },
+  {
+   "start": 1272.12,
+   "end": 1275.2,
+   "speaker": "Mooly",
+   "text": "蔥油餅啊、桂冠湯圓什麼的，"
+  },
+  {
+   "start": 1275.2,
+   "end": 1277.94,
+   "speaker": "Mooly",
+   "text": "都可以在那邊取得。"
+  },
+  {
+   "start": 1278.68,
+   "end": 1279.2,
+   "speaker": "Kalan",
+   "text": "喔。"
+  },
+  {
+   "start": 1279.76,
+   "end": 1283.42,
+   "speaker": "Kalan",
+   "text": "這個我覺得以後有機會也可以開來聊聊看喔。"
+  },
+  {
+   "start": 1283.42,
+   "end": 1287.36,
+   "speaker": "Mooly",
+   "text": "你說台灣料理的部分嗎？"
+  },
+  {
+   "start": 1287.36,
+   "end": 1294.36,
+   "speaker": "Kalan",
+   "text": "台灣人在日本如何獲取家鄉味。"
+  },
+  {
+   "start": 1298.64,
+   "end": 1302.9,
+   "speaker": "Kalan",
+   "text": "像我記得之前好像有人在社群上分享，"
+  },
+  {
+   "start": 1302.9,
+   "end": 1303.54,
+   "speaker": "Kalan",
+   "text": "欸，"
+  },
+  {
+   "start": 1304.16,
+   "end": 1305.94,
+   "speaker": "Kalan",
+   "text": "有沒有什麼電商，"
+  },
+  {
+   "start": 1306.56,
+   "end": 1309.66,
+   "speaker": "Kalan",
+   "text": "如果是在線上的話，有哪些管道可以去買？"
+  },
+  {
+   "start": 1309.66,
+   "end": 1310.66,
+   "speaker": "Kalan",
+   "text": "像比如說剛剛"
+  },
+  {
+   "start": 1310.66,
+   "end": 1312.24,
+   "speaker": "Kalan",
+   "text": "Mooly 有提到的嘛，"
+  },
+  {
+   "start": 1312.24,
+   "end": 1317.8,
+   "speaker": "Kalan",
+   "text": "KALDI，那還有沒有一些店家有在做的？"
+  },
+  {
+   "start": 1317.8,
+   "end": 1322.8,
+   "speaker": "Kalan",
+   "text": "好像我以前很想要吃蛋黃酥喔，"
+  },
+  {
+   "start": 1324.12,
+   "end": 1327.76,
+   "speaker": "Kalan",
+   "text": "然後我就看有沒有辦法取得這樣，"
+  },
+  {
+   "start": 1327.76,
+   "end": 1330.62,
+   "speaker": "Kalan",
+   "text": "對，買得到，然後我就發現郭元益好像可以。"
+  },
+  {
+   "start": 1331.36,
+   "end": 1332.26,
+   "speaker": "Mooly",
+   "text": "這麼厲害！"
+  },
+  {
+   "start": 1333.08,
+   "end": 1336.46,
+   "speaker": "Kalan",
+   "text": "但我有點忘記我實際上是怎麼做的，"
+  },
+  {
+   "start": 1336.46,
+   "end": 1340.08,
+   "speaker": "Kalan",
+   "text": "因為我那時候就查，然後看要怎麼做，"
+  },
+  {
+   "start": 1340.08,
+   "end": 1343.2,
+   "speaker": "Kalan",
+   "text": "然後反正後來有辦法送過來這樣子，"
+  },
+  {
+   "start": 1343.2,
+   "end": 1347.6,
+   "speaker": "Kalan",
+   "text": "然後就吃到我期待已久的蛋黃酥。"
+  },
+  {
+   "start": 1348.34,
+   "end": 1353.42,
+   "speaker": "Mooly",
+   "text": "比如說在東京的話，池袋有一堆那種中華超市，"
+  },
+  {
+   "start": 1353.42,
+   "end": 1359.36,
+   "speaker": "Mooly",
+   "text": "雖然裡面大部分都是中國那邊的食物，但也會有一些台灣的，所以你可以找到很多。"
+  },
+  {
+   "start": 1360.68,
+   "end": 1362.62,
+   "speaker": "Mooly",
+   "text": "很多中華物產店，"
+  },
+  {
+   "start": 1362.62,
+   "end": 1365.34,
+   "speaker": "Mooly",
+   "text": "一大堆，你可以在裡面取得很多台灣的東西。"
+  },
+  {
+   "start": 1365.34,
+   "end": 1370.12,
+   "speaker": "Mooly",
+   "text": "那在福岡那邊有類似的地方嗎？"
+  },
+  {
+   "start": 1371.37,
+   "end": 1373.41,
+   "speaker": "Kalan",
+   "text": "我們這邊有一間，"
+  },
+  {
+   "start": 1374.29,
+   "end": 1376.21,
+   "speaker": "Kalan",
+   "text": "但沒有到一條街耶。"
+  },
+  {
+   "start": 1376.21,
+   "end": 1378.61,
+   "speaker": "Kalan",
+   "text": "我們有一間叫友誼商店的地方。"
+  },
+  {
+   "start": 1378.61,
+   "end": 1381.23,
+   "speaker": "Mooly",
+   "text": "喔，就可能一兩間這種。"
+  },
+  {
+   "start": 1381.77,
+   "end": 1382.09,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1382.09,
+   "end": 1382.77,
+   "speaker": "Mooly",
+   "text": "喔。"
+  },
+  {
+   "start": 1383.33,
+   "end": 1384.27,
+   "speaker": "Mooly",
+   "text": "懂，了解。"
+  },
+  {
+   "start": 1386.1,
+   "end": 1387.08,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1387.08,
+   "end": 1388.48,
+   "speaker": "Kalan",
+   "text": "但我覺得這"
+  },
+  {
+   "start": 1390.24,
+   "end": 1393.46,
+   "speaker": "Kalan",
+   "text": "這個也可能算是一個商機嗎？"
+  },
+  {
+   "start": 1396.04,
+   "end": 1398.6,
+   "speaker": "Kalan",
+   "text": "因為據我所知，目前的統計資料是，"
+  },
+  {
+   "start": 1398.6,
+   "end": 1402.34,
+   "speaker": "Kalan",
+   "text": "如果從在日本的外國人的統計資料來看，"
+  },
+  {
+   "start": 1402.78,
+   "end": 1405.36,
+   "speaker": "Kalan",
+   "text": "人數最多的其實是中國人，"
+  },
+  {
+   "start": 1406.5,
+   "end": 1407.76,
+   "speaker": "Kalan",
+   "text": "再來就是東南亞，"
+  },
+  {
+   "start": 1408.7,
+   "end": 1410.32,
+   "speaker": "Kalan",
+   "text": "再來才是台灣。"
+  },
+  {
+   "start": 1410.32,
+   "end": 1412.84,
+   "speaker": "Mooly",
+   "text": "台灣應該佔很少，因為台灣人本來就太少。"
+  },
+  {
+   "start": 1412.84,
+   "end": 1415.04,
+   "speaker": "Kalan",
+   "text": "對，台灣人本來就不多這樣，"
+  },
+  {
+   "start": 1416.0,
+   "end": 1416.96,
+   "speaker": "Kalan",
+   "text": "所以你要去"
+  },
+  {
+   "start": 1417.62,
+   "end": 1419.78,
+   "speaker": "Kalan",
+   "text": "面向這些人，"
+  },
+  {
+   "start": 1420.32,
+   "end": 1421.78,
+   "speaker": "Kalan",
+   "text": "誘因可能就不是那麼大，"
+  },
+  {
+   "start": 1421.78,
+   "end": 1423.48,
+   "speaker": "Kalan",
+   "text": "至少對商家來講。"
+  },
+  {
+   "start": 1423.48,
+   "end": 1424.04,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1424.04,
+   "end": 1426.44,
+   "speaker": "Mooly",
+   "text": "尤其是對餐廳其實也是，"
+  },
+  {
+   "start": 1427.64,
+   "end": 1429.78,
+   "speaker": "Kalan",
+   "text": "假設你是真的要做的話，"
+  },
+  {
+   "start": 1429.78,
+   "end": 1432.94,
+   "speaker": "Kalan",
+   "text": "可能你就是會吸引比較偏中國人那邊的。"
+  },
+  {
+   "start": 1434.26,
+   "end": 1437.28,
+   "speaker": "Kalan",
+   "text": "雖然說口味上有時候會有接近的地方，"
+  },
+  {
+   "start": 1437.28,
+   "end": 1440.18,
+   "speaker": "Kalan",
+   "text": "但是還是有差異嘛，對不對？"
+  },
+  {
+   "start": 1440.68,
+   "end": 1443.3,
+   "speaker": "Kalan",
+   "text": "還是蠻有差異，像蛋餅啊什麼的。"
+  },
+  {
+   "start": 1447.88,
+   "end": 1451.26,
+   "speaker": "Kalan",
+   "text": "這個有空再來跟大家聊聊，"
+  },
+  {
+   "start": 1451.26,
+   "end": 1454.82,
+   "speaker": "Kalan",
+   "text": "或者是大家有私房推薦，"
+  },
+  {
+   "start": 1454.82,
+   "end": 1457.58,
+   "speaker": "Kalan",
+   "text": "也可以來讓我們知道一下。"
+  },
+  {
+   "start": 1460.04,
+   "end": 1460.64,
+   "speaker": "Kalan",
+   "text": "欸，"
+  },
+  {
+   "start": 1461.38,
+   "end": 1464.76,
+   "speaker": "Kalan",
+   "text": "剛剛提到蛋黃酥，我想說就順便聊一下好了。"
+  },
+  {
+   "start": 1465.18,
+   "end": 1467.34,
+   "speaker": "Kalan",
+   "text": "Mooly 你喜歡吃蛋黃酥嗎？"
+  },
+  {
+   "start": 1468.22,
+   "end": 1469.84,
+   "speaker": "Mooly",
+   "text": "嗯，不怎麼喜歡。"
+  },
+  {
+   "start": 1469.84,
+   "end": 1471.24,
+   "speaker": "Kalan",
+   "text": "喔，不怎麼喜歡喔。"
+  },
+  {
+   "start": 1471.24,
+   "end": 1471.56,
+   "speaker": "Kalan",
+   "text": "OK。"
+  },
+  {
+   "start": 1472.3,
+   "end": 1473.04,
+   "speaker": "Mooly",
+   "text": "那種"
+  },
+  {
+   "start": 1473.82,
+   "end": 1477.24,
+   "speaker": "Mooly",
+   "text": "算是傳統糕點嗎？我都還好。"
+  },
+  {
+   "start": 1477.76,
+   "end": 1481.92,
+   "speaker": "Kalan",
+   "text": "喔，那你喜歡吃怎樣的甜點，或是……"
+  },
+  {
+   "start": 1481.92,
+   "end": 1484.12,
+   "speaker": "Mooly",
+   "text": "如果你是說那種類型的話，"
+  },
+  {
+   "start": 1484.12,
+   "end": 1488.28,
+   "speaker": "Mooly",
+   "text": "我會比較喜歡吃鳳梨酥那種。"
+  },
+  {
+   "start": 1488.28,
+   "end": 1489.18,
+   "speaker": "Kalan",
+   "text": "喔，OK，"
+  },
+  {
+   "start": 1490.38,
+   "end": 1491.92,
+   "speaker": "Kalan",
+   "text": "喜歡吃鳳梨酥。"
+  },
+  {
+   "start": 1495.61,
+   "end": 1496.65,
+   "speaker": "Kalan",
+   "text": "太陽餅呢？"
+  },
+  {
+   "start": 1496.65,
+   "end": 1497.21,
+   "speaker": "Kalan",
+   "text": "太陽餅，"
+  },
+  {
+   "start": 1497.21,
+   "end": 1501.83,
+   "speaker": "Mooly",
+   "text": "也 OK，沒那麼喜歡，但也算……"
+  },
+  {
+   "start": 1502.35,
+   "end": 1503.47,
+   "speaker": "Mooly",
+   "text": "可以吃，但不會，"
+  },
+  {
+   "start": 1503.47,
+   "end": 1504.93,
+   "speaker": "Mooly",
+   "text": "基本上不會主動去買。"
+  },
+  {
+   "start": 1504.93,
+   "end": 1507.31,
+   "speaker": "Kalan",
+   "text": "OK，了解了解。"
+  },
+  {
+   "start": 1507.31,
+   "end": 1509.39,
+   "speaker": "Mooly",
+   "text": "你是很喜歡吃這種？"
+  },
+  {
+   "start": 1509.39,
+   "end": 1510.73,
+   "speaker": "Kalan",
+   "text": "我超喜歡。"
+  },
+  {
+   "start": 1510.73,
+   "end": 1514.35,
+   "speaker": "Kalan",
+   "text": "我那個台中，"
+  },
+  {
+   "start": 1514.35,
+   "end": 1517.51,
+   "speaker": "Kalan",
+   "text": "不曉得是哪邊的一個太陽餅，我覺得超好吃。"
+  },
+  {
+   "start": 1519.99,
+   "end": 1522.75,
+   "speaker": "Mooly",
+   "text": "太陽餅、奶油酥餅什麼的那種，"
+  },
+  {
+   "start": 1523.45,
+   "end": 1525.45,
+   "speaker": "Kalan",
+   "text": "我都還滿喜歡的。"
+  },
+  {
+   "start": 1527.09,
+   "end": 1530.57,
+   "speaker": "Mooly",
+   "text": "這種我記得有時候在某些地方，"
+  },
+  {
+   "start": 1530.57,
+   "end": 1532.05,
+   "speaker": "Mooly",
+   "text": "至少東京我有看過有一些，"
+  },
+  {
+   "start": 1532.05,
+   "end": 1537.79,
+   "speaker": "Mooly",
+   "text": "像誠品書店跟什麼合作，可能就會擺一些在那邊賣這種。"
+  },
+  {
+   "start": 1542.03,
+   "end": 1546.41,
+   "speaker": "Kalan",
+   "text": "有時候還會遇到那種台日的交流活動，"
+  },
+  {
+   "start": 1546.87,
+   "end": 1550.93,
+   "speaker": "Kalan",
+   "text": "像之前在福岡有一個什麼台南季，"
+  },
+  {
+   "start": 1550.93,
+   "end": 1551.89,
+   "speaker": "Kalan",
+   "text": "台灣季，"
+  },
+  {
+   "start": 1551.89,
+   "end": 1553.87,
+   "speaker": "Kalan",
+   "text": "主題是台南這樣子。"
+  },
+  {
+   "start": 1554.99,
+   "end": 1556.75,
+   "speaker": "Kalan",
+   "text": "店的確都是台灣的沒錯，"
+  },
+  {
+   "start": 1556.75,
+   "end": 1557.15,
+   "speaker": "Kalan",
+   "text": "但是"
+  },
+  {
+   "start": 1558.27,
+   "end": 1559.67,
+   "speaker": "Kalan",
+   "text": "我覺得口味有差。"
+  },
+  {
+   "start": 1560.31,
+   "end": 1560.85,
+   "speaker": "Mooly",
+   "text": "是喔？"
+  },
+  {
+   "start": 1560.85,
+   "end": 1562.31,
+   "speaker": "Mooly",
+   "text": "都台灣人來了，"
+  },
+  {
+   "start": 1562.31,
+   "end": 1564.51,
+   "speaker": "Mooly",
+   "text": "然後都台灣季了，還是有差？"
+  },
+  {
+   "start": 1564.51,
+   "end": 1564.79,
+   "speaker": "Kalan",
+   "text": "是不是？"
+  },
+  {
+   "start": 1565.11,
+   "end": 1565.99,
+   "speaker": "Kalan",
+   "text": "有一點差。"
+  },
+  {
+   "start": 1567.59,
+   "end": 1569.59,
+   "speaker": "Kalan",
+   "text": "價格我有點"
+  },
+  {
+   "start": 1569.59,
+   "end": 1570.59,
+   "speaker": "Mooly",
+   "text": "卻步。"
+  },
+  {
+   "start": 1570.59,
+   "end": 1571.15,
+   "speaker": "Kalan",
+   "text": "對喔，"
+  },
+  {
+   "start": 1571.15,
+   "end": 1572.33,
+   "speaker": "Kalan",
+   "text": "我其實還蠻……"
+  },
+  {
+   "start": 1572.97,
+   "end": 1576.39,
+   "speaker": "Kalan",
+   "text": "對，卻步，你說得很保守，但卻步。"
+  },
+  {
+   "start": 1577.11,
+   "end": 1577.43,
+   "speaker": "Kalan",
+   "text": "沒錯。"
+  },
+  {
+   "start": 1578.07,
+   "end": 1581.75,
+   "speaker": "Mooly",
+   "text": "對啊，這種台灣麻糬的，這種好像都價格再偏高一點。"
+  },
+  {
+   "start": 1582.49,
+   "end": 1583.01,
+   "speaker": "Kalan",
+   "text": "對啊。"
+  },
+  {
+   "start": 1584.45,
+   "end": 1586.87,
+   "speaker": "Kalan",
+   "text": "但有時候就是吃個氣氛嘛。"
+  },
+  {
+   "start": 1586.87,
+   "end": 1591.39,
+   "speaker": "Mooly",
+   "text": "對，沒辦法，畢竟它也算外國料理嘛。"
+  },
+  {
+   "start": 1592.17,
+   "end": 1592.43,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1593.65,
+   "end": 1597.27,
+   "speaker": "Kalan",
+   "text": "那 Mooly 這邊還有什麼感受嗎？"
+  },
+  {
+   "start": 1597.27,
+   "end": 1600.05,
+   "speaker": "Kalan",
+   "text": "就是說來日本之後的 before after，"
+  },
+  {
+   "start": 1600.99,
+   "end": 1603.65,
+   "speaker": "Mooly",
+   "text": "最大的感受其實是，"
+  },
+  {
+   "start": 1605.15,
+   "end": 1609.21,
+   "speaker": "Mooly",
+   "text": "對整個地方的感覺不一樣了嗎？"
+  },
+  {
+   "start": 1609.21,
+   "end": 1612.83,
+   "speaker": "Mooly",
+   "text": "比如像差別最大的是，以前你在台灣工作嘛，"
+  },
+  {
+   "start": 1612.83,
+   "end": 1616.99,
+   "speaker": "Mooly",
+   "text": "然後你來日本玩，你可能比如說半年或一年一次嘛，"
+  },
+  {
+   "start": 1616.99,
+   "end": 1621.69,
+   "speaker": "Mooly",
+   "text": "你可能來的時候，你就從搭飛機那一刻開始，到日本的話，好興奮，waku waku，"
+  },
+  {
+   "start": 1621.69,
+   "end": 1625.41,
+   "speaker": "Mooly",
+   "text": "然後就是因為你就是來玩的，"
+  },
+  {
+   "start": 1625.41,
+   "end": 1628.45,
+   "speaker": "Mooly",
+   "text": "第二個是，它對你是很新鮮的一個地方，"
+  },
+  {
+   "start": 1628.45,
+   "end": 1630.33,
+   "speaker": "Mooly",
+   "text": "所以才那麼多台灣人喜歡來日本。"
+  },
+  {
+   "start": 1630.33,
+   "end": 1635.01,
+   "speaker": "Mooly",
+   "text": "他可能覺得，哇，東西好吃啊，哇，我吃什麼豬排飯啊，"
+  },
+  {
+   "start": 1635.01,
+   "end": 1639.53,
+   "speaker": "Mooly",
+   "text": "吃什麼牛丼啊，應該不會特別來吃牛丼，吃什麼牛舌啊，"
+  },
+  {
+   "start": 1639.53,
+   "end": 1643.49,
+   "speaker": "Mooly",
+   "text": "吃什麼各種日本美食啊，什麼拉麵，在台灣"
+  },
+  {
+   "start": 1644.01,
+   "end": 1647.23,
+   "speaker": "Mooly",
+   "text": "可能他覺得台灣的不道地啊，來日本吃是吃最道地的，"
+  },
+  {
+   "start": 1647.23,
+   "end": 1650.61,
+   "speaker": "Mooly",
+   "text": "哇，這好棒，然後日本人很優雅，"
+  },
+  {
+   "start": 1650.61,
+   "end": 1653.81,
+   "speaker": "Mooly",
+   "text": "整個體驗都很好，然後就回台灣這樣。"
+  },
+  {
+   "start": 1653.81,
+   "end": 1656.93,
+   "speaker": "Mooly",
+   "text": "它有這個台灣跟日本的對比，"
+  },
+  {
+   "start": 1657.43,
+   "end": 1659.19,
+   "speaker": "Mooly",
+   "text": "他就會覺得說，哇，日本好棒。"
+  },
+  {
+   "start": 1660.03,
+   "end": 1665.11,
+   "speaker": "Mooly",
+   "text": "但我在日本待了，儘管只待了快三年，沒有到真的很長，"
+  },
+  {
+   "start": 1665.61,
+   "end": 1666.41,
+   "speaker": "Mooly",
+   "text": "但目前我就"
+  },
+  {
+   "start": 1667.67,
+   "end": 1672.29,
+   "speaker": "Mooly",
+   "text": "可能走在日本的道路上，已經不會有那種 waku waku 的感覺，"
+  },
+  {
+   "start": 1672.29,
+   "end": 1674.61,
+   "speaker": "Mooly",
+   "text": "就只會覺得說，日本就是這樣。"
+  },
+  {
+   "start": 1674.61,
+   "end": 1677.91,
+   "speaker": "Mooly",
+   "text": "變成它是日常生活的一部分嗎？"
+  },
+  {
+   "start": 1677.91,
+   "end": 1679.59,
+   "speaker": "Mooly",
+   "text": "反而是我現在有，"
+  },
+  {
+   "start": 1679.59,
+   "end": 1682.77,
+   "speaker": "Mooly",
+   "text": "像有時候回台灣的時候，才會有以前那種"
+  },
+  {
+   "start": 1683.47,
+   "end": 1686.77,
+   "speaker": "Mooly",
+   "text": "類似日本的那種感覺，就沒有到當初日本那麼興奮，"
+  },
+  {
+   "start": 1686.77,
+   "end": 1690.61,
+   "speaker": "Mooly",
+   "text": "但可能就會覺得說，哇，回台灣我要去吃什麼八方雲集啊，"
+  },
+  {
+   "start": 1692.27,
+   "end": 1696.41,
+   "speaker": "Mooly",
+   "text": "然後每天一杯手搖杯啊什麼的，"
+  },
+  {
+   "start": 1696.41,
+   "end": 1697.37,
+   "speaker": "Mooly",
+   "text": "然後就會覺得說，哇，"
+  },
+  {
+   "start": 1697.91,
+   "end": 1701.87,
+   "speaker": "Mooly",
+   "text": "反而是有以前那種踏入一個不同的地方的感覺。"
+  },
+  {
+   "start": 1701.87,
+   "end": 1708.07,
+   "speaker": "Mooly",
+   "text": "所以我覺得它本質上其實不一定跟台灣還有日本這兩個地方有關，它可能就只是一個，"
+  },
+  {
+   "start": 1708.07,
+   "end": 1715.99,
+   "speaker": "Mooly",
+   "text": "你到了一個相對陌生，或是相對離開很久的地方，你會有的那種心情。"
+  },
+  {
+   "start": 1717.53,
+   "end": 1723.05,
+   "speaker": "Mooly",
+   "text": "所以對我來說，來日本生活本身這件事情是很不錯的，"
+  },
+  {
+   "start": 1723.05,
+   "end": 1727.97,
+   "speaker": "Mooly",
+   "text": "但它某程度就會讓我失去以前那種來日本玩很興奮的那種感覺。"
+  },
+  {
+   "start": 1728.51,
+   "end": 1734.37,
+   "speaker": "Mooly",
+   "text": "但也有一種可能是，我可能最近沒有去日本的其他地方玩，可能都待在東京這邊，"
+  },
+  {
+   "start": 1734.37,
+   "end": 1736.19,
+   "speaker": "Mooly",
+   "text": "所以如果去日本其他地方玩的話，"
+  },
+  {
+   "start": 1736.19,
+   "end": 1739.77,
+   "speaker": "Mooly",
+   "text": "說不定也可以慢慢找回那種感覺吧。"
+  },
+  {
+   "start": 1739.77,
+   "end": 1740.37,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 1740.97,
+   "end": 1741.59,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1742.71,
+   "end": 1745.47,
+   "speaker": "Kalan",
+   "text": "你說到這邊，我有幾個共鳴。"
+  },
+  {
+   "start": 1745.47,
+   "end": 1747.03,
+   "speaker": "Kalan",
+   "text": "第一個是"
+  },
+  {
+   "start": 1747.03,
+   "end": 1752.44,
+   "speaker": "Kalan",
+   "text": "台灣人與日本人的交流。"
+  },
+  {
+   "start": 1752.44,
+   "end": 1758.72,
+   "speaker": "Kalan",
+   "text": "因為畢竟是在日本工作，那職場上可能也會遇到各式各樣的日本人，"
+  },
+  {
+   "start": 1760.52,
+   "end": 1763.56,
+   "speaker": "Kalan",
+   "text": "我覺得有一些共同的特性是，"
+  },
+  {
+   "start": 1765.32,
+   "end": 1768.72,
+   "speaker": "Kalan",
+   "text": "台灣人可能會比較靈活，然後比較彈性，"
+  },
+  {
+   "start": 1768.72,
+   "end": 1772.34,
+   "speaker": "Kalan",
+   "text": "針對一個問題，他們可能會願意去找，"
+  },
+  {
+   "start": 1772.92,
+   "end": 1773.18,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1774.12,
+   "end": 1777.68,
+   "speaker": "Kalan",
+   "text": "可能我用標準的做法，"
+  },
+  {
+   "start": 1777.68,
+   "end": 1779.3,
+   "speaker": "Kalan",
+   "text": "我可能沒辦法解決問題，"
+  },
+  {
+   "start": 1779.3,
+   "end": 1781.2,
+   "speaker": "Kalan",
+   "text": "這個標準的做法大概改一下，"
+  },
+  {
+   "start": 1781.7,
+   "end": 1782.88,
+   "speaker": "Kalan",
+   "text": "可以解決我的問題。"
+  },
+  {
+   "start": 1784.2,
+   "end": 1786.94,
+   "speaker": "Kalan",
+   "text": "那在開發上，你可能也會遇到很多這樣的事情，"
+  },
+  {
+   "start": 1789.32,
+   "end": 1791.26,
+   "speaker": "Kalan",
+   "text": "可能因為某一些限制，"
+  },
+  {
+   "start": 1791.26,
+   "end": 1793.42,
+   "speaker": "Kalan",
+   "text": "你沒有辦法做到很完美的方案，"
+  },
+  {
+   "start": 1793.42,
+   "end": 1794.98,
+   "speaker": "Kalan",
+   "text": "那你可能會需要一些 workaround。"
+  },
+  {
+   "start": 1796.08,
+   "end": 1797.68,
+   "speaker": "Kalan",
+   "text": "好，那這時候日本人，"
+  },
+  {
+   "start": 1798.5,
+   "end": 1801.62,
+   "speaker": "Kalan",
+   "text": "我覺得可能也是個性跟文化使然，"
+  },
+  {
+   "start": 1801.62,
+   "end": 1803.92,
+   "speaker": "Kalan",
+   "text": "他們不願意把話說死，"
+  },
+  {
+   "start": 1803.92,
+   "end": 1804.82,
+   "speaker": "Kalan",
+   "text": "他就說："
+  },
+  {
+   "start": 1804.82,
+   "end": 1811.7,
+   "speaker": "Kalan",
+   "text": "「可是我覺得這樣的話，可能會造成這樣這樣的問題，我有點不確定。」"
+  },
+  {
+   "start": 1811.7,
+   "end": 1813.68,
+   "speaker": "Kalan",
+   "text": "他就不敢給你一個確定的答案，"
+  },
+  {
+   "start": 1814.14,
+   "end": 1816.38,
+   "speaker": "Kalan",
+   "text": "他就會說：「好，那不然我們去問這個人。」"
+  },
+  {
+   "start": 1816.38,
+   "end": 1818.02,
+   "speaker": "Kalan",
+   "text": "這個人可能就會說：「好，"
+  },
+  {
+   "start": 1818.5,
+   "end": 1822.26,
+   "speaker": "Kalan",
+   "text": "可是我也不確定，我再幫你問問看其他相關的部門好了。」"
+  },
+  {
+   "start": 1823.82,
+   "end": 1828.08,
+   "speaker": "Kalan",
+   "text": "可能就這樣拖了一個月，然後可能還是沒有標準答案。"
+  },
+  {
+   "start": 1829.5,
+   "end": 1830.34,
+   "speaker": "Kalan",
+   "text": "他們可能，"
+  },
+  {
+   "start": 1830.8,
+   "end": 1831.94,
+   "speaker": "Kalan",
+   "text": "我也不確定是怎樣，"
+  },
+  {
+   "start": 1831.94,
+   "end": 1837.7,
+   "speaker": "Kalan",
+   "text": "但他們可能比較不願意去承擔做出決策之後的責任，"
+  },
+  {
+   "start": 1839.9,
+   "end": 1843.62,
+   "speaker": "Kalan",
+   "text": "你會很難探聽到他們真實的想法是什麼。"
+  },
+  {
+   "start": 1845.04,
+   "end": 1845.92,
+   "speaker": "Kalan",
+   "text": "這是我"
+  },
+  {
+   "start": 1847.84,
+   "end": 1850.82,
+   "speaker": "Kalan",
+   "text": "這幾年來感受到的。"
+  },
+  {
+   "start": 1850.82,
+   "end": 1854.42,
+   "speaker": "Kalan",
+   "text": "好，那這是關於跟日本人的交流。"
+  },
+  {
+   "start": 1854.42,
+   "end": 1856.7,
+   "speaker": "Kalan",
+   "text": "然後剛剛你說的那個八方雲集，"
+  },
+  {
+   "start": 1857.78,
+   "end": 1858.78,
+   "speaker": "Kalan",
+   "text": "感觸很深。"
+  },
+  {
+   "start": 1858.78,
+   "end": 1859.06,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1859.06,
+   "end": 1859.74,
+   "speaker": "Kalan",
+   "text": "哇！"
+  },
+  {
+   "start": 1860.28,
+   "end": 1861.84,
+   "speaker": "Kalan",
+   "text": "八方雲集很讚的。"
+  },
+  {
+   "start": 1861.84,
+   "end": 1862.68,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1862.68,
+   "end": 1869.36,
+   "speaker": "Mooly",
+   "text": "鍋貼在這邊都只能吃到一些比較偏中華料理式的鍋貼，"
+  },
+  {
+   "start": 1869.94,
+   "end": 1870.24,
+   "speaker": "Mooly",
+   "text": "對，"
+  },
+  {
+   "start": 1871.36,
+   "end": 1876.2,
+   "speaker": "Mooly",
+   "text": "沒辦法吃到台灣八方雲集的那種感覺。"
+  },
+  {
+   "start": 1877.92,
+   "end": 1879.42,
+   "speaker": "Kalan",
+   "text": "我回台灣，"
+  },
+  {
+   "start": 1879.42,
+   "end": 1881.3,
+   "speaker": "Kalan",
+   "text": "我很喜歡吃的是燒臘，"
+  },
+  {
+   "start": 1883.18,
+   "end": 1885.4,
+   "speaker": "Mooly",
+   "text": "燒臘在日本也很少見。"
+  },
+  {
+   "start": 1886.56,
+   "end": 1888.3,
+   "speaker": "Kalan",
+   "text": "我超愛吃燒臘。"
+  },
+  {
+   "start": 1889.28,
+   "end": 1891.02,
+   "speaker": "Mooly",
+   "text": "我也蠻喜歡吃燒臘。"
+  },
+  {
+   "start": 1891.02,
+   "end": 1893.68,
+   "speaker": "Mooly",
+   "text": "那你去吃燒臘都點什麼主菜？"
+  },
+  {
+   "start": 1893.68,
+   "end": 1894.86,
+   "speaker": "Kalan",
+   "text": "我都是鴨。"
+  },
+  {
+   "start": 1895.62,
+   "end": 1897.32,
+   "speaker": "Mooly",
+   "text": "你都只有鴨是不是？"
+  },
+  {
+   "start": 1897.32,
+   "end": 1898.86,
+   "speaker": "Kalan",
+   "text": "我幾乎都是鴨，"
+  },
+  {
+   "start": 1899.84,
+   "end": 1902.62,
+   "speaker": "Kalan",
+   "text": "我喜歡燒臘是那個鴨的皮喔。"
+  },
+  {
+   "start": 1902.62,
+   "end": 1903.8,
+   "speaker": "Kalan",
+   "text": "皮對不對？脆皮。"
+  },
+  {
+   "start": 1904.78,
+   "end": 1906.64,
+   "speaker": "Kalan",
+   "text": "那你呢？"
+  },
+  {
+   "start": 1906.64,
+   "end": 1908.04,
+   "speaker": "Mooly",
+   "text": "我的話，"
+  },
+  {
+   "start": 1908.04,
+   "end": 1913.86,
+   "speaker": "Mooly",
+   "text": "鴨我也蠻喜歡的，但我以前比較常點的是叉燒加燒肉，"
+  },
+  {
+   "start": 1915.84,
+   "end": 1920.28,
+   "speaker": "Mooly",
+   "text": "我蠻喜歡燒肉的那個皮脆脆的。"
+  },
+  {
+   "start": 1921.12,
+   "end": 1921.48,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1922.04,
+   "end": 1923.82,
+   "speaker": "Kalan",
+   "text": "改天如果我們一起回台灣，"
+  },
+  {
+   "start": 1923.82,
+   "end": 1926.06,
+   "speaker": "Mooly",
+   "text": "我們就去吃燒臘。"
+  },
+  {
+   "start": 1927.98,
+   "end": 1932.6,
+   "speaker": "Mooly",
+   "text": "講到燒臘，我之前有一陣子很想在東京吃烤鴨，"
+  },
+  {
+   "start": 1933.58,
+   "end": 1934.7,
+   "speaker": "Mooly",
+   "text": "但我後來發現，"
+  },
+  {
+   "start": 1935.2,
+   "end": 1940.96,
+   "speaker": "Mooly",
+   "text": "東京的那些烤鴨絕大多數都是那種中華料理吃到飽的。"
+  },
+  {
+   "start": 1940.96,
+   "end": 1949.16,
+   "speaker": "Mooly",
+   "text": "日本這邊，反正至少東京這邊，或是更多在橫濱那邊的中華料理，很多都是只有吃到飽這個選項。"
+  },
+  {
+   "start": 1950.98,
+   "end": 1951.9,
+   "speaker": "Mooly",
+   "text": "你說烤鴨，"
+  },
+  {
+   "start": 1951.9,
+   "end": 1960.18,
+   "speaker": "Mooly",
+   "text": "兩小時可能多少錢，也沒有很貴，可能三千日幣，他就很多菜可以給你點，然後吃到飽這樣。"
+  },
+  {
+   "start": 1960.18,
+   "end": 1962.88,
+   "speaker": "Mooly",
+   "text": "但你要單點是沒有辦法的，"
+  },
+  {
+   "start": 1962.88,
+   "end": 1965.9,
+   "speaker": "Mooly",
+   "text": "就你只能接受那個吃到飽的 cost 這樣。"
+  },
+  {
+   "start": 1966.46,
+   "end": 1966.82,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 1967.58,
+   "end": 1968.28,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1968.72,
+   "end": 1970.06,
+   "speaker": "Mooly",
+   "text": "但我後來還是去吃了，"
+  },
+  {
+   "start": 1970.06,
+   "end": 1971.14,
+   "speaker": "Mooly",
+   "text": "因為我就是想吃那個烤鴨。"
+  },
+  {
+   "start": 1973.32,
+   "end": 1974.6,
+   "speaker": "Kalan",
+   "text": "有道地嗎？"
+  },
+  {
+   "start": 1975.3,
+   "end": 1979.1,
+   "speaker": "Mooly",
+   "text": "道地嗎？就普普通通吧，就吃到那個烤鴨。"
+  },
+  {
+   "start": 1979.1,
+   "end": 1982.74,
+   "speaker": "Mooly",
+   "text": "但如果可以吃到燒臘是更好。"
+  },
+  {
+   "start": 1982.74,
+   "end": 1983.8,
+   "speaker": "Mooly",
+   "text": "喔，OK。"
+  },
+  {
+   "start": 1984.98,
+   "end": 1985.34,
+   "speaker": "Kalan",
+   "text": "哇！"
+  },
+  {
+   "start": 1987.34,
+   "end": 1990.78,
+   "speaker": "Kalan",
+   "text": "所以在日本久了，就是回台灣吃東西。"
+  },
+  {
+   "start": 1993.46,
+   "end": 1999.74,
+   "speaker": "Mooly",
+   "text": "之前我有認識一些朋友，他們是回台灣之前，可能會先列一個列表說我要吃什麼，"
+  },
+  {
+   "start": 1999.74,
+   "end": 2003.86,
+   "speaker": "Mooly",
+   "text": "回台灣就每一天都去那些地方吃這樣。"
+  },
+  {
+   "start": 2004.6,
+   "end": 2005.16,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 2005.96,
+   "end": 2007.04,
+   "speaker": "Kalan",
+   "text": "正確的選擇。"
+  },
+  {
+   "start": 2010.43,
+   "end": 2012.77,
+   "speaker": "Kalan",
+   "text": "好，我們聊了一些"
+  },
+  {
+   "start": 2012.77,
+   "end": 2015.11,
+   "speaker": "Kalan",
+   "text": "好像覺得台灣比較好的部分，"
+  },
+  {
+   "start": 2015.11,
+   "end": 2020.17,
+   "speaker": "Kalan",
+   "text": "那要不要最後來說說日本哪些比較好的部分？"
+  },
+  {
+   "start": 2021.85,
+   "end": 2025.89,
+   "speaker": "Mooly",
+   "text": "最明顯的鐵定是，算是人身安全嗎？"
+  },
+  {
+   "start": 2027.49,
+   "end": 2031.07,
+   "speaker": "Mooly",
+   "text": "交通這一塊你是可以比較放心的。"
+  },
+  {
+   "start": 2031.07,
+   "end": 2031.41,
+   "speaker": "Kalan",
+   "text": "當然，"
+  },
+  {
+   "start": 2031.41,
+   "end": 2034.59,
+   "speaker": "Mooly",
+   "text": "日本一定也會有車禍，你也會有人酒駕，"
+  },
+  {
+   "start": 2035.71,
+   "end": 2037.07,
+   "speaker": "Mooly",
+   "text": "毒駕的感覺應該也有，"
+  },
+  {
+   "start": 2037.07,
+   "end": 2041.47,
+   "speaker": "Mooly",
+   "text": "但反正我覺得整體來說，至少比台灣安全不少，"
+  },
+  {
+   "start": 2041.97,
+   "end": 2043.89,
+   "speaker": "Mooly",
+   "text": "在交通這個部分。"
+  },
+  {
+   "start": 2045.51,
+   "end": 2047.81,
+   "speaker": "Mooly",
+   "text": "這是我覺得最大差異。還有別的可能就，"
+  },
+  {
+   "start": 2047.81,
+   "end": 2049.53,
+   "speaker": "Mooly",
+   "text": "這個就看每個人個性，"
+  },
+  {
+   "start": 2049.53,
+   "end": 2053.35,
+   "speaker": "Mooly",
+   "text": "就比如說日本，你可能不太會打擾其他人，"
+  },
+  {
+   "start": 2054.09,
+   "end": 2058.13,
+   "speaker": "Mooly",
+   "text": "它整體人的那個關係，你可以講它相對比較疏離或冷漠一點，"
+  },
+  {
+   "start": 2058.13,
+   "end": 2059.77,
+   "speaker": "Mooly",
+   "text": "但如果你不想被打擾的話，"
+  },
+  {
+   "start": 2060.29,
+   "end": 2061.01,
+   "speaker": "Mooly",
+   "text": "日本就很適合。"
+  },
+  {
+   "start": 2061.01,
+   "end": 2064.87,
+   "speaker": "Mooly",
+   "text": "就你去哪邊，你去吃飯，也都是什麼自助點餐、自助結帳，"
+  },
+  {
+   "start": 2064.87,
+   "end": 2069.29,
+   "speaker": "Mooly",
+   "text": "你根本不用跟別人講到一句話，你就可以順順地過完自己的一天。"
+  },
+  {
+   "start": 2069.29,
+   "end": 2072.81,
+   "speaker": "Mooly",
+   "text": "如果你是喜歡這種感覺的話，那日本就蠻適合。"
+  },
+  {
+   "start": 2072.81,
+   "end": 2078.41,
+   "speaker": "Mooly",
+   "text": "所以我覺得最好的，主要還是剛講的交通安全的部分，是我覺得比較有感的一個。"
+  },
+  {
+   "start": 2080.09,
+   "end": 2080.89,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 2082.13,
+   "end": 2084.77,
+   "speaker": "Kalan",
+   "text": "我跟 Mooly 的想法完全一致。"
+  },
+  {
+   "start": 2084.77,
+   "end": 2086.03,
+   "speaker": "Kalan",
+   "text": "然後還有住吧，"
+  },
+  {
+   "start": 2086.03,
+   "end": 2088.95,
+   "speaker": "Kalan",
+   "text": "住的品質我也覺得是相對好很多。"
+  },
+  {
+   "start": 2088.95,
+   "end": 2089.77,
+   "speaker": "Mooly",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 2090.93,
+   "end": 2093.49,
+   "speaker": "Mooly",
+   "text": "這邊我覺得它住的點主要是在，"
+  },
+  {
+   "start": 2093.49,
+   "end": 2096.37,
+   "speaker": "Mooly",
+   "text": "你有些房子小歸小，但該有的都有，"
+  },
+  {
+   "start": 2098.59,
+   "end": 2099.79,
+   "speaker": "Kalan",
+   "text": "機能完全，"
+  },
+  {
+   "start": 2102.21,
+   "end": 2103.63,
+   "speaker": "Mooly",
+   "text": "這個是我覺得不錯。"
+  },
+  {
+   "start": 2103.63,
+   "end": 2107.77,
+   "speaker": "Mooly",
+   "text": "然後他們的房子感覺有些維護都比較好一點嘛。"
+  },
+  {
+   "start": 2121.22,
+   "end": 2127.62,
+   "speaker": "Kalan",
+   "text": "大家不要看說我們在那邊嫌日本的稅很高啊什麼的，"
+  },
+  {
+   "start": 2127.62,
+   "end": 2132.8,
+   "speaker": "Kalan",
+   "text": "但你如果把這個標準放到全世界的話，"
+  },
+  {
+   "start": 2132.8,
+   "end": 2137.4,
+   "speaker": "Kalan",
+   "text": "現在日本是各種歐美人士都想要搶著來的地方，"
+  },
+  {
+   "start": 2137.99,
+   "end": 2142.42,
+   "speaker": "Kalan",
+   "text": "原因就是像我們剛剛提到的這個居住的環境。"
+  },
+  {
+   "start": 2142.42,
+   "end": 2144.44,
+   "speaker": "Kalan",
+   "text": "日本也算是科技先進國，"
+  },
+  {
+   "start": 2145.12,
+   "end": 2148.22,
+   "speaker": "Kalan",
+   "text": "交通、科技什麼的都很發達。"
+  },
+  {
+   "start": 2149.4,
+   "end": 2152.42,
+   "speaker": "Kalan",
+   "text": "雖然它的物價的確比台灣高，"
+  },
+  {
+   "start": 2152.42,
+   "end": 2153.44,
+   "speaker": "Kalan",
+   "text": "稅也比台灣高，"
+  },
+  {
+   "start": 2153.44,
+   "end": 2155.98,
+   "speaker": "Kalan",
+   "text": "但是你如果對標的是整個世界的話，"
+  },
+  {
+   "start": 2156.42,
+   "end": 2159.86,
+   "speaker": "Kalan",
+   "text": "它還是算平均值。"
+  },
+  {
+   "start": 2161.4,
+   "end": 2165.32,
+   "speaker": "Kalan",
+   "text": "但是你如果用各種已開發國家的標準來看的話，"
+  },
+  {
+   "start": 2165.32,
+   "end": 2167.22,
+   "speaker": "Kalan",
+   "text": "日本反而是偏低的地方，"
+  },
+  {
+   "start": 2167.68,
+   "end": 2169.14,
+   "speaker": "Kalan",
+   "text": "物價什麼的。"
+  },
+  {
+   "start": 2170.44,
+   "end": 2175.22,
+   "speaker": "Mooly",
+   "text": "但如果你是放在全世界標準來看，其實台灣也算是一個不錯的地方。"
+  },
+  {
+   "start": 2178.54,
+   "end": 2179.06,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 2180.24,
+   "end": 2186.38,
+   "speaker": "Kalan",
+   "text": "那這就是我們來日本生活了幾年，"
+  },
+  {
+   "start": 2187.04,
+   "end": 2189.4,
+   "speaker": "Kalan",
+   "text": "七年跟三年，"
+  },
+  {
+   "start": 2190.16,
+   "end": 2193.18,
+   "speaker": "Kalan",
+   "text": "或許可以給大家當作一個參考這樣子。"
+  },
+  {
+   "start": 2194.36,
+   "end": 2198.74,
+   "speaker": "Kalan",
+   "text": "因為我們畢竟工作都是以軟體開發居多，"
+  },
+  {
+   "start": 2198.74,
+   "end": 2201.98,
+   "speaker": "Kalan",
+   "text": "所以的確也會存在一些 bias，"
+  },
+  {
+   "start": 2202.88,
+   "end": 2205.94,
+   "speaker": "Kalan",
+   "text": "那這點也請大家一起參考一下。"
+  },
+  {
+   "start": 2206.8,
+   "end": 2214.34,
+   "speaker": "Kalan",
+   "text": "好，那本集節目就到這邊結束啦！如果有任何問題的話，都歡迎透過下方的表單連結留言，"
+  },
+  {
+   "start": 2215.66,
+   "end": 2219.04,
+   "speaker": "Kalan",
+   "text": "那喜歡的話，歡迎訂閱或分享我們的頻道喔！"
+  },
+  {
+   "start": 2219.04,
+   "end": 2219.88,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 2219.88,
+   "end": 2220.98,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 2221.38,
+   "end": 2222.48,
+   "speaker": "Kalan",
+   "text": "我們下次見囉！"
+  },
+  {
+   "start": 2222.48,
+   "end": 2222.94,
+   "speaker": "Kalan",
+   "text": "掰掰！"
+  }
+ ]
+}

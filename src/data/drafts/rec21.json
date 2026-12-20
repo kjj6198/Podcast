@@ -1,0 +1,4038 @@
+{
+ "recording": "rec21",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "這一集 Kalan 與 Mooly 換掉過去比較正經的題目，改聊彼此的興趣與日常喜好。Mooly 分享了喜歡看的戀愛實境秀和英雄聯盟比賽，Kalan 則聊到最近在學電吉他、喜歡的動畫漫畫，以及很愛的 Yorushika。兩人也聊了早起習慣、音樂喜好、想學的樂器，還提到日本演唱會抽票的麻煩。",
+  "points": [
+   "Mooly 喜歡看日本戀愛實境秀，像以高中生為主角的「今日好き」和 Netflix 上禁止用手機的《Offline Love》，因為能投入情緒，也能順便學日文。",
+   "Kalan 喜歡《我推的孩子》的舞台劇篇和《關於地球的運動》，被角色努力追求目標的精神打動；Mooly 則推薦把 cosplay 畫成熱血戰鬥番的《2.5 次元的誘惑》。",
+   "兩人都偏好早起，Mooly 認為早起多出的時間比睡前滑手機有價值，Kalan 則想把因工作忙碌而中斷的早起習慣找回來。",
+   "Kalan 看了《孤獨搖滾》後開始學電吉他，每天練習約一小時；Mooly 最近的興趣是研究投資理財、寫文章，也喜歡看英雄聯盟比賽。",
+   "音樂方面，Mooly 以前以中文歌為主，現在做事時聽古典鋼琴；Kalan 從 niconico 開始接觸日文歌，現在幾乎只聽日文歌，最喜歡 Yorushika，但覺得日本演唱會的抽票規定與周邊販售有割韭菜的感覺。",
+   "談到想學的樂器，Mooly 選擇 bass，Kalan 則想學小提琴，並認為學樂器越早開始，能達到的上限越高。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場：換個輕鬆話題"
+   },
+   {
+    "start": 36.0,
+    "title": "Mooly 愛看戀愛實境秀"
+   },
+   {
+    "start": 412.0,
+    "title": "Kalan 推薦的動畫漫畫"
+   },
+   {
+    "start": 776.0,
+    "title": "早起還是晚睡"
+   },
+   {
+    "start": 965.0,
+    "title": "嗜好：電吉他與投資理財"
+   },
+   {
+    "start": 1347.0,
+    "title": "喜歡的音樂與演唱會"
+   },
+   {
+    "start": 1827.0,
+    "title": "最近重複播放的歌"
+   },
+   {
+    "start": 2088.0,
+    "title": "想學的樂器"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 1.88,
+   "speaker": "Kalan",
+   "text": "哈囉大家好，我是 Kalan。"
+  },
+  {
+   "start": 1.88,
+   "end": 2.8,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.44,
+   "end": 5.84,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 8.44,
+   "end": 12.66,
+   "speaker": "Kalan",
+   "text": "Mooly，我其實在剪 podcast 的時候有發現，"
+  },
+  {
+   "start": 13.3,
+   "end": 17.1,
+   "speaker": "Kalan",
+   "text": "欸，我覺得我們之前的題目好像都比較正經一點，"
+  },
+  {
+   "start": 17.1,
+   "end": 19.16,
+   "speaker": "Mooly",
+   "text": "嚴肅一點，"
+  },
+  {
+   "start": 19.58,
+   "end": 22.1,
+   "speaker": "Kalan",
+   "text": "就好像顯得我們就是很嚴肅的人這樣。"
+  },
+  {
+   "start": 22.84,
+   "end": 26.82,
+   "speaker": "Kalan",
+   "text": "我也不知道，因為好像也沒有什麼聽眾的反饋，但"
+  },
+  {
+   "start": 26.82,
+   "end": 31.62,
+   "speaker": "Kalan",
+   "text": "我就想說這集不然我們就來聊一些比較輕鬆的話題。"
+  },
+  {
+   "start": 31.62,
+   "end": 32.18,
+   "speaker": "Mooly",
+   "text": "可以。"
+  },
+  {
+   "start": 32.18,
+   "end": 35.58,
+   "speaker": "Kalan",
+   "text": "那就來問一下，"
+  },
+  {
+   "start": 35.58,
+   "end": 40.22,
+   "speaker": "Kalan",
+   "text": "Mooly 最近有沒有看什麼好看的電影啊？"
+  },
+  {
+   "start": 40.22,
+   "end": 42.96,
+   "speaker": "Kalan",
+   "text": "或是動畫、漫畫之類的。"
+  },
+  {
+   "start": 43.74,
+   "end": 44.32,
+   "speaker": "Mooly",
+   "text": "有。"
+  },
+  {
+   "start": 44.32,
+   "end": 52.1,
+   "speaker": "Mooly",
+   "text": "但最近讓我印象最深刻的一個，是一個算是真人秀的東西嗎？"
+  },
+  {
+   "start": 52.86,
+   "end": 54.0,
+   "speaker": "Mooly",
+   "text": "我很喜歡看"
+  },
+  {
+   "start": 54.0,
+   "end": 56.2,
+   "speaker": "Mooly",
+   "text": "戀愛綜藝節目。"
+  },
+  {
+   "start": 57.06,
+   "end": 64.62,
+   "speaker": "Mooly",
+   "text": "比如說以前最早，大家可能再舊一點會知道的是什麼《戀愛巴士》什麼的，這個愷愷有聽過嗎？"
+  },
+  {
+   "start": 64.62,
+   "end": 66.8,
+   "speaker": "Kalan",
+   "text": "《戀愛巴士》，然後《雙層公寓》。"
+  },
+  {
+   "start": 66.8,
+   "end": 70.78,
+   "speaker": "Mooly",
+   "text": "《雙層公寓》也是前幾年很紅的一個系列。"
+  },
+  {
+   "start": 70.78,
+   "end": 74.78,
+   "speaker": "Mooly",
+   "text": "最近發現一個系列是日本的，"
+  },
+  {
+   "start": 74.78,
+   "end": 76.62,
+   "speaker": "Mooly",
+   "text": "它簡稱是叫做今日好き，"
+  },
+  {
+   "start": 76.62,
+   "end": 79.86,
+   "speaker": "Mooly",
+   "text": "它是今日好き這樣子，"
+  },
+  {
+   "start": 79.86,
+   "end": 82.78,
+   "speaker": "Mooly",
+   "text": "然後它有一個完整名稱，但我忘記是什麼。"
+  },
+  {
+   "start": 82.78,
+   "end": 85.3,
+   "speaker": "Mooly",
+   "text": "但反正它主打的是高中生的"
+  },
+  {
+   "start": 86.14,
+   "end": 87.96,
+   "speaker": "Mooly",
+   "text": "實境戀愛秀。"
+  },
+  {
+   "start": 88.68,
+   "end": 90.58,
+   "speaker": "Mooly",
+   "text": "愷愷有看過《我推的孩子》嗎？"
+  },
+  {
+   "start": 90.58,
+   "end": 90.92,
+   "speaker": "Kalan",
+   "text": "有。"
+  },
+  {
+   "start": 90.92,
+   "end": 98.36,
+   "speaker": "Mooly",
+   "text": "那你記得《我推的孩子》不是前面有阿克亞跟其他高中生一起去參加一個節目去談戀愛的什麼，"
+  },
+  {
+   "start": 99.58,
+   "end": 101.82,
+   "speaker": "Mooly",
+   "text": "那個大部分原型，"
+  },
+  {
+   "start": 101.82,
+   "end": 105.2,
+   "speaker": "Mooly",
+   "text": "部分想法應該就是來自於我提的這個戀愛綜藝節目。"
+  },
+  {
+   "start": 105.2,
+   "end": 108.24,
+   "speaker": "Mooly",
+   "text": "它基本上找 6、7 個高中生，"
+  },
+  {
+   "start": 108.24,
+   "end": 110.16,
+   "speaker": "Mooly",
+   "text": "然後會去某一個地方，"
+  },
+  {
+   "start": 110.16,
+   "end": 111.48,
+   "speaker": "Mooly",
+   "text": "大部分都是出國，"
+  },
+  {
+   "start": 111.48,
+   "end": 113.16,
+   "speaker": "Mooly",
+   "text": "比如說可能之前有來過台灣，"
+  },
+  {
+   "start": 113.16,
+   "end": 114.48,
+   "speaker": "Kalan",
+   "text": "大部分都是出國啊。"
+  },
+  {
+   "start": 114.48,
+   "end": 122.8,
+   "speaker": "Mooly",
+   "text": "直接出國，然後三天兩夜的一個，也不算畢業旅行，就是一個旅行的感覺，"
+  },
+  {
+   "start": 123.26,
+   "end": 126.52,
+   "speaker": "Mooly",
+   "text": "去那個國家三天兩夜或四天三夜這樣子，"
+  },
+  {
+   "start": 126.52,
+   "end": 129.46,
+   "speaker": "Mooly",
+   "text": "然後讓他們自己去約會發揮，"
+  },
+  {
+   "start": 129.46,
+   "end": 130.48,
+   "speaker": "Mooly",
+   "text": "最後一天告白，"
+  },
+  {
+   "start": 130.48,
+   "end": 132.36,
+   "speaker": "Mooly",
+   "text": "告白成功就在一起這樣子"
+  },
+  {
+   "start": 133.16,
+   "end": 135.8,
+   "speaker": "Mooly",
+   "text": "的這個戀愛綜藝節目。"
+  },
+  {
+   "start": 136.36,
+   "end": 139.66,
+   "speaker": "Mooly",
+   "text": "那它拍了很多很多季，"
+  },
+  {
+   "start": 139.66,
+   "end": 143.5,
+   "speaker": "Mooly",
+   "text": "甚至它每一個篇章大概，"
+  },
+  {
+   "start": 143.5,
+   "end": 145.4,
+   "speaker": "Mooly",
+   "text": "大概 6 到 7 集左右，"
+  },
+  {
+   "start": 145.4,
+   "end": 146.74,
+   "speaker": "Mooly",
+   "text": "一集大概一個小時，"
+  },
+  {
+   "start": 147.46,
+   "end": 151.26,
+   "speaker": "Mooly",
+   "text": "然後一樣會有棚內主持人穿插交談這樣，"
+  },
+  {
+   "start": 151.26,
+   "end": 155.04,
+   "speaker": "Mooly",
+   "text": "就是非常日本戀愛綜藝節目的風格。"
+  },
+  {
+   "start": 155.6,
+   "end": 156.96,
+   "speaker": "Mooly",
+   "text": "它好像從"
+  },
+  {
+   "start": 157.92,
+   "end": 158.38,
+   "speaker": "Mooly",
+   "text": "20，"
+  },
+  {
+   "start": 160.32,
+   "end": 163.7,
+   "speaker": "Mooly",
+   "text": "2017、2018 就開始了，"
+  },
+  {
+   "start": 163.7,
+   "end": 167.06,
+   "speaker": "Mooly",
+   "text": "所以其實已經是很久的一個系列了。"
+  },
+  {
+   "start": 167.58,
+   "end": 168.96,
+   "speaker": "Mooly",
+   "text": "我喜歡它的點在於，"
+  },
+  {
+   "start": 169.63,
+   "end": 172.14,
+   "speaker": "Mooly",
+   "text": "看高中生談戀愛有一種更"
+  },
+  {
+   "start": 172.74,
+   "end": 174.42,
+   "speaker": "Mooly",
+   "text": "純真的那種感覺嗎？"
+  },
+  {
+   "start": 175.56,
+   "end": 177.88,
+   "speaker": "Mooly",
+   "text": "更純愛一點的那種感覺。"
+  },
+  {
+   "start": 178.96,
+   "end": 180.58,
+   "speaker": "Mooly",
+   "text": "因為畢竟是上節目，"
+  },
+  {
+   "start": 180.58,
+   "end": 186.14,
+   "speaker": "Mooly",
+   "text": "所以它找的無論是男的或女的，長相都滿帥、滿漂亮的，"
+  },
+  {
+   "start": 186.14,
+   "end": 187.5,
+   "speaker": "Mooly",
+   "text": "所以也賞心悅目，"
+  },
+  {
+   "start": 188.24,
+   "end": 190.5,
+   "speaker": "Mooly",
+   "text": "又可以順便學一點日文。"
+  },
+  {
+   "start": 190.5,
+   "end": 194.42,
+   "speaker": "Mooly",
+   "text": "學一下日本年輕高中生會講的日文，"
+  },
+  {
+   "start": 195.4,
+   "end": 198.84,
+   "speaker": "Mooly",
+   "text": "反正我覺得整個觀看體驗是蠻好的，"
+  },
+  {
+   "start": 198.84,
+   "end": 201.16,
+   "speaker": "Mooly",
+   "text": "你又可以體驗到"
+  },
+  {
+   "start": 201.16,
+   "end": 203.62,
+   "speaker": "Mooly",
+   "text": "想要看戀愛綜藝節目那種感覺，"
+  },
+  {
+   "start": 203.62,
+   "end": 205.96,
+   "speaker": "Mooly",
+   "text": "又賞心悅目，又可以學點日文，"
+  },
+  {
+   "start": 205.96,
+   "end": 209.58,
+   "speaker": "Mooly",
+   "text": "所以我最近蠻喜歡看這個節目的。"
+  },
+  {
+   "start": 209.58,
+   "end": 210.1,
+   "speaker": "Kalan",
+   "text": "喔。"
+  },
+  {
+   "start": 210.82,
+   "end": 212.36,
+   "speaker": "Kalan",
+   "text": "戀愛實境秀，"
+  },
+  {
+   "start": 214.5,
+   "end": 218.8,
+   "speaker": "Kalan",
+   "text": "除了學生之外的戀愛實境秀，"
+  },
+  {
+   "start": 219.37,
+   "end": 221.04,
+   "speaker": "Kalan",
+   "text": "你也喜歡看啊？"
+  },
+  {
+   "start": 221.04,
+   "end": 221.28,
+   "speaker": "Mooly",
+   "text": "有，"
+  },
+  {
+   "start": 221.28,
+   "end": 227.48,
+   "speaker": "Mooly",
+   "text": "我前一陣子最喜歡看的一個，是在 Netflix 上的，叫做 Offline Love，"
+  },
+  {
+   "start": 227.93,
+   "end": 229.18,
+   "speaker": "Mooly",
+   "text": "這個 Kalan 有聽過嗎？"
+  },
+  {
+   "start": 229.18,
+   "end": 229.5,
+   "speaker": "Mooly",
+   "text": "沒有，"
+  },
+  {
+   "start": 230.16,
+   "end": 231.02,
+   "speaker": "Kalan",
+   "text": "好像沒有。"
+  },
+  {
+   "start": 231.02,
+   "end": 234.44,
+   "speaker": "Mooly",
+   "text": "它叫做 Offline Love，"
+  },
+  {
+   "start": 234.44,
+   "end": 237.76,
+   "speaker": "Mooly",
+   "text": "那它也是日本的戀愛實境秀，"
+  },
+  {
+   "start": 237.76,
+   "end": 243.76,
+   "speaker": "Mooly",
+   "text": "它是找大概八、九個人，然後去法國尼斯，"
+  },
+  {
+   "start": 243.76,
+   "end": 246.64,
+   "speaker": "Mooly",
+   "text": "也是旅行大概一個禮拜左右。"
+  },
+  {
+   "start": 247.14,
+   "end": 251.46,
+   "speaker": "Mooly",
+   "text": "那它之所以會叫做 offline，是因為它有一個特點是，"
+  },
+  {
+   "start": 251.46,
+   "end": 254.46,
+   "speaker": "Mooly",
+   "text": "你去到那邊的第一天，你就要把手機給收起來，"
+  },
+  {
+   "start": 254.46,
+   "end": 258.02,
+   "speaker": "Mooly",
+   "text": "你在這七天之內完全不能用手機。"
+  },
+  {
+   "start": 258.9,
+   "end": 265.96,
+   "speaker": "Mooly",
+   "text": "那不能用手機的話，你去旅遊嘛，所以他們就發一本旅遊書給你，每個人拿到的旅遊書都會是同一本，"
+  },
+  {
+   "start": 265.96,
+   "end": 267.52,
+   "speaker": "Mooly",
+   "text": "製作單位特別做的。"
+  },
+  {
+   "start": 267.52,
+   "end": 271.7,
+   "speaker": "Mooly",
+   "text": "所以第一天每個人在不同的出發點，"
+  },
+  {
+   "start": 271.7,
+   "end": 274.28,
+   "speaker": "Mooly",
+   "text": "或是他們沒有特別安排，每個人就"
+  },
+  {
+   "start": 275.92,
+   "end": 277.2,
+   "speaker": "Mooly",
+   "text": "早上出來就自己逛，"
+  },
+  {
+   "start": 277.2,
+   "end": 281.88,
+   "speaker": "Mooly",
+   "text": "那你能不能碰到其他的參加者，就是看你的緣分。"
+  },
+  {
+   "start": 282.9,
+   "end": 286.4,
+   "speaker": "Mooly",
+   "text": "所以你有可能第一天就碰到，也有可能第一天誰都碰不到，你就"
+  },
+  {
+   "start": 286.4,
+   "end": 289.14,
+   "speaker": "Mooly",
+   "text": "自己一個人孤單地在那邊旅遊。"
+  },
+  {
+   "start": 290.06,
+   "end": 294.18,
+   "speaker": "Mooly",
+   "text": "那它另外一個有趣的地方是，假設你要約別人出來的話，"
+  },
+  {
+   "start": 294.18,
+   "end": 298.9,
+   "speaker": "Mooly",
+   "text": "他們有設計一個咖啡廳，裡面有一個信箱，"
+  },
+  {
+   "start": 298.9,
+   "end": 301.42,
+   "speaker": "Mooly",
+   "text": "然後你要去投那個人的信箱，"
+  },
+  {
+   "start": 301.42,
+   "end": 303.46,
+   "speaker": "Mooly",
+   "text": "就寫一封信，然後去告訴他說：「"
+  },
+  {
+   "start": 303.46,
+   "end": 307.46,
+   "speaker": "Mooly",
+   "text": "欸，我明天下午想約你出來，會在哪邊等你。」"
+  },
+  {
+   "start": 307.46,
+   "end": 309.48,
+   "speaker": "Mooly",
+   "text": "那有可能那個人就沒看到，"
+  },
+  {
+   "start": 309.48,
+   "end": 310.62,
+   "speaker": "Mooly",
+   "text": "因為他沒有去開信箱，"
+  },
+  {
+   "start": 310.62,
+   "end": 313.06,
+   "speaker": "Mooly",
+   "text": "也有可能他看到了、回了，但你沒看到，"
+  },
+  {
+   "start": 313.06,
+   "end": 313.48,
+   "speaker": "Mooly",
+   "text": "就是"
+  },
+  {
+   "start": 313.96,
+   "end": 318.12,
+   "speaker": "Mooly",
+   "text": "在還沒有手機的時代，那種約人的感覺。"
+  },
+  {
+   "start": 319.02,
+   "end": 323.34,
+   "speaker": "Mooly",
+   "text": "所以它就結合了國外的風景很漂亮，"
+  },
+  {
+   "start": 323.34,
+   "end": 324.68,
+   "speaker": "Mooly",
+   "text": "就覺得它拍得很漂亮，"
+  },
+  {
+   "start": 324.68,
+   "end": 328.9,
+   "speaker": "Mooly",
+   "text": "它很多鏡頭什麼的，都會讓你覺得在看偶像劇的感覺，"
+  },
+  {
+   "start": 329.68,
+   "end": 331.28,
+   "speaker": "Mooly",
+   "text": "拍得很唯美，"
+  },
+  {
+   "start": 331.28,
+   "end": 335.02,
+   "speaker": "Mooly",
+   "text": "再加上這個沒有網路的限制，"
+  },
+  {
+   "start": 335.02,
+   "end": 338.08,
+   "speaker": "Mooly",
+   "text": "讓有些東西變得更珍貴了起來，"
+  },
+  {
+   "start": 338.08,
+   "end": 339.78,
+   "speaker": "Mooly",
+   "text": "然後氣氛營造得很好，"
+  },
+  {
+   "start": 339.78,
+   "end": 342.78,
+   "speaker": "Mooly",
+   "text": "所以我也很喜歡這個系列。"
+  },
+  {
+   "start": 342.78,
+   "end": 343.42,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 346.0,
+   "end": 349.12,
+   "speaker": "Kalan",
+   "text": "我可不可以把剛剛那些東西歸納成"
+  },
+  {
+   "start": 349.12,
+   "end": 354.04,
+   "speaker": "Kalan",
+   "text": "Mooly 喜歡看到別人開心的樣子？"
+  },
+  {
+   "start": 354.62,
+   "end": 356.42,
+   "speaker": "Mooly",
+   "text": "開心的樣子嗎？"
+  },
+  {
+   "start": 357.96,
+   "end": 359.42,
+   "speaker": "Mooly",
+   "text": "不太行嗎？"
+  },
+  {
+   "start": 359.42,
+   "end": 361.64,
+   "speaker": "Mooly",
+   "text": "因為畢竟裡面"
+  },
+  {
+   "start": 361.64,
+   "end": 363.66,
+   "speaker": "Mooly",
+   "text": "除了開心，一定有不開心的嘛，"
+  },
+  {
+   "start": 363.66,
+   "end": 365.14,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 365.76,
+   "end": 368.64,
+   "speaker": "Mooly",
+   "text": "不可能那麼剛好都是兩個人，"
+  },
+  {
+   "start": 368.64,
+   "end": 374.14,
+   "speaker": "Mooly",
+   "text": "每天會有，比如說兩個人喜歡同一個人，或是告白被拒絕什麼的。"
+  },
+  {
+   "start": 374.66,
+   "end": 379.06,
+   "speaker": "Kalan",
+   "text": "那你看到的時候，你不會覺得有什麼感覺嗎？還是"
+  },
+  {
+   "start": 379.06,
+   "end": 384.54,
+   "speaker": "Mooly",
+   "text": "會啊，我可能喜歡那種把情緒帶入、很融入的感覺。"
+  },
+  {
+   "start": 385.34,
+   "end": 392.36,
+   "speaker": "Mooly",
+   "text": "看她哭、看她笑，我可以有共鳴，覺得說這是談戀愛的那種感覺這樣子。"
+  },
+  {
+   "start": 393.36,
+   "end": 394.38,
+   "speaker": "Kalan",
+   "text": "原來是這樣。"
+  },
+  {
+   "start": 395.74,
+   "end": 397.22,
+   "speaker": "Kalan",
+   "text": "沒錯，這就是我們。"
+  },
+  {
+   "start": 397.22,
+   "end": 404.82,
+   "speaker": "Kalan",
+   "text": "表面上看起來好像很正經，或者是開發者這種感覺很正經這樣子，"
+  },
+  {
+   "start": 404.82,
+   "end": 407.2,
+   "speaker": "Kalan",
+   "text": "但是沒有，我們是活生生的人。"
+  },
+  {
+   "start": 407.2,
+   "end": 409.14,
+   "speaker": "Mooly",
+   "text": "沒錯，有血有肉。"
+  },
+  {
+   "start": 409.14,
+   "end": 410.1,
+   "speaker": "Kalan",
+   "text": "有血有肉。"
+  },
+  {
+   "start": 412.42,
+   "end": 418.28,
+   "speaker": "Mooly",
+   "text": "那愷愷最近有看到什麼很喜歡的東西嗎？"
+  },
+  {
+   "start": 420.04,
+   "end": 422.84,
+   "speaker": "Kalan",
+   "text": "我最近喔，"
+  },
+  {
+   "start": 422.84,
+   "end": 424.1,
+   "speaker": "Kalan",
+   "text": "因為剛剛"
+  },
+  {
+   "start": 424.1,
+   "end": 427.1,
+   "speaker": "Kalan",
+   "text": "Mooly 有提到《我推的孩子》，"
+  },
+  {
+   "start": 428.86,
+   "end": 431.58,
+   "speaker": "Kalan",
+   "text": "我其實還蠻喜歡《我推的孩子》的，"
+  },
+  {
+   "start": 432.14,
+   "end": 434.88,
+   "speaker": "Kalan",
+   "text": "雖然後面的劇情我可能沒有 follow，"
+  },
+  {
+   "start": 435.32,
+   "end": 438.94,
+   "speaker": "Kalan",
+   "text": "聽說好像不是很優，"
+  },
+  {
+   "start": 440.26,
+   "end": 441.82,
+   "speaker": "Kalan",
+   "text": "但是我很喜歡"
+  },
+  {
+   "start": 444.24,
+   "end": 446.5,
+   "speaker": "Kalan",
+   "text": "舞台劇那一段，"
+  },
+  {
+   "start": 447.28,
+   "end": 450.36,
+   "speaker": "Kalan",
+   "text": "那段應該算是我蠻喜歡的劇情之一。"
+  },
+  {
+   "start": 450.36,
+   "end": 453.46,
+   "speaker": "Kalan",
+   "text": "因為它裡面有一段是"
+  },
+  {
+   "start": 453.46,
+   "end": 454.2,
+   "speaker": "Kalan",
+   "text": "描寫"
+  },
+  {
+   "start": 454.88,
+   "end": 460.34,
+   "speaker": "Kalan",
+   "text": "有一個角色，他是相對沒有天分，"
+  },
+  {
+   "start": 461.04,
+   "end": 468.56,
+   "speaker": "Kalan",
+   "text": "他靠著自己的努力，在舞台上找到了自己詮釋角色的方法。"
+  },
+  {
+   "start": 468.92,
+   "end": 475.54,
+   "speaker": "Kalan",
+   "text": "我覺得我還蠻喜歡這種為了一些事情非常努力、"
+  },
+  {
+   "start": 476.48,
+   "end": 478.4,
+   "speaker": "Kalan",
+   "text": "想要把它達成的人，"
+  },
+  {
+   "start": 481.58,
+   "end": 482.26,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 482.26,
+   "end": 485.9,
+   "speaker": "Kalan",
+   "text": "那當然像有一些比較偏，"
+  },
+  {
+   "start": 486.96,
+   "end": 487.78,
+   "speaker": "Kalan",
+   "text": "怎麼講，"
+  },
+  {
+   "start": 487.78,
+   "end": 493.18,
+   "speaker": "Kalan",
+   "text": "迷因梗嗎？或者說音樂的東西我也蠻喜歡的，就是像它裡面的一些音樂。"
+  },
+  {
+   "start": 493.9,
+   "end": 495.66,
+   "speaker": "Mooly",
+   "text": "《我推的孩子》裡面的音樂嗎？"
+  },
+  {
+   "start": 495.66,
+   "end": 497.84,
+   "speaker": "Kalan",
+   "text": "對，音樂我也蠻喜歡的。"
+  },
+  {
+   "start": 500.2,
+   "end": 504.12,
+   "speaker": "Kalan",
+   "text": "還有另外一個我也蠻喜歡的，是《關於地球的運動》。"
+  },
+  {
+   "start": 504.8,
+   "end": 505.44,
+   "speaker": "Mooly",
+   "text": "這個我知道。"
+  },
+  {
+   "start": 506.02,
+   "end": 508.76,
+   "speaker": "Kalan",
+   "text": "這個的話我有買他們的漫畫。"
+  },
+  {
+   "start": 509.36,
+   "end": 509.92,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 510.9,
+   "end": 515.66,
+   "speaker": "Kalan",
+   "text": "我覺得我也蠻喜歡這種題材的，就是為了某件事情，"
+  },
+  {
+   "start": 515.66,
+   "end": 520.44,
+   "speaker": "Kalan",
+   "text": "然後可能不顧當時時代背景的危險，"
+  },
+  {
+   "start": 520.44,
+   "end": 523.38,
+   "speaker": "Kalan",
+   "text": "也要去想辦法把它做到這樣子。"
+  },
+  {
+   "start": 523.38,
+   "end": 528.86,
+   "speaker": "Kalan",
+   "text": "這個真的是我覺得讓我蠻感動的一部作品。"
+  },
+  {
+   "start": 528.86,
+   "end": 532.9,
+   "speaker": "Mooly",
+   "text": "對，就那種追求知識、追求真理的那種精神。"
+  },
+  {
+   "start": 533.62,
+   "end": 534.18,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 534.8,
+   "end": 537.82,
+   "speaker": "Kalan",
+   "text": "他這個作者是叫魚豐，"
+  },
+  {
+   "start": 537.82,
+   "end": 544.66,
+   "speaker": "Kalan",
+   "text": "他還有另外一本最近要拍電影、要上電影的，叫《百米。》，"
+  },
+  {
+   "start": 544.66,
+   "end": 545.32,
+   "speaker": "Kalan",
+   "text": "100M。"
+  },
+  {
+   "start": 547.56,
+   "end": 550.02,
+   "speaker": "Kalan",
+   "text": "它的主題曲是那個，"
+  },
+  {
+   "start": 555.15,
+   "end": 557.69,
+   "speaker": "Kalan",
+   "text": "我有點忘記是誰唱的，"
+  },
+  {
+   "start": 558.29,
+   "end": 561.37,
+   "speaker": "Kalan",
+   "text": "髭男，對，髭男唱的，叫〈らしさ〉。"
+  },
+  {
+   "start": 561.37,
+   "end": 562.95,
+   "speaker": "Kalan",
+   "text": "我覺得蠻好聽的，"
+  },
+  {
+   "start": 562.95,
+   "end": 564.59,
+   "speaker": "Kalan",
+   "text": "推薦大家去聽聽看。"
+  },
+  {
+   "start": 566.37,
+   "end": 568.27,
+   "speaker": "Kalan",
+   "text": "最近的話大概是這樣。"
+  },
+  {
+   "start": 568.27,
+   "end": 569.19,
+   "speaker": "Kalan",
+   "text": "還有看一些，"
+  },
+  {
+   "start": 569.19,
+   "end": 573.23,
+   "speaker": "Kalan",
+   "text": "就可能大家都有在看的，像比如說《膽大黨》。"
+  },
+  {
+   "start": 574.69,
+   "end": 575.85,
+   "speaker": "Kalan",
+   "text": "有一部，"
+  },
+  {
+   "start": 577.37,
+   "end": 578.67,
+   "speaker": "Kalan",
+   "text": "不知道你有沒有聽過，叫"
+  },
+  {
+   "start": 578.67,
+   "end": 581.73,
+   "speaker": "Kalan",
+   "text": "《Gachiakuta》。"
+  },
+  {
+   "start": 582.33,
+   "end": 584.51,
+   "speaker": "Mooly",
+   "text": "它的中文翻譯是什麼？"
+  },
+  {
+   "start": 585.75,
+   "end": 586.51,
+   "speaker": "Kalan",
+   "text": "它的，"
+  },
+  {
+   "start": 588.05,
+   "end": 591.15,
+   "speaker": "Kalan",
+   "text": "比較偏黑暗，然後奇幻，"
+  },
+  {
+   "start": 591.77,
+   "end": 593.43,
+   "speaker": "Kalan",
+   "text": "就是呢，"
+  },
+  {
+   "start": 594.55,
+   "end": 596.85,
+   "speaker": "Kalan",
+   "text": "它的背景是這樣，就是"
+  },
+  {
+   "start": 598.09,
+   "end": 600.03,
+   "speaker": "Kalan",
+   "text": "這個主角原本活在天界，"
+  },
+  {
+   "start": 600.95,
+   "end": 604.25,
+   "speaker": "Kalan",
+   "text": "天界有兩個地區，有一個富人區跟窮人區。"
+  },
+  {
+   "start": 604.25,
+   "end": 606.63,
+   "speaker": "Kalan",
+   "text": "他原本是住在窮人區這樣子。"
+  },
+  {
+   "start": 608.59,
+   "end": 609.07,
+   "speaker": "Mooly",
+   "text": "沒有。"
+  },
+  {
+   "start": 609.67,
+   "end": 610.83,
+   "speaker": "Mooly",
+   "text": "我剛剛查了一下，"
+  },
+  {
+   "start": 611.63,
+   "end": 614.59,
+   "speaker": "Mooly",
+   "text": "沒有，我甚至不知道有這個作品。"
+  },
+  {
+   "start": 615.09,
+   "end": 618.11,
+   "speaker": "Kalan",
+   "text": "好，那我稍微講一下。"
+  },
+  {
+   "start": 618.11,
+   "end": 619.89,
+   "speaker": "Kalan",
+   "text": "反正它就在講這個主角，"
+  },
+  {
+   "start": 620.51,
+   "end": 623.99,
+   "speaker": "Kalan",
+   "text": "他因為被栽贓，被丟到奈落，"
+  },
+  {
+   "start": 624.77,
+   "end": 625.73,
+   "speaker": "Kalan",
+   "text": "就他們，"
+  },
+  {
+   "start": 626.53,
+   "end": 629.65,
+   "speaker": "Kalan",
+   "text": "天界有一個大型垃圾場，"
+  },
+  {
+   "start": 630.67,
+   "end": 632.57,
+   "speaker": "Kalan",
+   "text": "一個黑洞，不只把垃圾丟下去，"
+  },
+  {
+   "start": 632.57,
+   "end": 635.17,
+   "speaker": "Kalan",
+   "text": "還有被處刑的，"
+  },
+  {
+   "start": 635.17,
+   "end": 637.51,
+   "speaker": "Kalan",
+   "text": "就如果你是罪犯的話，也會被丟下去。"
+  },
+  {
+   "start": 637.51,
+   "end": 643.67,
+   "speaker": "Kalan",
+   "text": "他丟下去之後，在下面那邊呢，"
+  },
+  {
+   "start": 643.67,
+   "end": 649.39,
+   "speaker": "Kalan",
+   "text": "就是這個主角想要回到天界的一些故事，跟他遇到的一些事情這樣子。"
+  },
+  {
+   "start": 650.09,
+   "end": 654.67,
+   "speaker": "Kalan",
+   "text": "然後我覺得它畫風還蠻不錯的，就蠻特別的。"
+  },
+  {
+   "start": 656.49,
+   "end": 658.89,
+   "speaker": "Kalan",
+   "text": "大概是這樣，目前在看的。"
+  },
+  {
+   "start": 659.67,
+   "end": 666.49,
+   "speaker": "Mooly",
+   "text": "所以其實熱門的也有看，然後相對沒那麼熱門的也有看。"
+  },
+  {
+   "start": 669.25,
+   "end": 677.91,
+   "speaker": "Mooly",
+   "text": "我前一陣子也蠻喜歡一個動畫、漫畫，叫做《2.5 次元的誘惑》。"
+  },
+  {
+   "start": 678.91,
+   "end": 679.43,
+   "speaker": "Mooly",
+   "text": "它，"
+  },
+  {
+   "start": 682.29,
+   "end": 684.11,
+   "speaker": "Mooly",
+   "text": "老實說前面漫畫蠻"
+  },
+  {
+   "start": 684.53,
+   "end": 685.31,
+   "speaker": "Mooly",
+   "text": "賣肉的。"
+  },
+  {
+   "start": 685.31,
+   "end": 688.89,
+   "speaker": "Mooly",
+   "text": "它劇情在講 cosplay 相關的東西，"
+  },
+  {
+   "start": 690.23,
+   "end": 692.83,
+   "speaker": "Mooly",
+   "text": "男主角跟女主角都很喜歡某一部動畫，"
+  },
+  {
+   "start": 692.83,
+   "end": 694.35,
+   "speaker": "Mooly",
+   "text": "在學校的社團，"
+  },
+  {
+   "start": 694.35,
+   "end": 696.71,
+   "speaker": "Mooly",
+   "text": "然後開始了 cosplay 活動。"
+  },
+  {
+   "start": 697.21,
+   "end": 701.09,
+   "speaker": "Mooly",
+   "text": "前半段不管是動畫還是漫畫都蠻賣肉的，"
+  },
+  {
+   "start": 701.09,
+   "end": 705.17,
+   "speaker": "Mooly",
+   "text": "但到後面你看一看，會發現它其實是一個 cosplay 戰鬥番。"
+  },
+  {
+   "start": 706.67,
+   "end": 709.05,
+   "speaker": "Mooly",
+   "text": "它是在《少年 Jump》上的一個漫畫。"
+  },
+  {
+   "start": 709.05,
+   "end": 712.47,
+   "speaker": "Mooly",
+   "text": "我覺得它厲害的地方在於，它可以把 cosplay 弄得很像，"
+  },
+  {
+   "start": 712.47,
+   "end": 718.19,
+   "speaker": "Mooly",
+   "text": "很像那種 Jump 系的少年漫畫一樣的感覺。"
+  },
+  {
+   "start": 718.19,
+   "end": 727.47,
+   "speaker": "Mooly",
+   "text": "就你會覺得，什麼？cosplay 還有什麼四大天王？你出場的時候，還有那種戰鬥的感覺或什麼的。"
+  },
+  {
+   "start": 727.47,
+   "end": 731.17,
+   "speaker": "Mooly",
+   "text": "覺得它把 cosplay 這件事情弄得非常熱血，"
+  },
+  {
+   "start": 731.81,
+   "end": 735.61,
+   "speaker": "Mooly",
+   "text": "對，這一點蠻有趣的。就你看一看之後，它"
+  },
+  {
+   "start": 736.09,
+   "end": 738.17,
+   "speaker": "Mooly",
+   "text": "前面蠻賣肉的，然後到後面，"
+  },
+  {
+   "start": 738.17,
+   "end": 740.19,
+   "speaker": "Mooly",
+   "text": "在 cosplay 的地方就會有種"
+  },
+  {
+   "start": 740.99,
+   "end": 742.97,
+   "speaker": "Mooly",
+   "text": "在戰鬥的那種感覺。"
+  },
+  {
+   "start": 742.97,
+   "end": 745.87,
+   "speaker": "Mooly",
+   "text": "覺得有些地方畫得很好，"
+  },
+  {
+   "start": 745.87,
+   "end": 749.89,
+   "speaker": "Mooly",
+   "text": "然後現在也還在連載，已經快要完結了，進入最終章。"
+  },
+  {
+   "start": 752.31,
+   "end": 754.39,
+   "speaker": "Kalan",
+   "text": "《2.5 次元的誘惑》。"
+  },
+  {
+   "start": 755.77,
+   "end": 756.25,
+   "speaker": "Mooly",
+   "text": "哇！"
+  },
+  {
+   "start": 757.91,
+   "end": 760.45,
+   "speaker": "Kalan",
+   "text": "日本的作品真的好多啊，"
+  },
+  {
+   "start": 760.45,
+   "end": 761.11,
+   "speaker": "Kalan",
+   "text": "老是看不完。"
+  },
+  {
+   "start": 761.67,
+   "end": 761.97,
+   "speaker": "Mooly",
+   "text": "對啊，"
+  },
+  {
+   "start": 762.95,
+   "end": 765.21,
+   "speaker": "Mooly",
+   "text": "一直有新的作品出現。"
+  },
+  {
+   "start": 765.69,
+   "end": 766.17,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 766.17,
+   "end": 769.97,
+   "speaker": "Kalan",
+   "text": "那也歡迎大家推薦你喜歡的作品"
+  },
+  {
+   "start": 769.97,
+   "end": 770.85,
+   "speaker": "Kalan",
+   "text": "給我們囉。"
+  },
+  {
+   "start": 771.93,
+   "end": 772.49,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 773.75,
+   "end": 775.65,
+   "speaker": "Kalan",
+   "text": "那我們進入下一題。"
+  },
+  {
+   "start": 776.25,
+   "end": 778.23,
+   "speaker": "Kalan",
+   "text": "下一題呢，是這個："
+  },
+  {
+   "start": 778.23,
+   "end": 781.59,
+   "speaker": "Kalan",
+   "text": "Mooly，你喜歡早起還是晚睡？"
+  },
+  {
+   "start": 783.09,
+   "end": 783.91,
+   "speaker": "Mooly",
+   "text": "早起。"
+  },
+  {
+   "start": 784.21,
+   "end": 785.33,
+   "speaker": "Kalan",
+   "text": "喔，你喜歡早起，"
+  },
+  {
+   "start": 785.33,
+   "end": 785.95,
+   "speaker": "Kalan",
+   "text": "OK。"
+  },
+  {
+   "start": 785.95,
+   "end": 789.29,
+   "speaker": "Kalan",
+   "text": "你一般都幾點起床啊？"
+  },
+  {
+   "start": 789.29,
+   "end": 790.83,
+   "speaker": "Mooly",
+   "text": "最近比較早，"
+  },
+  {
+   "start": 791.57,
+   "end": 797.75,
+   "speaker": "Mooly",
+   "text": "最近有在實施早點睡的一個計畫，雖然有幾天有失敗，但"
+  },
+  {
+   "start": 799.41,
+   "end": 803.29,
+   "speaker": "Mooly",
+   "text": "以前其實就沒有很晚，以前大概都 11 點半以前會睡，"
+  },
+  {
+   "start": 803.87,
+   "end": 808.17,
+   "speaker": "Mooly",
+   "text": "早上可能 7 點、8 點起來吧。"
+  },
+  {
+   "start": 808.17,
+   "end": 814.31,
+   "speaker": "Mooly",
+   "text": "最近的話，大概是 10 點半、11 點睡，然後可能早上 6 點就醒來。"
+  },
+  {
+   "start": 818.31,
+   "end": 822.09,
+   "speaker": "Kalan",
+   "text": "那這件事是你有什麼規劃之類的，"
+  },
+  {
+   "start": 822.09,
+   "end": 827.15,
+   "speaker": "Kalan",
+   "text": "比如說你可能早起想要做些什麼事嗎？還是單純想要早起這樣？"
+  },
+  {
+   "start": 828.07,
+   "end": 828.71,
+   "speaker": "Mooly",
+   "text": "早起，"
+  },
+  {
+   "start": 829.87,
+   "end": 835.63,
+   "speaker": "Mooly",
+   "text": "因為比如說，假設我 8 點 40 左右出門上班，"
+  },
+  {
+   "start": 836.13,
+   "end": 838.27,
+   "speaker": "Mooly",
+   "text": "那譬如說你 8 點起來的話，你"
+  },
+  {
+   "start": 838.63,
+   "end": 841.57,
+   "speaker": "Mooly",
+   "text": "東摸西摸弄一弄，你可能差不多就要出門了，"
+  },
+  {
+   "start": 842.35,
+   "end": 844.03,
+   "speaker": "Mooly",
+   "text": "你早上就出門上班，"
+  },
+  {
+   "start": 844.03,
+   "end": 845.41,
+   "speaker": "Mooly",
+   "text": "你就沒辦法做其他事情。"
+  },
+  {
+   "start": 845.41,
+   "end": 847.29,
+   "speaker": "Mooly",
+   "text": "但譬如說你 6 點醒來的話，"
+  },
+  {
+   "start": 847.29,
+   "end": 849.79,
+   "speaker": "Mooly",
+   "text": "6 點離出門可能還有兩個半小時，"
+  },
+  {
+   "start": 850.29,
+   "end": 853.51,
+   "speaker": "Mooly",
+   "text": "那你可能至少有兩個小時可以做一些事情，"
+  },
+  {
+   "start": 853.99,
+   "end": 855.91,
+   "speaker": "Mooly",
+   "text": "不管是做什麼，你上上網也好，"
+  },
+  {
+   "start": 855.91,
+   "end": 856.81,
+   "speaker": "Mooly",
+   "text": "寫一些文章也好。"
+  },
+  {
+   "start": 857.33,
+   "end": 858.03,
+   "speaker": "Mooly",
+   "text": "那比如說，"
+  },
+  {
+   "start": 858.59,
+   "end": 859.55,
+   "speaker": "Mooly",
+   "text": "這兩個小時，"
+  },
+  {
+   "start": 859.55,
+   "end": 861.59,
+   "speaker": "Mooly",
+   "text": "你放到前一天晚上好了，"
+  },
+  {
+   "start": 861.59,
+   "end": 866.11,
+   "speaker": "Mooly",
+   "text": "比如說可能原本是 10 點睡，然後 6 點醒嘛，"
+  },
+  {
+   "start": 866.11,
+   "end": 868.29,
+   "speaker": "Mooly",
+   "text": "那如果你是改成 12 點睡、8 點醒的話，"
+  },
+  {
+   "start": 868.29,
+   "end": 874.19,
+   "speaker": "Mooly",
+   "text": "那你 10 點到 12 點那期間，對我來說可能就都在滑手機、看廣告什麼的，"
+  },
+  {
+   "start": 874.67,
+   "end": 877.09,
+   "speaker": "Mooly",
+   "text": "就你會把它移到早上，好像有點"
+  },
+  {
+   "start": 877.55,
+   "end": 881.39,
+   "speaker": "Mooly",
+   "text": "更可以做一些比較有價值的事情的感覺。"
+  },
+  {
+   "start": 882.87,
+   "end": 883.57,
+   "speaker": "Kalan",
+   "text": "的確。"
+  },
+  {
+   "start": 884.11,
+   "end": 884.59,
+   "speaker": "Mooly",
+   "text": "是。"
+  },
+  {
+   "start": 885.15,
+   "end": 887.71,
+   "speaker": "Mooly",
+   "text": "那愷愷喜歡早起還是晚睡？"
+  },
+  {
+   "start": 887.71,
+   "end": 890.05,
+   "speaker": "Kalan",
+   "text": "我也是喜歡早起的，"
+  },
+  {
+   "start": 890.05,
+   "end": 890.93,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 892.65,
+   "end": 895.57,
+   "speaker": "Kalan",
+   "text": "我前一陣子有早起，"
+  },
+  {
+   "start": 896.17,
+   "end": 899.23,
+   "speaker": "Kalan",
+   "text": "那我早起差不多也是 6、7 點那一段，"
+  },
+  {
+   "start": 899.77,
+   "end": 903.39,
+   "speaker": "Kalan",
+   "text": "因為最近工作比較忙的關係，"
+  },
+  {
+   "start": 903.39,
+   "end": 905.25,
+   "speaker": "Kalan",
+   "text": "所以有時候滿容易就會弄到很晚，"
+  },
+  {
+   "start": 905.25,
+   "end": 909.39,
+   "speaker": "Kalan",
+   "text": "那如果弄到很晚的話，隔天就會比較晚起來。"
+  },
+  {
+   "start": 909.39,
+   "end": 910.25,
+   "speaker": "Mooly",
+   "text": "正常。"
+  },
+  {
+   "start": 910.25,
+   "end": 914.19,
+   "speaker": "Kalan",
+   "text": "但我想要把這個習慣撿回來，"
+  },
+  {
+   "start": 916.77,
+   "end": 920.63,
+   "speaker": "Kalan",
+   "text": "感覺還是早起這件事情會比較有效率一些，"
+  },
+  {
+   "start": 921.59,
+   "end": 924.89,
+   "speaker": "Mooly",
+   "text": "畢竟可能以大多數人的生理時鐘來說也是，"
+  },
+  {
+   "start": 924.89,
+   "end": 930.85,
+   "speaker": "Mooly",
+   "text": "以生理上的運作來說也是早起會更好一點。"
+  },
+  {
+   "start": 932.55,
+   "end": 935.57,
+   "speaker": "Kalan",
+   "text": "而且畢竟年紀也稍微大了一點，"
+  },
+  {
+   "start": 936.69,
+   "end": 938.85,
+   "speaker": "Mooly",
+   "text": "沒有以前這麼能熬夜了。"
+  },
+  {
+   "start": 938.85,
+   "end": 939.69,
+   "speaker": "Kalan",
+   "text": "不適合。"
+  },
+  {
+   "start": 939.69,
+   "end": 946.67,
+   "speaker": "Kalan",
+   "text": "熬夜帶來的疲憊感可能會"
+  },
+  {
+   "start": 946.67,
+   "end": 947.89,
+   "speaker": "Mooly",
+   "text": "會比較嚴重，"
+  },
+  {
+   "start": 947.89,
+   "end": 950.25,
+   "speaker": "Kalan",
+   "text": "會比較嚴重一點。"
+  },
+  {
+   "start": 952.98,
+   "end": 955.58,
+   "speaker": "Kalan",
+   "text": "所以也建議，"
+  },
+  {
+   "start": 955.58,
+   "end": 960.58,
+   "speaker": "Kalan",
+   "text": "而且的確睡眠這件事情是蠻重要的一環。"
+  },
+  {
+   "start": 962.0,
+   "end": 962.66,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 965.36,
+   "end": 967.74,
+   "speaker": "Kalan",
+   "text": "下一題的話是那個，"
+  },
+  {
+   "start": 968.76,
+   "end": 971.78,
+   "speaker": "Kalan",
+   "text": "平常有沒有什麼嗜好或興趣？"
+  },
+  {
+   "start": 972.54,
+   "end": 974.58,
+   "speaker": "Mooly",
+   "text": "這一題愷愷先答好了。"
+  },
+  {
+   "start": 974.58,
+   "end": 975.64,
+   "speaker": "Kalan",
+   "text": "我先答好，"
+  },
+  {
+   "start": 975.64,
+   "end": 976.78,
+   "speaker": "Mooly",
+   "text": "我想一下。"
+  },
+  {
+   "start": 977.42,
+   "end": 978.36,
+   "speaker": "Kalan",
+   "text": "我的話，"
+  },
+  {
+   "start": 981.61,
+   "end": 988.19,
+   "speaker": "Kalan",
+   "text": "我覺得嗜好這些東西可能會隨著自己的人生階段有一些小變化，"
+  },
+  {
+   "start": 988.19,
+   "end": 991.83,
+   "speaker": "Kalan",
+   "text": "我先分享我最近的興趣好了。"
+  },
+  {
+   "start": 992.49,
+   "end": 996.07,
+   "speaker": "Kalan",
+   "text": "我最近在學電吉他。"
+  },
+  {
+   "start": 997.51,
+   "end": 1001.33,
+   "speaker": "Kalan",
+   "text": "小時候其實我有學過一陣子的鋼琴，"
+  },
+  {
+   "start": 1003.11,
+   "end": 1007.87,
+   "speaker": "Kalan",
+   "text": "然後在國高中的時候偶爾也會去練鋼琴，"
+  },
+  {
+   "start": 1007.87,
+   "end": 1009.95,
+   "speaker": "Kalan",
+   "text": "彈一些自己喜歡的曲子這樣子。"
+  },
+  {
+   "start": 1010.53,
+   "end": 1013.59,
+   "speaker": "Kalan",
+   "text": "大學之後就比較沒有再做這件事情，"
+  },
+  {
+   "start": 1014.11,
+   "end": 1016.45,
+   "speaker": "Kalan",
+   "text": "原因是因為鋼琴本身放在老家，"
+  },
+  {
+   "start": 1016.93,
+   "end": 1021.85,
+   "speaker": "Kalan",
+   "text": "那個時候經濟也稍微比較沒有那麼寬裕一點，"
+  },
+  {
+   "start": 1021.85,
+   "end": 1024.21,
+   "speaker": "Kalan",
+   "text": "所以就沒有多餘的錢拿來買樂器。"
+  },
+  {
+   "start": 1025.43,
+   "end": 1034.41,
+   "speaker": "Kalan",
+   "text": "直到後來看了《孤獨搖滾》這部動畫之後，覺得好，不然來學一下電吉他好了，然後就開始。"
+  },
+  {
+   "start": 1035.79,
+   "end": 1039.25,
+   "speaker": "Mooly",
+   "text": "那我想先問一下，為什麼是電吉他？"
+  },
+  {
+   "start": 1042.11,
+   "end": 1047.05,
+   "speaker": "Kalan",
+   "text": "我自己的話，第一個，我很喜歡電吉他的音色，"
+  },
+  {
+   "start": 1047.05,
+   "end": 1050.93,
+   "speaker": "Kalan",
+   "text": "因為它的音色可以做出很多元的變化，"
+  },
+  {
+   "start": 1051.75,
+   "end": 1052.91,
+   "speaker": "Kalan",
+   "text": "再來它，"
+  },
+  {
+   "start": 1053.85,
+   "end": 1058.01,
+   "speaker": "Kalan",
+   "text": "比鋼琴或者是比電子琴攜帶方便，"
+  },
+  {
+   "start": 1062.07,
+   "end": 1066.15,
+   "speaker": "Kalan",
+   "text": "可能單純覺得它帥有一點吧，"
+  },
+  {
+   "start": 1066.83,
+   "end": 1068.05,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1068.41,
+   "end": 1068.95,
+   "speaker": "Mooly",
+   "text": "了解。"
+  },
+  {
+   "start": 1069.69,
+   "end": 1078.41,
+   "speaker": "Kalan",
+   "text": "我其實之前有想過說，要不要去參加音樂專門學校，"
+  },
+  {
+   "start": 1079.77,
+   "end": 1082.31,
+   "speaker": "Kalan",
+   "text": "來好好地學習電吉他這樣子，"
+  },
+  {
+   "start": 1082.31,
+   "end": 1084.63,
+   "speaker": "Kalan",
+   "text": "但我發現學費有點貴，"
+  },
+  {
+   "start": 1085.31,
+   "end": 1087.09,
+   "speaker": "Kalan",
+   "text": "所以有先打算放棄。"
+  },
+  {
+   "start": 1087.67,
+   "end": 1090.05,
+   "speaker": "Kalan",
+   "text": "就它有一個體驗課，我去參加，"
+  },
+  {
+   "start": 1090.05,
+   "end": 1091.17,
+   "speaker": "Kalan",
+   "text": "體驗的時候有發現，"
+  },
+  {
+   "start": 1092.27,
+   "end": 1098.49,
+   "speaker": "Kalan",
+   "text": "跟大家一起練團是一件非常快樂的事情，"
+  },
+  {
+   "start": 1099.81,
+   "end": 1106.93,
+   "speaker": "Kalan",
+   "text": "所以讓我心中打下了一個想要把電吉他學好的想法這樣子。"
+  },
+  {
+   "start": 1106.93,
+   "end": 1111.69,
+   "speaker": "Kalan",
+   "text": "所以最近的話，就是蠻常在學電吉他吧，"
+  },
+  {
+   "start": 1111.69,
+   "end": 1119.99,
+   "speaker": "Kalan",
+   "text": "跟一些其他相關的，比如說怎麼去作曲啊之類的這些事情。"
+  },
+  {
+   "start": 1120.79,
+   "end": 1126.15,
+   "speaker": "Mooly",
+   "text": "那你每個禮拜大概花多少時間在這上面？有稍微算過嗎？"
+  },
+  {
+   "start": 1126.76,
+   "end": 1132.07,
+   "speaker": "Kalan",
+   "text": "每個禮拜，我大概每天會花個一小時練習，"
+  },
+  {
+   "start": 1133.35,
+   "end": 1138.25,
+   "speaker": "Kalan",
+   "text": "然後可能遇到喜歡的曲子的話，就會花比較多時間去練這樣，"
+  },
+  {
+   "start": 1138.25,
+   "end": 1140.67,
+   "speaker": "Kalan",
+   "text": "所以大概就每天一個小時這樣子。"
+  },
+  {
+   "start": 1140.67,
+   "end": 1145.23,
+   "speaker": "Mooly",
+   "text": "那也算蠻久的，就每天一個小時的話。"
+  },
+  {
+   "start": 1151.35,
+   "end": 1153.23,
+   "speaker": "Kalan",
+   "text": "嗜好的話呢？"
+  },
+  {
+   "start": 1154.59,
+   "end": 1158.41,
+   "speaker": "Kalan",
+   "text": "我前陣子還蠻喜歡種花，"
+  },
+  {
+   "start": 1162.23,
+   "end": 1165.71,
+   "speaker": "Kalan",
+   "text": "繡球花，因為前陣子剛好是繡球花的季節這樣。"
+  },
+  {
+   "start": 1167.87,
+   "end": 1171.17,
+   "speaker": "Kalan",
+   "text": "還有最近的話，是喜歡佈置家，"
+  },
+  {
+   "start": 1171.17,
+   "end": 1172.29,
+   "speaker": "Mooly",
+   "text": "佈置房間。"
+  },
+  {
+   "start": 1172.29,
+   "end": 1172.79,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 1173.37,
+   "end": 1178.81,
+   "speaker": "Kalan",
+   "text": "覺得把房間佈置得漂漂亮亮是一件蠻開心的事。"
+  },
+  {
+   "start": 1178.81,
+   "end": 1182.87,
+   "speaker": "Mooly",
+   "text": "那會按照季節跟節日換佈置嗎？比如說。"
+  },
+  {
+   "start": 1183.41,
+   "end": 1184.57,
+   "speaker": "Kalan",
+   "text": "有在想，會。"
+  },
+  {
+   "start": 1185.55,
+   "end": 1188.07,
+   "speaker": "Mooly",
+   "text": "那感覺也蠻有氣氛的。"
+  },
+  {
+   "start": 1190.15,
+   "end": 1192.35,
+   "speaker": "Kalan",
+   "text": "那 Mooly 呢？"
+  },
+  {
+   "start": 1192.35,
+   "end": 1193.85,
+   "speaker": "Mooly",
+   "text": "我的話，"
+  },
+  {
+   "start": 1194.79,
+   "end": 1199.53,
+   "speaker": "Mooly",
+   "text": "最近的興趣之一是研究投資理財這個東西。"
+  },
+  {
+   "start": 1199.53,
+   "end": 1201.05,
+   "speaker": "Kalan",
+   "text": "研究投資理財，OK。"
+  },
+  {
+   "start": 1201.05,
+   "end": 1202.41,
+   "speaker": "Mooly",
+   "text": "以前沒什麼興趣，"
+  },
+  {
+   "start": 1202.41,
+   "end": 1207.17,
+   "speaker": "Mooly",
+   "text": "最近突然覺得好像某些地方蠻有趣的，"
+  },
+  {
+   "start": 1207.17,
+   "end": 1211.87,
+   "speaker": "Mooly",
+   "text": "包含實際動手或是寫 code 去算一些數字出來，"
+  },
+  {
+   "start": 1212.43,
+   "end": 1215.65,
+   "speaker": "Mooly",
+   "text": "會發現有些跟自己以前的觀念不太一樣，"
+  },
+  {
+   "start": 1215.65,
+   "end": 1216.95,
+   "speaker": "Mooly",
+   "text": "這個是一個。"
+  },
+  {
+   "start": 1217.49,
+   "end": 1221.79,
+   "speaker": "Mooly",
+   "text": "另一個就還是寫文章之類的吧，"
+  },
+  {
+   "start": 1221.79,
+   "end": 1225.59,
+   "speaker": "Mooly",
+   "text": "不管是有新的興趣，或是像投資理財也好，"
+  },
+  {
+   "start": 1225.59,
+   "end": 1228.63,
+   "speaker": "Mooly",
+   "text": "最後一定都是會變成文章，把它輸出出來，"
+  },
+  {
+   "start": 1229.47,
+   "end": 1233.01,
+   "speaker": "Mooly",
+   "text": "因為這本來就算是嗜好的一環。"
+  },
+  {
+   "start": 1233.01,
+   "end": 1236.23,
+   "speaker": "Mooly",
+   "text": "所以老實說，除了這些之外，"
+  },
+  {
+   "start": 1238.53,
+   "end": 1241.71,
+   "speaker": "Mooly",
+   "text": "倒是沒什麼特別的。"
+  },
+  {
+   "start": 1242.23,
+   "end": 1243.83,
+   "speaker": "Mooly",
+   "text": "如果說嗜好的話，"
+  },
+  {
+   "start": 1244.77,
+   "end": 1247.45,
+   "speaker": "Mooly",
+   "text": "我蠻喜歡看英雄聯盟的比賽。"
+  },
+  {
+   "start": 1248.93,
+   "end": 1251.03,
+   "speaker": "Kalan",
+   "text": "OK，Mooly 本身會玩嗎？"
+  },
+  {
+   "start": 1251.55,
+   "end": 1254.09,
+   "speaker": "Mooly",
+   "text": "以前有玩過，但是已經很久都沒玩了，"
+  },
+  {
+   "start": 1254.09,
+   "end": 1256.99,
+   "speaker": "Mooly",
+   "text": "我最近是屬於只看比賽的那種人，"
+  },
+  {
+   "start": 1257.67,
+   "end": 1262.19,
+   "speaker": "Mooly",
+   "text": "就跟很多人可能喜歡看籃球、看足球，他可能自己不會去打一樣，"
+  },
+  {
+   "start": 1264.23,
+   "end": 1269.67,
+   "speaker": "Mooly",
+   "text": "看比賽其實就跟喜歡其他運動的差不多，你就是想要看比賽那種感覺。"
+  },
+  {
+   "start": 1269.67,
+   "end": 1274.03,
+   "speaker": "Mooly",
+   "text": "然後主要是看韓國的跟台灣的，"
+  },
+  {
+   "start": 1275.07,
+   "end": 1282.59,
+   "speaker": "Mooly",
+   "text": "但台灣現在已經不是自己一個賽區，反正跟台灣、日本、越南什麼幾個，叫做太……"
+  },
+  {
+   "start": 1283.41,
+   "end": 1286.05,
+   "speaker": "Mooly",
+   "text": "我忘記那個名字，反正就是太平洋。"
+  },
+  {
+   "start": 1286.05,
+   "end": 1287.69,
+   "speaker": "Mooly",
+   "text": "聯盟之類的，"
+  },
+  {
+   "start": 1288.43,
+   "end": 1293.19,
+   "speaker": "Mooly",
+   "text": "偶爾會看一下比賽，就像有那個世界賽的時候也會關注一下。"
+  },
+  {
+   "start": 1293.19,
+   "end": 1299.97,
+   "speaker": "Mooly",
+   "text": "花時間的，因為比如說很多比賽到後來可能都打所謂的 BO5，就是五戰三勝，"
+  },
+  {
+   "start": 1300.48,
+   "end": 1306.37,
+   "speaker": "Mooly",
+   "text": "所以如果你打滿的話要打五場，一場含前面 Ban Pick，包括中間暫停什麼的，你可能，"
+  },
+  {
+   "start": 1307.27,
+   "end": 1310.25,
+   "speaker": "Mooly",
+   "text": "有可能一個小時左右，所以五場看完，"
+  },
+  {
+   "start": 1310.68,
+   "end": 1314.13,
+   "speaker": "Mooly",
+   "text": "五個小時，你的一個下午、一個晚上就不見了。"
+  },
+  {
+   "start": 1314.13,
+   "end": 1314.41,
+   "speaker": "Mooly",
+   "text": "所以，"
+  },
+  {
+   "start": 1314.41,
+   "end": 1317.63,
+   "speaker": "Mooly",
+   "text": "其實如果打比較久的話，是還蠻花時間的。"
+  },
+  {
+   "start": 1317.63,
+   "end": 1319.35,
+   "speaker": "Kalan",
+   "text": "喔，OK，的確。"
+  },
+  {
+   "start": 1321.51,
+   "end": 1325.07,
+   "speaker": "Kalan",
+   "text": "欸，只看英雄聯盟，還是你還會看其他遊戲的？"
+  },
+  {
+   "start": 1325.07,
+   "end": 1326.19,
+   "speaker": "Mooly",
+   "text": "只看英雄聯盟。"
+  },
+  {
+   "start": 1327.77,
+   "end": 1334.43,
+   "speaker": "Mooly",
+   "text": "因為我覺得看這種，畢竟你還是要有玩過、有懂那個遊戲，才能看出來它好看在哪裡。"
+  },
+  {
+   "start": 1334.43,
+   "end": 1335.63,
+   "speaker": "Mooly",
+   "text": "比如說如果去看什麼，"
+  },
+  {
+   "start": 1336.21,
+   "end": 1337.65,
+   "speaker": "Mooly",
+   "text": "之前我有看過那種什麼"
+  },
+  {
+   "start": 1338.25,
+   "end": 1343.01,
+   "speaker": "Mooly",
+   "text": "DOTA 比賽的精華片段，但我就看不太懂在做什麼。"
+  },
+  {
+   "start": 1343.01,
+   "end": 1345.05,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 1346.65,
+   "end": 1347.17,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1347.17,
+   "end": 1349.69,
+   "speaker": "Kalan",
+   "text": "那我們換下一題。"
+  },
+  {
+   "start": 1351.23,
+   "end": 1354.69,
+   "speaker": "Kalan",
+   "text": "下一題是，平常喜歡聽什麼類型的音樂？"
+  },
+  {
+   "start": 1357.49,
+   "end": 1358.41,
+   "speaker": "Mooly",
+   "text": "我的話，"
+  },
+  {
+   "start": 1359.57,
+   "end": 1363.25,
+   "speaker": "Mooly",
+   "text": "其實先講以前的話，都聽中文歌。"
+  },
+  {
+   "start": 1363.79,
+   "end": 1368.05,
+   "speaker": "Mooly",
+   "text": "我知道有很多人是從小可能會聽一些英文歌或什麼，聽很多，"
+  },
+  {
+   "start": 1368.05,
+   "end": 1370.39,
+   "speaker": "Mooly",
+   "text": "但我基本上只聽中文歌。"
+  },
+  {
+   "start": 1370.81,
+   "end": 1372.17,
+   "speaker": "Mooly",
+   "text": "聽的就是以前那些"
+  },
+  {
+   "start": 1373.03,
+   "end": 1375.49,
+   "speaker": "Mooly",
+   "text": "經典的，或是那陣子喜歡的什麼，"
+  },
+  {
+   "start": 1376.07,
+   "end": 1382.15,
+   "speaker": "Mooly",
+   "text": "不過聽最多的可能還是那些什麼周杰倫、林俊傑，那些小時候就在的東西，"
+  },
+  {
+   "start": 1382.15,
+   "end": 1386.35,
+   "speaker": "Mooly",
+   "text": "一些新的就比較少關注了，"
+  },
+  {
+   "start": 1386.35,
+   "end": 1388.37,
+   "speaker": "Mooly",
+   "text": "還是覺得舊的比較好聽。"
+  },
+  {
+   "start": 1389.03,
+   "end": 1389.85,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1390.87,
+   "end": 1394.47,
+   "speaker": "Mooly",
+   "text": "到最近其實已經不太聽歌了。"
+  },
+  {
+   "start": 1394.47,
+   "end": 1395.47,
+   "speaker": "Mooly",
+   "text": "最近比如說，"
+  },
+  {
+   "start": 1395.99,
+   "end": 1401.29,
+   "speaker": "Mooly",
+   "text": "通常要做事情的時候，我都會放古典鋼琴樂當作我的背景配樂、伴奏，"
+  },
+  {
+   "start": 1402.55,
+   "end": 1406.95,
+   "speaker": "Mooly",
+   "text": "聽一些鋼琴的東西會讓我覺得心情比較放鬆。"
+  },
+  {
+   "start": 1406.95,
+   "end": 1410.73,
+   "speaker": "Mooly",
+   "text": "然後還有另一個理由是，比如說如果放中文歌什麼的，你可能會想跟著唱，"
+  },
+  {
+   "start": 1410.73,
+   "end": 1414.79,
+   "speaker": "Mooly",
+   "text": "那你想跟著唱的話，你就沒辦法專心在想做的事情上面。"
+  },
+  {
+   "start": 1417.65,
+   "end": 1423.21,
+   "speaker": "Mooly",
+   "text": "以前我有一陣子，比如說寫 code 的時候會搭配聽音樂一起，"
+  },
+  {
+   "start": 1423.81,
+   "end": 1427.01,
+   "speaker": "Mooly",
+   "text": "那陣子好像覺得 coding 效率比較好，"
+  },
+  {
+   "start": 1427.01,
+   "end": 1430.57,
+   "speaker": "Mooly",
+   "text": "但我也不知道為什麼，那個時候我會放 500 首歌，"
+  },
+  {
+   "start": 1430.57,
+   "end": 1432.47,
+   "speaker": "Mooly",
+   "text": "然後搭配著一起寫 code。"
+  },
+  {
+   "start": 1436.01,
+   "end": 1440.17,
+   "speaker": "Mooly",
+   "text": "但到最近，反正都變成那種古典鋼琴的那種，"
+  },
+  {
+   "start": 1440.73,
+   "end": 1447.05,
+   "speaker": "Mooly",
+   "text": "YouTube 上都有那種什麼 24 小時 live 的那種，可能有什麼古典鋼琴，"
+  },
+  {
+   "start": 1447.05,
+   "end": 1454.67,
+   "speaker": "Mooly",
+   "text": "或是我知道有些人喜歡聽下雨聲、什麼咖啡廳的聲音、什麼燒柴的聲音什麼的，"
+  },
+  {
+   "start": 1454.67,
+   "end": 1457.61,
+   "speaker": "Mooly",
+   "text": "但反而我比較喜歡聽古典鋼琴。"
+  },
+  {
+   "start": 1457.61,
+   "end": 1458.27,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1458.27,
+   "end": 1460.91,
+   "speaker": "Mooly",
+   "text": "那愷愷呢？"
+  },
+  {
+   "start": 1460.91,
+   "end": 1467.67,
+   "speaker": "Kalan",
+   "text": "我自己覺得我喜歡的風格還蠻廣的。"
+  },
+  {
+   "start": 1467.67,
+   "end": 1470.95,
+   "speaker": "Kalan",
+   "text": "那我之前在台灣工作的時候，"
+  },
+  {
+   "start": 1470.95,
+   "end": 1476.39,
+   "speaker": "Kalan",
+   "text": "其實大部分也都是聽台灣的歌曲多，"
+  },
+  {
+   "start": 1478.15,
+   "end": 1479.09,
+   "speaker": "Kalan",
+   "text": "像剛剛"
+  },
+  {
+   "start": 1480.27,
+   "end": 1483.35,
+   "speaker": "Kalan",
+   "text": "Mooly 講的那些，其實我那時候都有在聽。"
+  },
+  {
+   "start": 1484.03,
+   "end": 1485.11,
+   "speaker": "Kalan",
+   "text": "只是說，"
+  },
+  {
+   "start": 1485.11,
+   "end": 1486.93,
+   "speaker": "Kalan",
+   "text": "我大概從高中"
+  },
+  {
+   "start": 1487.51,
+   "end": 1488.03,
+   "speaker": "Kalan",
+   "text": "開始，"
+  },
+  {
+   "start": 1489.09,
+   "end": 1494.11,
+   "speaker": "Kalan",
+   "text": "有一部分的歌曲其實是會去從 niconico，"
+  },
+  {
+   "start": 1495.47,
+   "end": 1498.39,
+   "speaker": "Kalan",
+   "text": "就是日本的一個影音網站那邊去聽，"
+  },
+  {
+   "start": 1498.39,
+   "end": 1501.23,
+   "speaker": "Kalan",
+   "text": "很多是那種，比如說初音，"
+  },
+  {
+   "start": 1501.65,
+   "end": 1506.35,
+   "speaker": "Kalan",
+   "text": "它可能是初音的歌曲，或是有人用初音這個軟體去做成歌，"
+  },
+  {
+   "start": 1506.35,
+   "end": 1507.53,
+   "speaker": "Kalan",
+   "text": "有人翻唱"
+  },
+  {
+   "start": 1509.41,
+   "end": 1512.49,
+   "speaker": "Kalan",
+   "text": "出來，然後我很喜歡聽那些歌這樣子。"
+  },
+  {
+   "start": 1513.39,
+   "end": 1515.71,
+   "speaker": "Kalan",
+   "text": "那這導致了我之後，"
+  },
+  {
+   "start": 1517.07,
+   "end": 1521.85,
+   "speaker": "Kalan",
+   "text": "可能在工作上也好，或是之後來日本這邊工作也好，"
+  },
+  {
+   "start": 1521.85,
+   "end": 1526.61,
+   "speaker": "Kalan",
+   "text": "會比較習慣聽日本的音樂。"
+  },
+  {
+   "start": 1527.25,
+   "end": 1533.33,
+   "speaker": "Kalan",
+   "text": "所以如果是現在來說的話，我可能幾乎都只聽日文歌。"
+  },
+  {
+   "start": 1533.33,
+   "end": 1542.33,
+   "speaker": "Kalan",
+   "text": "日文歌的話，我喜歡的，我覺得比較偏，不管是 J-rock 也好，或是 J-pop 也好，我都還蠻喜歡的。"
+  },
+  {
+   "start": 1542.33,
+   "end": 1547.87,
+   "speaker": "Kalan",
+   "text": "那我目前最喜歡的話，應該是 Yorushika。"
+  },
+  {
+   "start": 1548.87,
+   "end": 1549.31,
+   "speaker": "Mooly",
+   "text": "上……"
+  },
+  {
+   "start": 1550.43,
+   "end": 1553.41,
+   "speaker": "Kalan",
+   "text": "反正我上個禮拜還有去聽他們的 live 這樣子。"
+  },
+  {
+   "start": 1555.39,
+   "end": 1559.23,
+   "speaker": "Mooly",
+   "text": "所以是會去聽演唱會、聽 live 的那種？"
+  },
+  {
+   "start": 1560.87,
+   "end": 1561.31,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 1562.27,
+   "end": 1564.27,
+   "speaker": "Kalan",
+   "text": "如果我剛好有抽到的話。"
+  },
+  {
+   "start": 1565.73,
+   "end": 1566.85,
+   "speaker": "Kalan",
+   "text": "說到這個，"
+  },
+  {
+   "start": 1567.27,
+   "end": 1568.79,
+   "speaker": "Kalan",
+   "text": "我等一下來聊一下好了，"
+  },
+  {
+   "start": 1570.41,
+   "end": 1571.93,
+   "speaker": "Kalan",
+   "text": "這個我有點想法。"
+  },
+  {
+   "start": 1571.93,
+   "end": 1573.25,
+   "speaker": "Kalan",
+   "text": "還有像什麼，"
+  },
+  {
+   "start": 1575.03,
+   "end": 1580.73,
+   "speaker": "Kalan",
+   "text": "大概是這樣，就是日本比較流行的，或者比較知名的歌手，我都有在聽這樣子。"
+  },
+  {
+   "start": 1582.15,
+   "end": 1585.19,
+   "speaker": "Kalan",
+   "text": "雖然有時候、有陣子會聽到有點煩，"
+  },
+  {
+   "start": 1585.19,
+   "end": 1586.95,
+   "speaker": "Kalan",
+   "text": "怎麼翻來翻去就是那些。"
+  },
+  {
+   "start": 1588.77,
+   "end": 1590.13,
+   "speaker": "Kalan",
+   "text": "我剛剛提到的，"
+  },
+  {
+   "start": 1590.65,
+   "end": 1593.81,
+   "speaker": "Kalan",
+   "text": "去看演唱會這件事情，我覺得日本的演唱會，"
+  },
+  {
+   "start": 1595.31,
+   "end": 1599.33,
+   "speaker": "Kalan",
+   "text": "有些真的還蠻麻煩的。"
+  },
+  {
+   "start": 1599.33,
+   "end": 1605.11,
+   "speaker": "Kalan",
+   "text": "因為比如說，假設我要抽 Yorushika 的演唱會門票好了，"
+  },
+  {
+   "start": 1605.11,
+   "end": 1607.89,
+   "speaker": "Kalan",
+   "text": "我要先去加入他們的俱樂部，"
+  },
+  {
+   "start": 1607.89,
+   "end": 1613.41,
+   "speaker": "Kalan",
+   "text": "或者加入他們的粉絲俱樂部之類的，"
+  },
+  {
+   "start": 1613.41,
+   "end": 1614.75,
+   "speaker": "Kalan",
+   "text": "才有抽票的資格。"
+  },
+  {
+   "start": 1615.81,
+   "end": 1616.77,
+   "speaker": "Kalan",
+   "text": "或者是，"
+  },
+  {
+   "start": 1616.77,
+   "end": 1620.35,
+   "speaker": "Kalan",
+   "text": "如果你不這樣做的話，你可能就要等，比如說會有一些"
+  },
+  {
+   "start": 1620.93,
+   "end": 1623.55,
+   "speaker": "Mooly",
+   "text": "公開抽選會在之後一點。"
+  },
+  {
+   "start": 1624.21,
+   "end": 1626.15,
+   "speaker": "Kalan",
+   "text": "但有些是，"
+  },
+  {
+   "start": 1626.75,
+   "end": 1628.81,
+   "speaker": "Kalan",
+   "text": "它更麻煩。"
+  },
+  {
+   "start": 1629.49,
+   "end": 1632.77,
+   "speaker": "Kalan",
+   "text": "像我之前原本想要去抽 Mrs. GREEN APPLE 的，"
+  },
+  {
+   "start": 1632.77,
+   "end": 1634.43,
+   "speaker": "Kalan",
+   "text": "應該也有蠻多粉絲是，"
+  },
+  {
+   "start": 1636.27,
+   "end": 1640.17,
+   "speaker": "Kalan",
+   "text": "它這個你要先加入他們的粉絲會員，"
+  },
+  {
+   "start": 1640.99,
+   "end": 1642.19,
+   "speaker": "Kalan",
+   "text": "它這個更絕，"
+  },
+  {
+   "start": 1642.19,
+   "end": 1648.09,
+   "speaker": "Kalan",
+   "text": "就它跟其他的服務有做綁定。"
+  },
+  {
+   "start": 1648.09,
+   "end": 1648.73,
+   "speaker": "Kalan",
+   "text": "比如說，"
+  },
+  {
+   "start": 1648.73,
+   "end": 1650.83,
+   "speaker": "Kalan",
+   "text": "不曉得 Mooly 有沒有聽過 Ponta？"
+  },
+  {
+   "start": 1651.47,
+   "end": 1653.53,
+   "speaker": "Kalan",
+   "text": "Ponta Pass。"
+  },
+  {
+   "start": 1653.53,
+   "end": 1654.45,
+   "speaker": "Kalan",
+   "text": "反正它是一個，"
+  },
+  {
+   "start": 1654.45,
+   "end": 1657.51,
+   "speaker": "Kalan",
+   "text": "一家電信公司推出的一個服務。"
+  },
+  {
+   "start": 1657.51,
+   "end": 1661.03,
+   "speaker": "Kalan",
+   "text": "它還規定說你要去買 Ponta 的會員，"
+  },
+  {
+   "start": 1661.03,
+   "end": 1662.05,
+   "speaker": "Kalan",
+   "text": "你才可以去，"
+  },
+  {
+   "start": 1662.77,
+   "end": 1666.03,
+   "speaker": "Kalan",
+   "text": "再加上你要有粉絲俱樂部，你才可以去抽選。"
+  },
+  {
+   "start": 1666.51,
+   "end": 1667.17,
+   "speaker": "Kalan",
+   "text": "我就覺得，"
+  },
+  {
+   "start": 1667.93,
+   "end": 1671.23,
+   "speaker": "Kalan",
+   "text": "有種粉絲被當韭菜割的感覺。"
+  },
+  {
+   "start": 1676.21,
+   "end": 1679.35,
+   "speaker": "Kalan",
+   "text": "再來就是周邊吧。"
+  },
+  {
+   "start": 1680.03,
+   "end": 1683.53,
+   "speaker": "Kalan",
+   "text": "比如說，如果我是這個的粉絲，"
+  },
+  {
+   "start": 1683.53,
+   "end": 1686.87,
+   "speaker": "Kalan",
+   "text": "很喜歡這一個團，或者是很喜歡這個偶像的話，"
+  },
+  {
+   "start": 1686.87,
+   "end": 1694.01,
+   "speaker": "Kalan",
+   "text": "我可能會把包包掛滿他的公仔之類的，或是說所有周邊我一定都要買到。"
+  },
+  {
+   "start": 1694.01,
+   "end": 1696.11,
+   "speaker": "Kalan",
+   "text": "我覺得我自己不太像是這樣的人。"
+  },
+  {
+   "start": 1697.65,
+   "end": 1702.71,
+   "speaker": "Kalan",
+   "text": "有時候看到這些周邊，就會覺得它會不會是一個商業操作的行為這樣子。"
+  },
+  {
+   "start": 1705.41,
+   "end": 1709.55,
+   "speaker": "Mooly",
+   "text": "所以你就不會這麼想要去收集那些東西？"
+  },
+  {
+   "start": 1709.55,
+   "end": 1712.01,
+   "speaker": "Kalan",
+   "text": "如果好看的話，我可能還是會買下去，"
+  },
+  {
+   "start": 1713.55,
+   "end": 1715.13,
+   "speaker": "Kalan",
+   "text": "大概是這種感覺。"
+  },
+  {
+   "start": 1715.93,
+   "end": 1716.63,
+   "speaker": "Mooly",
+   "text": "了解。"
+  },
+  {
+   "start": 1717.73,
+   "end": 1720.11,
+   "speaker": "Mooly",
+   "text": "剛剛講到喜歡的，"
+  },
+  {
+   "start": 1720.11,
+   "end": 1722.55,
+   "speaker": "Mooly",
+   "text": "我平常聽什麼類型音樂，我突然想到我還有一個，"
+  },
+  {
+   "start": 1723.59,
+   "end": 1725.61,
+   "speaker": "Mooly",
+   "text": "我也不算一直有在聽，"
+  },
+  {
+   "start": 1725.61,
+   "end": 1731.23,
+   "speaker": "Mooly",
+   "text": "但偶爾會聽一下那個 K-pop，韓國的歌，"
+  },
+  {
+   "start": 1731.71,
+   "end": 1735.53,
+   "speaker": "Mooly",
+   "text": "大部分是韓國女團的歌曲。"
+  },
+  {
+   "start": 1735.53,
+   "end": 1736.03,
+   "speaker": "Mooly",
+   "text": "就他們，"
+  },
+  {
+   "start": 1736.97,
+   "end": 1740.27,
+   "speaker": "Mooly",
+   "text": "這個也聯繫到前面聊的一題，是那個，"
+  },
+  {
+   "start": 1740.27,
+   "end": 1747.21,
+   "speaker": "Mooly",
+   "text": "平常嗜好。之前我有一陣子偶爾會喜歡看 K-pop，有一個叫做 random dance 的東西，"
+  },
+  {
+   "start": 1748.95,
+   "end": 1750.33,
+   "speaker": "Mooly",
+   "text": "就是隨機舞蹈。"
+  },
+  {
+   "start": 1750.33,
+   "end": 1753.45,
+   "speaker": "Mooly",
+   "text": "他們可能會一群喜歡 K-pop 的人聚在一起，"
+  },
+  {
+   "start": 1753.45,
+   "end": 1755.65,
+   "speaker": "Mooly",
+   "text": "可能會放個，"
+  },
+  {
+   "start": 1755.65,
+   "end": 1759.95,
+   "speaker": "Mooly",
+   "text": "每一首歌可能都只放最精華的副歌，大概 30 秒左右，"
+  },
+  {
+   "start": 1759.95,
+   "end": 1764.81,
+   "speaker": "Mooly",
+   "text": "比如說一整場活動可能一個小時、兩個小時，可能放了三、四十首歌，"
+  },
+  {
+   "start": 1764.81,
+   "end": 1768.79,
+   "speaker": "Mooly",
+   "text": "放歌的時候，會跳舞的人就會去前面跳舞這樣子。"
+  },
+  {
+   "start": 1769.31,
+   "end": 1770.27,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 1771.31,
+   "end": 1776.01,
+   "speaker": "Mooly",
+   "text": "因為基本上我覺得韓國這些團體的歌都有一個特色，是基本上都可以跳舞，"
+  },
+  {
+   "start": 1776.01,
+   "end": 1778.27,
+   "speaker": "Mooly",
+   "text": "都會搭配一定的舞蹈動作，"
+  },
+  {
+   "start": 1778.77,
+   "end": 1781.39,
+   "speaker": "Mooly",
+   "text": "所以就很多人可以來這邊，然後跟著跳，"
+  },
+  {
+   "start": 1781.39,
+   "end": 1783.61,
+   "speaker": "Mooly",
+   "text": "然後跟著聽歌。"
+  },
+  {
+   "start": 1783.61,
+   "end": 1786.77,
+   "speaker": "Mooly",
+   "text": "所以我有一陣子蠻喜歡看那些東西，"
+  },
+  {
+   "start": 1787.51,
+   "end": 1793.37,
+   "speaker": "Mooly",
+   "text": "一些新歌，或是一些有名的那種 K-pop 韓團歌曲，也大概都知道，可能會去看，"
+  },
+  {
+   "start": 1793.85,
+   "end": 1798.57,
+   "speaker": "Mooly",
+   "text": "看個一兩遍，或是看他們去 live 節目的一些演出什麼的，"
+  },
+  {
+   "start": 1799.47,
+   "end": 1800.35,
+   "speaker": "Mooly",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 1800.35,
+   "end": 1802.35,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 1802.35,
+   "end": 1803.79,
+   "speaker": "Kalan",
+   "text": "欸，反正之前蠻紅的，"
+  },
+  {
+   "start": 1803.79,
+   "end": 1805.43,
+   "speaker": "Kalan",
+   "text": "《獵魔女團》喔。"
+  },
+  {
+   "start": 1805.43,
+   "end": 1807.19,
+   "speaker": "Mooly",
+   "text": "啊，對對，那個蠻紅的。"
+  },
+  {
+   "start": 1807.19,
+   "end": 1807.45,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1807.45,
+   "end": 1811.09,
+   "speaker": "Kalan",
+   "text": "我其實也還蠻喜歡裡面的歌的，"
+  },
+  {
+   "start": 1811.61,
+   "end": 1815.55,
+   "speaker": "Kalan",
+   "text": "薩加波伊、薩加波伊的那個〈Soda Pop〉。"
+  },
+  {
+   "start": 1816.27,
+   "end": 1820.21,
+   "speaker": "Mooly",
+   "text": "那個歌我有聽過，但這個動畫我還沒看過。"
+  },
+  {
+   "start": 1821.63,
+   "end": 1822.83,
+   "speaker": "Kalan",
+   "text": "挺好看的，我覺得。"
+  },
+  {
+   "start": 1823.79,
+   "end": 1825.53,
+   "speaker": "Mooly",
+   "text": "之後改天可以再來看一下。"
+  },
+  {
+   "start": 1826.37,
+   "end": 1826.85,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1826.85,
+   "end": 1829.51,
+   "speaker": "Kalan",
+   "text": "那我們進入下一題，"
+  },
+  {
+   "start": 1830.25,
+   "end": 1833.87,
+   "speaker": "Kalan",
+   "text": "有沒有什麼歌是你最近一直在重複播放的？"
+  },
+  {
+   "start": 1834.99,
+   "end": 1838.05,
+   "speaker": "Mooly",
+   "text": "最近重複播放的，"
+  },
+  {
+   "start": 1838.81,
+   "end": 1840.83,
+   "speaker": "Mooly",
+   "text": "有，有一首歌。"
+  },
+  {
+   "start": 1842.01,
+   "end": 1843.77,
+   "speaker": "Mooly",
+   "text": "我先講一下我怎麼知道這個歌，"
+  },
+  {
+   "start": 1843.77,
+   "end": 1848.93,
+   "speaker": "Mooly",
+   "text": "這個歌是，最近有看一個動畫叫做《戀上換裝娃娃》，"
+  },
+  {
+   "start": 1848.93,
+   "end": 1850.11,
+   "speaker": "Mooly",
+   "text": "愷愷有聽過嗎？"
+  },
+  {
+   "start": 1850.11,
+   "end": 1850.87,
+   "speaker": "Kalan",
+   "text": "沒有耶。"
+  },
+  {
+   "start": 1850.87,
+   "end": 1853.63,
+   "speaker": "Kalan",
+   "text": "《戀上換裝娃娃》，"
+  },
+  {
+   "start": 1855.57,
+   "end": 1859.19,
+   "speaker": "Mooly",
+   "text": "它整個劇也是在講 cosplay 的。"
+  },
+  {
+   "start": 1859.19,
+   "end": 1862.11,
+   "speaker": "Mooly",
+   "text": "動畫最近有一集裡面就出現了一個歌曲，"
+  },
+  {
+   "start": 1862.11,
+   "end": 1863.85,
+   "speaker": "Mooly",
+   "text": "那個歌曲是日文歌，"
+  },
+  {
+   "start": 1864.43,
+   "end": 1867.75,
+   "speaker": "Mooly",
+   "text": "是一個叫做什麼神聖放逐樂隊，"
+  },
+  {
+   "start": 1868.49,
+   "end": 1870.61,
+   "speaker": "Mooly",
+   "text": "大家比較會聽過的，《進擊的巨人》，"
+  },
+  {
+   "start": 1871.31,
+   "end": 1874.11,
+   "speaker": "Mooly",
+   "text": "以前有一個片頭還是片尾的什麼，"
+  },
+  {
+   "start": 1875.51,
+   "end": 1877.73,
+   "speaker": "Mooly",
+   "text": "什麼〈僕の戦争〉還什麼，"
+  },
+  {
+   "start": 1878.35,
+   "end": 1879.73,
+   "speaker": "Kalan",
+   "text": "戰爭什麼的嗎？"
+  },
+  {
+   "start": 1880.41,
+   "end": 1881.87,
+   "speaker": "Mooly",
+   "text": "我查一下喔。"
+  },
+  {
+   "start": 1883.75,
+   "end": 1896.77,
+   "speaker": "Mooly",
+   "text": "神聖放逐樂隊，他們有一首歌是他們唱的，〈我的戰爭〉，一個片頭嗎？片頭曲，動畫最終季的片頭曲是他們唱的。"
+  },
+  {
+   "start": 1896.77,
+   "end": 1897.85,
+   "speaker": "Mooly",
+   "text": "反正他們有一首歌，"
+  },
+  {
+   "start": 1898.75,
+   "end": 1901.59,
+   "speaker": "Mooly",
+   "text": "前一陣子蠻喜歡，會一直輪播。"
+  },
+  {
+   "start": 1901.59,
+   "end": 1903.81,
+   "speaker": "Mooly",
+   "text": "他們的歌的曲風是比較，"
+  },
+  {
+   "start": 1904.41,
+   "end": 1905.73,
+   "speaker": "Mooly",
+   "text": "搖滾一點的那種。"
+  },
+  {
+   "start": 1906.21,
+   "end": 1909.53,
+   "speaker": "Mooly",
+   "text": "他們的那首歌曲就叫做什麼，"
+  },
+  {
+   "start": 1909.53,
+   "end": 1910.43,
+   "speaker": "Mooly",
+   "text": "它講的就是，"
+  },
+  {
+   "start": 1910.43,
+   "end": 1911.93,
+   "speaker": "Mooly",
+   "text": "聽完搖滾樂之後，"
+  },
+  {
+   "start": 1913.11,
+   "end": 1915.01,
+   "speaker": "Mooly",
+   "text": "一直在腦中迴盪，"
+  },
+  {
+   "start": 1915.55,
+   "end": 1917.87,
+   "speaker": "Mooly",
+   "text": "久久難以散去的那種感覺。"
+  },
+  {
+   "start": 1919.25,
+   "end": 1923.95,
+   "speaker": "Mooly",
+   "text": "那首歌裡面，它的特點就是會有那種，"
+  },
+  {
+   "start": 1923.95,
+   "end": 1925.25,
+   "speaker": "Mooly",
+   "text": "吶喊的那種感覺，"
+  },
+  {
+   "start": 1926.23,
+   "end": 1929.49,
+   "speaker": "Mooly",
+   "text": "你在後面跟著唱、跟它喊，就會覺得還蠻爽的。"
+  },
+  {
+   "start": 1932.03,
+   "end": 1933.99,
+   "speaker": "Kalan",
+   "text": "這是你最近在重複的。"
+  },
+  {
+   "start": 1933.99,
+   "end": 1934.23,
+   "speaker": "Mooly",
+   "text": "歌，"
+  },
+  {
+   "start": 1934.23,
+   "end": 1935.63,
+   "speaker": "Mooly",
+   "text": "叫做什麼？"
+  },
+  {
+   "start": 1936.43,
+   "end": 1941.37,
+   "speaker": "Mooly",
+   "text": "Rock 'n' Roll 會一直不停止。"
+  },
+  {
+   "start": 1946.09,
+   "end": 1949.55,
+   "speaker": "Mooly",
+   "text": "愷愷最近有什麼一直在 repeat 的歌曲嗎？"
+  },
+  {
+   "start": 1949.55,
+   "end": 1952.47,
+   "speaker": "Kalan",
+   "text": "我有幾首可以分享。"
+  },
+  {
+   "start": 1952.47,
+   "end": 1957.17,
+   "speaker": "Kalan",
+   "text": "第一個就是 Yorushika 的幾首歌，"
+  },
+  {
+   "start": 1957.17,
+   "end": 1959.99,
+   "speaker": "Kalan",
+   "text": "一個是〈Bremen〉，"
+  },
+  {
+   "start": 1959.99,
+   "end": 1963.23,
+   "speaker": "Kalan",
+   "text": "我很喜歡它裡面輕快的旋律。"
+  },
+  {
+   "start": 1965.17,
+   "end": 1967.79,
+   "speaker": "Kalan",
+   "text": "還有一首是〈火星人〉，"
+  },
+  {
+   "start": 1967.79,
+   "end": 1974.83,
+   "speaker": "Kalan",
+   "text": "〈火星人〉是他們最近推出的動畫的，"
+  },
+  {
+   "start": 1974.83,
+   "end": 1979.13,
+   "speaker": "Kalan",
+   "text": "我忘記，應該是開場，《小市民》的"
+  },
+  {
+   "start": 1979.13,
+   "end": 1981.25,
+   "speaker": "Kalan",
+   "text": "開"
+  },
+  {
+   "start": 1981.25,
+   "end": 1982.25,
+   "speaker": "Kalan",
+   "text": "場音樂。"
+  },
+  {
+   "start": 1985.48,
+   "end": 1987.86,
+   "speaker": "Kalan",
+   "text": "《小市民》這部動畫，"
+  },
+  {
+   "start": 1987.86,
+   "end": 1993.66,
+   "speaker": "Kalan",
+   "text": "它是一位我很喜歡的作者"
+  },
+  {
+   "start": 1993.66,
+   "end": 2003.22,
+   "speaker": "Kalan",
+   "text": "米澤穗信所推出的，《小市民》系列也是我那時候非常非常喜歡的一部這樣子。"
+  },
+  {
+   "start": 2003.22,
+   "end": 2005.04,
+   "speaker": "Kalan",
+   "text": "它原本是小說，"
+  },
+  {
+   "start": 2005.04,
+   "end": 2007.12,
+   "speaker": "Kalan",
+   "text": "然後它有春、夏、秋、冬，"
+  },
+  {
+   "start": 2007.12,
+   "end": 2014.84,
+   "speaker": "Kalan",
+   "text": "春、夏、秋大概是我在大學時期，再更早的時候就出了，"
+  },
+  {
+   "start": 2014.84,
+   "end": 2016.46,
+   "speaker": "Kalan",
+   "text": "但是冬，"
+  },
+  {
+   "start": 2016.46,
+   "end": 2018.26,
+   "speaker": "Kalan",
+   "text": "它冬季一直沒出，"
+  },
+  {
+   "start": 2019.48,
+   "end": 2025.02,
+   "speaker": "Kalan",
+   "text": "是我忘記是 2023 還是 2024 年才出的。"
+  },
+  {
+   "start": 2025.7,
+   "end": 2027.26,
+   "speaker": "Kalan",
+   "text": "我那時候看了就，喔，"
+  },
+  {
+   "start": 2027.69,
+   "end": 2029.06,
+   "speaker": "Kalan",
+   "text": "剛好看到了，趕快買，"
+  },
+  {
+   "start": 2029.67,
+   "end": 2031.34,
+   "speaker": "Kalan",
+   "text": "買完的時候看完覺得，喔，"
+  },
+  {
+   "start": 2031.34,
+   "end": 2032.54,
+   "speaker": "Kalan",
+   "text": "還不錯，"
+  },
+  {
+   "start": 2033.2,
+   "end": 2037.36,
+   "speaker": "Kalan",
+   "text": "這樣子。然後沒想到今年他就把它變成動畫了，"
+  },
+  {
+   "start": 2037.36,
+   "end": 2038.08,
+   "speaker": "Mooly",
+   "text": "動畫這樣。"
+  },
+  {
+   "start": 2038.08,
+   "end": 2041.7,
+   "speaker": "Kalan",
+   "text": "對，然後再加上是自己很喜歡的"
+  },
+  {
+   "start": 2044.72,
+   "end": 2045.8,
+   "speaker": "Kalan",
+   "text": "樂團，"
+  },
+  {
+   "start": 2048.12,
+   "end": 2050.42,
+   "speaker": "Kalan",
+   "text": "就去唱這個開頭，"
+  },
+  {
+   "start": 2051.24,
+   "end": 2053.24,
+   "speaker": "Kalan",
+   "text": "覺得哇，很讚這樣子。"
+  },
+  {
+   "start": 2054.6,
+   "end": 2057.7,
+   "speaker": "Kalan",
+   "text": "其實那《關於地球的運動》的片頭曲，"
+  },
+  {
+   "start": 2057.7,
+   "end": 2060.8,
+   "speaker": "Kalan",
+   "text": "也有一首是 Yorushika 唱的，"
+  },
+  {
+   "start": 2061.42,
+   "end": 2064.52,
+   "speaker": "Kalan",
+   "text": "那首我也蠻常聽。"
+  },
+  {
+   "start": 2064.52,
+   "end": 2067.16,
+   "speaker": "Kalan",
+   "text": "大概是重複這些。"
+  },
+  {
+   "start": 2067.82,
+   "end": 2070.02,
+   "speaker": "Kalan",
+   "text": "最近的話則是會看，"
+  },
+  {
+   "start": 2070.02,
+   "end": 2074.04,
+   "speaker": "Kalan",
+   "text": "因為我會聽一些藍調，"
+  },
+  {
+   "start": 2074.04,
+   "end": 2077.98,
+   "speaker": "Kalan",
+   "text": "就會想要知道這個藍調的發展等等，"
+  },
+  {
+   "start": 2077.98,
+   "end": 2082.1,
+   "speaker": "Kalan",
+   "text": "所以有在聽一些藍調的經典曲這樣。"
+  },
+  {
+   "start": 2083.56,
+   "end": 2085.0,
+   "speaker": "Kalan",
+   "text": "對，大概是這樣。"
+  },
+  {
+   "start": 2085.0,
+   "end": 2085.86,
+   "speaker": "Mooly",
+   "text": "了解。"
+  },
+  {
+   "start": 2087.6,
+   "end": 2096.42,
+   "speaker": "Kalan",
+   "text": "好，那我們就順便開始聊下一題：如果可以學一種樂器的話，你會選哪種？"
+  },
+  {
+   "start": 2097.42,
+   "end": 2100.96,
+   "speaker": "Mooly",
+   "text": "這愷愷剛剛已經答過了吧？你已經選了電吉他。"
+  },
+  {
+   "start": 2100.96,
+   "end": 2102.88,
+   "speaker": "Kalan",
+   "text": "我已經選了電吉他。"
+  },
+  {
+   "start": 2104.06,
+   "end": 2105.02,
+   "speaker": "Mooly",
+   "text": "我的話，"
+  },
+  {
+   "start": 2105.62,
+   "end": 2109.24,
+   "speaker": "Mooly",
+   "text": "我以前小時候曾經有想學過 bass。"
+  },
+  {
+   "start": 2109.24,
+   "end": 2110.96,
+   "speaker": "Kalan",
+   "text": "想學 bass 啊，OK。"
+  },
+  {
+   "start": 2111.44,
+   "end": 2116.52,
+   "speaker": "Mooly",
+   "text": "之所以想學 bass，可能是覺得電吉他太顯眼嗎？"
+  },
+  {
+   "start": 2116.52,
+   "end": 2122.7,
+   "speaker": "Mooly",
+   "text": "或是說，好像小時候忘記在哪裡聽說，感覺 bass 要組團是最容易的，"
+  },
+  {
+   "start": 2123.6,
+   "end": 2125.34,
+   "speaker": "Mooly",
+   "text": "因為大家都想學電吉他，"
+  },
+  {
+   "start": 2127.7,
+   "end": 2130.68,
+   "speaker": "Mooly",
+   "text": "因為沒有人想學 bass，它太低調了，"
+  },
+  {
+   "start": 2131.18,
+   "end": 2133.68,
+   "speaker": "Mooly",
+   "text": "所以 bass 手是最缺的。"
+  },
+  {
+   "start": 2134.2,
+   "end": 2135.8,
+   "speaker": "Mooly",
+   "text": "所以就想說，"
+  },
+  {
+   "start": 2135.8,
+   "end": 2139.0,
+   "speaker": "Mooly",
+   "text": "感覺 bass 也蠻有趣的，大家都學電吉他，"
+  },
+  {
+   "start": 2139.0,
+   "end": 2140.58,
+   "speaker": "Mooly",
+   "text": "我不要學電吉他，"
+  },
+  {
+   "start": 2140.58,
+   "end": 2144.38,
+   "speaker": "Mooly",
+   "text": "我要比較冷門一點的選擇，"
+  },
+  {
+   "start": 2144.38,
+   "end": 2146.02,
+   "speaker": "Mooly",
+   "text": "所以那時候就想學 bass。"
+  },
+  {
+   "start": 2146.02,
+   "end": 2147.32,
+   "speaker": "Mooly",
+   "text": "但後來沒有學。"
+  },
+  {
+   "start": 2147.32,
+   "end": 2149.18,
+   "speaker": "Mooly",
+   "text": "但如果真的要選一個的話，"
+  },
+  {
+   "start": 2150.46,
+   "end": 2153.92,
+   "speaker": "Mooly",
+   "text": "可能 bass 我覺得是個不錯的選項。"
+  },
+  {
+   "start": 2153.92,
+   "end": 2154.7,
+   "speaker": "Kalan",
+   "text": "哦，"
+  },
+  {
+   "start": 2155.66,
+   "end": 2156.5,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 2156.5,
+   "end": 2158.9,
+   "speaker": "Kalan",
+   "text": "欸，這樣我們就能組團啦！"
+  },
+  {
+   "start": 2159.58,
+   "end": 2162.34,
+   "speaker": "Kalan",
+   "text": "要那個 850 磅的，"
+  },
+  {
+   "start": 2166.18,
+   "end": 2167.98,
+   "speaker": "Mooly",
+   "text": "有吉他又有 bass，"
+  },
+  {
+   "start": 2169.8,
+   "end": 2171.3,
+   "speaker": "Kalan",
+   "text": "再來一個鼓手，"
+  },
+  {
+   "start": 2172.78,
+   "end": 2174.9,
+   "speaker": "Kalan",
+   "text": "應該就可以了。"
+  },
+  {
+   "start": 2175.42,
+   "end": 2178.84,
+   "speaker": "Mooly",
+   "text": "再一個 keyboard 就完整了。"
+  },
+  {
+   "start": 2180.68,
+   "end": 2184.76,
+   "speaker": "Kalan",
+   "text": "有興趣的聽眾們歡迎報名。"
+  },
+  {
+   "start": 2188.48,
+   "end": 2196.44,
+   "speaker": "Kalan",
+   "text": "因為假設是以我的話，我現在稍微會的話，就是電吉他跟鋼琴這樣，"
+  },
+  {
+   "start": 2196.44,
+   "end": 2198.94,
+   "speaker": "Kalan",
+   "text": "如果還可以再學一種的話呢，"
+  },
+  {
+   "start": 2199.68,
+   "end": 2204.94,
+   "speaker": "Kalan",
+   "text": "我會想要學小提琴吧。"
+  },
+  {
+   "start": 2207.02,
+   "end": 2210.4,
+   "speaker": "Kalan",
+   "text": "但我覺得小提琴應該會蠻難的，"
+  },
+  {
+   "start": 2210.4,
+   "end": 2213.78,
+   "speaker": "Kalan",
+   "text": "因為小提琴它沒有"
+  },
+  {
+   "start": 2213.78,
+   "end": 2214.54,
+   "speaker": "Kalan",
+   "text": "琴格，"
+  },
+  {
+   "start": 2215.56,
+   "end": 2218.98,
+   "speaker": "Kalan",
+   "text": "所以等於說你要抓一個音的話，"
+  },
+  {
+   "start": 2219.5,
+   "end": 2220.78,
+   "speaker": "Kalan",
+   "text": "你是要靠感覺。"
+  },
+  {
+   "start": 2220.78,
+   "end": 2222.56,
+   "speaker": "Mooly",
+   "text": "比較難抓是不是？"
+  },
+  {
+   "start": 2222.98,
+   "end": 2224.68,
+   "speaker": "Kalan",
+   "text": "那我覺得這個 sense 呢，"
+  },
+  {
+   "start": 2224.68,
+   "end": 2227.02,
+   "speaker": "Kalan",
+   "text": "可能要花一段時間磨練。"
+  },
+  {
+   "start": 2227.02,
+   "end": 2228.16,
+   "speaker": "Mooly",
+   "text": "對對，沒錯。"
+  },
+  {
+   "start": 2230.28,
+   "end": 2235.32,
+   "speaker": "Kalan",
+   "text": "那我覺得提到樂器這件事情，我可以再聊更多一點。"
+  },
+  {
+   "start": 2236.22,
+   "end": 2238.4,
+   "speaker": "Kalan",
+   "text": "不曉得 Mooly 以前有沒有學過樂器？"
+  },
+  {
+   "start": 2238.4,
+   "end": 2240.1,
+   "speaker": "Mooly",
+   "text": "以前喔，"
+  },
+  {
+   "start": 2240.96,
+   "end": 2242.8,
+   "speaker": "Mooly",
+   "text": "基本上沒有欸，就只有什麼以前"
+  },
+  {
+   "start": 2242.8,
+   "end": 2246.56,
+   "speaker": "Mooly",
+   "text": "音樂課會有什麼直笛什麼的。"
+  },
+  {
+   "start": 2250.28,
+   "end": 2252.28,
+   "speaker": "Kalan",
+   "text": "我覺得學樂器這件事情，"
+  },
+  {
+   "start": 2254.2,
+   "end": 2257.52,
+   "speaker": "Kalan",
+   "text": "它有一個優勢，就是你越早開始，"
+  },
+  {
+   "start": 2258.38,
+   "end": 2263.16,
+   "speaker": "Kalan",
+   "text": "通常你能達到的上限越高，"
+  },
+  {
+   "start": 2263.16,
+   "end": 2268.36,
+   "speaker": "Kalan",
+   "text": "或者是說你越早開始，你累積的東西越多。"
+  },
+  {
+   "start": 2268.92,
+   "end": 2271.88,
+   "speaker": "Kalan",
+   "text": "比如說一個從小就開始學吉他，"
+  },
+  {
+   "start": 2271.88,
+   "end": 2273.7,
+   "speaker": "Kalan",
+   "text": "或者是從小開始學鋼琴的人，"
+  },
+  {
+   "start": 2274.14,
+   "end": 2276.6,
+   "speaker": "Kalan",
+   "text": "他可能學了 3 到 5 年，"
+  },
+  {
+   "start": 2276.6,
+   "end": 2281.08,
+   "speaker": "Kalan",
+   "text": "跟你變成大人之後再開始 3 到 5 年，"
+  },
+  {
+   "start": 2281.08,
+   "end": 2286.12,
+   "speaker": "Kalan",
+   "text": "他們最後能夠展現出的成果是蠻不一樣的。"
+  },
+  {
+   "start": 2286.12,
+   "end": 2288.36,
+   "speaker": "Mooly",
+   "text": "會差很多是嗎？"
+  },
+  {
+   "start": 2288.36,
+   "end": 2290.38,
+   "speaker": "Kalan",
+   "text": "對，因為第一個就是小孩，"
+  },
+  {
+   "start": 2291.28,
+   "end": 2295.44,
+   "speaker": "Kalan",
+   "text": "我看到的理論是他們的神經元還沒有非常強的連結，"
+  },
+  {
+   "start": 2295.44,
+   "end": 2298.8,
+   "speaker": "Kalan",
+   "text": "所以比如說他們開始學樂器的話，"
+  },
+  {
+   "start": 2298.8,
+   "end": 2303.14,
+   "speaker": "Kalan",
+   "text": "可以更好地去加強這些神經元的連結。"
+  },
+  {
+   "start": 2304.56,
+   "end": 2307.66,
+   "speaker": "Kalan",
+   "text": "那大人的話，因為可能是相對"
+  },
+  {
+   "start": 2308.38,
+   "end": 2313.0,
+   "speaker": "Kalan",
+   "text": "神經元已經比較固定了，或者是比較難改了，"
+  },
+  {
+   "start": 2313.0,
+   "end": 2316.46,
+   "speaker": "Kalan",
+   "text": "導致說會比較難學一點。"
+  },
+  {
+   "start": 2317.1,
+   "end": 2320.96,
+   "speaker": "Kalan",
+   "text": "對，那我看到理論上，當然這些理論呢，它都是理論而已，"
+  },
+  {
+   "start": 2321.48,
+   "end": 2322.5,
+   "speaker": "Kalan",
+   "text": "你想學的話，"
+  },
+  {
+   "start": 2323.04,
+   "end": 2325.14,
+   "speaker": "Kalan",
+   "text": "還是沒有人可以阻止你這樣子。"
+  },
+  {
+   "start": 2327.32,
+   "end": 2334.44,
+   "speaker": "Kalan",
+   "text": "所以我其實有時候會蠻羨慕那些很早就開始學音樂的人這樣子。"
+  },
+  {
+   "start": 2336.68,
+   "end": 2337.64,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 2340.52,
+   "end": 2341.98,
+   "speaker": "Mooly",
+   "text": "如果是個人興趣，"
+  },
+  {
+   "start": 2341.98,
+   "end": 2343.5,
+   "speaker": "Mooly",
+   "text": "我覺得倒是還好，"
+  },
+  {
+   "start": 2343.5,
+   "end": 2349.42,
+   "speaker": "Mooly",
+   "text": "但反正我記得走那種很專業路線的，都是從小就要開始學，"
+  },
+  {
+   "start": 2349.42,
+   "end": 2352.66,
+   "speaker": "Mooly",
+   "text": "不然就好像會有點太晚的感覺嘛。"
+  },
+  {
+   "start": 2355.9,
+   "end": 2356.42,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 2358.5,
+   "end": 2360.6,
+   "speaker": "Kalan",
+   "text": "那大概是這樣。"
+  },
+  {
+   "start": 2362.26,
+   "end": 2366.1,
+   "speaker": "Kalan",
+   "text": "那我們今天聊了蠻多題目的，"
+  },
+  {
+   "start": 2366.1,
+   "end": 2370.74,
+   "speaker": "Kalan",
+   "text": "希望可以讓大家看到我們不同的一面。"
+  },
+  {
+   "start": 2372.34,
+   "end": 2376.26,
+   "speaker": "Kalan",
+   "text": "好，那我們這集節目就先到這邊為止囉。"
+  },
+  {
+   "start": 2376.26,
+   "end": 2379.86,
+   "speaker": "Kalan",
+   "text": "如果有興趣的話，都歡迎透過下方的表單，"
+  },
+  {
+   "start": 2379.86,
+   "end": 2381.88,
+   "speaker": "Kalan",
+   "text": "或者是直接寄信給我們喔。"
+  },
+  {
+   "start": 2381.88,
+   "end": 2383.24,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 2383.6,
+   "end": 2384.44,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 2384.44,
+   "end": 2385.84,
+   "speaker": "Kalan",
+   "text": "我們下次見，"
+  },
+  {
+   "start": 2385.84,
+   "end": 2386.54,
+   "speaker": "Kalan",
+   "text": "拜拜！"
+  }
+ ]
+}

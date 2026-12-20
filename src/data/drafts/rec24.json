@@ -1,0 +1,2658 @@
+{
+ "recording": "rec24",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 和 Mooly 這集聊退休。Mooly 從 FIRE（財務自由、提早退休）談起，說明怎麼用股息、通貨膨脹、4% 法則和複利，估算自己需要存多少錢才能退休。兩人也聊到財務自由後想做什麼，以及怎麼在現在享受生活和為未來存錢之間取得平衡。",
+  "points": [
+   "Mooly 認為退休的定義正在改變，從「到了法定年齡才退休」變成「累積到足夠的錢就能退休」，背後是 FIRE 觀念的普及。",
+   "估算退休金要先決定每年的生活費，再用報酬率回推本金，例如年花費 120 萬台幣、股息 5%，本金就要 2400 萬。",
+   "通貨膨脹會吃掉實際報酬，所以常見的做法是用 4% 法則，每年提領本金的 4%，並依通膨調整提領金額，至少可以撐 30 年。",
+   "只靠存錢很慢，把收入拿去投資大盤 ETF 等標的，靠年化約 10% 的複利，可以更早達成退休目標。",
+   "Mooly 喜歡寫程式，所以對他來說退休比較像財務自由後能自由選擇做什麼；Kalan 則想嘗試種田、服務業、配送員等不同工作。",
+   "年齡也是一種資本，兩人認為比起老了才花錢，在工作和享受生活之間取得平衡比較好，也不需要追求更高的生活品質。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與本集主題"
+   },
+   {
+    "start": 37.0,
+    "title": "退休觀念轉變與 FIRE"
+   },
+   {
+    "start": 220.0,
+    "title": "用股息估算退休本金"
+   },
+   {
+    "start": 380.0,
+    "title": "通貨膨脹的影響"
+   },
+   {
+    "start": 503.0,
+    "title": "4% 法則與提領策略"
+   },
+   {
+    "start": 728.0,
+    "title": "投資與複利效果"
+   },
+   {
+    "start": 914.0,
+    "title": "退休後想做什麼"
+   },
+   {
+    "start": 1186.0,
+    "title": "人生平衡與生活品質"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 1.54,
+   "speaker": "Kalan",
+   "text": "大家好，我是 Kalan。"
+  },
+  {
+   "start": 1.54,
+   "end": 2.2,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.04,
+   "end": 5.3,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 5.82,
+   "end": 7.74,
+   "speaker": "Kalan",
+   "text": "今天我們要來聊一個，"
+  },
+  {
+   "start": 8.32,
+   "end": 11.82,
+   "speaker": "Kalan",
+   "text": "應該每個人人生中都會遇到的一個課題，"
+  },
+  {
+   "start": 13.32,
+   "end": 14.74,
+   "speaker": "Kalan",
+   "text": "就是退休。"
+  },
+  {
+   "start": 16.88,
+   "end": 18.58,
+   "speaker": "Kalan",
+   "text": "Mooly，你有沒有想過，"
+  },
+  {
+   "start": 18.58,
+   "end": 21.8,
+   "speaker": "Kalan",
+   "text": "你大概什麼時候會想要退休啊？"
+  },
+  {
+   "start": 21.8,
+   "end": 26.22,
+   "speaker": "Mooly",
+   "text": "剛好最近有深思了一下這個問題。"
+  },
+  {
+   "start": 26.22,
+   "end": 27.78,
+   "speaker": "Kalan",
+   "text": "深思了一下。"
+  },
+  {
+   "start": 28.26,
+   "end": 30.64,
+   "speaker": "Kalan",
+   "text": "欸，這個 Mooly 今年幾歲啊？"
+  },
+  {
+   "start": 30.64,
+   "end": 33.3,
+   "speaker": "Mooly",
+   "text": "今年三十一。"
+  },
+  {
+   "start": 33.84,
+   "end": 35.24,
+   "speaker": "Kalan",
+   "text": "三十一，OK，沒錯。"
+  },
+  {
+   "start": 35.84,
+   "end": 36.36,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 37.1,
+   "end": 39.02,
+   "speaker": "Mooly",
+   "text": "我覺得退休這件事情其實，"
+  },
+  {
+   "start": 39.58,
+   "end": 42.78,
+   "speaker": "Mooly",
+   "text": "至少我自己在最近幾年，"
+  },
+  {
+   "start": 42.78,
+   "end": 49.4,
+   "speaker": "Mooly",
+   "text": "或是我觀察到，可能社會上在最近幾年，對退休的這個定義有了一些轉變嘛。"
+  },
+  {
+   "start": 49.4,
+   "end": 51.48,
+   "speaker": "Mooly",
+   "text": "比如說我先講我小時候好了，"
+  },
+  {
+   "start": 51.48,
+   "end": 52.5,
+   "speaker": "Mooly",
+   "text": "小時候的話，"
+  },
+  {
+   "start": 53.22,
+   "end": 54.86,
+   "speaker": "Mooly",
+   "text": "可能覺得退休是一個，"
+  },
+  {
+   "start": 55.74,
+   "end": 57.78,
+   "speaker": "Mooly",
+   "text": "自然發生的一個過程。"
+  },
+  {
+   "start": 57.78,
+   "end": 61.36,
+   "speaker": "Mooly",
+   "text": "比如說你工作到你不能工作為止，"
+  },
+  {
+   "start": 61.36,
+   "end": 68.6,
+   "speaker": "Mooly",
+   "text": "比如說可能符合政府或法律規定的一些什麼老年人的年齡定義為止，可能 60、65 歲，"
+  },
+  {
+   "start": 68.6,
+   "end": 71.64,
+   "speaker": "Mooly",
+   "text": "到你的勞保或什麼可以領的時候，"
+  },
+  {
+   "start": 71.64,
+   "end": 72.82,
+   "speaker": "Mooly",
+   "text": "那個時候你就可以退休，"
+  },
+  {
+   "start": 72.82,
+   "end": 76.2,
+   "speaker": "Mooly",
+   "text": "退休之後你就可以靠那些退休金來生活。"
+  },
+  {
+   "start": 76.72,
+   "end": 79.38,
+   "speaker": "Mooly",
+   "text": "這個是我以前對於退休的觀念。"
+  },
+  {
+   "start": 79.38,
+   "end": 81.7,
+   "speaker": "Mooly",
+   "text": "比如說身邊比較老一輩的人，可能也是這樣做的，"
+  },
+  {
+   "start": 81.7,
+   "end": 84.5,
+   "speaker": "Mooly",
+   "text": "他們可能工作到 60 幾歲，"
+  },
+  {
+   "start": 84.5,
+   "end": 87.02,
+   "speaker": "Mooly",
+   "text": "然後就到了覺得該退休的年齡，然後就退休。"
+  },
+  {
+   "start": 88.54,
+   "end": 97.36,
+   "speaker": "Mooly",
+   "text": "那我覺得最近有一個轉變，是因為可能有更多的人在提倡或是在嚮往這個 FIRE 的觀念。"
+  },
+  {
+   "start": 97.36,
+   "end": 101.1,
+   "speaker": "Mooly",
+   "text": "FIRE 就是什麼？Financial Independence，然後 Retire Early，"
+  },
+  {
+   "start": 101.1,
+   "end": 104.0,
+   "speaker": "Mooly",
+   "text": "就是說財務自由、提早退休這件事情。"
+  },
+  {
+   "start": 104.0,
+   "end": 109.78,
+   "speaker": "Mooly",
+   "text": "那注意到這些東西，還有之前有同事提過之後，我就開始想，"
+  },
+  {
+   "start": 110.36,
+   "end": 112.48,
+   "speaker": "Mooly",
+   "text": "那對我來說，我的退休會是什麼？"
+  },
+  {
+   "start": 112.48,
+   "end": 113.26,
+   "speaker": "Mooly",
+   "text": "或是說，"
+  },
+  {
+   "start": 114.44,
+   "end": 119.04,
+   "speaker": "Mooly",
+   "text": "為什麼之前我們會覺得要到 65 歲才可以退休？為什麼是用年齡做一個基準？"
+  },
+  {
+   "start": 119.58,
+   "end": 123.8,
+   "speaker": "Mooly",
+   "text": "那我覺得可能有些人用年齡做基準，是因為他們可能到那個年齡，"
+  },
+  {
+   "start": 123.8,
+   "end": 128.24,
+   "speaker": "Mooly",
+   "text": "累積的財富才能支撐他們後續晚年的生活，"
+  },
+  {
+   "start": 128.78,
+   "end": 129.72,
+   "speaker": "Mooly",
+   "text": "這是一個可能。"
+  },
+  {
+   "start": 129.72,
+   "end": 131.1,
+   "speaker": "Mooly",
+   "text": "或是說他們可能覺得，"
+  },
+  {
+   "start": 132.22,
+   "end": 135.54,
+   "speaker": "Mooly",
+   "text": "你前半輩子努力工作賺錢，"
+  },
+  {
+   "start": 135.54,
+   "end": 137.94,
+   "speaker": "Mooly",
+   "text": "然後你後半輩子才能退休享清福。"
+  },
+  {
+   "start": 138.44,
+   "end": 141.42,
+   "speaker": "Mooly",
+   "text": "那如果這個退休是建立在這個經濟的基礎上的話，"
+  },
+  {
+   "start": 141.42,
+   "end": 142.62,
+   "speaker": "Mooly",
+   "text": "那是不是確實，"
+  },
+  {
+   "start": 142.62,
+   "end": 145.16,
+   "speaker": "Mooly",
+   "text": "假設我能夠更早累積到那些東西的話，"
+  },
+  {
+   "start": 145.16,
+   "end": 147.18,
+   "speaker": "Mooly",
+   "text": "我就可以更早退休？"
+  },
+  {
+   "start": 148.86,
+   "end": 149.78,
+   "speaker": "Mooly",
+   "text": "的確。"
+  },
+  {
+   "start": 150.68,
+   "end": 152.56,
+   "speaker": "Kalan",
+   "text": "照你這樣來說，"
+  },
+  {
+   "start": 153.09,
+   "end": 161.1,
+   "speaker": "Kalan",
+   "text": "的確，如果是我自己的話，我也是會認為說，以前可能會認為退休就是你到了某個年紀，"
+  },
+  {
+   "start": 161.74,
+   "end": 165.58,
+   "speaker": "Kalan",
+   "text": "可以開始領年金或是所謂的退休金之後，"
+  },
+  {
+   "start": 166.13,
+   "end": 170.18,
+   "speaker": "Kalan",
+   "text": "所謂開始你的退休生活這樣子。"
+  },
+  {
+   "start": 172.08,
+   "end": 176.54,
+   "speaker": "Mooly",
+   "text": "所以後來我就想說，是不是比如說你更早累積到那個錢的話，你就可以更早退休。"
+  },
+  {
+   "start": 176.96,
+   "end": 178.16,
+   "speaker": "Mooly",
+   "text": "我就開始比較，"
+  },
+  {
+   "start": 178.84,
+   "end": 182.78,
+   "speaker": "Mooly",
+   "text": "背後有一個稍微科學一點的計算方式，就比如說你，"
+  },
+  {
+   "start": 183.22,
+   "end": 189.4,
+   "speaker": "Mooly",
+   "text": "預設你之後可能每年會需要多少錢，然後從那個錢往回推，說你可能需要多少的本金，"
+  },
+  {
+   "start": 189.4,
+   "end": 192.6,
+   "speaker": "Mooly",
+   "text": "才能讓你在沒有收入的狀況下可以繼續支撐下去。"
+  },
+  {
+   "start": 192.6,
+   "end": 195.52,
+   "speaker": "Mooly",
+   "text": "這樣算出來，就可以得出一個比較科學的數字來。"
+  },
+  {
+   "start": 195.52,
+   "end": 199.92,
+   "speaker": "Mooly",
+   "text": "那這個數字是比這個 60 幾歲還要再往前，"
+  },
+  {
+   "start": 200.18,
+   "end": 201.38,
+   "speaker": "Mooly",
+   "text": "許多的。"
+  },
+  {
+   "start": 201.38,
+   "end": 206.08,
+   "speaker": "Mooly",
+   "text": "因為這其實會根據你想要過的退休生活不同，也會有不同等等。"
+  },
+  {
+   "start": 206.08,
+   "end": 208.78,
+   "speaker": "Mooly",
+   "text": "但反正就是，我對退休年齡這件事情，"
+  },
+  {
+   "start": 209.3,
+   "end": 213.18,
+   "speaker": "Mooly",
+   "text": "可能就會覺得，好像不需要到這麼後面才能退休，"
+  },
+  {
+   "start": 213.18,
+   "end": 216.54,
+   "speaker": "Mooly",
+   "text": "說不定四十幾歲就可以退休了。"
+  },
+  {
+   "start": 216.54,
+   "end": 217.96,
+   "speaker": "Kalan",
+   "text": "嗯，了解。"
+  },
+  {
+   "start": 219.56,
+   "end": 223.98,
+   "speaker": "Kalan",
+   "text": "你可以大概講一下這個錢大概可以怎麼算嗎？"
+  },
+  {
+   "start": 223.98,
+   "end": 224.48,
+   "speaker": "Mooly",
+   "text": "可以。"
+  },
+  {
+   "start": 224.48,
+   "end": 227.24,
+   "speaker": "Mooly",
+   "text": "這個錢的計算基本上，"
+  },
+  {
+   "start": 227.24,
+   "end": 228.64,
+   "speaker": "Mooly",
+   "text": "首先第一步就是，"
+  },
+  {
+   "start": 229.22,
+   "end": 230.7,
+   "speaker": "Mooly",
+   "text": "假設退休之後，"
+  },
+  {
+   "start": 231.26,
+   "end": 233.86,
+   "speaker": "Mooly",
+   "text": "還有，提早退休這件事情有一個很大的前提是，"
+  },
+  {
+   "start": 233.86,
+   "end": 235.0,
+   "speaker": "Mooly",
+   "text": "不想生小孩。"
+  },
+  {
+   "start": 235.54,
+   "end": 236.06,
+   "speaker": "Kalan",
+   "text": "OK，好。"
+  },
+  {
+   "start": 236.06,
+   "end": 238.18,
+   "speaker": "Kalan",
+   "text": "那我們以不生小孩這個前提來算，"
+  },
+  {
+   "start": 238.18,
+   "end": 241.52,
+   "speaker": "Mooly",
+   "text": "因為你一生了小孩，那個花費就很難計算。"
+  },
+  {
+   "start": 241.52,
+   "end": 243.94,
+   "speaker": "Mooly",
+   "text": "我想比如說就兩個人嘛，"
+  },
+  {
+   "start": 243.94,
+   "end": 246.9,
+   "speaker": "Mooly",
+   "text": "比如說你可能計算你一年的花費，可能，"
+  },
+  {
+   "start": 247.56,
+   "end": 250.14,
+   "speaker": "Mooly",
+   "text": "比如說 120 萬台幣好了，"
+  },
+  {
+   "start": 250.54,
+   "end": 252.66,
+   "speaker": "Mooly",
+   "text": "聽起來應該還 OK 對吧？"
+  },
+  {
+   "start": 252.66,
+   "end": 253.46,
+   "speaker": "Kalan",
+   "text": "還 OK。"
+  },
+  {
+   "start": 254.22,
+   "end": 257.0,
+   "speaker": "Mooly",
+   "text": "可能有些家庭他們兩個人"
+  },
+  {
+   "start": 257.0,
+   "end": 261.26,
+   "speaker": "Mooly",
+   "text": "加起來賺的一年的薪水，也差不多是這個數字，"
+  },
+  {
+   "start": 261.26,
+   "end": 262.42,
+   "speaker": "Mooly",
+   "text": "或是可能沒有到那個數，"
+  },
+  {
+   "start": 262.42,
+   "end": 265.08,
+   "speaker": "Mooly",
+   "text": "但反正就先以 120 萬來看，"
+  },
+  {
+   "start": 265.08,
+   "end": 266.24,
+   "speaker": "Kalan",
+   "text": "作為一個基準。好，OK。"
+  },
+  {
+   "start": 266.24,
+   "end": 267.86,
+   "speaker": "Mooly",
+   "text": "如果是 120 萬的話，"
+  },
+  {
+   "start": 267.86,
+   "end": 270.84,
+   "speaker": "Mooly",
+   "text": "那就代表說你一年需要 120 萬的生活費。"
+  },
+  {
+   "start": 272.0,
+   "end": 279.44,
+   "speaker": "Mooly",
+   "text": "那假設你投資的報酬率能夠一直上升，"
+  },
+  {
+   "start": 279.44,
+   "end": 282.64,
+   "speaker": "Mooly",
+   "text": "或是說比你每年需要的生活費還要再多的話，"
+  },
+  {
+   "start": 283.05,
+   "end": 285.56,
+   "speaker": "Mooly",
+   "text": "那你理論上就可以在"
+  },
+  {
+   "start": 286.36,
+   "end": 287.3,
+   "speaker": "Mooly",
+   "text": "不動到本金，"
+  },
+  {
+   "start": 288.08,
+   "end": 289.12,
+   "speaker": "Mooly",
+   "text": "這有兩種算法。"
+  },
+  {
+   "start": 289.12,
+   "end": 291.4,
+   "speaker": "Mooly",
+   "text": "第一種是在不動到本金的狀況下，"
+  },
+  {
+   "start": 291.82,
+   "end": 294.8,
+   "speaker": "Mooly",
+   "text": "最簡單的，比如說你領的股息好了，"
+  },
+  {
+   "start": 294.8,
+   "end": 297.2,
+   "speaker": "Mooly",
+   "text": "它就可以 cover 你的生活費，"
+  },
+  {
+   "start": 297.2,
+   "end": 298.2,
+   "speaker": "Mooly",
+   "text": "那這樣子，"
+  },
+  {
+   "start": 298.56,
+   "end": 301.2,
+   "speaker": "Mooly",
+   "text": "你就可以一直靠這個股息生活下去，"
+  },
+  {
+   "start": 301.58,
+   "end": 302.32,
+   "speaker": "Mooly",
+   "text": "這個是一種。"
+  },
+  {
+   "start": 302.92,
+   "end": 303.58,
+   "speaker": "Kalan",
+   "text": "股息？"
+  },
+  {
+   "start": 303.58,
+   "end": 303.96,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 303.96,
+   "end": 309.28,
+   "speaker": "Mooly",
+   "text": "那這個背後還牽扯到通貨膨脹的概念，這個等一下再聊。"
+  },
+  {
+   "start": 309.28,
+   "end": 310.68,
+   "speaker": "Mooly",
+   "text": "但先假設，"
+  },
+  {
+   "start": 311.18,
+   "end": 314.64,
+   "speaker": "Mooly",
+   "text": "比如說現在你就可以去看，比如說台股或是美股，"
+  },
+  {
+   "start": 314.64,
+   "end": 316.6,
+   "speaker": "Mooly",
+   "text": "他們有些股票每年都會發，"
+  },
+  {
+   "start": 317.1,
+   "end": 319.96,
+   "speaker": "Mooly",
+   "text": "每個月或每季都會發股息，"
+  },
+  {
+   "start": 319.96,
+   "end": 322.6,
+   "speaker": "Mooly",
+   "text": "就是你買那些股票之後，你就可以領股票的利息。"
+  },
+  {
+   "start": 322.6,
+   "end": 324.78,
+   "speaker": "Mooly",
+   "text": "或是說你買債券也是領利息，"
+  },
+  {
+   "start": 324.78,
+   "end": 330.16,
+   "speaker": "Mooly",
+   "text": "那比如說你買美債或什麼，你可能年利率有 4、5% 左右。"
+  },
+  {
+   "start": 330.66,
+   "end": 337.8,
+   "speaker": "Kalan",
+   "text": "股息大概抓幾趴，會算是一個相對實際的範圍？"
+  },
+  {
+   "start": 337.8,
+   "end": 340.86,
+   "speaker": "Mooly",
+   "text": "看你買的股票，但我覺得抓個"
+  },
+  {
+   "start": 345.2,
+   "end": 349.14,
+   "speaker": "Mooly",
+   "text": "5%、6%，好像是一個可以預期的數字。"
+  },
+  {
+   "start": 349.14,
+   "end": 350.96,
+   "speaker": "Kalan",
+   "text": "好，那我們抓個 5%。"
+  },
+  {
+   "start": 350.96,
+   "end": 353.72,
+   "speaker": "Mooly",
+   "text": "好，抓個 5%，如果是領股息的話，"
+  },
+  {
+   "start": 354.3,
+   "end": 359.12,
+   "speaker": "Mooly",
+   "text": "那如果是抓 5% 的話，就代表說你本金的 5% 如果是 120 萬的話，"
+  },
+  {
+   "start": 359.76,
+   "end": 362.56,
+   "speaker": "Mooly",
+   "text": "你就可以一直靠著股息來生活，對吧？"
+  },
+  {
+   "start": 363.6,
+   "end": 364.04,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 364.04,
+   "end": 368.08,
+   "speaker": "Kalan",
+   "text": "除以 0.05，所以是 2400 萬。"
+  },
+  {
+   "start": 368.08,
+   "end": 371.04,
+   "speaker": "Mooly",
+   "text": "120 乘以 20，2400 萬。"
+  },
+  {
+   "start": 371.04,
+   "end": 374.16,
+   "speaker": "Mooly",
+   "text": "所以你一旦存到了 2400 萬之後，"
+  },
+  {
+   "start": 374.16,
+   "end": 377.6,
+   "speaker": "Mooly",
+   "text": "你就可以退休了。"
+  },
+  {
+   "start": 380.5,
+   "end": 385.26,
+   "speaker": "Mooly",
+   "text": "但這個是基於不管通貨膨脹的狀況之下，會得到這個數字，"
+  },
+  {
+   "start": 385.62,
+   "end": 388.46,
+   "speaker": "Mooly",
+   "text": "我也是比較後來才知道，它是一個很重要的東西。"
+  },
+  {
+   "start": 388.46,
+   "end": 389.96,
+   "speaker": "Mooly",
+   "text": "所謂通貨膨脹，基本上就是，"
+  },
+  {
+   "start": 390.4,
+   "end": 394.38,
+   "speaker": "Mooly",
+   "text": "你會發現 10 年前的東西一定比現在還要便宜，"
+  },
+  {
+   "start": 395.54,
+   "end": 397.56,
+   "speaker": "Mooly",
+   "text": "比如說你 10 年前，一份蛋餅可能"
+  },
+  {
+   "start": 397.56,
+   "end": 401.02,
+   "speaker": "Mooly",
+   "text": "30 塊，現在可以到 40 塊或 50 塊，或更多，"
+  },
+  {
+   "start": 401.02,
+   "end": 402.74,
+   "speaker": "Mooly",
+   "text": "這個就是所謂通貨膨脹。"
+  },
+  {
+   "start": 403.42,
+   "end": 407.94,
+   "speaker": "Mooly",
+   "text": "現代國家應該很多地方都會有這種通貨膨脹的自然狀況產生。"
+  },
+  {
+   "start": 408.56,
+   "end": 409.86,
+   "speaker": "Mooly",
+   "text": "在這種狀況下，"
+  },
+  {
+   "start": 410.32,
+   "end": 417.72,
+   "speaker": "Mooly",
+   "text": "根據台灣歷史數據來看，每年平均可能是 1％ 或 2％ 的速率在上漲，"
+  },
+  {
+   "start": 417.72,
+   "end": 418.92,
+   "speaker": "Kalan",
+   "text": "1％ 到 2％。"
+  },
+  {
+   "start": 419.44,
+   "end": 421.98,
+   "speaker": "Mooly",
+   "text": "那保守點，我們可以抓 3％，"
+  },
+  {
+   "start": 421.98,
+   "end": 426.4,
+   "speaker": "Mooly",
+   "text": "就我們假設物價每年會以 3％ 的速度上漲。"
+  },
+  {
+   "start": 427.24,
+   "end": 429.18,
+   "speaker": "Mooly",
+   "text": "既然物價以 3％ 上漲，"
+  },
+  {
+   "start": 429.18,
+   "end": 431.4,
+   "speaker": "Mooly",
+   "text": "那就算你領了 5％ 的股息，"
+  },
+  {
+   "start": 431.4,
+   "end": 437.66,
+   "speaker": "Mooly",
+   "text": "其實你真正拿到手的貨幣價值，只有 5％ 減 3％，是 2％ 而已，"
+  },
+  {
+   "start": 438.18,
+   "end": 441.36,
+   "speaker": "Mooly",
+   "text": "所以其實就沒辦法 cover 你剛剛的那些東西。"
+  },
+  {
+   "start": 443.12,
+   "end": 446.12,
+   "speaker": "Mooly",
+   "text": "所以比如說，如果你是純領那些固定的利息的話，"
+  },
+  {
+   "start": 446.12,
+   "end": 449.42,
+   "speaker": "Mooly",
+   "text": "你就需要把這個通貨膨脹給考慮進去。"
+  },
+  {
+   "start": 449.92,
+   "end": 454.72,
+   "speaker": "Mooly",
+   "text": "在你的報酬率不夠高的狀況下，你本金就勢必要再提高。"
+  },
+  {
+   "start": 454.72,
+   "end": 457.06,
+   "speaker": "Mooly",
+   "text": "所以要嘛就是你把你的本金再變多，"
+  },
+  {
+   "start": 457.06,
+   "end": 460.44,
+   "speaker": "Mooly",
+   "text": "比如說你可能從 2400 萬變成 5000 萬，"
+  },
+  {
+   "start": 460.44,
+   "end": 461.18,
+   "speaker": "Mooly",
+   "text": "這個是一種。"
+  },
+  {
+   "start": 461.64,
+   "end": 465.42,
+   "speaker": "Mooly",
+   "text": "要嘛就是剛剛講說，比如說你每年固定賺 5％ 好了，"
+  },
+  {
+   "start": 465.42,
+   "end": 467.14,
+   "speaker": "Mooly",
+   "text": "那如果你能夠把它變成 10％，"
+  },
+  {
+   "start": 468.08,
+   "end": 473.64,
+   "speaker": "Mooly",
+   "text": "那你就可以在不改變原本本金的狀況下，繼續領到同樣的數值。"
+  },
+  {
+   "start": 474.68,
+   "end": 478.12,
+   "speaker": "Mooly",
+   "text": "因為這個是一個很經濟學的議題，"
+  },
+  {
+   "start": 478.12,
+   "end": 480.46,
+   "speaker": "Mooly",
+   "text": "就很財務規劃的一個議題，"
+  },
+  {
+   "start": 480.46,
+   "end": 483.34,
+   "speaker": "Mooly",
+   "text": "所以已經有一些專家做過研究，"
+  },
+  {
+   "start": 483.76,
+   "end": 485.8,
+   "speaker": "Mooly",
+   "text": "包括你的資產配置，"
+  },
+  {
+   "start": 486.3,
+   "end": 488.78,
+   "speaker": "Mooly",
+   "text": "比如說股票可能風險比較高，"
+  },
+  {
+   "start": 488.78,
+   "end": 489.84,
+   "speaker": "Mooly",
+   "text": "但報酬也比較高，"
+  },
+  {
+   "start": 490.26,
+   "end": 492.68,
+   "speaker": "Mooly",
+   "text": "那債券風險低，但報酬也比較低嘛。"
+  },
+  {
+   "start": 492.68,
+   "end": 500.16,
+   "speaker": "Mooly",
+   "text": "所以可能就有一個比例，你幾趴要配在股票、幾趴要配在債券，這樣子的比例是最穩當的，"
+  },
+  {
+   "start": 500.16,
+   "end": 503.24,
+   "speaker": "Mooly",
+   "text": "還包含說你的投資策略是怎樣。"
+  },
+  {
+   "start": 503.24,
+   "end": 507.72,
+   "speaker": "Mooly",
+   "text": "所以最後就有知名的 4％ 法則。"
+  },
+  {
+   "start": 508.6,
+   "end": 510.14,
+   "speaker": "Mooly",
+   "text": "4％ 法則就是，"
+  },
+  {
+   "start": 511.84,
+   "end": 513.04,
+   "speaker": "Mooly",
+   "text": "比如說你本金"
+  },
+  {
+   "start": 513.04,
+   "end": 514.26,
+   "speaker": "Mooly",
+   "text": "有 2000 萬好了，"
+  },
+  {
+   "start": 515.8,
+   "end": 519.64,
+   "speaker": "Mooly",
+   "text": "2000 萬的 4％ 是 80 萬台幣，"
+  },
+  {
+   "start": 520.84,
+   "end": 523.4,
+   "speaker": "Mooly",
+   "text": "那就代表說你第一年領 80 萬台幣，"
+  },
+  {
+   "start": 523.4,
+   "end": 525.08,
+   "speaker": "Mooly",
+   "text": "第二年領 80 萬台幣"
+  },
+  {
+   "start": 525.57,
+   "end": 527.74,
+   "speaker": "Mooly",
+   "text": "再加上通貨膨脹的 3％，"
+  },
+  {
+   "start": 527.74,
+   "end": 531.04,
+   "speaker": "Mooly",
+   "text": "就是 82.4 萬台幣，"
+  },
+  {
+   "start": 531.04,
+   "end": 531.42,
+   "speaker": "Mooly",
+   "text": "這樣子。"
+  },
+  {
+   "start": 531.42,
+   "end": 533.82,
+   "speaker": "Mooly",
+   "text": "你就可以按照這樣的速度一直提領下去，"
+  },
+  {
+   "start": 533.82,
+   "end": 536.82,
+   "speaker": "Mooly",
+   "text": "然後你大概可以提領個 30 年，"
+  },
+  {
+   "start": 536.82,
+   "end": 538.08,
+   "speaker": "Mooly",
+   "text": "至少 30 年，"
+  },
+  {
+   "start": 538.08,
+   "end": 540.74,
+   "speaker": "Mooly",
+   "text": "你的本金都不會歸零。"
+  },
+  {
+   "start": 541.18,
+   "end": 541.6,
+   "speaker": "Mooly",
+   "text": "這個是"
+  },
+  {
+   "start": 541.6,
+   "end": 545.6,
+   "speaker": "Mooly",
+   "text": "根據美國市場的數據所算出來的東西。"
+  },
+  {
+   "start": 547.34,
+   "end": 553.76,
+   "speaker": "Mooly",
+   "text": "最近作者有在改，反正大概就 4％ 到 5％ 這個範圍以內，是作者覺得偏 OK，"
+  },
+  {
+   "start": 554.44,
+   "end": 558.22,
+   "speaker": "Mooly",
+   "text": "或甚至偏保守的一個範例，甚至可以提更多。"
+  },
+  {
+   "start": 558.22,
+   "end": 562.66,
+   "speaker": "Mooly",
+   "text": "但很多人就會以這個 4％ 來做財務規劃。"
+  },
+  {
+   "start": 562.66,
+   "end": 563.9,
+   "speaker": "Kalan",
+   "text": "哦，了解。"
+  },
+  {
+   "start": 565.84,
+   "end": 570.04,
+   "speaker": "Mooly",
+   "text": "那這個是說本金的部分，"
+  },
+  {
+   "start": 570.04,
+   "end": 572.64,
+   "speaker": "Mooly",
+   "text": "就是你要多少錢，然後你要多少報酬率。"
+  },
+  {
+   "start": 573.3,
+   "end": 579.86,
+   "speaker": "Mooly",
+   "text": "那還有另外一個也會關係到你退休後財產管理的，是你的提領策略。"
+  },
+  {
+   "start": 580.88,
+   "end": 583.82,
+   "speaker": "Mooly",
+   "text": "剛剛我們都講說你可能每年固定 4％、5％，"
+  },
+  {
+   "start": 584.36,
+   "end": 588.4,
+   "speaker": "Mooly",
+   "text": "那可能你有時候，比如說需要更多錢，"
+  },
+  {
+   "start": 588.4,
+   "end": 590.02,
+   "speaker": "Mooly",
+   "text": "或是你有時候不需要那麼多錢，"
+  },
+  {
+   "start": 590.02,
+   "end": 599.0,
+   "speaker": "Mooly",
+   "text": "它可能是浮動的，比如說你可能退休第一年想去國外玩，想說環遊世界，可能就把"
+  },
+  {
+   "start": 599.0,
+   "end": 601.28,
+   "speaker": "Mooly",
+   "text": "一大筆錢花光了什麼的。"
+  },
+  {
+   "start": 601.94,
+   "end": 603.6,
+   "speaker": "Mooly",
+   "text": "所以還有另外一種提領策略，"
+  },
+  {
+   "start": 603.6,
+   "end": 606.44,
+   "speaker": "Mooly",
+   "text": "跟你的退休金可以支撐多久也是有關。"
+  },
+  {
+   "start": 606.44,
+   "end": 618.92,
+   "speaker": "Mooly",
+   "text": "比如說有一種提領策略，也是國外的科學家研究出來的，叫 GK 提領策略，就是兩個作者姓氏的第一個字母。"
+  },
+  {
+   "start": 619.5,
+   "end": 625.66,
+   "speaker": "Mooly",
+   "text": "那它可能就是說，你如果今年的投資報酬率沒有很高的話，你就少領一點，"
+  },
+  {
+   "start": 625.66,
+   "end": 627.96,
+   "speaker": "Mooly",
+   "text": "投資報酬率多的話，你就多領一點，"
+  },
+  {
+   "start": 627.96,
+   "end": 630.98,
+   "speaker": "Mooly",
+   "text": "就有幾個這樣的規則。"
+  },
+  {
+   "start": 630.98,
+   "end": 633.0,
+   "speaker": "Mooly",
+   "text": "你能夠符合這些規則的話，"
+  },
+  {
+   "start": 633.46,
+   "end": 637.38,
+   "speaker": "Mooly",
+   "text": "你可能可以把你的提領率上升到比如說 5% 或 6%，"
+  },
+  {
+   "start": 637.38,
+   "end": 639.76,
+   "speaker": "Mooly",
+   "text": "就是你可以每年多領一點錢，"
+  },
+  {
+   "start": 639.76,
+   "end": 641.96,
+   "speaker": "Mooly",
+   "text": "但是你要根據那個規則走。"
+  },
+  {
+   "start": 644.38,
+   "end": 644.78,
+   "speaker": "Mooly",
+   "text": "所以，"
+  },
+  {
+   "start": 645.8,
+   "end": 650.7,
+   "speaker": "Mooly",
+   "text": "至少在財務這一塊，其實是有很多不同的策略可以探討。"
+  },
+  {
+   "start": 650.7,
+   "end": 656.94,
+   "speaker": "Mooly",
+   "text": "但我看完一輪之後，我覺得抓個 4% 到 5% 是個合理的數字。"
+  },
+  {
+   "start": 658.28,
+   "end": 659.14,
+   "speaker": "Kalan",
+   "text": "OK，所以，"
+  },
+  {
+   "start": 659.78,
+   "end": 670.32,
+   "speaker": "Kalan",
+   "text": "目前有一個最直觀的估算退休後資金的方法，就是所謂的 4% 法則。"
+  },
+  {
+   "start": 671.08,
+   "end": 673.12,
+   "speaker": "Mooly",
+   "text": "對，可以這樣講。"
+  },
+  {
+   "start": 673.78,
+   "end": 680.62,
+   "speaker": "Mooly",
+   "text": "你就可以比較有根據地去算出你需要存到多少錢之後，"
+  },
+  {
+   "start": 681.28,
+   "end": 683.86,
+   "speaker": "Mooly",
+   "text": "也不算退休，就算財務自由，"
+  },
+  {
+   "start": 683.86,
+   "end": 688.56,
+   "speaker": "Mooly",
+   "text": "你就不需要特別賺錢，也可以維持你的生活。"
+  },
+  {
+   "start": 690.24,
+   "end": 692.6,
+   "speaker": "Kalan",
+   "text": "所以假設我們以這個"
+  },
+  {
+   "start": 693.34,
+   "end": 694.86,
+   "speaker": "Kalan",
+   "text": "120 萬台幣喔，"
+  },
+  {
+   "start": 695.64,
+   "end": 697.84,
+   "speaker": "Kalan",
+   "text": "感覺有點偏高，"
+  },
+  {
+   "start": 697.84,
+   "end": 699.56,
+   "speaker": "Kalan",
+   "text": "但是兩個人的話，"
+  },
+  {
+   "start": 699.9,
+   "end": 701.5,
+   "speaker": "Mooly",
+   "text": "如果是兩個人，其實就還好。"
+  },
+  {
+   "start": 702.3,
+   "end": 704.18,
+   "speaker": "Kalan",
+   "text": "那我們抓一個人 60 萬，"
+  },
+  {
+   "start": 706.5,
+   "end": 712.14,
+   "speaker": "Kalan",
+   "text": "5% 的話就是 1200 萬。"
+  },
+  {
+   "start": 712.14,
+   "end": 715.28,
+   "speaker": "Kalan",
+   "text": "1200 萬，所以我只要想辦法存到 1200 萬，"
+  },
+  {
+   "start": 715.82,
+   "end": 718.66,
+   "speaker": "Kalan",
+   "text": "我就有機會開始我的退休生活了。"
+  },
+  {
+   "start": 718.66,
+   "end": 718.96,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 721.4,
+   "end": 723.2,
+   "speaker": "Kalan",
+   "text": "1200 萬，"
+  },
+  {
+   "start": 724.94,
+   "end": 727.56,
+   "speaker": "Kalan",
+   "text": "但感覺也是一個蠻高的數字耶。"
+  },
+  {
+   "start": 727.56,
+   "end": 727.74,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 727.74,
+   "end": 732.94,
+   "speaker": "Mooly",
+   "text": "但是你要想的是，你賺的錢本身如果都拿去投資的話，"
+  },
+  {
+   "start": 732.94,
+   "end": 737.02,
+   "speaker": "Mooly",
+   "text": "投資本身的投資報酬率也會帶給你複利的效果。"
+  },
+  {
+   "start": 738.56,
+   "end": 741.92,
+   "speaker": "Mooly",
+   "text": "比如說有一種算法是，你只算你存錢好了，"
+  },
+  {
+   "start": 742.8,
+   "end": 745.64,
+   "speaker": "Mooly",
+   "text": "你一年存 50 萬好了，"
+  },
+  {
+   "start": 746.32,
+   "end": 749.34,
+   "speaker": "Mooly",
+   "text": "那你存 1200 萬要存多久？"
+  },
+  {
+   "start": 749.34,
+   "end": 751.54,
+   "speaker": "Mooly",
+   "text": "存 24 年，"
+  },
+  {
+   "start": 751.54,
+   "end": 753.9,
+   "speaker": "Mooly",
+   "text": "那你就可以存到 1200 萬。"
+  },
+  {
+   "start": 753.9,
+   "end": 759.36,
+   "speaker": "Mooly",
+   "text": "但這個 24 年聽起來其實也沒有那麼誇張，"
+  },
+  {
+   "start": 759.36,
+   "end": 761.36,
+   "speaker": "Mooly",
+   "text": "假設你 25 歲才出來工作好了，"
+  },
+  {
+   "start": 761.36,
+   "end": 765.08,
+   "speaker": "Mooly",
+   "text": "那可能到 50 歲就可以退休。"
+  },
+  {
+   "start": 765.78,
+   "end": 766.82,
+   "speaker": "Kalan",
+   "text": "喔，好像其實也……"
+  },
+  {
+   "start": 767.58,
+   "end": 771.0,
+   "speaker": "Mooly",
+   "text": "但這個算法有兩個問題。"
+  },
+  {
+   "start": 771.0,
+   "end": 773.44,
+   "speaker": "Mooly",
+   "text": "第一個問題是它沒有考慮到通貨膨脹。"
+  },
+  {
+   "start": 774.18,
+   "end": 780.68,
+   "speaker": "Mooly",
+   "text": "我剛剛一開始有提，你每年存 50 萬，存了 24 年之後，你雖然存到了 1200 萬，"
+  },
+  {
+   "start": 780.68,
+   "end": 787.92,
+   "speaker": "Mooly",
+   "text": "但那個時候的 1200 萬，已經不是你當初做退休規劃時的 1200 萬了，"
+  },
+  {
+   "start": 788.48,
+   "end": 791.4,
+   "speaker": "Mooly",
+   "text": "所以還要用通貨膨脹去加加減減去算，"
+  },
+  {
+   "start": 791.4,
+   "end": 793.18,
+   "speaker": "Mooly",
+   "text": "那它就會很不夠。"
+  },
+  {
+   "start": 793.96,
+   "end": 799.12,
+   "speaker": "Mooly",
+   "text": "所以更好的策略是，比如說你每年賺到的錢，你就拿去投資，"
+  },
+  {
+   "start": 799.12,
+   "end": 799.92,
+   "speaker": "Mooly",
+   "text": "然後你可能，"
+  },
+  {
+   "start": 800.42,
+   "end": 812.56,
+   "speaker": "Mooly",
+   "text": "投資的話，最穩健的做法就是，比如說剛剛講的，你可以買債券，可能是最穩的，因為債券就是你借多少給它，它就是絕對會把利息給你，"
+  },
+  {
+   "start": 812.56,
+   "end": 815.22,
+   "speaker": "Mooly",
+   "text": "除非你買的債券那個單位倒了。"
+  },
+  {
+   "start": 815.22,
+   "end": 821.04,
+   "speaker": "Mooly",
+   "text": "那比如說你買國債什麼的，基本上除非國家破產付不出錢，"
+  },
+  {
+   "start": 821.04,
+   "end": 822.86,
+   "speaker": "Mooly",
+   "text": "不然它是不會倒的，"
+  },
+  {
+   "start": 822.86,
+   "end": 825.64,
+   "speaker": "Mooly",
+   "text": "所以那個風險就比較低一點。"
+  },
+  {
+   "start": 826.68,
+   "end": 828.66,
+   "speaker": "Mooly",
+   "text": "那再不然就是你去買股票。"
+  },
+  {
+   "start": 828.66,
+   "end": 833.06,
+   "speaker": "Mooly",
+   "text": "你可能不知道買哪一個單一個股，那你就買那種大盤的 ETF，"
+  },
+  {
+   "start": 833.06,
+   "end": 843.56,
+   "speaker": "Mooly",
+   "text": "看最近的年化報酬，其實可以預期可能 10％ 左右，或你抓保守一點，8％、9％ 都是可以預期的。"
+  },
+  {
+   "start": 843.56,
+   "end": 849.24,
+   "speaker": "Mooly",
+   "text": "那年化報酬 10％ 的意思就是說，比如說你可能在這 20 年以內，"
+  },
+  {
+   "start": 849.76,
+   "end": 854.36,
+   "speaker": "Mooly",
+   "text": "你每一年的資產平均都以 10％ 的速度在上漲，"
+  },
+  {
+   "start": 855.02,
+   "end": 855.46,
+   "speaker": "Mooly",
+   "text": "這樣。"
+  },
+  {
+   "start": 855.46,
+   "end": 856.9,
+   "speaker": "Mooly",
+   "text": "那其實這個是一個"
+  },
+  {
+   "start": 856.9,
+   "end": 859.3,
+   "speaker": "Mooly",
+   "text": "滿驚人的數字。"
+  },
+  {
+   "start": 859.3,
+   "end": 861.08,
+   "speaker": "Mooly",
+   "text": "比如說如果你用 10％，"
+  },
+  {
+   "start": 861.08,
+   "end": 864.4,
+   "speaker": "Mooly",
+   "text": "然後你放了 20 年的話，"
+  },
+  {
+   "start": 864.9,
+   "end": 867.18,
+   "speaker": "Mooly",
+   "text": "它就會變 6.7 倍。"
+  },
+  {
+   "start": 868.86,
+   "end": 873.18,
+   "speaker": "Mooly",
+   "text": "所以假設你第一年存了 1 萬塊，"
+  },
+  {
+   "start": 874.26,
+   "end": 878.1,
+   "speaker": "Mooly",
+   "text": "它再過了 20 年之後會變成 6.7 萬塊。"
+  },
+  {
+   "start": 878.84,
+   "end": 879.46,
+   "speaker": "Kalan",
+   "text": "挺高的。"
+  },
+  {
+   "start": 879.46,
+   "end": 881.44,
+   "speaker": "Mooly",
+   "text": "所以提早開始投資，"
+  },
+  {
+   "start": 881.84,
+   "end": 883.62,
+   "speaker": "Mooly",
+   "text": "再加上慢慢存錢的話，"
+  },
+  {
+   "start": 884.3,
+   "end": 885.02,
+   "speaker": "Mooly",
+   "text": "你就可以"
+  },
+  {
+   "start": 886.08,
+   "end": 889.8,
+   "speaker": "Mooly",
+   "text": "比剛剛算的還要更早去達成你的退休目標。"
+  },
+  {
+   "start": 890.38,
+   "end": 901.06,
+   "speaker": "Mooly",
+   "text": "實際算過之後，你就會發現好像也沒有到這麼難，說什麼你要工作 40 年、不吃不喝不穿，然後才能存到某一些錢。"
+  },
+  {
+   "start": 903.14,
+   "end": 904.78,
+   "speaker": "Kalan",
+   "text": "就是小資族也可以，"
+  },
+  {
+   "start": 904.78,
+   "end": 908.0,
+   "speaker": "Kalan",
+   "text": "一般上班族也是有機會可以做到的？"
+  },
+  {
+   "start": 908.0,
+   "end": 910.34,
+   "speaker": "Mooly",
+   "text": "對，我覺得是有機會可以做到的。"
+  },
+  {
+   "start": 910.34,
+   "end": 910.54,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 910.94,
+   "end": 911.52,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 913.56,
+   "end": 915.38,
+   "speaker": "Kalan",
+   "text": "那下一個問題我想問一下，"
+  },
+  {
+   "start": 915.38,
+   "end": 918.52,
+   "speaker": "Kalan",
+   "text": "那假設今天退休了，"
+  },
+  {
+   "start": 919.4,
+   "end": 921.82,
+   "speaker": "Kalan",
+   "text": "你會想要做什麼事情嗎？"
+  },
+  {
+   "start": 922.62,
+   "end": 930.04,
+   "speaker": "Mooly",
+   "text": "這個就牽涉到另一個問題，就是退休到底要做什麼，這個好問題。"
+  },
+  {
+   "start": 931.12,
+   "end": 936.82,
+   "speaker": "Mooly",
+   "text": "那因為很多人退休是因為他們可能覺得工作就是工作嘛，"
+  },
+  {
+   "start": 936.82,
+   "end": 938.52,
+   "speaker": "Mooly",
+   "text": "工作的東西他不一定喜歡。"
+  },
+  {
+   "start": 939.18,
+   "end": 942.02,
+   "speaker": "Mooly",
+   "text": "比如說很多人跑來寫程式，也不是因為他喜歡，"
+  },
+  {
+   "start": 942.02,
+   "end": 943.7,
+   "speaker": "Mooly",
+   "text": "是因為薪水比較高。"
+  },
+  {
+   "start": 944.56,
+   "end": 946.96,
+   "speaker": "Mooly",
+   "text": "但對我來說，我寫程式是因為我喜歡，"
+  },
+  {
+   "start": 946.96,
+   "end": 950.46,
+   "speaker": "Mooly",
+   "text": "然後剛好寫程式還可以賺錢，"
+  },
+  {
+   "start": 950.46,
+   "end": 951.6,
+   "speaker": "Mooly",
+   "text": "是這樣子的。"
+  },
+  {
+   "start": 951.6,
+   "end": 954.68,
+   "speaker": "Mooly",
+   "text": "那這樣子的狀況下，就算我退休之後，"
+  },
+  {
+   "start": 955.22,
+   "end": 958.98,
+   "speaker": "Mooly",
+   "text": "我可能還是會想繼續寫一些程式，"
+  },
+  {
+   "start": 958.98,
+   "end": 960.64,
+   "speaker": "Mooly",
+   "text": "只是你可能時間比較自由，"
+  },
+  {
+   "start": 961.24,
+   "end": 967.42,
+   "speaker": "Mooly",
+   "text": "或說你可以決定更多的東西，你有更多的掌控權。"
+  },
+  {
+   "start": 967.42,
+   "end": 970.84,
+   "speaker": "Mooly",
+   "text": "所以我覺得對我來說，退休這個概念反而比較像是"
+  },
+  {
+   "start": 971.44,
+   "end": 974.98,
+   "speaker": "Mooly",
+   "text": "到哪一步我可以財務自由之後，"
+  },
+  {
+   "start": 975.76,
+   "end": 978.88,
+   "speaker": "Mooly",
+   "text": "我就可以隨心所欲做我想做的事情，"
+  },
+  {
+   "start": 979.4,
+   "end": 982.1,
+   "speaker": "Mooly",
+   "text": "那工作也是我想做的事情之一。"
+  },
+  {
+   "start": 982.68,
+   "end": 987.66,
+   "speaker": "Mooly",
+   "text": "我把退休這個觀念變成了財務自由，而不是退休，"
+  },
+  {
+   "start": 987.66,
+   "end": 991.22,
+   "speaker": "Mooly",
+   "text": "因為退休對很多人來講可能就是"
+  },
+  {
+   "start": 991.78,
+   "end": 993.68,
+   "speaker": "Mooly",
+   "text": "他就可以不再工作了，"
+  },
+  {
+   "start": 993.68,
+   "end": 995.04,
+   "speaker": "Mooly",
+   "text": "或是什麼的。"
+  },
+  {
+   "start": 995.04,
+   "end": 998.42,
+   "speaker": "Mooly",
+   "text": "但我有時候是喜歡工作的，"
+  },
+  {
+   "start": 998.42,
+   "end": 999.58,
+   "speaker": "Mooly",
+   "text": "所以我會希望我在"
+  },
+  {
+   "start": 999.58,
+   "end": 1003.24,
+   "speaker": "Mooly",
+   "text": "退休之後還可以繼續找點東西來做。"
+  },
+  {
+   "start": 1003.98,
+   "end": 1004.58,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1006.0,
+   "end": 1008.04,
+   "speaker": "Kalan",
+   "text": "如果是這樣，聽起來的話，"
+  },
+  {
+   "start": 1009.06,
+   "end": 1012.16,
+   "speaker": "Kalan",
+   "text": "感覺假設如果你現在做的工作是你喜歡的話，"
+  },
+  {
+   "start": 1012.16,
+   "end": 1015.58,
+   "speaker": "Kalan",
+   "text": "那其實也算是一個退休的狀態。"
+  },
+  {
+   "start": 1016.2,
+   "end": 1016.46,
+   "speaker": "Mooly",
+   "text": "嗯。"
+  },
+  {
+   "start": 1016.46,
+   "end": 1019.44,
+   "speaker": "Mooly",
+   "text": "但比如說工作上一定會有喜歡跟不喜歡的嘛。"
+  },
+  {
+   "start": 1019.44,
+   "end": 1025.08,
+   "speaker": "Kalan",
+   "text": "你說工作上可能還是會有一些不太喜歡的事，"
+  },
+  {
+   "start": 1026.7,
+   "end": 1027.62,
+   "speaker": "Mooly",
+   "text": "但如果你"
+  },
+  {
+   "start": 1027.62,
+   "end": 1032.8,
+   "speaker": "Mooly",
+   "text": "100％ 全部都喜歡的話，那確實有沒有退休好像都差不多。"
+  },
+  {
+   "start": 1034.78,
+   "end": 1038.22,
+   "speaker": "Mooly",
+   "text": "那愷愷覺得的退休是什麼呢？"
+  },
+  {
+   "start": 1038.22,
+   "end": 1041.04,
+   "speaker": "Mooly",
+   "text": "有沒有想過如果真的退休，想要做一些什麼？"
+  },
+  {
+   "start": 1042.62,
+   "end": 1049.14,
+   "speaker": "Kalan",
+   "text": "我其實是比較喜歡嘗試各種不同事情的人，"
+  },
+  {
+   "start": 1052.6,
+   "end": 1054.18,
+   "speaker": "Kalan",
+   "text": "比如說種田，"
+  },
+  {
+   "start": 1054.76,
+   "end": 1057.6,
+   "speaker": "Kalan",
+   "text": "或是說農業這方面的東西也好，"
+  },
+  {
+   "start": 1057.6,
+   "end": 1069.84,
+   "speaker": "Kalan",
+   "text": "或是說，甚至也有想過說，那要不要有一段時間，我就做一些相對來講不用動腦這麼多的工作，"
+  },
+  {
+   "start": 1069.84,
+   "end": 1075.52,
+   "speaker": "Kalan",
+   "text": "舉例就是像服務業，或者說去幫忙洗碗這種的，"
+  },
+  {
+   "start": 1077.84,
+   "end": 1082.12,
+   "speaker": "Kalan",
+   "text": "或者是說像配送員等等，"
+  },
+  {
+   "start": 1082.12,
+   "end": 1084.78,
+   "speaker": "Kalan",
+   "text": "有蠻多東西都是我想嘗試的。"
+  },
+  {
+   "start": 1084.78,
+   "end": 1087.78,
+   "speaker": "Kalan",
+   "text": "但是它們尷尬的地方就是在於，"
+  },
+  {
+   "start": 1087.78,
+   "end": 1089.3,
+   "speaker": "Kalan",
+   "text": "你去看一下它的薪水，"
+  },
+  {
+   "start": 1089.98,
+   "end": 1091.38,
+   "speaker": "Kalan",
+   "text": "要嘛就是時薪制，"
+  },
+  {
+   "start": 1091.38,
+   "end": 1098.02,
+   "speaker": "Kalan",
+   "text": "要嘛就是這個薪水當然就不會像開發者那樣比較優渥一點。"
+  },
+  {
+   "start": 1099.54,
+   "end": 1102.68,
+   "speaker": "Kalan",
+   "text": "那在這個情況下，你如果想要去做這些事情，"
+  },
+  {
+   "start": 1102.68,
+   "end": 1105.64,
+   "speaker": "Kalan",
+   "text": "那要嘛就是你不需要考慮錢了，"
+  },
+  {
+   "start": 1107.08,
+   "end": 1108.86,
+   "speaker": "Kalan",
+   "text": "可能就是財富自由了，"
+  },
+  {
+   "start": 1108.86,
+   "end": 1110.84,
+   "speaker": "Kalan",
+   "text": "或者說可以退休的那個階段；"
+  },
+  {
+   "start": 1111.48,
+   "end": 1113.06,
+   "speaker": "Kalan",
+   "text": "要嘛就是你"
+  },
+  {
+   "start": 1113.62,
+   "end": 1114.98,
+   "speaker": "Kalan",
+   "text": "看破紅塵了，"
+  },
+  {
+   "start": 1116.88,
+   "end": 1118.06,
+   "speaker": "Kalan",
+   "text": "就什麼都不管了，"
+  },
+  {
+   "start": 1118.06,
+   "end": 1120.54,
+   "speaker": "Kalan",
+   "text": "然後就去做這些東西來體驗人生。"
+  },
+  {
+   "start": 1122.22,
+   "end": 1125.42,
+   "speaker": "Kalan",
+   "text": "這些的確會是一個考量，"
+  },
+  {
+   "start": 1125.42,
+   "end": 1126.64,
+   "speaker": "Kalan",
+   "text": "是我想做的沒錯，"
+  },
+  {
+   "start": 1127.84,
+   "end": 1131.9,
+   "speaker": "Kalan",
+   "text": "只是因為現在可能還沒有到那個階段，"
+  },
+  {
+   "start": 1132.88,
+   "end": 1133.94,
+   "speaker": "Kalan",
+   "text": "所以做不了。"
+  },
+  {
+   "start": 1134.46,
+   "end": 1140.8,
+   "speaker": "Mooly",
+   "text": "那你有想過自己大概幾歲，或什麼時候可以到這個階段嗎？"
+  },
+  {
+   "start": 1142.1,
+   "end": 1144.36,
+   "speaker": "Kalan",
+   "text": "如果是以現在來講的話，"
+  },
+  {
+   "start": 1144.36,
+   "end": 1149.8,
+   "speaker": "Kalan",
+   "text": "我會希望我在 50 歲前可以達到這個階段。"
+  },
+  {
+   "start": 1149.8,
+   "end": 1153.04,
+   "speaker": "Kalan",
+   "text": "但當然 50 歲是個理想，"
+  },
+  {
+   "start": 1153.78,
+   "end": 1155.48,
+   "speaker": "Kalan",
+   "text": "希望可以再更早一點。"
+  },
+  {
+   "start": 1157.22,
+   "end": 1161.36,
+   "speaker": "Kalan",
+   "text": "但我覺得我的想法跟 Mooly 相似的地方是，"
+  },
+  {
+   "start": 1161.36,
+   "end": 1167.18,
+   "speaker": "Kalan",
+   "text": "我自己本身也是很喜歡寫程式或是開發的人，"
+  },
+  {
+   "start": 1168.38,
+   "end": 1169.32,
+   "speaker": "Kalan",
+   "text": "工作上，"
+  },
+  {
+   "start": 1169.71,
+   "end": 1173.64,
+   "speaker": "Kalan",
+   "text": "環境是自己喜歡的話，那當然可能也會這樣一直做下去，"
+  },
+  {
+   "start": 1175.1,
+   "end": 1175.64,
+   "speaker": "Kalan",
+   "text": "只是"
+  },
+  {
+   "start": 1176.74,
+   "end": 1182.7,
+   "speaker": "Kalan",
+   "text": "也會想要有這種體驗不同種類工作的心吧。"
+  },
+  {
+   "start": 1184.88,
+   "end": 1185.64,
+   "speaker": "Mooly",
+   "text": "確實。"
+  },
+  {
+   "start": 1185.64,
+   "end": 1193.56,
+   "speaker": "Mooly",
+   "text": "但我覺得剛剛愷愷講得很好，其實很多想做的東西，其實現在就可以去做。"
+  },
+  {
+   "start": 1193.56,
+   "end": 1194.46,
+   "speaker": "Mooly",
+   "text": "就比如說，"
+  },
+  {
+   "start": 1194.46,
+   "end": 1197.06,
+   "speaker": "Mooly",
+   "text": "剛剛講其中一個是看破紅塵，"
+  },
+  {
+   "start": 1197.72,
+   "end": 1203.96,
+   "speaker": "Mooly",
+   "text": "你如果就只看現在的話，確實你想做什麼都可以去做，你想離職就離職，想種田就種田。"
+  },
+  {
+   "start": 1203.96,
+   "end": 1206.94,
+   "speaker": "Mooly",
+   "text": "但確實對有些人來說，"
+  },
+  {
+   "start": 1207.68,
+   "end": 1209.38,
+   "speaker": "Mooly",
+   "text": "你如果看長遠一點的話，"
+  },
+  {
+   "start": 1209.38,
+   "end": 1214.46,
+   "speaker": "Mooly",
+   "text": "你現在拋下你這個錢賺比較多的工作，你去做其他事情的話，"
+  },
+  {
+   "start": 1214.92,
+   "end": 1216.36,
+   "speaker": "Mooly",
+   "text": "你現在看當然是沒問題，"
+  },
+  {
+   "start": 1216.36,
+   "end": 1218.26,
+   "speaker": "Mooly",
+   "text": "但你可能過了十年、二十年之後，"
+  },
+  {
+   "start": 1218.72,
+   "end": 1223.3,
+   "speaker": "Mooly",
+   "text": "經濟上會不會有一些別的問題什麼的，"
+  },
+  {
+   "start": 1223.3,
+   "end": 1224.42,
+   "speaker": "Mooly",
+   "text": "這我覺得也是一個"
+  },
+  {
+   "start": 1225.16,
+   "end": 1228.06,
+   "speaker": "Mooly",
+   "text": "需要仔細考慮的東西。"
+  },
+  {
+   "start": 1228.92,
+   "end": 1234.56,
+   "speaker": "Mooly",
+   "text": "當然我相信應該不會到，比如說沒有飯吃或是餓死那麼嚴重，"
+  },
+  {
+   "start": 1234.56,
+   "end": 1240.38,
+   "speaker": "Mooly",
+   "text": "但可能你的生活品質在經濟層面會下降，你可能心靈是比較富足的，"
+  },
+  {
+   "start": 1242.24,
+   "end": 1243.22,
+   "speaker": "Mooly",
+   "text": "但這個就"
+  },
+  {
+   "start": 1243.22,
+   "end": 1245.08,
+   "speaker": "Mooly",
+   "text": "還是看每個人的規劃。"
+  },
+  {
+   "start": 1245.08,
+   "end": 1251.82,
+   "speaker": "Mooly",
+   "text": "因為可能有些人喜歡這種先苦後甘，你前面辛苦個十年、二十年、三十年，"
+  },
+  {
+   "start": 1251.82,
+   "end": 1253.86,
+   "speaker": "Mooly",
+   "text": "然後你後面就很快樂；"
+  },
+  {
+   "start": 1254.4,
+   "end": 1255.4,
+   "speaker": "Mooly",
+   "text": "還有一種可能就是，"
+  },
+  {
+   "start": 1255.4,
+   "end": 1258.66,
+   "speaker": "Mooly",
+   "text": "你可能想做什麼就做什麼，"
+  },
+  {
+   "start": 1259.22,
+   "end": 1260.9,
+   "speaker": "Mooly",
+   "text": "到五、六十歲的時候，"
+  },
+  {
+   "start": 1261.52,
+   "end": 1266.46,
+   "speaker": "Mooly",
+   "text": "你可能至少在經濟層面不會像別人這麼有餘裕什麼的吧。"
+  },
+  {
+   "start": 1266.46,
+   "end": 1270.7,
+   "speaker": "Mooly",
+   "text": "但我自己覺得，如果能抓到一個平衡是最好的。"
+  },
+  {
+   "start": 1273.68,
+   "end": 1276.64,
+   "speaker": "Mooly",
+   "text": "畢竟之前看到一個很有道理的說法是，"
+  },
+  {
+   "start": 1276.64,
+   "end": 1280.38,
+   "speaker": "Mooly",
+   "text": "年齡是一個沒有辦法"
+  },
+  {
+   "start": 1280.94,
+   "end": 1282.96,
+   "speaker": "Mooly",
+   "text": "倒退的一個東西，你只會越來越老，"
+  },
+  {
+   "start": 1282.96,
+   "end": 1284.74,
+   "speaker": "Mooly",
+   "text": "你的身體會越來越差。"
+  },
+  {
+   "start": 1285.28,
+   "end": 1285.52,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1285.52,
+   "end": 1287.42,
+   "speaker": "Kalan",
+   "text": "年齡也是一個重要的資本。"
+  },
+  {
+   "start": 1287.42,
+   "end": 1288.2,
+   "speaker": "Mooly",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 1288.2,
+   "end": 1291.66,
+   "speaker": "Mooly",
+   "text": "所以這感覺是需要考慮進去的一個東西。"
+  },
+  {
+   "start": 1293.68,
+   "end": 1300.52,
+   "speaker": "Mooly",
+   "text": "所以之前就看到有些人可能會，比如說借錢、貸款出去玩或什麼的，"
+  },
+  {
+   "start": 1300.52,
+   "end": 1301.04,
+   "speaker": "Mooly",
+   "text": "然後我，"
+  },
+  {
+   "start": 1301.48,
+   "end": 1305.72,
+   "speaker": "Mooly",
+   "text": "對，一開始我可能就覺得說，你怎麼會借錢做這件事？"
+  },
+  {
+   "start": 1305.72,
+   "end": 1309.3,
+   "speaker": "Mooly",
+   "text": "但後來看到有人講的時候，也覺得好像也有點道理。"
+  },
+  {
+   "start": 1309.3,
+   "end": 1312.92,
+   "speaker": "Mooly",
+   "text": "反正你只是先借錢，你只是多了一些利息，"
+  },
+  {
+   "start": 1312.92,
+   "end": 1315.38,
+   "speaker": "Mooly",
+   "text": "如果你借的不是那種高利貸或什麼的話，"
+  },
+  {
+   "start": 1315.86,
+   "end": 1322.4,
+   "speaker": "Mooly",
+   "text": "你就只是預支你未來的收入，拿去花在現在，在你青春年華的時候去玩。"
+  },
+  {
+   "start": 1322.4,
+   "end": 1326.38,
+   "speaker": "Mooly",
+   "text": "想想好像覺得還蠻聰明的。"
+  },
+  {
+   "start": 1326.38,
+   "end": 1329.06,
+   "speaker": "Kalan",
+   "text": "跟老年的自己借錢。"
+  },
+  {
+   "start": 1329.06,
+   "end": 1334.3,
+   "speaker": "Mooly",
+   "text": "對，就可能有些人比較慘的就是，你可能存了很多錢，"
+  },
+  {
+   "start": 1334.3,
+   "end": 1337.6,
+   "speaker": "Mooly",
+   "text": "你可能存到你想說五、六十歲就可以退休，"
+  },
+  {
+   "start": 1337.6,
+   "end": 1339.32,
+   "speaker": "Mooly",
+   "text": "結果你到五、六十歲的時候，你可能"
+  },
+  {
+   "start": 1339.32,
+   "end": 1340.72,
+   "speaker": "Kalan",
+   "text": "沒辦法花這樣。"
+  },
+  {
+   "start": 1340.72,
+   "end": 1345.74,
+   "speaker": "Mooly",
+   "text": "對，你可能老到沒辦法花，這個是感覺比較痛苦的，"
+  },
+  {
+   "start": 1345.74,
+   "end": 1347.2,
+   "speaker": "Kalan",
+   "text": "比較可惜一點。"
+  },
+  {
+   "start": 1347.2,
+   "end": 1352.06,
+   "speaker": "Mooly",
+   "text": "對，所以我覺得如果能抓到一個平衡點是最好的。"
+  },
+  {
+   "start": 1352.06,
+   "end": 1355.08,
+   "speaker": "Mooly",
+   "text": "就你工作個幾年，你可能出去玩一下，"
+  },
+  {
+   "start": 1355.08,
+   "end": 1360.72,
+   "speaker": "Mooly",
+   "text": "然後工作幾年出去玩一下，這樣子可能會更有那個平衡吧。"
+  },
+  {
+   "start": 1360.72,
+   "end": 1364.48,
+   "speaker": "Mooly",
+   "text": "你可能到老的時候，你還是有更多的餘裕、更多的資本，"
+  },
+  {
+   "start": 1364.48,
+   "end": 1365.98,
+   "speaker": "Mooly",
+   "text": "但你也不會說你"
+  },
+  {
+   "start": 1366.52,
+   "end": 1370.42,
+   "speaker": "Mooly",
+   "text": "工作了這 20 幾年間，你什麼都沒有玩到。"
+  },
+  {
+   "start": 1371.64,
+   "end": 1372.16,
+   "speaker": "Kalan",
+   "text": "是。"
+  },
+  {
+   "start": 1373.84,
+   "end": 1376.12,
+   "speaker": "Kalan",
+   "text": "因為假設以我來說好了，"
+  },
+  {
+   "start": 1376.12,
+   "end": 1379.72,
+   "speaker": "Kalan",
+   "text": "我已經在日本有個房子了，"
+  },
+  {
+   "start": 1379.72,
+   "end": 1384.36,
+   "speaker": "Kalan",
+   "text": "那我會覺得儘管我退休的話，"
+  },
+  {
+   "start": 1384.36,
+   "end": 1387.12,
+   "speaker": "Kalan",
+   "text": "可能我生活上的變化就是說，"
+  },
+  {
+   "start": 1389.06,
+   "end": 1392.32,
+   "speaker": "Kalan",
+   "text": "會希望有多一點自己的時間吧。"
+  },
+  {
+   "start": 1392.32,
+   "end": 1394.32,
+   "speaker": "Kalan",
+   "text": "但是剩下的，比如說，"
+  },
+  {
+   "start": 1394.32,
+   "end": 1396.78,
+   "speaker": "Kalan",
+   "text": "不管是住的房子也好，或是說"
+  },
+  {
+   "start": 1397.26,
+   "end": 1398.46,
+   "speaker": "Kalan",
+   "text": "我現在沒有車，"
+  },
+  {
+   "start": 1398.46,
+   "end": 1402.3,
+   "speaker": "Kalan",
+   "text": "但比如說假設未來可能買了車子也好，"
+  },
+  {
+   "start": 1402.8,
+   "end": 1406.22,
+   "speaker": "Kalan",
+   "text": "我覺得很大概率我會維持現在的生活品質，"
+  },
+  {
+   "start": 1406.22,
+   "end": 1408.26,
+   "speaker": "Kalan",
+   "text": "它可能不會有太大的變化。"
+  },
+  {
+   "start": 1408.82,
+   "end": 1412.2,
+   "speaker": "Kalan",
+   "text": "頂多就是吃東西的時候可以不用考慮價錢。"
+  },
+  {
+   "start": 1413.26,
+   "end": 1420.64,
+   "speaker": "Kalan",
+   "text": "那 Mooly 你呢？你是會想要說我要買一個大房子，或是說到處漫遊這樣？"
+  },
+  {
+   "start": 1420.64,
+   "end": 1422.58,
+   "speaker": "Mooly",
+   "text": "我自己也不會。"
+  },
+  {
+   "start": 1423.28,
+   "end": 1426.78,
+   "speaker": "Mooly",
+   "text": "我覺得現在的生活品質就是 OK 的。"
+  },
+  {
+   "start": 1427.84,
+   "end": 1430.5,
+   "speaker": "Mooly",
+   "text": "當然有些人會想要更好的生活品質，"
+  },
+  {
+   "start": 1430.5,
+   "end": 1431.88,
+   "speaker": "Mooly",
+   "text": "那當然你就要存更多錢，"
+  },
+  {
+   "start": 1431.88,
+   "end": 1436.04,
+   "speaker": "Mooly",
+   "text": "但存更多錢就代表說，你的退休年齡就要再往後，"
+  },
+  {
+   "start": 1436.04,
+   "end": 1439.86,
+   "speaker": "Mooly",
+   "text": "或是說你可能要用其他方式賺到更多錢，"
+  },
+  {
+   "start": 1440.34,
+   "end": 1443.16,
+   "speaker": "Mooly",
+   "text": "就你可能要更努力達到那個境界。"
+  },
+  {
+   "start": 1443.16,
+   "end": 1448.2,
+   "speaker": "Mooly",
+   "text": "那對我來說，我覺得如果自己現在就已經比較滿足的話，"
+  },
+  {
+   "start": 1448.68,
+   "end": 1452.2,
+   "speaker": "Mooly",
+   "text": "就以我自己來看，不太需要花更多努力去達成"
+  },
+  {
+   "start": 1452.2,
+   "end": 1455.66,
+   "speaker": "Mooly",
+   "text": "這些沒有很想達成的事情。"
+  },
+  {
+   "start": 1455.66,
+   "end": 1458.3,
+   "speaker": "Mooly",
+   "text": "就有點那種邊際效益遞減的感覺。"
+  },
+  {
+   "start": 1459.86,
+   "end": 1462.12,
+   "speaker": "Mooly",
+   "text": "我覺得現在可能已經有 80 分，"
+  },
+  {
+   "start": 1462.12,
+   "end": 1465.36,
+   "speaker": "Mooly",
+   "text": "那你要到 90 分，你可能要多 10 年、20 年，"
+  },
+  {
+   "start": 1465.36,
+   "end": 1467.0,
+   "speaker": "Mooly",
+   "text": "那我覺得那速度就是，"
+  },
+  {
+   "start": 1467.48,
+   "end": 1469.66,
+   "speaker": "Mooly",
+   "text": "維持現在的品質其實就 OK。"
+  },
+  {
+   "start": 1472.72,
+   "end": 1478.44,
+   "speaker": "Mooly",
+   "text": "畢竟這種一夜暴富的機會也不是非常常見的，"
+  },
+  {
+   "start": 1479.9,
+   "end": 1481.52,
+   "speaker": "Mooly",
+   "text": "如果有當然是很好啊，"
+  },
+  {
+   "start": 1481.52,
+   "end": 1482.98,
+   "speaker": "Mooly",
+   "text": "當然就不強求。"
+  },
+  {
+   "start": 1483.68,
+   "end": 1484.78,
+   "speaker": "Kalan",
+   "text": "不強求。"
+  },
+  {
+   "start": 1486.14,
+   "end": 1486.7,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1486.7,
+   "end": 1489.94,
+   "speaker": "Kalan",
+   "text": "那想一想還有什麼？"
+  },
+  {
+   "start": 1490.62,
+   "end": 1492.66,
+   "speaker": "Kalan",
+   "text": "好像差不多這樣了。"
+  },
+  {
+   "start": 1494.26,
+   "end": 1494.82,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1495.54,
+   "end": 1497.68,
+   "speaker": "Kalan",
+   "text": "那我來做個總結。"
+  },
+  {
+   "start": 1498.6,
+   "end": 1503.78,
+   "speaker": "Kalan",
+   "text": "那關於退休生活的討論，我們今天就先討論到這邊吧。"
+  },
+  {
+   "start": 1504.74,
+   "end": 1507.3,
+   "speaker": "Kalan",
+   "text": "今天的節目就先到這邊結束囉，"
+  },
+  {
+   "start": 1507.3,
+   "end": 1508.88,
+   "speaker": "Kalan",
+   "text": "喜歡的話歡迎訂閱、分享，"
+  },
+  {
+   "start": 1508.88,
+   "end": 1510.1,
+   "speaker": "Kalan",
+   "text": "如果有任何回饋的話，"
+  },
+  {
+   "start": 1510.1,
+   "end": 1512.86,
+   "speaker": "Kalan",
+   "text": "可以透過表單或寄信給我們喔。"
+  },
+  {
+   "start": 1512.86,
+   "end": 1513.48,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 1513.48,
+   "end": 1514.18,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 1514.91,
+   "end": 1516.1,
+   "speaker": "Kalan",
+   "text": "我們下次見，"
+  },
+  {
+   "start": 1516.1,
+   "end": 1516.8,
+   "speaker": "Kalan",
+   "text": "拜拜。"
+  }
+ ]
+}

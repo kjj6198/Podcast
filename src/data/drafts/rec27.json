@@ -1,0 +1,4146 @@
+{
+ "recording": "rec27",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 分享自己工作型態轉向接案的原因，從日本軟體業的下請結構談起，說明請負與準委任兩種契約的差異。接著和 Mooly 聊個人事業主在保險、稅金、經費上要付的代價，以及接案風險、市場行情和入行管道。",
+  "points": [
+   "在日本接案通常要先有永住，派遣則不能自己選擇客戶。",
+   "日本的 SIer 下請結構把定需求和實作的人分開，規格又早早定死，這是日本軟體常常不好用的原因之一。",
+   "請負契約要對成果負責，也要承擔契約不適合責任；準委任按工時計酬，不對成果負責，所以自由接案者大多選準委任。",
+   "改當個人事業主會失去雇用保險、有休和薪水扣除額，國民健保也比較貴，營收超過 1000 萬還要繳消費稅。",
+   "報經費只是用大約 33% 的稅率折扣買東西，不是不用花錢；房租、水電可以用家事按分的比例列入經費。",
+   "時薪行情大約是新手 3000、senior 5000、tech lead 8000 以上、fractional CTO 1 萬；剛起步建議透過 Findy、レバテック 等 agent 接案，但會被抽成約 20%。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與日本接案門檻"
+   },
+   {
+    "start": 94.0,
+    "title": "日本的下請結構與 SIer"
+   },
+   {
+    "start": 396.0,
+    "title": "請負與準委任契約"
+   },
+   {
+    "start": 782.0,
+    "title": "個人事業主的代價"
+   },
+   {
+    "start": 1098.0,
+    "title": "經費與家事按分"
+   },
+   {
+    "start": 1441.0,
+    "title": "接案風險與適合對象"
+   },
+   {
+    "start": 1713.0,
+    "title": "市場行情與熱門技術"
+   },
+   {
+    "start": 2202.0,
+    "title": "接案平台與結尾"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 1.86,
+   "speaker": "Kalan",
+   "text": "Hello，大家好，我是 Kalan。"
+  },
+  {
+   "start": 1.86,
+   "end": 2.52,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.28,
+   "end": 5.92,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 7.6,
+   "end": 9.62,
+   "speaker": "Kalan",
+   "text": "今天呢，要來聊，"
+  },
+  {
+   "start": 12.32,
+   "end": 17.72,
+   "speaker": "Kalan",
+   "text": "我最近的，算是一些工作型態的改變吧，"
+  },
+  {
+   "start": 17.72,
+   "end": 21.06,
+   "speaker": "Kalan",
+   "text": "也順便來聊一下日本的接案。"
+  },
+  {
+   "start": 21.06,
+   "end": 26.06,
+   "speaker": "Kalan",
+   "text": "欸 Mooly，你還記得我之前有跟你聊過個人事業主嗎？"
+  },
+  {
+   "start": 26.06,
+   "end": 27.24,
+   "speaker": "Mooly",
+   "text": "有，大概有聽到。"
+  },
+  {
+   "start": 27.98,
+   "end": 28.28,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 28.28,
+   "end": 29.62,
+   "speaker": "Kalan",
+   "text": "但我覺得，"
+  },
+  {
+   "start": 31.48,
+   "end": 36.66,
+   "speaker": "Kalan",
+   "text": "日本接案，它比較少外國人在討論這件事，"
+  },
+  {
+   "start": 36.66,
+   "end": 39.2,
+   "speaker": "Kalan",
+   "text": "主要有一個蠻大的原因就是，"
+  },
+  {
+   "start": 40.04,
+   "end": 43.56,
+   "speaker": "Kalan",
+   "text": "你大概需要先有永住，你才有辦法接案，"
+  },
+  {
+   "start": 44.04,
+   "end": 47.22,
+   "speaker": "Mooly",
+   "text": "對，不然你的工作簽證沒辦法做這個。"
+  },
+  {
+   "start": 47.76,
+   "end": 48.28,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 48.28,
+   "end": 51.58,
+   "speaker": "Kalan",
+   "text": "那有一個型態上會比較接近，"
+  },
+  {
+   "start": 51.58,
+   "end": 53.72,
+   "speaker": "Kalan",
+   "text": "也可能也不算接近了，"
+  },
+  {
+   "start": 53.72,
+   "end": 54.74,
+   "speaker": "Kalan",
+   "text": "叫派遣。"
+  },
+  {
+   "start": 56.92,
+   "end": 57.44,
+   "speaker": "Kalan",
+   "text": "你是，"
+  },
+  {
+   "start": 57.44,
+   "end": 60.66,
+   "speaker": "Kalan",
+   "text": "你的工作簽證可能是在派遣公司上面，"
+  },
+  {
+   "start": 61.08,
+   "end": 65.46,
+   "speaker": "Kalan",
+   "text": "那等於說派遣公司就把你派到各個現場去，"
+  },
+  {
+   "start": 66.02,
+   "end": 72.16,
+   "speaker": "Kalan",
+   "text": "那只是說，它跟接案差別很大的地方就是，你不能自己選擇你要的客戶是誰，"
+  },
+  {
+   "start": 72.16,
+   "end": 74.54,
+   "speaker": "Mooly",
+   "text": "對，他叫你去你就只能去。"
+  },
+  {
+   "start": 75.76,
+   "end": 76.2,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 77.96,
+   "end": 82.96,
+   "speaker": "Kalan",
+   "text": "那我們就先來聊聊為什麼我想要開始接案好了。"
+  },
+  {
+   "start": 86.91,
+   "end": 89.83,
+   "speaker": "Kalan",
+   "text": "我想要開始接案的原因是，"
+  },
+  {
+   "start": 91.15,
+   "end": 92.89,
+   "speaker": "Kalan",
+   "text": "算是體驗吧，"
+  },
+  {
+   "start": 92.89,
+   "end": 93.79,
+   "speaker": "Kalan",
+   "text": "我想要看看，"
+  },
+  {
+   "start": 93.79,
+   "end": 100.25,
+   "speaker": "Kalan",
+   "text": "因為日本它比較有名的是下請結構。"
+  },
+  {
+   "start": 100.87,
+   "end": 102.77,
+   "speaker": "Kalan",
+   "text": "那什麼是下請結構呢？"
+  },
+  {
+   "start": 102.77,
+   "end": 109.87,
+   "speaker": "Kalan",
+   "text": "在日本，他們的軟體開發的結構跟其他國家比起來，有一些比較不一樣的地方，"
+  },
+  {
+   "start": 110.43,
+   "end": 111.53,
+   "speaker": "Kalan",
+   "text": "他們會，"
+  },
+  {
+   "start": 112.25,
+   "end": 113.67,
+   "speaker": "Kalan",
+   "text": "主要可以分成，"
+  },
+  {
+   "start": 114.27,
+   "end": 115.49,
+   "speaker": "Kalan",
+   "text": "自社開發，"
+  },
+  {
+   "start": 115.49,
+   "end": 119.01,
+   "speaker": "Kalan",
+   "text": "就是自己公司開發的產品，"
+  },
+  {
+   "start": 119.01,
+   "end": 120.49,
+   "speaker": "Kalan",
+   "text": "跟這個，"
+  },
+  {
+   "start": 121.12,
+   "end": 121.59,
+   "speaker": "Kalan",
+   "text": "受託，"
+  },
+  {
+   "start": 122.11,
+   "end": 123.21,
+   "speaker": "Kalan",
+   "text": "就是說委託，"
+  },
+  {
+   "start": 123.84,
+   "end": 125.59,
+   "speaker": "Kalan",
+   "text": "你可能有一個想要設計的系統，"
+  },
+  {
+   "start": 125.59,
+   "end": 128.39,
+   "speaker": "Kalan",
+   "text": "你委託給其他公司去做。"
+  },
+  {
+   "start": 129.65,
+   "end": 132.47,
+   "speaker": "Kalan",
+   "text": "那這個背景是來自於說，"
+  },
+  {
+   "start": 133.03,
+   "end": 136.87,
+   "speaker": "Kalan",
+   "text": "有些公司他們並沒有 IT 部門，"
+  },
+  {
+   "start": 137.63,
+   "end": 140.41,
+   "speaker": "Kalan",
+   "text": "所以就只好外包給別人這樣子。"
+  },
+  {
+   "start": 142.13,
+   "end": 145.95,
+   "speaker": "Kalan",
+   "text": "那外包給別人這件事情，也有一些結構存在，"
+  },
+  {
+   "start": 145.95,
+   "end": 147.21,
+   "speaker": "Kalan",
+   "text": "比如說最上層的，"
+  },
+  {
+   "start": 147.21,
+   "end": 150.11,
+   "speaker": "Kalan",
+   "text": "他會負責跟你溝通你的需求，"
+  },
+  {
+   "start": 151.29,
+   "end": 152.79,
+   "speaker": "Kalan",
+   "text": "他會給你一個架構，"
+  },
+  {
+   "start": 153.29,
+   "end": 156.63,
+   "speaker": "Kalan",
+   "text": "然後他們會再把這個架構寫好了，"
+  },
+  {
+   "start": 156.63,
+   "end": 159.25,
+   "speaker": "Kalan",
+   "text": "或者說他把這個需求寫好了，"
+  },
+  {
+   "start": 159.71,
+   "end": 160.49,
+   "speaker": "Kalan",
+   "text": "規格寫好，"
+  },
+  {
+   "start": 160.49,
+   "end": 162.51,
+   "speaker": "Kalan",
+   "text": "再外包給下一層。"
+  },
+  {
+   "start": 162.51,
+   "end": 164.51,
+   "speaker": "Kalan",
+   "text": "那這個最上層的這個呢，"
+  },
+  {
+   "start": 165.01,
+   "end": 167.65,
+   "speaker": "Kalan",
+   "text": "通常就叫做 SI，"
+  },
+  {
+   "start": 169.59,
+   "end": 170.63,
+   "speaker": "Kalan",
+   "text": "SIer。"
+  },
+  {
+   "start": 174.13,
+   "end": 180.03,
+   "speaker": "Kalan",
+   "text": "那比較有名的 SIer，像是這種 NTT 或是富士通，"
+  },
+  {
+   "start": 180.59,
+   "end": 183.51,
+   "speaker": "Kalan",
+   "text": "他們就是比較有名的這種 SIer。"
+  },
+  {
+   "start": 185.24,
+   "end": 186.82,
+   "speaker": "Kalan",
+   "text": "那他們外包給誰呢？"
+  },
+  {
+   "start": 186.82,
+   "end": 190.04,
+   "speaker": "Kalan",
+   "text": "就負責寫程式的這群人，就叫 SE。"
+  },
+  {
+   "start": 195.03,
+   "end": 197.21,
+   "speaker": "Kalan",
+   "text": "但 SE 它有一個，"
+  },
+  {
+   "start": 198.17,
+   "end": 199.47,
+   "speaker": "Kalan",
+   "text": "也算是，"
+  },
+  {
+   "start": 200.61,
+   "end": 204.53,
+   "speaker": "Kalan",
+   "text": "這個業界，或者說這個結構上一些比較特別的生態。"
+  },
+  {
+   "start": 204.53,
+   "end": 209.17,
+   "speaker": "Kalan",
+   "text": "因為負責寫程式的就會是 SE 嘛，"
+  },
+  {
+   "start": 209.89,
+   "end": 211.05,
+   "speaker": "Kalan",
+   "text": "那等於說，"
+  },
+  {
+   "start": 212.49,
+   "end": 215.23,
+   "speaker": "Kalan",
+   "text": "你是在金字塔比較底層這邊，"
+  },
+  {
+   "start": 215.23,
+   "end": 219.19,
+   "speaker": "Kalan",
+   "text": "那通常它就是一個人力的買賣，"
+  },
+  {
+   "start": 220.11,
+   "end": 225.25,
+   "speaker": "Kalan",
+   "text": "所以它會有，第一個就是你的單價就已經會被先剝了幾層，"
+  },
+  {
+   "start": 225.25,
+   "end": 227.57,
+   "speaker": "Kalan",
+   "text": "第二個就是因為長期，"
+  },
+  {
+   "start": 228.23,
+   "end": 229.09,
+   "speaker": "Kalan",
+   "text": "你可能會"
+  },
+  {
+   "start": 229.09,
+   "end": 231.21,
+   "speaker": "Kalan",
+   "text": "很缺人手的關係，所以"
+  },
+  {
+   "start": 231.21,
+   "end": 236.25,
+   "speaker": "Kalan",
+   "text": "它就會導致可能一些沒有經驗的人，或是說"
+  },
+  {
+   "start": 236.25,
+   "end": 238.15,
+   "speaker": "Kalan",
+   "text": "可能寫程式沒有那麼厲害的人，"
+  },
+  {
+   "start": 238.15,
+   "end": 241.05,
+   "speaker": "Kalan",
+   "text": "他也可以進到這個產業來"
+  },
+  {
+   "start": 241.73,
+   "end": 243.53,
+   "speaker": "Kalan",
+   "text": "寫程式這樣子。"
+  },
+  {
+   "start": 244.29,
+   "end": 248.05,
+   "speaker": "Kalan",
+   "text": "好，那這個綜合下來的結果就是，有時候你會看到"
+  },
+  {
+   "start": 248.67,
+   "end": 252.31,
+   "speaker": "Kalan",
+   "text": "這個日本的軟體怎麼感覺很難用。"
+  },
+  {
+   "start": 254.33,
+   "end": 258.55,
+   "speaker": "Kalan",
+   "text": "那第一個就是 SIer，它負責定需求的那個人"
+  },
+  {
+   "start": 258.55,
+   "end": 261.85,
+   "speaker": "Kalan",
+   "text": "跟實作的那個人是完全不同的，"
+  },
+  {
+   "start": 262.43,
+   "end": 265.87,
+   "speaker": "Kalan",
+   "text": "不同的團隊也好，或是說不同的公司也好。"
+  },
+  {
+   "start": 266.67,
+   "end": 267.85,
+   "speaker": "Kalan",
+   "text": "再來第二個就是，"
+  },
+  {
+   "start": 267.85,
+   "end": 269.99,
+   "speaker": "Kalan",
+   "text": "通常這個結構下，"
+  },
+  {
+   "start": 269.99,
+   "end": 275.33,
+   "speaker": "Kalan",
+   "text": "他們發包出來的需求跟規格就是已經定死了，"
+  },
+  {
+   "start": 275.33,
+   "end": 278.49,
+   "speaker": "Kalan",
+   "text": "所以就是你後來發現你想要改動需求，"
+  },
+  {
+   "start": 278.49,
+   "end": 280.23,
+   "speaker": "Kalan",
+   "text": "可能很難去做。"
+  },
+  {
+   "start": 281.29,
+   "end": 282.49,
+   "speaker": "Kalan",
+   "text": "所以有時候就是"
+  },
+  {
+   "start": 282.49,
+   "end": 284.99,
+   "speaker": "Kalan",
+   "text": "把規格實作出來就沒了。"
+  },
+  {
+   "start": 285.87,
+   "end": 287.79,
+   "speaker": "Kalan",
+   "text": "我覺得要把實作，"
+  },
+  {
+   "start": 287.79,
+   "end": 293.03,
+   "speaker": "Kalan",
+   "text": "要把規格實作出來這件事情是相對很簡單的。"
+  },
+  {
+   "start": 293.03,
+   "end": 294.89,
+   "speaker": "Kalan",
+   "text": "就舉一個最簡單的例子好了，"
+  },
+  {
+   "start": 295.75,
+   "end": 300.19,
+   "speaker": "Kalan",
+   "text": "我要在這個網頁的這個地方加入一個按鈕，"
+  },
+  {
+   "start": 300.71,
+   "end": 304.69,
+   "speaker": "Kalan",
+   "text": "它點擊了之後可能可以做某些事好了。"
+  },
+  {
+   "start": 305.23,
+   "end": 305.71,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 305.71,
+   "end": 307.31,
+   "speaker": "Kalan",
+   "text": "那它的需求可能就是到這邊。"
+  },
+  {
+   "start": 308.45,
+   "end": 310.47,
+   "speaker": "Kalan",
+   "text": "可是一個最簡單的想法就是說，"
+  },
+  {
+   "start": 310.47,
+   "end": 314.59,
+   "speaker": "Kalan",
+   "text": "好，那我就直接用 div 加一個 onClick 事件，"
+  },
+  {
+   "start": 315.25,
+   "end": 316.97,
+   "speaker": "Kalan",
+   "text": "我是不是就可以做到同樣的需求？"
+  },
+  {
+   "start": 316.97,
+   "end": 321.07,
+   "speaker": "Kalan",
+   "text": "我可以不需要用那個 button 的標籤。"
+  },
+  {
+   "start": 323.13,
+   "end": 324.99,
+   "speaker": "Kalan",
+   "text": "但是你會說：「欸對啊，"
+  },
+  {
+   "start": 324.99,
+   "end": 326.59,
+   "speaker": "Kalan",
+   "text": "啊行為不是都一樣嗎？」"
+  },
+  {
+   "start": 327.13,
+   "end": 331.33,
+   "speaker": "Kalan",
+   "text": "但是可能比較有經驗的前端工程師，他就可以跟你說，"
+  },
+  {
+   "start": 331.33,
+   "end": 334.25,
+   "speaker": "Kalan",
+   "text": "欸，為什麼這兩者是有差，而且差別蠻大的。"
+  },
+  {
+   "start": 335.85,
+   "end": 342.09,
+   "speaker": "Kalan",
+   "text": "那我覺得這些小小的地方累積起來，就會變成為什麼那麼難用的原因，"
+  },
+  {
+   "start": 342.09,
+   "end": 342.61,
+   "speaker": "Kalan",
+   "text": "以及，"
+  },
+  {
+   "start": 343.13,
+   "end": 344.33,
+   "speaker": "Kalan",
+   "text": "我想可能也是為什麼"
+  },
+  {
+   "start": 344.87,
+   "end": 346.33,
+   "speaker": "Kalan",
+   "text": "常常在日本看到"
+  },
+  {
+   "start": 346.33,
+   "end": 349.43,
+   "speaker": "Kalan",
+   "text": "app 都是直接給你一個 WebView 這樣子。"
+  },
+  {
+   "start": 351.89,
+   "end": 354.07,
+   "speaker": "Mooly",
+   "text": "但這個在規格裡，"
+  },
+  {
+   "start": 354.07,
+   "end": 356.43,
+   "speaker": "Mooly",
+   "text": "第一步不會定好嗎？"
+  },
+  {
+   "start": 356.43,
+   "end": 358.77,
+   "speaker": "Mooly",
+   "text": "不會詳細到這種程度嗎？"
+  },
+  {
+   "start": 361.11,
+   "end": 362.91,
+   "speaker": "Kalan",
+   "text": "我覺得要看。"
+  },
+  {
+   "start": 363.67,
+   "end": 367.89,
+   "speaker": "Kalan",
+   "text": "最上層是 SIer，所以就要看那個 SIer 的 level 如何，"
+  },
+  {
+   "start": 369.69,
+   "end": 374.77,
+   "speaker": "Kalan",
+   "text": "而且通常發包給 SIer 的那個公司，"
+  },
+  {
+   "start": 374.77,
+   "end": 376.63,
+   "speaker": "Kalan",
+   "text": "可能也不是很懂的人，"
+  },
+  {
+   "start": 376.63,
+   "end": 381.47,
+   "speaker": "Kalan",
+   "text": "所以等於說規格開出來，他們可能也沒辦法去驗證。"
+  },
+  {
+   "start": 384.61,
+   "end": 388.03,
+   "speaker": "Kalan",
+   "text": "那這就是我為什麼會想要開始接案的原因。"
+  },
+  {
+   "start": 388.46,
+   "end": 393.01,
+   "speaker": "Kalan",
+   "text": "那另外一個原因就是，我覺得相對自由一點吧，"
+  },
+  {
+   "start": 393.01,
+   "end": 395.69,
+   "speaker": "Kalan",
+   "text": "跟你要承擔的責任。"
+  },
+  {
+   "start": 396.14,
+   "end": 400.53,
+   "speaker": "Kalan",
+   "text": "這邊就帶到這個接案的形式，"
+  },
+  {
+   "start": 400.53,
+   "end": 404.03,
+   "speaker": "Kalan",
+   "text": "通常會有兩個契約的型態，"
+  },
+  {
+   "start": 404.89,
+   "end": 407.03,
+   "speaker": "Kalan",
+   "text": "一種叫做請負，"
+  },
+  {
+   "start": 408.93,
+   "end": 414.87,
+   "speaker": "Kalan",
+   "text": "請負是指說，好，我今天我想要做 xxx 系統好了，"
+  },
+  {
+   "start": 415.53,
+   "end": 422.55,
+   "speaker": "Kalan",
+   "text": "那我就把這個我要做 xxx 系統的這一個需求跟你說，"
+  },
+  {
+   "start": 422.55,
+   "end": 424.45,
+   "speaker": "Kalan",
+   "text": "我要有這些東西，"
+  },
+  {
+   "start": 425.01,
+   "end": 427.35,
+   "speaker": "Kalan",
+   "text": "可能你們約定好在什麼時候付錢，"
+  },
+  {
+   "start": 427.35,
+   "end": 429.11,
+   "speaker": "Kalan",
+   "text": "約定好在什麼時候交付，"
+  },
+  {
+   "start": 429.11,
+   "end": 433.23,
+   "speaker": "Kalan",
+   "text": "對方就會再把這個酬勞交給你。"
+  },
+  {
+   "start": 433.23,
+   "end": 434.47,
+   "speaker": "Kalan",
+   "text": "這是第一種。"
+  },
+  {
+   "start": 434.47,
+   "end": 436.15,
+   "speaker": "Kalan",
+   "text": "第二種叫做準委任。"
+  },
+  {
+   "start": 437.61,
+   "end": 450.06,
+   "speaker": "Kalan",
+   "text": "所謂的準委任是對方委託你去做屬於你的一些專業的內容，"
+  },
+  {
+   "start": 450.06,
+   "end": 456.38,
+   "speaker": "Kalan",
+   "text": "你承諾你會做這些你們約定的所謂的專業的內容，"
+  },
+  {
+   "start": 456.38,
+   "end": 458.06,
+   "speaker": "Kalan",
+   "text": "然後你們也會產生一些業務。"
+  },
+  {
+   "start": 459.98,
+   "end": 463.16,
+   "speaker": "Kalan",
+   "text": "那這兩個聽起來有點抽象，我等一下來做舉例好了。"
+  },
+  {
+   "start": 463.94,
+   "end": 465.2,
+   "speaker": "Kalan",
+   "text": "以請負來說，"
+  },
+  {
+   "start": 465.2,
+   "end": 468.18,
+   "speaker": "Kalan",
+   "text": "最常見的就是蓋房子這件事情。"
+  },
+  {
+   "start": 470.9,
+   "end": 475.7,
+   "speaker": "Kalan",
+   "text": "當然你們可能會去規定說要有什麼、要達到什麼條件等等的，"
+  },
+  {
+   "start": 475.7,
+   "end": 478.76,
+   "speaker": "Kalan",
+   "text": "但它可能不會規定你的細部大概要怎麼做，"
+  },
+  {
+   "start": 479.44,
+   "end": 482.78,
+   "speaker": "Kalan",
+   "text": "但反正到時候你就是要生出一個房子出來就對了。"
+  },
+  {
+   "start": 484.94,
+   "end": 490.28,
+   "speaker": "Kalan",
+   "text": "那這個準委任有點像是台灣僱傭跟承攬"
+  },
+  {
+   "start": 490.28,
+   "end": 492.74,
+   "speaker": "Mooly",
+   "text": "的"
+  },
+  {
+   "start": 492.74,
+   "end": 494.08,
+   "speaker": "Kalan",
+   "text": "一些差距。"
+  },
+  {
+   "start": 494.08,
+   "end": 495.36,
+   "speaker": "Kalan",
+   "text": "委任，"
+  },
+  {
+   "start": 497.08,
+   "end": 499.16,
+   "speaker": "Kalan",
+   "text": "是我不會對成果負責，"
+  },
+  {
+   "start": 499.16,
+   "end": 503.44,
+   "speaker": "Kalan",
+   "text": "我只對我承諾的專業的業務做負責。"
+  },
+  {
+   "start": 504.78,
+   "end": 507.06,
+   "speaker": "Kalan",
+   "text": "它最大的特色就是，"
+  },
+  {
+   "start": 508.48,
+   "end": 512.62,
+   "speaker": "Kalan",
+   "text": "它會跟正式僱用有一點點像。"
+  },
+  {
+   "start": 513.06,
+   "end": 514.32,
+   "speaker": "Kalan",
+   "text": "什麼意思呢？"
+  },
+  {
+   "start": 515.04,
+   "end": 516.26,
+   "speaker": "Kalan",
+   "text": "比如說業主，"
+  },
+  {
+   "start": 516.78,
+   "end": 521.0,
+   "speaker": "Kalan",
+   "text": "他其實是沒有辦法去指揮你要做什麼工作的，"
+  },
+  {
+   "start": 521.54,
+   "end": 523.14,
+   "speaker": "Kalan",
+   "text": "他不能直接指示你。"
+  },
+  {
+   "start": 524.38,
+   "end": 529.0,
+   "speaker": "Kalan",
+   "text": "所以你們的契約可能規定的業務內容就會是說，好，"
+  },
+  {
+   "start": 529.0,
+   "end": 533.08,
+   "speaker": "Kalan",
+   "text": "我有這個開發的業務，我要交給你來做這樣子。"
+  },
+  {
+   "start": 533.08,
+   "end": 536.04,
+   "speaker": "Kalan",
+   "text": "那你有去履行這個開發，"
+  },
+  {
+   "start": 536.04,
+   "end": 542.66,
+   "speaker": "Kalan",
+   "text": "依照你的專業開發業務的這個承諾這樣子，你要去履行。"
+  },
+  {
+   "start": 543.36,
+   "end": 547.28,
+   "speaker": "Kalan",
+   "text": "那你也不可以去明定他的工作時間，"
+  },
+  {
+   "start": 550.94,
+   "end": 553.82,
+   "speaker": "Kalan",
+   "text": "但通常就是合約上會寫說，"
+  },
+  {
+   "start": 553.82,
+   "end": 555.44,
+   "speaker": "Kalan",
+   "text": "我們預期你，"
+  },
+  {
+   "start": 555.44,
+   "end": 562.66,
+   "speaker": "Kalan",
+   "text": "比如說一個月會有一個 160 個小時的產出這樣子。"
+  },
+  {
+   "start": 565.9,
+   "end": 570.06,
+   "speaker": "Kalan",
+   "text": "所以他們兩個最大的差異大概就是說，"
+  },
+  {
+   "start": 572.68,
+   "end": 578.0,
+   "speaker": "Kalan",
+   "text": "請負契約它負責的是你要把成果完成，"
+  },
+  {
+   "start": 579.38,
+   "end": 581.04,
+   "speaker": "Kalan",
+   "text": "你要去交付那個成果。"
+  },
+  {
+   "start": 581.04,
+   "end": 583.84,
+   "speaker": "Kalan",
+   "text": "那準委任契約它是比較像是過程，"
+  },
+  {
+   "start": 583.84,
+   "end": 585.56,
+   "speaker": "Kalan",
+   "text": "好，我要完成這成果物，"
+  },
+  {
+   "start": 586.06,
+   "end": 588.46,
+   "speaker": "Kalan",
+   "text": "那中間會發生一些業務跟開發，"
+  },
+  {
+   "start": 588.46,
+   "end": 591.86,
+   "speaker": "Kalan",
+   "text": "你要去完成這些業務，"
+  },
+  {
+   "start": 591.86,
+   "end": 594.12,
+   "speaker": "Kalan",
+   "text": "但是你不會負責你的成果。"
+  },
+  {
+   "start": 594.92,
+   "end": 597.16,
+   "speaker": "Kalan",
+   "text": "報酬的發生時間點也不一樣，"
+  },
+  {
+   "start": 597.16,
+   "end": 601.16,
+   "speaker": "Kalan",
+   "text": "請負契約通常會是在你的成果交付之後才給你，"
+  },
+  {
+   "start": 601.72,
+   "end": 602.74,
+   "speaker": "Kalan",
+   "text": "但準委任，"
+  },
+  {
+   "start": 602.74,
+   "end": 607.42,
+   "speaker": "Kalan",
+   "text": "好，那你一個月 100 做這個時數，好，那我給你這樣的錢這樣子。"
+  },
+  {
+   "start": 610.76,
+   "end": 614.04,
+   "speaker": "Kalan",
+   "text": "請負契約是不需要有進度報告的義務，"
+  },
+  {
+   "start": 614.54,
+   "end": 616.78,
+   "speaker": "Kalan",
+   "text": "那準委任契約的話是有的。"
+  },
+  {
+   "start": 618.36,
+   "end": 621.06,
+   "speaker": "Kalan",
+   "text": "再來另外一個非常大的差別就是，"
+  },
+  {
+   "start": 621.92,
+   "end": 623.36,
+   "speaker": "Kalan",
+   "text": "這叫瑕疵擔保，"
+  },
+  {
+   "start": 624.38,
+   "end": 630.6,
+   "speaker": "Kalan",
+   "text": "日本之前有改正這個法律，叫做契約不適合責任。"
+  },
+  {
+   "start": 631.16,
+   "end": 633.76,
+   "speaker": "Kalan",
+   "text": "你請負契約交付了一個系統，結果有 bug，"
+  },
+  {
+   "start": 633.76,
+   "end": 637.24,
+   "speaker": "Kalan",
+   "text": "對方是可以說，好，你有這個 bug，你要免費幫我修到好。"
+  },
+  {
+   "start": 638.28,
+   "end": 641.16,
+   "speaker": "Kalan",
+   "text": "但準委任契約是沒有這個東西的。"
+  },
+  {
+   "start": 643.66,
+   "end": 644.14,
+   "speaker": "Kalan",
+   "text": "然後，"
+  },
+  {
+   "start": 647.5,
+   "end": 649.3,
+   "speaker": "Kalan",
+   "text": "我剛剛講的那個指揮，"
+  },
+  {
+   "start": 649.3,
+   "end": 657.96,
+   "speaker": "Kalan",
+   "text": "就是說對方發包給你，然後指揮的這件事情，是請負契約跟準委任契約他們都不能直接指揮，"
+  },
+  {
+   "start": 658.56,
+   "end": 660.34,
+   "speaker": "Kalan",
+   "text": "我剛剛這邊有講錯。"
+  },
+  {
+   "start": 661.06,
+   "end": 662.32,
+   "speaker": "Kalan",
+   "text": "對，那大概是這樣。"
+  },
+  {
+   "start": 663.48,
+   "end": 664.78,
+   "speaker": "Kalan",
+   "text": "請負契約的話，"
+  },
+  {
+   "start": 664.78,
+   "end": 666.56,
+   "speaker": "Kalan",
+   "text": "可以取消契約，"
+  },
+  {
+   "start": 666.56,
+   "end": 669.06,
+   "speaker": "Kalan",
+   "text": "但是要付賠償金。"
+  },
+  {
+   "start": 669.68,
+   "end": 673.48,
+   "speaker": "Kalan",
+   "text": "但是準委任契約的話，就是雙方都可以直接解除這樣子。"
+  },
+  {
+   "start": 676.34,
+   "end": 682.5,
+   "speaker": "Mooly",
+   "text": "所以聽起來請負契約更有保障一點嗎？"
+  },
+  {
+   "start": 682.5,
+   "end": 685.34,
+   "speaker": "Mooly",
+   "text": "因為是保障成果，但準委任更彈性嗎？"
+  },
+  {
+   "start": 685.34,
+   "end": 688.98,
+   "speaker": "Mooly",
+   "text": "因為你就是雇一個人，然後幫你做事情。"
+  },
+  {
+   "start": 689.94,
+   "end": 692.22,
+   "speaker": "Kalan",
+   "text": "以發包者的角度來講，"
+  },
+  {
+   "start": 692.76,
+   "end": 696.06,
+   "speaker": "Kalan",
+   "text": "請負契約是一個更有保障的，"
+  },
+  {
+   "start": 696.06,
+   "end": 698.9,
+   "speaker": "Kalan",
+   "text": "但在實務上，"
+  },
+  {
+   "start": 699.3,
+   "end": 702.38,
+   "speaker": "Kalan",
+   "text": "你不太會看到跟個人去簽"
+  },
+  {
+   "start": 702.38,
+   "end": 703.88,
+   "speaker": "Kalan",
+   "text": "請負契約。"
+  },
+  {
+   "start": 703.88,
+   "end": 706.22,
+   "speaker": "Kalan",
+   "text": "但是反過來講，"
+  },
+  {
+   "start": 706.22,
+   "end": 708.22,
+   "speaker": "Kalan",
+   "text": "如果你是一個自由接案者，"
+  },
+  {
+   "start": 708.22,
+   "end": 710.68,
+   "speaker": "Kalan",
+   "text": "請負契約就是一個地雷，"
+  },
+  {
+   "start": 712.14,
+   "end": 716.8,
+   "speaker": "Kalan",
+   "text": "所以基本上大家都會選擇準委任這樣子。"
+  },
+  {
+   "start": 716.8,
+   "end": 723.2,
+   "speaker": "Mooly",
+   "text": "像你剛剛講的，因為類似就給你一個東西做，你就算工時，做多少算多少這種感覺。"
+  },
+  {
+   "start": 725.16,
+   "end": 726.76,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 733.13,
+   "end": 737.29,
+   "speaker": "Kalan",
+   "text": "那它會有一個蠻有趣的現象，"
+  },
+  {
+   "start": 739.39,
+   "end": 743.99,
+   "speaker": "Kalan",
+   "text": "因為發包的人他其實並不能直接指揮你，"
+  },
+  {
+   "start": 744.65,
+   "end": 746.85,
+   "speaker": "Kalan",
+   "text": "或是說直接給你指示這樣子。"
+  },
+  {
+   "start": 747.59,
+   "end": 750.61,
+   "speaker": "Kalan",
+   "text": "那當然這在實務上，不是說「好，"
+  },
+  {
+   "start": 751.35,
+   "end": 754.69,
+   "speaker": "Kalan",
+   "text": "請你接下來，我們要開發這個功能，"
+  },
+  {
+   "start": 754.69,
+   "end": 756.77,
+   "speaker": "Kalan",
+   "text": "然後可能要跑這個 sprint」，"
+  },
+  {
+   "start": 756.77,
+   "end": 760.17,
+   "speaker": "Kalan",
+   "text": "不是說你連這個指揮也不聽嘛。"
+  },
+  {
+   "start": 760.17,
+   "end": 762.65,
+   "speaker": "Kalan",
+   "text": "因為雖然說在法律上你可以不聽，"
+  },
+  {
+   "start": 762.65,
+   "end": 768.69,
+   "speaker": "Kalan",
+   "text": "但對方可以解釋成說你並沒有這樣的專業，"
+  },
+  {
+   "start": 770.27,
+   "end": 773.83,
+   "speaker": "Kalan",
+   "text": "導致了這個業務並沒有順利地進行，"
+  },
+  {
+   "start": 774.63,
+   "end": 776.51,
+   "speaker": "Kalan",
+   "text": "你的契約可能很快就沒了這樣子。"
+  },
+  {
+   "start": 782.1,
+   "end": 783.8,
+   "speaker": "Kalan",
+   "text": "我接下來來講講，"
+  },
+  {
+   "start": 783.8,
+   "end": 786.12,
+   "speaker": "Kalan",
+   "text": "假設你是要走這個接案形式，"
+  },
+  {
+   "start": 786.63,
+   "end": 789.7,
+   "speaker": "Kalan",
+   "text": "你是一個個人事業主，然後你接了準委任開發，"
+  },
+  {
+   "start": 790.3,
+   "end": 792.44,
+   "speaker": "Kalan",
+   "text": "你會面臨怎樣的代價？"
+  },
+  {
+   "start": 792.44,
+   "end": 794.76,
+   "speaker": "Kalan",
+   "text": "那這個我們之前也稍微講過，"
+  },
+  {
+   "start": 794.76,
+   "end": 796.38,
+   "speaker": "Kalan",
+   "text": "那我這邊再快速帶過一次。"
+  },
+  {
+   "start": 796.94,
+   "end": 797.36,
+   "speaker": "Kalan",
+   "text": "第一個，"
+  },
+  {
+   "start": 797.81,
+   "end": 799.38,
+   "speaker": "Kalan",
+   "text": "你沒有雇用保險了。"
+  },
+  {
+   "start": 800.5,
+   "end": 803.28,
+   "speaker": "Kalan",
+   "text": "雇用保險其實是一個很棒的東西喔，"
+  },
+  {
+   "start": 804.06,
+   "end": 808.16,
+   "speaker": "Kalan",
+   "text": "假設你失業了，你是可以領到這個失業給付的，"
+  },
+  {
+   "start": 808.16,
+   "end": 809.84,
+   "speaker": "Mooly",
+   "text": "失業補助金。"
+  },
+  {
+   "start": 810.38,
+   "end": 816.8,
+   "speaker": "Kalan",
+   "text": "你在職的時候，可能出現一些事故，或者是導致你沒辦法去工作的時候，"
+  },
+  {
+   "start": 816.8,
+   "end": 818.22,
+   "speaker": "Kalan",
+   "text": "是會有賠償的，"
+  },
+  {
+   "start": 818.94,
+   "end": 820.66,
+   "speaker": "Kalan",
+   "text": "或是說補助這樣子，"
+  },
+  {
+   "start": 821.48,
+   "end": 825.34,
+   "speaker": "Kalan",
+   "text": "來讓你在沒辦法工作的那段期間是比較好過一點。"
+  },
+  {
+   "start": 826.4,
+   "end": 829.48,
+   "speaker": "Kalan",
+   "text": "好，那假設你變成個人事業主，就沒有了，"
+  },
+  {
+   "start": 829.48,
+   "end": 833.86,
+   "speaker": "Kalan",
+   "text": "因為你不是被雇用的情況了。"
+  },
+  {
+   "start": 835.78,
+   "end": 837.48,
+   "speaker": "Kalan",
+   "text": "再來就是國民健保，"
+  },
+  {
+   "start": 837.48,
+   "end": 839.3,
+   "speaker": "Kalan",
+   "text": "你要保國民健保。"
+  },
+  {
+   "start": 839.3,
+   "end": 844.78,
+   "speaker": "Kalan",
+   "text": "國民健保它的上限其實是比厚生年金高很多的。"
+  },
+  {
+   "start": 847.06,
+   "end": 848.48,
+   "speaker": "Kalan",
+   "text": "Sorry，不是厚生年金，"
+  },
+  {
+   "start": 848.48,
+   "end": 853.46,
+   "speaker": "Kalan",
+   "text": "國民健保要對標的是公司的健保。"
+  },
+  {
+   "start": 854.88,
+   "end": 857.38,
+   "speaker": "Mooly",
+   "text": "它們好像也不是叫國民健保，"
+  },
+  {
+   "start": 857.38,
+   "end": 861.68,
+   "speaker": "Kalan",
+   "text": "假設你是有被雇用的話，那你不是國民健保，你是公司，"
+  },
+  {
+   "start": 861.68,
+   "end": 864.18,
+   "speaker": "Kalan",
+   "text": "可能通常公司會有一些配合的，"
+  },
+  {
+   "start": 864.76,
+   "end": 866.08,
+   "speaker": "Kalan",
+   "text": "算是工會嗎？"
+  },
+  {
+   "start": 866.08,
+   "end": 868.4,
+   "speaker": "Kalan",
+   "text": "你是會用工會上面的健保這樣子。"
+  },
+  {
+   "start": 868.4,
+   "end": 872.22,
+   "speaker": "Kalan",
+   "text": "它的好處就是通常它的級距會比較低一點，"
+  },
+  {
+   "start": 872.22,
+   "end": 874.02,
+   "speaker": "Kalan",
+   "text": "公司會跟你對半分，"
+  },
+  {
+   "start": 874.88,
+   "end": 879.6,
+   "speaker": "Kalan",
+   "text": "所以通常你的健保會比國民健保來得便宜。"
+  },
+  {
+   "start": 879.6,
+   "end": 881.02,
+   "speaker": "Kalan",
+   "text": "假設也是在同樣的收入，"
+  },
+  {
+   "start": 884.04,
+   "end": 886.88,
+   "speaker": "Kalan",
+   "text": "以現在是 2026 年來說，"
+  },
+  {
+   "start": 887.38,
+   "end": 890.58,
+   "speaker": "Kalan",
+   "text": "國民健保上限大概是 90 萬，"
+  },
+  {
+   "start": 891.1,
+   "end": 893.1,
+   "speaker": "Kalan",
+   "text": "你好像超過某一個收入的話，"
+  },
+  {
+   "start": 893.1,
+   "end": 894.98,
+   "speaker": "Kalan",
+   "text": "那你的滿額就是 90。"
+  },
+  {
+   "start": 895.44,
+   "end": 896.54,
+   "speaker": "Mooly",
+   "text": "嗯嗯。"
+  },
+  {
+   "start": 896.54,
+   "end": 902.73,
+   "speaker": "Kalan",
+   "text": "好像是比公司還高的，我記得。"
+  },
+  {
+   "start": 906.06,
+   "end": 908.1,
+   "speaker": "Kalan",
+   "text": "好，那當然國民年金，"
+  },
+  {
+   "start": 908.1,
+   "end": 908.66,
+   "speaker": "Kalan",
+   "text": "啊，sorry，"
+  },
+  {
+   "start": 908.66,
+   "end": 910.46,
+   "speaker": "Kalan",
+   "text": "厚生年金也有差嘛。"
+  },
+  {
+   "start": 911.4,
+   "end": 913.18,
+   "speaker": "Kalan",
+   "text": "但我覺得好像一來一往，"
+  },
+  {
+   "start": 913.76,
+   "end": 915.98,
+   "speaker": "Kalan",
+   "text": "就又會抵銷，我還沒有仔細算。"
+  },
+  {
+   "start": 915.98,
+   "end": 918.06,
+   "speaker": "Kalan",
+   "text": "因為厚生年金是看級距嘛，"
+  },
+  {
+   "start": 919.48,
+   "end": 923.22,
+   "speaker": "Kalan",
+   "text": "但國民年金不是看級距，是每個月固定的，"
+  },
+  {
+   "start": 923.22,
+   "end": 927.4,
+   "speaker": "Mooly",
+   "text": "那可能國民年金應該繳得比較少吧，因為是大家都在繳。"
+  },
+  {
+   "start": 927.4,
+   "end": 930.94,
+   "speaker": "Kalan",
+   "text": "國民年金是每個月大概 1 萬 7 還是 1 萬多，"
+  },
+  {
+   "start": 931.52,
+   "end": 932.96,
+   "speaker": "Kalan",
+   "text": "反正大概是那個金額。"
+  },
+  {
+   "start": 934.1,
+   "end": 934.5,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 937.92,
+   "end": 941.52,
+   "speaker": "Kalan",
+   "text": "你的國民年金是固定的，但是你的國民健保會飆高；"
+  },
+  {
+   "start": 942.72,
+   "end": 947.2,
+   "speaker": "Kalan",
+   "text": "公司的話就是公司的健保跟厚生年金，"
+  },
+  {
+   "start": 948.34,
+   "end": 951.92,
+   "speaker": "Kalan",
+   "text": "所以一來一往好像有可能會差不多，這我有點不確定。"
+  },
+  {
+   "start": 952.88,
+   "end": 955.06,
+   "speaker": "Kalan",
+   "text": "好，再來就是你沒有有休了。"
+  },
+  {
+   "start": 955.06,
+   "end": 956.56,
+   "speaker": "Kalan",
+   "text": "這很簡單啦，"
+  },
+  {
+   "start": 956.56,
+   "end": 958.64,
+   "speaker": "Kalan",
+   "text": "很簡單的道理就是說你有工作，"
+  },
+  {
+   "start": 958.64,
+   "end": 961.0,
+   "speaker": "Kalan",
+   "text": "那你就有錢，那你沒工作你就沒錢這樣。"
+  },
+  {
+   "start": 961.62,
+   "end": 964.14,
+   "speaker": "Kalan",
+   "text": "好，最後一個就是薪水扣除。"
+  },
+  {
+   "start": 964.72,
+   "end": 965.02,
+   "speaker": "Kalan",
+   "text": "就是說，"
+  },
+  {
+   "start": 965.78,
+   "end": 967.7,
+   "speaker": "Kalan",
+   "text": "你如果是一個正社員，"
+  },
+  {
+   "start": 967.7,
+   "end": 972.26,
+   "speaker": "Kalan",
+   "text": "你在做這個稅金計算的時候會有一個扣除額，"
+  },
+  {
+   "start": 973.26,
+   "end": 975.2,
+   "speaker": "Kalan",
+   "text": "那這個扣除額呢，"
+  },
+  {
+   "start": 975.8,
+   "end": 978.72,
+   "speaker": "Kalan",
+   "text": "是因為你是正社員才有的。"
+  },
+  {
+   "start": 978.72,
+   "end": 982.58,
+   "speaker": "Kalan",
+   "text": "假設你是自由接案的話，那你也沒有薪水扣除額了，"
+  },
+  {
+   "start": 982.58,
+   "end": 985.14,
+   "speaker": "Mooly",
+   "text": "它就沒有那項可以扣了，是吧？"
+  },
+  {
+   "start": 985.14,
+   "end": 987.64,
+   "speaker": "Kalan",
+   "text": "這個薪水扣除額我覺得是，"
+  },
+  {
+   "start": 988.24,
+   "end": 990.98,
+   "speaker": "Kalan",
+   "text": "我後來才發現是一個蠻香的。"
+  },
+  {
+   "start": 993.3,
+   "end": 998.4,
+   "speaker": "Kalan",
+   "text": "因為我記得它的計算也是說你到某一個額度，"
+  },
+  {
+   "start": 998.92,
+   "end": 1002.1,
+   "speaker": "Kalan",
+   "text": "你的薪水到某一個 range 之後是 192 萬。"
+  },
+  {
+   "start": 1003.58,
+   "end": 1005.94,
+   "speaker": "Kalan",
+   "text": "那假設你用，"
+  },
+  {
+   "start": 1006.74,
+   "end": 1010.04,
+   "speaker": "Kalan",
+   "text": "我們就以 1000 萬這個標準來計算好了，"
+  },
+  {
+   "start": 1010.98,
+   "end": 1013.32,
+   "speaker": "Kalan",
+   "text": "192 萬有點像是，"
+  },
+  {
+   "start": 1013.92,
+   "end": 1015.92,
+   "speaker": "Kalan",
+   "text": "快要 20% 的感覺嘛。"
+  },
+  {
+   "start": 1016.56,
+   "end": 1017.66,
+   "speaker": "Kalan",
+   "text": "快要 20%，"
+  },
+  {
+   "start": 1018.92,
+   "end": 1021.32,
+   "speaker": "Kalan",
+   "text": "這件事情其實是很多的。"
+  },
+  {
+   "start": 1021.32,
+   "end": 1025.46,
+   "speaker": "Kalan",
+   "text": "因為假設說我想要扣除額用到 192 萬好了，"
+  },
+  {
+   "start": 1025.46,
+   "end": 1031.0,
+   "speaker": "Kalan",
+   "text": "我可以做的方式就是說，我想辦法把我的經費提升到 192 萬。"
+  },
+  {
+   "start": 1031.8,
+   "end": 1037.5,
+   "speaker": "Kalan",
+   "text": "因為我們之前有討論過嘛，這個青色申告可以讓你省 65 萬好了，"
+  },
+  {
+   "start": 1037.5,
+   "end": 1039.92,
+   "speaker": "Kalan",
+   "text": "所以我們把那個 192 減 65，"
+  },
+  {
+   "start": 1043.0,
+   "end": 1044.48,
+   "speaker": "Kalan",
+   "text": "等於 127 萬。"
+  },
+  {
+   "start": 1044.48,
+   "end": 1047.22,
+   "speaker": "Kalan",
+   "text": "所以等於說你要想辦法花 127 萬的經費，"
+  },
+  {
+   "start": 1047.22,
+   "end": 1049.18,
+   "speaker": "Kalan",
+   "text": "你才有辦法達到這個，"
+  },
+  {
+   "start": 1049.18,
+   "end": 1050.88,
+   "speaker": "Kalan",
+   "text": "對，同樣的效果。"
+  },
+  {
+   "start": 1053.64,
+   "end": 1055.76,
+   "speaker": "Kalan",
+   "text": "好，所以這個就是呢，"
+  },
+  {
+   "start": 1056.56,
+   "end": 1057.58,
+   "speaker": "Kalan",
+   "text": "自由的代價。"
+  },
+  {
+   "start": 1057.58,
+   "end": 1059.72,
+   "speaker": "Kalan",
+   "text": "在正常情況下，"
+  },
+  {
+   "start": 1059.72,
+   "end": 1064.54,
+   "speaker": "Kalan",
+   "text": "正社員最後拿到的錢會比自由接案還多。"
+  },
+  {
+   "start": 1066.32,
+   "end": 1070.86,
+   "speaker": "Kalan",
+   "text": "另外很重要一點就是，你如果營收超過了 1000 萬喔，"
+  },
+  {
+   "start": 1071.56,
+   "end": 1073.4,
+   "speaker": "Kalan",
+   "text": "你要繳消費稅。"
+  },
+  {
+   "start": 1075.88,
+   "end": 1077.04,
+   "speaker": "Mooly",
+   "text": "消費稅，"
+  },
+  {
+   "start": 1077.04,
+   "end": 1077.82,
+   "speaker": "Kalan",
+   "text": "10%。"
+  },
+  {
+   "start": 1077.82,
+   "end": 1081.66,
+   "speaker": "Kalan",
+   "text": "所以等於說你今年賺了 1000 萬好了，"
+  },
+  {
+   "start": 1082.44,
+   "end": 1083.0,
+   "speaker": "Kalan",
+   "text": "不好意思，"
+  },
+  {
+   "start": 1083.0,
+   "end": 1086.16,
+   "speaker": "Kalan",
+   "text": "這個 10%，100 萬你要當作消費稅。"
+  },
+  {
+   "start": 1087.0,
+   "end": 1087.94,
+   "speaker": "Mooly",
+   "text": "還有這種？"
+  },
+  {
+   "start": 1087.94,
+   "end": 1091.24,
+   "speaker": "Kalan",
+   "text": "那現在有一些減輕的措施，可以折半，"
+  },
+  {
+   "start": 1093.44,
+   "end": 1096.46,
+   "speaker": "Kalan",
+   "text": "但這件事情要稍微了解一下。"
+  },
+  {
+   "start": 1097.7,
+   "end": 1098.26,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1098.26,
+   "end": 1102.32,
+   "speaker": "Kalan",
+   "text": "那我們接下來就到這個經費篇。"
+  },
+  {
+   "start": 1104.18,
+   "end": 1106.36,
+   "speaker": "Kalan",
+   "text": "假設大家都知道說，"
+  },
+  {
+   "start": 1106.36,
+   "end": 1110.58,
+   "speaker": "Kalan",
+   "text": "我們之前已經有介紹說，個人事業主他的好處就是你可以報帳，"
+  },
+  {
+   "start": 1111.94,
+   "end": 1118.58,
+   "speaker": "Kalan",
+   "text": "他的認定的程序，或是說你的報帳的記帳方式可以自由一點。"
+  },
+  {
+   "start": 1119.32,
+   "end": 1121.14,
+   "speaker": "Kalan",
+   "text": "我是個人的帳戶，"
+  },
+  {
+   "start": 1121.8,
+   "end": 1122.98,
+   "speaker": "Kalan",
+   "text": "我刷了這張卡，"
+  },
+  {
+   "start": 1122.98,
+   "end": 1124.26,
+   "speaker": "Kalan",
+   "text": "我就報帳，"
+  },
+  {
+   "start": 1124.26,
+   "end": 1125.14,
+   "speaker": "Kalan",
+   "text": "是 OK 的。"
+  },
+  {
+   "start": 1125.14,
+   "end": 1127.62,
+   "speaker": "Kalan",
+   "text": "公司的話通常會更嚴格一點，"
+  },
+  {
+   "start": 1127.62,
+   "end": 1130.06,
+   "speaker": "Kalan",
+   "text": "比如說你的公司帳戶的錢，"
+  },
+  {
+   "start": 1130.06,
+   "end": 1131.84,
+   "speaker": "Kalan",
+   "text": "你的資金不能隨便亂動，"
+  },
+  {
+   "start": 1132.44,
+   "end": 1134.72,
+   "speaker": "Kalan",
+   "text": "你如果要，比如說花錢，"
+  },
+  {
+   "start": 1134.72,
+   "end": 1136.08,
+   "speaker": "Kalan",
+   "text": "或是說買什麼東西，"
+  },
+  {
+   "start": 1136.08,
+   "end": 1138.84,
+   "speaker": "Kalan",
+   "text": "你都是要好好地報帳，是要有理由的。"
+  },
+  {
+   "start": 1139.36,
+   "end": 1141.56,
+   "speaker": "Kalan",
+   "text": "最不能出現的情形就是公款私用，"
+  },
+  {
+   "start": 1144.18,
+   "end": 1147.42,
+   "speaker": "Kalan",
+   "text": "這是假設你開設法人之後，你需要去注意的事情。"
+  },
+  {
+   "start": 1147.42,
+   "end": 1149.42,
+   "speaker": "Kalan",
+   "text": "但假設你是個人事業主的話，"
+  },
+  {
+   "start": 1149.42,
+   "end": 1151.94,
+   "speaker": "Kalan",
+   "text": "你是完全不需要 care 這些東西的，"
+  },
+  {
+   "start": 1151.94,
+   "end": 1152.8,
+   "speaker": "Kalan",
+   "text": "你只要可以，"
+  },
+  {
+   "start": 1153.82,
+   "end": 1155.0,
+   "speaker": "Kalan",
+   "text": "第一個，不要報假帳，"
+  },
+  {
+   "start": 1155.0,
+   "end": 1160.8,
+   "speaker": "Kalan",
+   "text": "第二個就是，你報帳的東西是你業務有在用的，那就 OK。"
+  },
+  {
+   "start": 1162.48,
+   "end": 1162.96,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1163.94,
+   "end": 1166.56,
+   "speaker": "Kalan",
+   "text": "所以我對經費的想法是這樣的，"
+  },
+  {
+   "start": 1167.38,
+   "end": 1169.56,
+   "speaker": "Kalan",
+   "text": "就假設你的營收是 1000 萬，"
+  },
+  {
+   "start": 1170.06,
+   "end": 1173.26,
+   "speaker": "Kalan",
+   "text": "那你的所得稅率大概會是 23% 左右，"
+  },
+  {
+   "start": 1173.84,
+   "end": 1175.68,
+   "speaker": "Kalan",
+   "text": "再加上住民稅 10%，"
+  },
+  {
+   "start": 1176.72,
+   "end": 1180.38,
+   "speaker": "Kalan",
+   "text": "所以你是用這個 33% 的折扣在買東西。"
+  },
+  {
+   "start": 1182.42,
+   "end": 1184.68,
+   "speaker": "Kalan",
+   "text": "Mooly 大概懂我的意思了？"
+  },
+  {
+   "start": 1185.36,
+   "end": 1186.86,
+   "speaker": "Mooly",
+   "text": "我想一下喔，"
+  },
+  {
+   "start": 1188.12,
+   "end": 1189.5,
+   "speaker": "Mooly",
+   "text": "33% 的折扣，"
+  },
+  {
+   "start": 1189.5,
+   "end": 1189.96,
+   "speaker": "Mooly",
+   "text": "你就說，"
+  },
+  {
+   "start": 1189.96,
+   "end": 1191.5,
+   "speaker": "Mooly",
+   "text": "反正你只要報，"
+  },
+  {
+   "start": 1192.68,
+   "end": 1194.98,
+   "speaker": "Mooly",
+   "text": "某個東西你要買，然後你報帳的話，"
+  },
+  {
+   "start": 1195.5,
+   "end": 1198.76,
+   "speaker": "Mooly",
+   "text": "就等於變相省了 33%，不用拿去繳稅，"
+  },
+  {
+   "start": 1199.32,
+   "end": 1200.38,
+   "speaker": "Kalan",
+   "text": "是這個意思嗎？"
+  },
+  {
+   "start": 1200.94,
+   "end": 1201.98,
+   "speaker": "Kalan",
+   "text": "大概是這個意思。"
+  },
+  {
+   "start": 1201.98,
+   "end": 1204.34,
+   "speaker": "Kalan",
+   "text": "我用 1000 塊買了一個東西好了，"
+  },
+  {
+   "start": 1205.1,
+   "end": 1209.9,
+   "speaker": "Kalan",
+   "text": "那等於說它可以得到的節稅效果就是 23% 的所得稅，"
+  },
+  {
+   "start": 1210.68,
+   "end": 1212.94,
+   "speaker": "Kalan",
+   "text": "再加上 10% 的住民稅，"
+  },
+  {
+   "start": 1214.24,
+   "end": 1215.46,
+   "speaker": "Kalan",
+   "text": "大概是這種感覺。"
+  },
+  {
+   "start": 1215.98,
+   "end": 1217.04,
+   "speaker": "Mooly",
+   "text": "了解，合理。"
+  },
+  {
+   "start": 1217.04,
+   "end": 1217.3,
+   "speaker": "Mooly",
+   "text": "會，"
+  },
+  {
+   "start": 1218.2,
+   "end": 1221.36,
+   "speaker": "Kalan",
+   "text": "會比起說，反正這可以報經費，"
+  },
+  {
+   "start": 1221.94,
+   "end": 1223.1,
+   "speaker": "Kalan",
+   "text": "就直接買這樣子，"
+  },
+  {
+   "start": 1223.68,
+   "end": 1225.28,
+   "speaker": "Kalan",
+   "text": "這個心態來得好一點。"
+  },
+  {
+   "start": 1226.18,
+   "end": 1227.58,
+   "speaker": "Kalan",
+   "text": "因為很多人可能會想說，"
+  },
+  {
+   "start": 1227.58,
+   "end": 1229.06,
+   "speaker": "Kalan",
+   "text": "對啊，反正可以報經費，"
+  },
+  {
+   "start": 1229.06,
+   "end": 1231.14,
+   "speaker": "Kalan",
+   "text": "但我的想法會是說，"
+  },
+  {
+   "start": 1231.6,
+   "end": 1233.7,
+   "speaker": "Kalan",
+   "text": "它不是說你報了經費，那你的，"
+  },
+  {
+   "start": 1235.28,
+   "end": 1237.08,
+   "speaker": "Kalan",
+   "text": "你的錢就不用花了這樣子，"
+  },
+  {
+   "start": 1237.08,
+   "end": 1239.2,
+   "speaker": "Kalan",
+   "text": "而是你還是會有花錢，"
+  },
+  {
+   "start": 1239.2,
+   "end": 1245.16,
+   "speaker": "Kalan",
+   "text": "那只是說你可能是在所得稅上跟住民稅上是有減免，"
+  },
+  {
+   "start": 1246.72,
+   "end": 1251.12,
+   "speaker": "Kalan",
+   "text": "那我覺得這就是跟剛剛提到的最大的差別。"
+  },
+  {
+   "start": 1251.66,
+   "end": 1255.02,
+   "speaker": "Kalan",
+   "text": "這個報經費是你要有買東西，你才報得了經費。"
+  },
+  {
+   "start": 1255.52,
+   "end": 1258.36,
+   "speaker": "Kalan",
+   "text": "但薪水扣除是你不需要買東西，"
+  },
+  {
+   "start": 1259.34,
+   "end": 1260.36,
+   "speaker": "Kalan",
+   "text": "你也可以扣。"
+  },
+  {
+   "start": 1266.3,
+   "end": 1268.24,
+   "speaker": "Mooly",
+   "text": "這個報經費這個東西，"
+  },
+  {
+   "start": 1269.78,
+   "end": 1277.68,
+   "speaker": "Mooly",
+   "text": "你的租金可以報成工作場所的必要支出嗎？還是說你租的地方要是……"
+  },
+  {
+   "start": 1277.68,
+   "end": 1288.72,
+   "speaker": "Mooly",
+   "text": "因為像台灣就有規定，比如說你自己的房子，你要報那個的話，它的那個叫什麼，就是它的類型要是商業用，"
+  },
+  {
+   "start": 1288.72,
+   "end": 1292.4,
+   "speaker": "Mooly",
+   "text": "然後如果你是自住的話，"
+  },
+  {
+   "start": 1292.4,
+   "end": 1294.56,
+   "speaker": "Mooly",
+   "text": "它房屋稅的稅率會不一樣。"
+  },
+  {
+   "start": 1297.12,
+   "end": 1299.08,
+   "speaker": "Kalan",
+   "text": "這個的話呢，"
+  },
+  {
+   "start": 1299.87,
+   "end": 1302.12,
+   "speaker": "Kalan",
+   "text": "在日本的話有幾個地方"
+  },
+  {
+   "start": 1302.82,
+   "end": 1303.94,
+   "speaker": "Kalan",
+   "text": "當然不太一樣。"
+  },
+  {
+   "start": 1303.94,
+   "end": 1304.66,
+   "speaker": "Kalan",
+   "text": "第一個是，"
+  },
+  {
+   "start": 1308.01,
+   "end": 1310.07,
+   "speaker": "Kalan",
+   "text": "至少以開業來說，"
+  },
+  {
+   "start": 1310.89,
+   "end": 1312.49,
+   "speaker": "Kalan",
+   "text": "假設你是租房子，"
+  },
+  {
+   "start": 1312.99,
+   "end": 1318.37,
+   "speaker": "Kalan",
+   "text": "那我的理解是，你的房屋類型不需要是那種辦公用的，"
+  },
+  {
+   "start": 1319.29,
+   "end": 1320.99,
+   "speaker": "Kalan",
+   "text": "那取而代之的就是說，"
+  },
+  {
+   "start": 1323.13,
+   "end": 1326.57,
+   "speaker": "Kalan",
+   "text": "房租是都可以報成經費的，"
+  },
+  {
+   "start": 1327.13,
+   "end": 1329.71,
+   "speaker": "Kalan",
+   "text": "那只是說你要有這個依據。"
+  },
+  {
+   "start": 1329.71,
+   "end": 1330.85,
+   "speaker": "Kalan",
+   "text": "比如說，"
+  },
+  {
+   "start": 1331.77,
+   "end": 1336.69,
+   "speaker": "Kalan",
+   "text": "這個在日本報經費的時候，有一個名詞叫做家事按分，"
+  },
+  {
+   "start": 1338.11,
+   "end": 1339.89,
+   "speaker": "Kalan",
+   "text": "那它的概念就是說，"
+  },
+  {
+   "start": 1339.89,
+   "end": 1343.73,
+   "speaker": "Kalan",
+   "text": "假設我有一個小小的辦公空間好了，"
+  },
+  {
+   "start": 1344.43,
+   "end": 1347.63,
+   "speaker": "Kalan",
+   "text": "好，那它大概佔我整個房子的幾 %？"
+  },
+  {
+   "start": 1348.25,
+   "end": 1349.83,
+   "speaker": "Kalan",
+   "text": "好，那你這樣子來，"
+  },
+  {
+   "start": 1349.83,
+   "end": 1351.57,
+   "speaker": "Kalan",
+   "text": "假設我佔了 10% 好了，"
+  },
+  {
+   "start": 1352.09,
+   "end": 1355.43,
+   "speaker": "Kalan",
+   "text": "好，那你租金的 10% 就可以當作經費，"
+  },
+  {
+   "start": 1357.27,
+   "end": 1358.89,
+   "speaker": "Kalan",
+   "text": "電費也是一樣，"
+  },
+  {
+   "start": 1358.89,
+   "end": 1360.07,
+   "speaker": "Kalan",
+   "text": "水費也是一樣，"
+  },
+  {
+   "start": 1360.91,
+   "end": 1362.23,
+   "speaker": "Kalan",
+   "text": "瓦斯費也可以。"
+  },
+  {
+   "start": 1363.11,
+   "end": 1366.01,
+   "speaker": "Kalan",
+   "text": "你只要有說這個是我業務需要的，"
+  },
+  {
+   "start": 1366.01,
+   "end": 1367.01,
+   "speaker": "Kalan",
+   "text": "大概佔了多少，"
+  },
+  {
+   "start": 1368.21,
+   "end": 1370.37,
+   "speaker": "Kalan",
+   "text": "你拿得出來說法就 OK。"
+  },
+  {
+   "start": 1372.99,
+   "end": 1375.85,
+   "speaker": "Mooly",
+   "text": "這個比例跟台灣有一個有點類似，"
+  },
+  {
+   "start": 1375.85,
+   "end": 1376.71,
+   "speaker": "Mooly",
+   "text": "就我剛剛講說，"
+  },
+  {
+   "start": 1377.57,
+   "end": 1382.31,
+   "speaker": "Mooly",
+   "text": "我很確定的是，比如說你要把某一個住址登記成你公司的地址的話，"
+  },
+  {
+   "start": 1382.31,
+   "end": 1383.83,
+   "speaker": "Mooly",
+   "text": "要去工商登記的話，"
+  },
+  {
+   "start": 1384.61,
+   "end": 1387.95,
+   "speaker": "Mooly",
+   "text": "那個住址的類型會不一樣，然後繳的房租會比較貴，"
+  },
+  {
+   "start": 1387.95,
+   "end": 1389.55,
+   "speaker": "Mooly",
+   "text": "因為是商業用地。"
+  },
+  {
+   "start": 1389.55,
+   "end": 1394.15,
+   "speaker": "Mooly",
+   "text": "但你可以把你家的，比如說某一小塊，比如說這個"
+  },
+  {
+   "start": 1395.15,
+   "end": 1401.03,
+   "speaker": "Mooly",
+   "text": "10 × 10，或是這個一兩坪的空間，你只把這一塊劃為商業用的，"
+  },
+  {
+   "start": 1401.03,
+   "end": 1402.33,
+   "speaker": "Mooly",
+   "text": "然後你可以登記在那邊，"
+  },
+  {
+   "start": 1402.33,
+   "end": 1410.93,
+   "speaker": "Mooly",
+   "text": "但是你整體的稅就只有那一塊是用商業的稅去算，其他還是用自住的方式去算。"
+  },
+  {
+   "start": 1410.93,
+   "end": 1412.21,
+   "speaker": "Kalan",
+   "text": "喔，懂你意思。"
+  },
+  {
+   "start": 1414.25,
+   "end": 1416.99,
+   "speaker": "Kalan",
+   "text": "這個家事按分的方法呢，"
+  },
+  {
+   "start": 1417.45,
+   "end": 1419.89,
+   "speaker": "Kalan",
+   "text": "它可以用剛剛講的空間來算，"
+  },
+  {
+   "start": 1420.33,
+   "end": 1421.39,
+   "speaker": "Kalan",
+   "text": "用面積來算，"
+  },
+  {
+   "start": 1421.39,
+   "end": 1423.91,
+   "speaker": "Kalan",
+   "text": "或者說你也可以用你的業務時間來算，"
+  },
+  {
+   "start": 1424.51,
+   "end": 1428.31,
+   "speaker": "Kalan",
+   "text": "比如說你可以說我每個月大概有幾天都是在做我的業務，"
+  },
+  {
+   "start": 1428.31,
+   "end": 1430.73,
+   "speaker": "Kalan",
+   "text": "所以這個比例要算幾 % 這樣子。"
+  },
+  {
+   "start": 1432.31,
+   "end": 1438.67,
+   "speaker": "Kalan",
+   "text": "那重點就是，假設真的有人要來查你的時候，你拿得出說法就好。"
+  },
+  {
+   "start": 1440.89,
+   "end": 1441.37,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1441.37,
+   "end": 1443.01,
+   "speaker": "Kalan",
+   "text": "那再來呢，"
+  },
+  {
+   "start": 1443.01,
+   "end": 1445.87,
+   "speaker": "Kalan",
+   "text": "我們來聊一下這個接案的風險。"
+  },
+  {
+   "start": 1447.82,
+   "end": 1450.16,
+   "speaker": "Kalan",
+   "text": "我目前遇到的想法就是，"
+  },
+  {
+   "start": 1450.76,
+   "end": 1452.52,
+   "speaker": "Kalan",
+   "text": "以雇用方來說，"
+  },
+  {
+   "start": 1453.62,
+   "end": 1454.86,
+   "speaker": "Kalan",
+   "text": "通常呢，"
+  },
+  {
+   "start": 1454.86,
+   "end": 1457.06,
+   "speaker": "Kalan",
+   "text": "外包的預算，"
+  },
+  {
+   "start": 1457.06,
+   "end": 1464.22,
+   "speaker": "Kalan",
+   "text": "或是外包要花出去的成本，會比正社員低，有時候低很多，有時候低一些。"
+  },
+  {
+   "start": 1464.88,
+   "end": 1468.7,
+   "speaker": "Kalan",
+   "text": "原因就是，你正社員你還要幫他保健保，"
+  },
+  {
+   "start": 1468.7,
+   "end": 1469.56,
+   "speaker": "Kalan",
+   "text": "跟什麼，"
+  },
+  {
+   "start": 1470.14,
+   "end": 1470.96,
+   "speaker": "Kalan",
+   "text": "厚生年金。"
+  },
+  {
+   "start": 1471.88,
+   "end": 1473.92,
+   "speaker": "Kalan",
+   "text": "還有雇用保險等等。"
+  },
+  {
+   "start": 1474.48,
+   "end": 1476.8,
+   "speaker": "Kalan",
+   "text": "再來，另外一個隱藏的風險就是，"
+  },
+  {
+   "start": 1477.78,
+   "end": 1480.26,
+   "speaker": "Kalan",
+   "text": "你想要把他弄走有點難，"
+  },
+  {
+   "start": 1480.26,
+   "end": 1481.46,
+   "speaker": "Kalan",
+   "text": "應該說很難，"
+  },
+  {
+   "start": 1481.46,
+   "end": 1482.66,
+   "speaker": "Mooly",
+   "text": "不容易。"
+  },
+  {
+   "start": 1483.2,
+   "end": 1486.88,
+   "speaker": "Kalan",
+   "text": "所以整體的風險來說，會比一個正社員還低。"
+  },
+  {
+   "start": 1487.88,
+   "end": 1491.32,
+   "speaker": "Kalan",
+   "text": "那在這個前提下，你就會發現一些狀況，"
+  },
+  {
+   "start": 1491.32,
+   "end": 1495.68,
+   "speaker": "Kalan",
+   "text": "我之前在公司工作的時候也是有遇過。"
+  },
+  {
+   "start": 1495.68,
+   "end": 1500.4,
+   "speaker": "Kalan",
+   "text": "因為我們公司比較大，所以會遇到一些配合的業務委託，"
+  },
+  {
+   "start": 1500.4,
+   "end": 1505.54,
+   "speaker": "Kalan",
+   "text": "你就會遇到有些人，他的工作能力比正社員還厲害，"
+  },
+  {
+   "start": 1507.58,
+   "end": 1509.04,
+   "speaker": "Kalan",
+   "text": "我也有遇過，"
+  },
+  {
+   "start": 1509.04,
+   "end": 1515.16,
+   "speaker": "Kalan",
+   "text": "你必須要給他一個非常明確的指令，他才會一個口令一個動作的業務委託。"
+  },
+  {
+   "start": 1516.18,
+   "end": 1518.38,
+   "speaker": "Kalan",
+   "text": "所以就是上下限會非常的大。"
+  },
+  {
+   "start": 1521.78,
+   "end": 1523.6,
+   "speaker": "Kalan",
+   "text": "那至少正社員，"
+  },
+  {
+   "start": 1524.46,
+   "end": 1526.62,
+   "speaker": "Kalan",
+   "text": "他的下限會是比較高的，"
+  },
+  {
+   "start": 1526.62,
+   "end": 1529.56,
+   "speaker": "Mooly",
+   "text": "因為都是面試過進來的。"
+  },
+  {
+   "start": 1530.14,
+   "end": 1532.28,
+   "speaker": "Kalan",
+   "text": "這個至少是這樣子沒錯。"
+  },
+  {
+   "start": 1533.3,
+   "end": 1534.82,
+   "speaker": "Kalan",
+   "text": "那另外一個觀察，"
+  },
+  {
+   "start": 1536.18,
+   "end": 1537.16,
+   "speaker": "Kalan",
+   "text": "有時候你會發現，"
+  },
+  {
+   "start": 1537.74,
+   "end": 1541.14,
+   "speaker": "Kalan",
+   "text": "這個人好像都沒有什麼產出，"
+  },
+  {
+   "start": 1541.14,
+   "end": 1543.42,
+   "speaker": "Kalan",
+   "text": "或者是好像都沒有在做什麼事耶，"
+  },
+  {
+   "start": 1543.42,
+   "end": 1543.88,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1543.88,
+   "end": 1546.46,
+   "speaker": "Kalan",
+   "text": "那下個月你可能就看不到他了。"
+  },
+  {
+   "start": 1547.02,
+   "end": 1547.76,
+   "speaker": "Kalan",
+   "text": "他可能就"
+  },
+  {
+   "start": 1550.3,
+   "end": 1552.94,
+   "speaker": "Kalan",
+   "text": "會宣布說他有其他的，"
+  },
+  {
+   "start": 1552.94,
+   "end": 1555.44,
+   "speaker": "Mooly",
+   "text": "對，去別的 case 這樣。"
+  },
+  {
+   "start": 1557.1,
+   "end": 1557.54,
+   "speaker": "Kalan",
+   "text": "所以呢，"
+  },
+  {
+   "start": 1559.54,
+   "end": 1560.86,
+   "speaker": "Kalan",
+   "text": "留在這個環境下，"
+  },
+  {
+   "start": 1560.86,
+   "end": 1562.72,
+   "speaker": "Kalan",
+   "text": "你要想辦法交出成果，"
+  },
+  {
+   "start": 1564.34,
+   "end": 1568.16,
+   "speaker": "Kalan",
+   "text": "你可能要相對待得久，你才能享受那些果實喔。"
+  },
+  {
+   "start": 1568.16,
+   "end": 1569.18,
+   "speaker": "Kalan",
+   "text": "比如說，"
+  },
+  {
+   "start": 1569.18,
+   "end": 1570.92,
+   "speaker": "Kalan",
+   "text": "對方會比較信任你，"
+  },
+  {
+   "start": 1570.92,
+   "end": 1575.52,
+   "speaker": "Kalan",
+   "text": "你可能才會比較容易拿到比較難的，或者說比較"
+  },
+  {
+   "start": 1576.48,
+   "end": 1579.6,
+   "speaker": "Kalan",
+   "text": "scope 比較大的一些 project。"
+  },
+  {
+   "start": 1583.44,
+   "end": 1585.82,
+   "speaker": "Kalan",
+   "text": "那我自己覺得是有好有壞。"
+  },
+  {
+   "start": 1585.82,
+   "end": 1587.44,
+   "speaker": "Kalan",
+   "text": "那好的就是說，"
+  },
+  {
+   "start": 1588.72,
+   "end": 1593.12,
+   "speaker": "Kalan",
+   "text": "至少對我而言，我可以看到各種專案的進行方式，"
+  },
+  {
+   "start": 1595.0,
+   "end": 1596.28,
+   "speaker": "Kalan",
+   "text": "你可以相對，"
+  },
+  {
+   "start": 1596.28,
+   "end": 1599.98,
+   "speaker": "Kalan",
+   "text": "就是你付出什麼，然後你拿到什麼。"
+  },
+  {
+   "start": 1599.98,
+   "end": 1603.0,
+   "speaker": "Kalan",
+   "text": "在每個月單價固定的情況下，"
+  },
+  {
+   "start": 1603.0,
+   "end": 1606.52,
+   "speaker": "Kalan",
+   "text": "你可以去調整你的工作方式，"
+  },
+  {
+   "start": 1606.52,
+   "end": 1608.44,
+   "speaker": "Kalan",
+   "text": "這對我來講是蠻不錯的。"
+  },
+  {
+   "start": 1609.08,
+   "end": 1614.46,
+   "speaker": "Kalan",
+   "text": "那只是說，比較麻煩的部分在於你犯錯的空間可能也相對小一些，"
+  },
+  {
+   "start": 1614.46,
+   "end": 1618.98,
+   "speaker": "Kalan",
+   "text": "因為可能你一犯錯，你的合約就被砍掉了，"
+  },
+  {
+   "start": 1618.98,
+   "end": 1621.28,
+   "speaker": "Mooly",
+   "text": "就沒了這樣子。"
+  },
+  {
+   "start": 1621.98,
+   "end": 1622.94,
+   "speaker": "Kalan",
+   "text": "所以我覺得，"
+  },
+  {
+   "start": 1624.86,
+   "end": 1628.36,
+   "speaker": "Kalan",
+   "text": "你如果要嘗試接案的話呢，"
+  },
+  {
+   "start": 1629.18,
+   "end": 1631.92,
+   "speaker": "Kalan",
+   "text": "可能不適合 junior。"
+  },
+  {
+   "start": 1632.44,
+   "end": 1634.3,
+   "speaker": "Mooly",
+   "text": "嗯嗯，對。"
+  },
+  {
+   "start": 1637.34,
+   "end": 1639.3,
+   "speaker": "Kalan",
+   "text": "因為 junior 還在，"
+  },
+  {
+   "start": 1639.3,
+   "end": 1644.12,
+   "speaker": "Kalan",
+   "text": "可能在培養經驗的階段，你可能不知道什麼是好、不知道什麼是壞。"
+  },
+  {
+   "start": 1644.12,
+   "end": 1647.98,
+   "speaker": "Kalan",
+   "text": "那你到一個現場裡，"
+  },
+  {
+   "start": 1647.98,
+   "end": 1650.68,
+   "speaker": "Kalan",
+   "text": "你可能就會習慣他們的做法，"
+  },
+  {
+   "start": 1650.68,
+   "end": 1653.26,
+   "speaker": "Kalan",
+   "text": "或說你就會把這個當作基準，"
+  },
+  {
+   "start": 1653.86,
+   "end": 1656.1,
+   "speaker": "Kalan",
+   "text": "那可能就會影響你非常多。"
+  },
+  {
+   "start": 1657.3,
+   "end": 1662.12,
+   "speaker": "Kalan",
+   "text": "那如果你是正社員的話，至少你有試錯的空間，跟"
+  },
+  {
+   "start": 1663.18,
+   "end": 1665.68,
+   "speaker": "Kalan",
+   "text": "假設你是在一個相對比較好的環境的話，"
+  },
+  {
+   "start": 1666.24,
+   "end": 1668.28,
+   "speaker": "Kalan",
+   "text": "你的成長空間是很大的，"
+  },
+  {
+   "start": 1669.58,
+   "end": 1671.14,
+   "speaker": "Kalan",
+   "text": "因為公司雇用你，"
+  },
+  {
+   "start": 1671.14,
+   "end": 1673.9,
+   "speaker": "Kalan",
+   "text": "他們也會去做一些培訓啊。"
+  },
+  {
+   "start": 1673.9,
+   "end": 1674.84,
+   "speaker": "Kalan",
+   "text": "或是 mentor，"
+  },
+  {
+   "start": 1675.16,
+   "end": 1677.04,
+   "speaker": "Kalan",
+   "text": "或者說這種 one on one 等等，"
+  },
+  {
+   "start": 1677.04,
+   "end": 1679.5,
+   "speaker": "Kalan",
+   "text": "你在組織裡面常常會見到的事情。"
+  },
+  {
+   "start": 1680.9,
+   "end": 1682.92,
+   "speaker": "Kalan",
+   "text": "但是畢竟自由，"
+  },
+  {
+   "start": 1683.54,
+   "end": 1688.12,
+   "speaker": "Kalan",
+   "text": "freelancer 是根據你的業務內容去做一個對價，"
+  },
+  {
+   "start": 1688.72,
+   "end": 1690.8,
+   "speaker": "Kalan",
+   "text": "所以它要求的就只有產出。"
+  },
+  {
+   "start": 1691.44,
+   "end": 1692.96,
+   "speaker": "Kalan",
+   "text": "那你要怎麼去成長呢？"
+  },
+  {
+   "start": 1692.96,
+   "end": 1695.38,
+   "speaker": "Kalan",
+   "text": "就是你要靠你自己了。"
+  },
+  {
+   "start": 1695.38,
+   "end": 1697.76,
+   "speaker": "Mooly",
+   "text": "對，只能靠自己了。"
+  },
+  {
+   "start": 1697.76,
+   "end": 1697.98,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1697.98,
+   "end": 1700.94,
+   "speaker": "Kalan",
+   "text": "所以我會覺得它可能會比，"
+  },
+  {
+   "start": 1704.04,
+   "end": 1706.72,
+   "speaker": "Kalan",
+   "text": "你如果要走自由接案的話，"
+  },
+  {
+   "start": 1706.72,
+   "end": 1709.38,
+   "speaker": "Kalan",
+   "text": "你可能要相對累積好經驗之後你再來"
+  },
+  {
+   "start": 1709.9,
+   "end": 1711.52,
+   "speaker": "Kalan",
+   "text": "考慮，會比較適合。"
+  },
+  {
+   "start": 1711.52,
+   "end": 1711.88,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1713.1,
+   "end": 1713.58,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1716.54,
+   "end": 1721.16,
+   "speaker": "Kalan",
+   "text": "聊一下市場的，算是行情價吧。"
+  },
+  {
+   "start": 1722.72,
+   "end": 1724.66,
+   "speaker": "Kalan",
+   "text": "假設你是完全沒有經驗的，"
+  },
+  {
+   "start": 1725.36,
+   "end": 1726.86,
+   "speaker": "Kalan",
+   "text": "我不會建議你接案，"
+  },
+  {
+   "start": 1726.86,
+   "end": 1729.92,
+   "speaker": "Kalan",
+   "text": "但你的單價大概會在 3000 上下。"
+  },
+  {
+   "start": 1730.58,
+   "end": 1733.14,
+   "speaker": "Mooly",
+   "text": "3000 日幣一小時嗎？"
+  },
+  {
+   "start": 1733.14,
+   "end": 1734.04,
+   "speaker": "Kalan",
+   "text": "一小時。"
+  },
+  {
+   "start": 1735.26,
+   "end": 1738.32,
+   "speaker": "Kalan",
+   "text": "所以如果我們直接 3000 乘以 160 的話，"
+  },
+  {
+   "start": 1739.32,
+   "end": 1740.14,
+   "speaker": "Kalan",
+   "text": "48 萬。"
+  },
+  {
+   "start": 1740.14,
+   "end": 1741.34,
+   "speaker": "Mooly",
+   "text": "48 萬，"
+  },
+  {
+   "start": 1744.3,
+   "end": 1746.46,
+   "speaker": "Kalan",
+   "text": "好像聽起來也還不錯。"
+  },
+  {
+   "start": 1746.46,
+   "end": 1749.7,
+   "speaker": "Mooly",
+   "text": "其實，對，如果你是新人的話，"
+  },
+  {
+   "start": 1750.28,
+   "end": 1753.9,
+   "speaker": "Mooly",
+   "text": "48 萬這樣，年薪大概就接近 600 萬日幣，"
+  },
+  {
+   "start": 1754.54,
+   "end": 1758.78,
+   "speaker": "Mooly",
+   "text": "以日本標準來說，其實對新人來說是不錯的。"
+  },
+  {
+   "start": 1758.78,
+   "end": 1760.34,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 1760.34,
+   "end": 1763.02,
+   "speaker": "Kalan",
+   "text": "第一個就是你可能會遇到我剛剛講的那些情形。"
+  },
+  {
+   "start": 1764.2,
+   "end": 1768.6,
+   "speaker": "Kalan",
+   "text": "那假設你是 senior 的話，大概就是 5000，"
+  },
+  {
+   "start": 1768.6,
+   "end": 1771.48,
+   "speaker": "Kalan",
+   "text": "5000 上下。"
+  },
+  {
+   "start": 1771.48,
+   "end": 1776.22,
+   "speaker": "Kalan",
+   "text": "那 5000 上下的話，我們以一個月來看的話會是多少？"
+  },
+  {
+   "start": 1777.68,
+   "end": 1780.14,
+   "speaker": "Kalan",
+   "text": "乘以 160，大概是 80 萬左右。"
+  },
+  {
+   "start": 1780.76,
+   "end": 1782.4,
+   "speaker": "Kalan",
+   "text": "那假設你是 12 個月，"
+  },
+  {
+   "start": 1782.4,
+   "end": 1783.54,
+   "speaker": "Kalan",
+   "text": "欸，960，"
+  },
+  {
+   "start": 1784.5,
+   "end": 1789.56,
+   "speaker": "Kalan",
+   "text": "好像也是一個蠻不錯的薪水的 range。"
+  },
+  {
+   "start": 1791.04,
+   "end": 1795.38,
+   "speaker": "Kalan",
+   "text": "好，那假設你再爬得更高一點，"
+  },
+  {
+   "start": 1797.42,
+   "end": 1801.02,
+   "speaker": "Kalan",
+   "text": "有些公司他們會是找自由接案的 tech lead，"
+  },
+  {
+   "start": 1802.52,
+   "end": 1806.7,
+   "speaker": "Kalan",
+   "text": "那這時候你是有辦法談到 8000 多左右的單價。"
+  },
+  {
+   "start": 1807.4,
+   "end": 1810.44,
+   "speaker": "Kalan",
+   "text": "那假設你也是一樣 160 個小時，"
+  },
+  {
+   "start": 1810.98,
+   "end": 1812.42,
+   "speaker": "Kalan",
+   "text": "那就是 128 萬，"
+  },
+  {
+   "start": 1813.46,
+   "end": 1815.86,
+   "speaker": "Kalan",
+   "text": "12 個月的話，那就是 1500 萬。"
+  },
+  {
+   "start": 1816.6,
+   "end": 1820.2,
+   "speaker": "Kalan",
+   "text": "欸，1500 萬也是一個蠻不錯的數字。"
+  },
+  {
+   "start": 1821.32,
+   "end": 1821.84,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 1825.1,
+   "end": 1831.9,
+   "speaker": "Kalan",
+   "text": "所以假設你想要靠自由接案的話，會建議至少 senior，"
+  },
+  {
+   "start": 1832.36,
+   "end": 1835.36,
+   "speaker": "Kalan",
+   "text": "假設你有 lead 的經驗的話，"
+  },
+  {
+   "start": 1835.36,
+   "end": 1838.82,
+   "speaker": "Kalan",
+   "text": "你也可以試試看做一些 tech lead，"
+  },
+  {
+   "start": 1838.82,
+   "end": 1840.36,
+   "speaker": "Kalan",
+   "text": "那你的時薪會比較高一點，"
+  },
+  {
+   "start": 1840.36,
+   "end": 1843.36,
+   "speaker": "Kalan",
+   "text": "然後你可能承擔的責任還比較少一點。"
+  },
+  {
+   "start": 1845.2,
+   "end": 1849.96,
+   "speaker": "Kalan",
+   "text": "好，那最後，在日本我覺得還蠻常見的喔，"
+  },
+  {
+   "start": 1849.96,
+   "end": 1856.98,
+   "speaker": "Kalan",
+   "text": "就是他們很常去雇用叫做技術顧問的人，"
+  },
+  {
+   "start": 1857.46,
+   "end": 1859.52,
+   "speaker": "Kalan",
+   "text": "他可能會給你一些架構上的建議，"
+  },
+  {
+   "start": 1859.52,
+   "end": 1864.52,
+   "speaker": "Kalan",
+   "text": "以及你的開發的流程等等，幫你去訂。"
+  },
+  {
+   "start": 1866.02,
+   "end": 1868.58,
+   "speaker": "Kalan",
+   "text": "這好像相對還蠻常見的，"
+  },
+  {
+   "start": 1868.58,
+   "end": 1871.92,
+   "speaker": "Kalan",
+   "text": "至少我在台灣比較沒有見到這些東西。"
+  },
+  {
+   "start": 1872.34,
+   "end": 1878.12,
+   "speaker": "Kalan",
+   "text": "就在外包這件事情上面，好像也沒有到這麼的活躍嗎？"
+  },
+  {
+   "start": 1878.12,
+   "end": 1878.98,
+   "speaker": "Kalan",
+   "text": "或，"
+  },
+  {
+   "start": 1878.98,
+   "end": 1888.52,
+   "speaker": "Mooly",
+   "text": "可能我們待過的公司沒有，但我猜別的一些公司可能還是蠻多外包相關的東西。"
+  },
+  {
+   "start": 1889.18,
+   "end": 1892.12,
+   "speaker": "Kalan",
+   "text": "那假設你是技術顧問，或者說 CTO，"
+  },
+  {
+   "start": 1892.12,
+   "end": 1896.56,
+   "speaker": "Kalan",
+   "text": "日本好像有時候會有這個 fractional CTO，"
+  },
+  {
+   "start": 1898.38,
+   "end": 1900.48,
+   "speaker": "Kalan",
+   "text": "就是你不是全職的，"
+  },
+  {
+   "start": 1903.78,
+   "end": 1905.34,
+   "speaker": "Kalan",
+   "text": "不是做全職的 CTO，"
+  },
+  {
+   "start": 1905.34,
+   "end": 1909.46,
+   "speaker": "Mooly",
+   "text": "就反正他就需要一個人來幫他看他的技術架構，"
+  },
+  {
+   "start": 1909.46,
+   "end": 1912.16,
+   "speaker": "Mooly",
+   "text": "然後就請一個外包的人進來看。"
+  },
+  {
+   "start": 1912.16,
+   "end": 1914.74,
+   "speaker": "Kalan",
+   "text": "碎片化 CTO。"
+  },
+  {
+   "start": 1915.92,
+   "end": 1920.94,
+   "speaker": "Kalan",
+   "text": "那假設你是做到這個，你的單價是有辦法談到 1 萬塊左右的，"
+  },
+  {
+   "start": 1921.72,
+   "end": 1926.9,
+   "speaker": "Kalan",
+   "text": "但只是說這個做滿的話是 160 萬一個月，"
+  },
+  {
+   "start": 1928.86,
+   "end": 1931.14,
+   "speaker": "Kalan",
+   "text": "做一年的話可能是 1900 萬，"
+  },
+  {
+   "start": 1931.14,
+   "end": 1933.14,
+   "speaker": "Kalan",
+   "text": "但這種通常不會做滿，"
+  },
+  {
+   "start": 1933.14,
+   "end": 1936.56,
+   "speaker": "Kalan",
+   "text": "它可能只是要你一週幾個小時這樣子。"
+  },
+  {
+   "start": 1938.28,
+   "end": 1938.76,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1939.66,
+   "end": 1944.04,
+   "speaker": "Kalan",
+   "text": "我覺得在日本接案是可行的，"
+  },
+  {
+   "start": 1944.04,
+   "end": 1948.7,
+   "speaker": "Kalan",
+   "text": "至少是養得起自己的，"
+  },
+  {
+   "start": 1950.02,
+   "end": 1952.96,
+   "speaker": "Kalan",
+   "text": "只是說現在因為 AI 的變化，"
+  },
+  {
+   "start": 1953.94,
+   "end": 1959.54,
+   "speaker": "Kalan",
+   "text": "你可以想見接下來的市場也會變得比較不一樣一點嘛，"
+  },
+  {
+   "start": 1960.82,
+   "end": 1965.88,
+   "speaker": "Kalan",
+   "text": "對自由接案的需求可能也比較少了，"
+  },
+  {
+   "start": 1965.88,
+   "end": 1966.34,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 1967.02,
+   "end": 1968.18,
+   "speaker": "Kalan",
+   "text": "你要到 senior，"
+  },
+  {
+   "start": 1968.18,
+   "end": 1971.28,
+   "speaker": "Kalan",
+   "text": "就是你有辦法自己去做判斷等等的，"
+  },
+  {
+   "start": 1971.28,
+   "end": 1972.54,
+   "speaker": "Kalan",
+   "text": "或者說 take lead，"
+  },
+  {
+   "start": 1972.54,
+   "end": 1976.6,
+   "speaker": "Kalan",
+   "text": "你有辦法至少去 hold 住一個開發團隊這樣子，"
+  },
+  {
+   "start": 1976.6,
+   "end": 1980.4,
+   "speaker": "Kalan",
+   "text": "會比較容易在這個接案市場生存下來，"
+  },
+  {
+   "start": 1982.78,
+   "end": 1984.6,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1985.42,
+   "end": 1988.76,
+   "speaker": "Mooly",
+   "text": "但這些接案基本上不管是哪一個層級，"
+  },
+  {
+   "start": 1989.34,
+   "end": 1992.14,
+   "speaker": "Mooly",
+   "text": "日文能力應該都是很必需的，對吧？"
+  },
+  {
+   "start": 1993.26,
+   "end": 1996.52,
+   "speaker": "Kalan",
+   "text": "除非他們是外國人"
+  },
+  {
+   "start": 1997.52,
+   "end": 1999.78,
+   "speaker": "Kalan",
+   "text": "run 的一個團隊，"
+  },
+  {
+   "start": 1999.78,
+   "end": 2002.12,
+   "speaker": "Kalan",
+   "text": "不然的確就像 Mooly 所說的，"
+  },
+  {
+   "start": 2002.72,
+   "end": 2006.98,
+   "speaker": "Kalan",
+   "text": "因為你畢竟是在日本人的公司下面開發，你可能會"
+  },
+  {
+   "start": 2007.58,
+   "end": 2009.48,
+   "speaker": "Kalan",
+   "text": "會更要求日本、"
+  },
+  {
+   "start": 2009.48,
+   "end": 2011.08,
+   "speaker": "Mooly",
+   "text": "日文能力這樣子。"
+  },
+  {
+   "start": 2013.8,
+   "end": 2014.24,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 2014.24,
+   "end": 2015.68,
+   "speaker": "Mooly",
+   "text": "蠻合理的，"
+  },
+  {
+   "start": 2015.68,
+   "end": 2020.64,
+   "speaker": "Mooly",
+   "text": "畢竟跟你溝通到的，或是跟你一起做的，可能都是日本人，"
+  },
+  {
+   "start": 2020.64,
+   "end": 2024.58,
+   "speaker": "Mooly",
+   "text": "或是至少是用日語為主去溝通的。"
+  },
+  {
+   "start": 2025.06,
+   "end": 2025.66,
+   "speaker": "Kalan",
+   "text": "喔，是。"
+  },
+  {
+   "start": 2027.54,
+   "end": 2029.02,
+   "speaker": "Kalan",
+   "text": "那聽下來，"
+  },
+  {
+   "start": 2029.02,
+   "end": 2032.58,
+   "speaker": "Kalan",
+   "text": "Mooly 會想要嘗試嗎？"
+  },
+  {
+   "start": 2032.58,
+   "end": 2034.52,
+   "speaker": "Kalan",
+   "text": "還是說再考慮？"
+  },
+  {
+   "start": 2035.28,
+   "end": 2039.38,
+   "speaker": "Mooly",
+   "text": "如果日文能力 OK 的話，感覺是可以考慮的，"
+  },
+  {
+   "start": 2040.74,
+   "end": 2048.64,
+   "speaker": "Mooly",
+   "text": "畢竟接案這種接不同公司案子、做不同東西，其實某個方向來講也蠻有趣的。"
+  },
+  {
+   "start": 2052.77,
+   "end": 2054.53,
+   "speaker": "Kalan",
+   "text": "我這邊有看到，"
+  },
+  {
+   "start": 2055.33,
+   "end": 2059.75,
+   "speaker": "Kalan",
+   "text": "也是跟身邊的一些接案的人有聊過，"
+  },
+  {
+   "start": 2061.19,
+   "end": 2066.07,
+   "speaker": "Kalan",
+   "text": "假設你是做 SRE 的話，你好像更容易拿到更好的單價。"
+  },
+  {
+   "start": 2067.33,
+   "end": 2069.57,
+   "speaker": "Mooly",
+   "text": "因為人比較缺嗎？"
+  },
+  {
+   "start": 2070.11,
+   "end": 2071.71,
+   "speaker": "Kalan",
+   "text": "人比較缺，"
+  },
+  {
+   "start": 2071.71,
+   "end": 2075.45,
+   "speaker": "Kalan",
+   "text": "好像在日本你要有這種經驗其實是比較困難的，"
+  },
+  {
+   "start": 2075.45,
+   "end": 2079.45,
+   "speaker": "Kalan",
+   "text": "你要可以去設計一個可以維運的架構，"
+  },
+  {
+   "start": 2079.45,
+   "end": 2080.53,
+   "speaker": "Kalan",
+   "text": "架構、infra，"
+  },
+  {
+   "start": 2081.91,
+   "end": 2083.71,
+   "speaker": "Kalan",
+   "text": "可能要有辦法去承擔"
+  },
+  {
+   "start": 2083.71,
+   "end": 2086.13,
+   "speaker": "Kalan",
+   "text": "比較高流量的這種，"
+  },
+  {
+   "start": 2086.91,
+   "end": 2091.13,
+   "speaker": "Kalan",
+   "text": "好像是相對市場上比較少競爭的。"
+  },
+  {
+   "start": 2093.43,
+   "end": 2094.69,
+   "speaker": "Kalan",
+   "text": "所以 SRE"
+  },
+  {
+   "start": 2095.63,
+   "end": 2098.03,
+   "speaker": "Kalan",
+   "text": "讓我開始產生一些興趣。"
+  },
+  {
+   "start": 2098.97,
+   "end": 2101.33,
+   "speaker": "Mooly",
+   "text": "所以有想往這方向走是不是？"
+  },
+  {
+   "start": 2102.01,
+   "end": 2105.09,
+   "speaker": "Kalan",
+   "text": "假設有機會的話，"
+  },
+  {
+   "start": 2105.83,
+   "end": 2107.99,
+   "speaker": "Kalan",
+   "text": "因為它的好處大概就是說，"
+  },
+  {
+   "start": 2108.77,
+   "end": 2111.61,
+   "speaker": "Kalan",
+   "text": "我不確定溝通會不會比較少一點。"
+  },
+  {
+   "start": 2111.61,
+   "end": 2112.79,
+   "speaker": "Kalan",
+   "text": "它可能只要求你，"
+  },
+  {
+   "start": 2112.79,
+   "end": 2114.47,
+   "speaker": "Kalan",
+   "text": "要把這個架構弄好，"
+  },
+  {
+   "start": 2114.47,
+   "end": 2119.41,
+   "speaker": "Kalan",
+   "text": "但你不太需要去 run 那個產品，"
+  },
+  {
+   "start": 2119.41,
+   "end": 2122.25,
+   "speaker": "Kalan",
+   "text": "或是說你要去跟客戶對需求等等。"
+  },
+  {
+   "start": 2124.15,
+   "end": 2131.83,
+   "speaker": "Kalan",
+   "text": "那如果拿的薪水一樣的話，那當然你會想要選那個比較輕鬆的。"
+  },
+  {
+   "start": 2133.65,
+   "end": 2138.07,
+   "speaker": "Mooly",
+   "text": "但感覺 SRE 確實蠻難找的，"
+  },
+  {
+   "start": 2138.07,
+   "end": 2138.91,
+   "speaker": "Mooly",
+   "text": "好的 SRE。"
+  },
+  {
+   "start": 2139.47,
+   "end": 2141.03,
+   "speaker": "Kalan",
+   "text": "這個倒是真的沒錯。"
+  },
+  {
+   "start": 2143.01,
+   "end": 2144.87,
+   "speaker": "Kalan",
+   "text": "日本的話都是，目前，"
+  },
+  {
+   "start": 2144.87,
+   "end": 2147.33,
+   "speaker": "Kalan",
+   "text": "至少以我看來都是 AWS 居多。"
+  },
+  {
+   "start": 2147.33,
+   "end": 2150.87,
+   "speaker": "Mooly",
+   "text": "如果你要接案的話，感覺你可能什麼都要會，"
+  },
+  {
+   "start": 2150.87,
+   "end": 2151.63,
+   "speaker": "Kalan",
+   "text": "對吧？"
+  },
+  {
+   "start": 2153.17,
+   "end": 2154.21,
+   "speaker": "Kalan",
+   "text": "不過呢，"
+  },
+  {
+   "start": 2154.21,
+   "end": 2157.13,
+   "speaker": "Kalan",
+   "text": "這倒是很有趣的，"
+  },
+  {
+   "start": 2157.13,
+   "end": 2163.05,
+   "speaker": "Kalan",
+   "text": "現在是 TypeScript 跟 Next.js 統一天下接案市場。"
+  },
+  {
+   "start": 2165.21,
+   "end": 2169.69,
+   "speaker": "Kalan",
+   "text": "你如果遇到 AI 的話，那可能就是會遇到一些 Python。"
+  },
+  {
+   "start": 2171.99,
+   "end": 2176.83,
+   "speaker": "Kalan",
+   "text": "TypeScript 跟 Next.js，反正 React 就包在裡面。"
+  },
+  {
+   "start": 2178.59,
+   "end": 2179.43,
+   "speaker": "Mooly",
+   "text": "了解。"
+  },
+  {
+   "start": 2181.03,
+   "end": 2187.37,
+   "speaker": "Kalan",
+   "text": "或許也可以試試看，因為我有看到有一些是什麼一週啊，可能只要你一兩天的這種。"
+  },
+  {
+   "start": 2188.81,
+   "end": 2190.57,
+   "speaker": "Mooly",
+   "text": "這麼短喔？"
+  },
+  {
+   "start": 2190.57,
+   "end": 2190.87,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 2191.75,
+   "end": 2196.87,
+   "speaker": "Kalan",
+   "text": "那有些人有一個正職，然後副業的時候會跑去做這樣的接案這樣子。"
+  },
+  {
+   "start": 2197.91,
+   "end": 2199.33,
+   "speaker": "Mooly",
+   "text": "這也是一種方法，"
+  },
+  {
+   "start": 2199.33,
+   "end": 2201.23,
+   "speaker": "Mooly",
+   "text": "這也是蠻常見的。"
+  },
+  {
+   "start": 2201.81,
+   "end": 2202.11,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 2202.53,
+   "end": 2203.83,
+   "speaker": "Kalan",
+   "text": "那最後呢，"
+  },
+  {
+   "start": 2203.83,
+   "end": 2206.47,
+   "speaker": "Kalan",
+   "text": "假設你是剛開始接案啦，"
+  },
+  {
+   "start": 2206.47,
+   "end": 2209.79,
+   "speaker": "Kalan",
+   "text": "我會非常建議你直接去找 agent。"
+  },
+  {
+   "start": 2212.29,
+   "end": 2214.45,
+   "speaker": "Kalan",
+   "text": "那現在日本比較有名的，"
+  },
+  {
+   "start": 2214.45,
+   "end": 2218.27,
+   "speaker": "Kalan",
+   "text": "是叫 Findy，比較特化在工程師這一塊的，"
+  },
+  {
+   "start": 2219.61,
+   "end": 2224.05,
+   "speaker": "Kalan",
+   "text": "或者是另外一個叫レバテック。"
+  },
+  {
+   "start": 2226.77,
+   "end": 2227.37,
+   "speaker": "Kalan",
+   "text": "但，"
+  },
+  {
+   "start": 2227.37,
+   "end": 2227.61,
+   "speaker": "Kalan",
+   "text": "但，"
+  },
+  {
+   "start": 2228.51,
+   "end": 2231.63,
+   "speaker": "Kalan",
+   "text": "用接案平台的特點就是，"
+  },
+  {
+   "start": 2232.05,
+   "end": 2233.33,
+   "speaker": "Kalan",
+   "text": "也不是特點，就是缺點，"
+  },
+  {
+   "start": 2233.33,
+   "end": 2235.15,
+   "speaker": "Kalan",
+   "text": "是你會被抽成。"
+  },
+  {
+   "start": 2235.69,
+   "end": 2236.49,
+   "speaker": "Mooly",
+   "text": "大概抽多少？"
+  },
+  {
+   "start": 2237.55,
+   "end": 2240.57,
+   "speaker": "Kalan",
+   "text": "我目前聽到的就是大概有 20% 左右。"
+  },
+  {
+   "start": 2241.19,
+   "end": 2241.71,
+   "speaker": "Mooly",
+   "text": "這麼多？"
+  },
+  {
+   "start": 2242.39,
+   "end": 2242.63,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 2243.17,
+   "end": 2244.17,
+   "speaker": "Kalan",
+   "text": "其實還蠻多的。"
+  },
+  {
+   "start": 2244.17,
+   "end": 2245.39,
+   "speaker": "Mooly",
+   "text": "對，還蠻多的。"
+  },
+  {
+   "start": 2247.27,
+   "end": 2251.09,
+   "speaker": "Kalan",
+   "text": "假設你是剛起步的話，通常你是沒有什麼人脈的，"
+  },
+  {
+   "start": 2252.29,
+   "end": 2253.25,
+   "speaker": "Kalan",
+   "text": "所以用，"
+  },
+  {
+   "start": 2254.23,
+   "end": 2256.13,
+   "speaker": "Kalan",
+   "text": "用這些接案平台，"
+  },
+  {
+   "start": 2256.13,
+   "end": 2256.61,
+   "speaker": "Kalan",
+   "text": "一方面，"
+  },
+  {
+   "start": 2256.61,
+   "end": 2259.51,
+   "speaker": "Kalan",
+   "text": "至少你確保你有現金流，你拿得到錢，"
+  },
+  {
+   "start": 2260.37,
+   "end": 2264.15,
+   "speaker": "Kalan",
+   "text": "你不會被一些黑心公司給卡住這樣子。"
+  },
+  {
+   "start": 2265.29,
+   "end": 2267.59,
+   "speaker": "Kalan",
+   "text": "一方面也算是累積人脈吧，"
+  },
+  {
+   "start": 2267.59,
+   "end": 2269.89,
+   "speaker": "Kalan",
+   "text": "因為你如果去參加這些案子，"
+  },
+  {
+   "start": 2269.89,
+   "end": 2274.09,
+   "speaker": "Kalan",
+   "text": "那可能你身邊的人也會是做這些接案的，"
+  },
+  {
+   "start": 2274.81,
+   "end": 2277.51,
+   "speaker": "Kalan",
+   "text": "那你就可以跟他們聊聊經驗啊，"
+  },
+  {
+   "start": 2277.51,
+   "end": 2279.43,
+   "speaker": "Kalan",
+   "text": "然後或者說交換人脈等等。"
+  },
+  {
+   "start": 2279.89,
+   "end": 2282.19,
+   "speaker": "Kalan",
+   "text": "好，那你做出一些成績之後呢，"
+  },
+  {
+   "start": 2282.19,
+   "end": 2283.37,
+   "speaker": "Kalan",
+   "text": "大家也知道說，"
+  },
+  {
+   "start": 2283.37,
+   "end": 2286.93,
+   "speaker": "Kalan",
+   "text": "欸，我這個人是可以安心交付的，"
+  },
+  {
+   "start": 2287.53,
+   "end": 2292.09,
+   "speaker": "Kalan",
+   "text": "那你可能之後就不用走 agent 了，"
+  },
+  {
+   "start": 2292.09,
+   "end": 2293.45,
+   "speaker": "Kalan",
+   "text": "你就直接去跟他簽，"
+  },
+  {
+   "start": 2293.45,
+   "end": 2296.27,
+   "speaker": "Kalan",
+   "text": "那你就不需要被扒這層皮這樣子。"
+  },
+  {
+   "start": 2302.94,
+   "end": 2306.08,
+   "speaker": "Kalan",
+   "text": "那關於這個日本的接案呢，"
+  },
+  {
+   "start": 2306.08,
+   "end": 2307.72,
+   "speaker": "Kalan",
+   "text": "這次大概就分享到這邊，"
+  },
+  {
+   "start": 2307.72,
+   "end": 2311.22,
+   "speaker": "Kalan",
+   "text": "不曉得 Mooly 還有沒有什麼好奇的地方？"
+  },
+  {
+   "start": 2311.84,
+   "end": 2313.2,
+   "speaker": "Mooly",
+   "text": "應該就這些了吧，"
+  },
+  {
+   "start": 2313.2,
+   "end": 2315.7,
+   "speaker": "Mooly",
+   "text": "剛講得滿清楚的，包含從哪邊開始、"
+  },
+  {
+   "start": 2315.7,
+   "end": 2318.56,
+   "speaker": "Mooly",
+   "text": "價格跟工作模式，跟，"
+  },
+  {
+   "start": 2319.18,
+   "end": 2323.48,
+   "speaker": "Mooly",
+   "text": "比如說你剛剛講最後是 Next.js 統一天下。"
+  },
+  {
+   "start": 2324.62,
+   "end": 2325.12,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 2329.23,
+   "end": 2330.17,
+   "speaker": "Kalan",
+   "text": "題外話，"
+  },
+  {
+   "start": 2330.17,
+   "end": 2334.39,
+   "speaker": "Kalan",
+   "text": "欸，最近是不是 Next.js 有很多 bug 啊？"
+  },
+  {
+   "start": 2334.39,
+   "end": 2339.09,
+   "speaker": "Mooly",
+   "text": "喔，他們的母公司 Vercel 被入侵嗎？"
+  },
+  {
+   "start": 2340.01,
+   "end": 2343.69,
+   "speaker": "Mooly",
+   "text": "好像是什麼資料被偷走還是什麼的。"
+  },
+  {
+   "start": 2344.22,
+   "end": 2346.95,
+   "speaker": "Kalan",
+   "text": "我記得前陣子他是不是又出了一個 CVE？"
+  },
+  {
+   "start": 2347.85,
+   "end": 2354.79,
+   "speaker": "Mooly",
+   "text": "CVE 那個都很平常啦，現在 AI 開始發力之後，"
+  },
+  {
+   "start": 2355.61,
+   "end": 2359.83,
+   "speaker": "Mooly",
+   "text": "大概已經沒有什麼東西是找不出新的漏洞的。"
+  },
+  {
+   "start": 2360.89,
+   "end": 2361.29,
+   "speaker": "Kalan",
+   "text": "OK。"
+  },
+  {
+   "start": 2362.55,
+   "end": 2365.15,
+   "speaker": "Kalan",
+   "text": "反正大概是這樣子。"
+  },
+  {
+   "start": 2366.57,
+   "end": 2373.32,
+   "speaker": "Kalan",
+   "text": "好，那今天的節目就先到這邊啦，"
+  },
+  {
+   "start": 2373.32,
+   "end": 2375.3,
+   "speaker": "Kalan",
+   "text": "那喜歡的話歡迎訂閱、分享，"
+  },
+  {
+   "start": 2375.3,
+   "end": 2378.46,
+   "speaker": "Kalan",
+   "text": "如果有任何回饋的話，都可以透過表單或寄信給我們喔。"
+  },
+  {
+   "start": 2378.58,
+   "end": 2379.9,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 2379.9,
+   "end": 2380.82,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 2381.48,
+   "end": 2383.16,
+   "speaker": "Kalan",
+   "text": "我們下次見，Bye Bye！"
+  }
+ ]
+}

@@ -21,6 +21,7 @@ from typing import Literal
 ROOT = Path(__file__).resolve().parent.parent
 CACHE = ROOT / ".context" / "pipeline"
 OUTPUT = ROOT / "src" / "data" / "transcripts"
+DRAFTS = ROOT / "src" / "data" / "drafts"
 FEED_URL = "https://feeds.soundon.fm/podcasts/19c85078-347e-4921-9941-2b41d70bad9c.xml"
 ASR_MODEL = Path("~/.cache/podcast-cut/breeze-asr-25-ct2").expanduser()
 EMBEDDING_MODEL = "pyannote/wespeaker-voxceleb-resnet34-LM"
@@ -35,10 +36,15 @@ HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; podcast-transcripts)"}
 
 @dataclass
 class Episode:
-    number: int
+    key: str
+    number: int | None
     title: str
-    mp3: str
+    source: str
     notes: str
+
+    @property
+    def label(self) -> str:
+        return self.key if self.number is None else f"EP{self.number}"
 
 
 class Word(BaseModel):
@@ -80,7 +86,8 @@ class CorrectionReply(BaseModel):
 
 
 class Transcript(BaseModel):
-    episode: int
+    episode: int | None = None
+    recording: str | None = None
     speakers: list[str]
     summary: Summary
     lines: list[Line]
@@ -92,11 +99,13 @@ def read_feed() -> list[Episode]:
     episodes = []
     for item in root.iter("item"):
         notes = re.sub(r"<[^>]+>", " ", item.findtext("content:encoded", "", ns))
+        number = int(item.findtext("itunes:episode", "0", ns))
         episodes.append(
             Episode(
-                number=int(item.findtext("itunes:episode", "0", ns)),
+                key=str(number),
+                number=number,
                 title=item.findtext("title", ""),
-                mp3=item.find("enclosure").get("url"),
+                source=item.find("enclosure").get("url"),
                 notes=re.sub(r"\s+", " ", notes).split("Hosting provided by")[0].strip(" -"),
             )
         )
@@ -105,28 +114,34 @@ def read_feed() -> list[Episode]:
 
 def cached(path: Path, build):
     if path.exists():
-        return json.loads(path.read_text())
+        return json.loads(path.read_text(encoding="utf-8"))
     path.parent.mkdir(parents=True, exist_ok=True)
     value = build()
     temporary = path.with_suffix(f".{os.getpid()}.tmp")
-    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=1))
+    temporary.write_text(json.dumps(value, ensure_ascii=False, indent=1), encoding="utf-8")
     temporary.rename(path)
     return value
 
 
-def load_audio(episode: Episode) -> np.ndarray:
-    mp3 = CACHE / "audio" / f"{episode.number}.mp3"
-    if not mp3.exists():
-        mp3.parent.mkdir(parents=True, exist_ok=True)
-        with urllib.request.urlopen(urllib.request.Request(episode.mp3, headers=HEADERS)) as response:
-            mp3.with_suffix(".part").write_bytes(response.read())
-        mp3.with_suffix(".part").rename(mp3)
+def decode(path: Path) -> np.ndarray:
     pcm = subprocess.run(
-        ["ffmpeg", "-v", "error", "-i", str(mp3), "-ac", "1", "-ar", str(SAMPLE_RATE), "-f", "f32le", "-"],
+        ["ffmpeg", "-v", "error", "-i", str(path), "-ac", "1", "-ar", str(SAMPLE_RATE), "-f", "f32le", "-"],
         check=True,
         capture_output=True,
     ).stdout
     return np.frombuffer(pcm, dtype=np.float32)
+
+
+def load_audio(episode: Episode) -> np.ndarray:
+    if not episode.source.startswith("http"):
+        return decode(Path(episode.source))
+    mp3 = CACHE / "audio" / f"{episode.key}.mp3"
+    if not mp3.exists():
+        mp3.parent.mkdir(parents=True, exist_ok=True)
+        with urllib.request.urlopen(urllib.request.Request(episode.source, headers=HEADERS)) as response:
+            mp3.with_suffix(".part").write_bytes(response.read())
+        mp3.with_suffix(".part").rename(mp3)
+    return decode(mp3)
 
 
 def preload_cuda_libraries():
@@ -178,10 +193,10 @@ def speech_windows(segments: list[list[Word]], duration: float) -> list[float]:
     return sorted(set(round(c, 2) for c in centers))
 
 
-def load_embedding_model():
+def load_embedding_model(device: str):
     from pyannote.audio import Model
 
-    return Model.from_pretrained(EMBEDDING_MODEL).eval()
+    return Model.from_pretrained(EMBEDDING_MODEL).eval().to(device)
 
 
 def window_at(audio: np.ndarray, center: float, half: int) -> np.ndarray:
@@ -198,7 +213,7 @@ def embed(model, audio: np.ndarray, centers: list[float]) -> np.ndarray:
     embeddings = []
     with torch.inference_mode():
         for batch in np.array_split(chunks, max(1, len(chunks) // 64)):
-            tensor = torch.from_numpy(batch).unsqueeze(1)
+            tensor = torch.from_numpy(batch).unsqueeze(1).to(model.device)
             embeddings.append(model(tensor).cpu().numpy())
     vectors = np.concatenate(embeddings)
     return vectors / np.linalg.norm(vectors, axis=1, keepdims=True)
@@ -256,20 +271,24 @@ def refine_speakers(model, audio: np.ndarray, lines: list[dict], centroids: np.n
             if line["end"] - line["start"] < 0.3:
                 continue
             clip = audio[int(line["start"] * SAMPLE_RATE) : int(min(line["end"], line["start"] + 12) * SAMPLE_RATE)]
-            vector = model(torch.from_numpy(np.ascontiguousarray(clip))[None, None]).numpy()[0]
+            vector = model(torch.from_numpy(np.ascontiguousarray(clip))[None, None].to(model.device)).cpu().numpy()[0]
             speaker = "AB"[int((centroids @ (vector / np.linalg.norm(vector))).argmax())]
             changed += speaker != line["speaker"]
             line["speaker"] = speaker
     return changed
 
 
-def diarize(audio: np.ndarray, asr: list[list[dict]]) -> dict:
-    model = load_embedding_model()
+def diarize(audio: np.ndarray, asr: list[list[dict]], device: str) -> dict:
+    import torch
+
+    model = load_embedding_model(device)
     segments = [[Word(**w) for w in words] for words in asr]
     centers = speech_windows(segments, len(audio) / SAMPLE_RATE)
     labels, centroids = cluster(embed(model, audio, centers))
     lines = assign_speakers(segments, centers, labels)
     changed = refine_speakers(model, audio, lines, centroids)
+    del model
+    torch.cuda.empty_cache()
     share = sum(line["speaker"] == "A" for line in lines) / len(lines)
     print(f"  speakers: {len(centers)} windows, {changed} lines relabelled, A={share:.0%} of lines", file=sys.stderr)
     return {"lines": lines, "centroids": centroids.tolist()}
@@ -362,8 +381,8 @@ def summarize(episode: Episode, lines: list[dict]) -> dict:
     raise RuntimeError("summary failed validation")
 
 
-def name_speakers(numbers: list[int]) -> dict[int, dict[str, str]]:
-    centroids = {n: np.array(json.loads((CACHE / "speakers" / f"{n}.json").read_text())["centroids"]) for n in numbers}
+def name_speakers(numbers: list[str]) -> dict[str, dict[str, str]]:
+    centroids = {n: np.array(json.loads((CACHE / "speakers" / f"{n}.json").read_text(encoding="utf-8"))["centroids"]) for n in numbers}
     flips = dict.fromkeys(numbers, False)
     reference = centroids[numbers[0]]
     for _ in range(3):
@@ -372,7 +391,7 @@ def name_speakers(numbers: list[int]) -> dict[int, dict[str, str]]:
         reference /= np.linalg.norm(reference, axis=1, keepdims=True)
     votes = np.zeros((2, 2))
     for n in numbers:
-        claims = json.loads((CACHE / "summary" / f"{n}.json").read_text()).get("speakers", {})
+        claims = json.loads((CACHE / "summary" / f"{n}.json").read_text(encoding="utf-8")).get("speakers", {})
         for label, name in claims.items():
             if name in HOSTS and label in ("A", "B"):
                 votes["AB".index(label) ^ flips[n], HOSTS.index(name)] += 1
@@ -383,24 +402,26 @@ def name_speakers(numbers: list[int]) -> dict[int, dict[str, str]]:
     print(f"  speaker votes {votes.tolist()}, voice group 0 is {group_names[0]}", file=sys.stderr)
     names = {n: {"A": group_names[flips[n]], "B": group_names[not flips[n]]} for n in numbers}
     for n in numbers:
-        claims = json.loads((CACHE / "summary" / f"{n}.json").read_text()).get("speakers", {})
+        claims = json.loads((CACHE / "summary" / f"{n}.json").read_text(encoding="utf-8")).get("speakers", {})
         conflicts = [label for label, name in claims.items() if name in HOSTS and names[n][label] != name]
         if conflicts:
-            print(f"  EP{n}: summary names {claims} but voices say {names[n]}, check this episode", file=sys.stderr)
+            print(f"  {n}: summary names {claims} but voices say {names[n]}, check this episode", file=sys.stderr)
     return names
 
 
-def export(episode: Episode, lines: list[dict], summary: dict, names: dict[str, str]) -> None:
+def export(episode: Episode, lines: list[dict], summary: dict, names: dict[str, str]) -> Path:
     transcript = Transcript(
         episode=episode.number,
+        recording=episode.key if episode.number is None else None,
         speakers=list(HOSTS),
         summary=Summary(overview=summary["overview"], points=summary["points"], chapters=summary["chapters"]),
         lines=[Line(**{**line, "speaker": names[line["speaker"]]}) for line in lines if line["text"]],
     )
-    OUTPUT.mkdir(parents=True, exist_ok=True)
-    (OUTPUT / f"{episode.number}.json").write_text(
-        json.dumps(transcript.model_dump(), ensure_ascii=False, indent=1) + "\n"
-    )
+    path = (OUTPUT if episode.number is not None else DRAFTS) / f"{episode.key}.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    body = json.dumps(transcript.model_dump(exclude_none=True), ensure_ascii=False, indent=1)
+    path.write_text(body + "\n", encoding="utf-8")
+    return path
 
 
 def gpu_idle() -> bool:
@@ -416,10 +437,10 @@ def gpu_idle() -> bool:
     return all(util < 15 and free > 4500 for util, free in readings)
 
 
-def claim(n: int):
+def claim(n: str):
     path = CACHE / "claims" / f"{n}.lock"
     path.parent.mkdir(parents=True, exist_ok=True)
-    lock = open(path, "w")
+    lock = open(path, "w", encoding="utf-8")
     try:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         return lock
@@ -429,8 +450,8 @@ def claim(n: int):
 
 
 def process(episode: Episode, device: str) -> None:
-    n = episode.number
-    print(f"EP{n} {episode.title} on {device}", file=sys.stderr)
+    n = episode.key
+    print(f"{episode.label} {episode.title} on {device}", file=sys.stderr)
     audio = None
 
     def audio_once():
@@ -440,7 +461,7 @@ def process(episode: Episode, device: str) -> None:
         return audio
 
     asr = cached(CACHE / "asr" / f"{n}.json", lambda: transcribe(audio_once(), device))
-    speakers = cached(CACHE / "speakers" / f"{n}.json", lambda: diarize(audio_once(), asr))
+    speakers = cached(CACHE / "speakers" / f"{n}.json", lambda: diarize(audio_once(), asr, device))
     corrected = cached(CACHE / "corrected" / f"{n}.json", lambda: correct(episode, speakers["lines"]))
     cached(CACHE / "summary" / f"{n}.json", lambda: summarize(episode, corrected))
 
@@ -452,8 +473,8 @@ def main():
     parser.add_argument("--no-wait", action="store_true", help="use the GPU even when other work is running on it")
     args = parser.parse_args()
 
-    episodes = {e.number: e for e in read_feed()}
-    for n in args.episodes or sorted(episodes, reverse=True):
+    episodes = {e.key: e for e in read_feed()}
+    for n in [str(n) for n in args.episodes] or sorted(episodes, key=int, reverse=True):
         if (CACHE / "summary" / f"{n}.json").exists():
             continue
         while args.device == "cuda" and not args.no_wait and not (CACHE / "asr" / f"{n}.json").exists() and not gpu_idle():
@@ -468,13 +489,12 @@ def main():
             except Exception as error:
                 print(f"EP{n} failed: {error!r}", file=sys.stderr)
 
-    done = sorted(n for n in episodes if (CACHE / "summary" / f"{n}.json").exists())
+    done = sorted((n for n in episodes if (CACHE / "summary" / f"{n}.json").exists()), key=int)
     names = name_speakers(done)
     for n in done:
-        corrected = json.loads((CACHE / "corrected" / f"{n}.json").read_text())
-        summary = json.loads((CACHE / "summary" / f"{n}.json").read_text())
-        export(episodes[n], corrected, summary, names[n])
-        print(f"EP{n}: wrote {OUTPUT / f'{n}.json'}", file=sys.stderr)
+        corrected = json.loads((CACHE / "corrected" / f"{n}.json").read_text(encoding="utf-8"))
+        summary = json.loads((CACHE / "summary" / f"{n}.json").read_text(encoding="utf-8"))
+        print(f"{episodes[n].label}: wrote {export(episodes[n], corrected, summary, names[n])}", file=sys.stderr)
 
 
 if __name__ == "__main__":

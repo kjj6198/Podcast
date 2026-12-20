@@ -1,0 +1,4380 @@
+{
+ "recording": "rec25",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 與 Mooly 回顧 2025 年 AI 模型的快速進展，討論 vibe coding 的定義，以及兩人在工作上用 AI 寫程式的經驗與慣用工具。接著談到 code review 成為瓶頸、測試變得更重要、工程師與 PM 的角色界線變模糊，最後用《葬送的芙莉蓮》比喻 AI，並給想進入軟體開發的人一些建議。",
+  "points": [
+   "vibe coding 由 Andrej Karpathy 提出，原意是全部接受 AI 的修改、不看 diff，適合臨時專案，但每個人對這個詞的定義都不太一樣。",
+   "有經驗的工程師很難做到純粹的 vibe coding，因為光是下需求時就已經用到 group by、flexbox 這類專業知識。",
+   "2025 年 Claude Code 搭配 Opus 等工具大幅進步，原本要一兩天的需求，可能幾分鐘就能做出可以動的版本。",
+   "AI 讓 PR 產出量暴增，code review 變成瓶頸，也引出 code owner 是誰的問題，而能保證產品品質的測試（尤其 end-to-end 測試）變得更重要。",
+   "工程師與 PM 的界線越來越模糊，工程師需要更了解產品與商業需求；初階工程師則處於累積經驗不易的尷尬位置。",
+   "Kalan 建議打好基礎、追問問題背後的原理，提 PR 前先確認程式會動、自己把 bug 抓好。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與 vibe coding 定義"
+   },
+   {
+    "start": 404.0,
+    "title": "工作上的 vibe coding"
+   },
+   {
+    "start": 671.0,
+    "title": "2025 年 AI 的進展"
+   },
+   {
+    "start": 1003.0,
+    "title": "開發工具與模型選擇"
+   },
+   {
+    "start": 1220.0,
+    "title": "Code review 與測試"
+   },
+   {
+    "start": 1504.0,
+    "title": "工程師角色與取代"
+   },
+   {
+    "start": 1994.0,
+    "title": "芙莉蓮與 AI 魔法"
+   },
+   {
+    "start": 2297.0,
+    "title": "給新人的建議"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.16,
+   "speaker": "Kalan",
+   "text": "哈囉大家好，我是 Kalan。"
+  },
+  {
+   "start": 2.16,
+   "end": 3.32,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 4.0,
+   "end": 6.02,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 8.06,
+   "end": 9.1,
+   "speaker": "Kalan",
+   "text": "首先呢，"
+  },
+  {
+   "start": 9.1,
+   "end": 11.74,
+   "speaker": "Kalan",
+   "text": "雖然不知道什麼時候會剪好播出啦，"
+  },
+  {
+   "start": 11.74,
+   "end": 12.02,
+   "speaker": "Kalan",
+   "text": "但，"
+  },
+  {
+   "start": 12.56,
+   "end": 16.14,
+   "speaker": "Kalan",
+   "text": "在 2026 年先祝大家新年快樂。"
+  },
+  {
+   "start": 16.14,
+   "end": 17.52,
+   "speaker": "Mooly",
+   "text": "新年快樂。"
+  },
+  {
+   "start": 18.24,
+   "end": 20.28,
+   "speaker": "Kalan",
+   "text": "好，那新的一年呢，"
+  },
+  {
+   "start": 20.28,
+   "end": 24.3,
+   "speaker": "Kalan",
+   "text": "我想要談談從 2025 年開始，"
+  },
+  {
+   "start": 25.56,
+   "end": 28.24,
+   "speaker": "Kalan",
+   "text": "算是一直以來的趨勢跟話題吧，"
+  },
+  {
+   "start": 28.24,
+   "end": 30.7,
+   "speaker": "Kalan",
+   "text": "所謂的 AI coding 這樣子。"
+  },
+  {
+   "start": 32.94,
+   "end": 39.34,
+   "speaker": "Kalan",
+   "text": "我覺得 2025 年是 AI 模型有非常大進展的一年，"
+  },
+  {
+   "start": 39.34,
+   "end": 45.92,
+   "speaker": "Kalan",
+   "text": "那這個模型的進展也直接影響了我們軟體開發、"
+  },
+  {
+   "start": 46.45,
+   "end": 47.64,
+   "speaker": "Kalan",
+   "text": "寫程式的方式。"
+  },
+  {
+   "start": 48.15,
+   "end": 51.14,
+   "speaker": "Kalan",
+   "text": "那當然它也影響了很多產業跟行業，"
+  },
+  {
+   "start": 51.14,
+   "end": 54.52,
+   "speaker": "Kalan",
+   "text": "那我們今天就主要 focus 在軟體開發這部分。"
+  },
+  {
+   "start": 55.84,
+   "end": 58.14,
+   "speaker": "Kalan",
+   "text": "那像是很多名詞啊，"
+  },
+  {
+   "start": 58.14,
+   "end": 61.38,
+   "speaker": "Kalan",
+   "text": "也都有冒出來，像是所謂的 vibe coding。"
+  },
+  {
+   "start": 62.22,
+   "end": 64.8,
+   "speaker": "Kalan",
+   "text": "現在很多人都在講這個 vibe coding 嘛，"
+  },
+  {
+   "start": 64.8,
+   "end": 69.26,
+   "speaker": "Kalan",
+   "text": "然後說我不會寫程式，然後用這個 vibe coding，"
+  },
+  {
+   "start": 69.26,
+   "end": 73.66,
+   "speaker": "Kalan",
+   "text": "花了幾個小時做出了一個成品，請大家幫我看看這樣子。"
+  },
+  {
+   "start": 74.42,
+   "end": 77.72,
+   "speaker": "Kalan",
+   "text": "那我覺得這邊有很多東西可以聊的，"
+  },
+  {
+   "start": 78.44,
+   "end": 80.94,
+   "speaker": "Kalan",
+   "text": "所以今天想要跟大家來聊一下。"
+  },
+  {
+   "start": 82.32,
+   "end": 87.46,
+   "speaker": "Kalan",
+   "text": "Mooly 你可以簡單講一下什麼是 vibe coding 嗎？"
+  },
+  {
+   "start": 88.2,
+   "end": 90.54,
+   "speaker": "Mooly",
+   "text": "這個你就問對人了，"
+  },
+  {
+   "start": 90.54,
+   "end": 94.84,
+   "speaker": "Mooly",
+   "text": "畢竟我個人對 vibe coding 這個詞不是很滿意。"
+  },
+  {
+   "start": 94.84,
+   "end": 96.34,
+   "speaker": "Kalan",
+   "text": "OK，好，太好了。"
+  },
+  {
+   "start": 97.72,
+   "end": 100.2,
+   "speaker": "Mooly",
+   "text": "當然它可能會有一個最原始的定義，"
+  },
+  {
+   "start": 100.2,
+   "end": 103.46,
+   "speaker": "Mooly",
+   "text": "畢竟這個詞是某個人所提出來的嘛。"
+  },
+  {
+   "start": 103.92,
+   "end": 104.88,
+   "speaker": "Mooly",
+   "text": "但我必須先講，"
+  },
+  {
+   "start": 104.88,
+   "end": 108.1,
+   "speaker": "Mooly",
+   "text": "我沒有去看過這個原始的定義是什麼。"
+  },
+  {
+   "start": 108.1,
+   "end": 112.28,
+   "speaker": "Mooly",
+   "text": "那在我自己的認知裡面，"
+  },
+  {
+   "start": 112.28,
+   "end": 116.3,
+   "speaker": "Mooly",
+   "text": "大多數人認為的 vibe coding 可能比較偏向是"
+  },
+  {
+   "start": 116.94,
+   "end": 119.56,
+   "speaker": "Mooly",
+   "text": "用 AI 快速做出一個東西，"
+  },
+  {
+   "start": 119.56,
+   "end": 122.4,
+   "speaker": "Mooly",
+   "text": "類似一個 prototype 或什麼之類的。"
+  },
+  {
+   "start": 122.4,
+   "end": 128.32,
+   "speaker": "Mooly",
+   "text": "我自己不是很喜歡這個名詞的原因，是因為我覺得不同人對它的定義不太一樣。"
+  },
+  {
+   "start": 128.32,
+   "end": 134.74,
+   "speaker": "Mooly",
+   "text": "比如像我剛剛的定義，就是第一種定義，可能是用 AI 快速做出一個可以動的東西，"
+  },
+  {
+   "start": 135.18,
+   "end": 137.28,
+   "speaker": "Mooly",
+   "text": "這個是我自己的定義。"
+  },
+  {
+   "start": 137.28,
+   "end": 139.78,
+   "speaker": "Mooly",
+   "text": "那有些人可能會覺得 vibe coding"
+  },
+  {
+   "start": 140.3,
+   "end": 144.72,
+   "speaker": "Mooly",
+   "text": "除了這個定義之外，還要再加上它寫出來的東西就不維護了，"
+  },
+  {
+   "start": 144.72,
+   "end": 146.56,
+   "speaker": "Mooly",
+   "text": "可能就到某個時間點，"
+  },
+  {
+   "start": 146.56,
+   "end": 149.18,
+   "speaker": "Mooly",
+   "text": "好，我 vibe coding 出來一個東西就結束了。"
+  },
+  {
+   "start": 149.18,
+   "end": 150.78,
+   "speaker": "Mooly",
+   "text": "它不會是一個，比如說"
+  },
+  {
+   "start": 150.78,
+   "end": 154.26,
+   "speaker": "Mooly",
+   "text": "我 vibe coding 一個月出來的一個大的產品，"
+  },
+  {
+   "start": 154.26,
+   "end": 158.12,
+   "speaker": "Mooly",
+   "text": "或是我 vibe coding 出來一個完整的產品這樣子。"
+  },
+  {
+   "start": 158.12,
+   "end": 159.32,
+   "speaker": "Mooly",
+   "text": "或有些人，"
+  },
+  {
+   "start": 159.32,
+   "end": 161.06,
+   "speaker": "Mooly",
+   "text": "但在有些人的眼中，"
+  },
+  {
+   "start": 161.06,
+   "end": 162.96,
+   "speaker": "Mooly",
+   "text": "比如說特別是有些工程師，"
+  },
+  {
+   "start": 162.96,
+   "end": 165.52,
+   "speaker": "Mooly",
+   "text": "他的 vibe coding 可能就是 AI coding。"
+  },
+  {
+   "start": 165.52,
+   "end": 168.26,
+   "speaker": "Mooly",
+   "text": "比如說他可能會說他在工作上也 vibe coding，"
+  },
+  {
+   "start": 168.26,
+   "end": 169.38,
+   "speaker": "Mooly",
+   "text": "然後做出一個什麼東西，"
+  },
+  {
+   "start": 169.38,
+   "end": 171.66,
+   "speaker": "Mooly",
+   "text": "但他其實就只是用 AI 寫 code。"
+  },
+  {
+   "start": 172.08,
+   "end": 172.7,
+   "speaker": "Mooly",
+   "text": "所以，"
+  },
+  {
+   "start": 172.7,
+   "end": 175.6,
+   "speaker": "Mooly",
+   "text": "底層其實都是 AI coding，"
+  },
+  {
+   "start": 175.6,
+   "end": 177.02,
+   "speaker": "Mooly",
+   "text": "就不管你的定義是哪一種，"
+  },
+  {
+   "start": 177.02,
+   "end": 179.62,
+   "speaker": "Mooly",
+   "text": "它最後都摻雜了這個 AI coding 的成分在裡面，"
+  },
+  {
+   "start": 179.62,
+   "end": 182.7,
+   "speaker": "Mooly",
+   "text": "只是根據你這個產品的性質，"
+  },
+  {
+   "start": 182.7,
+   "end": 184.34,
+   "speaker": "Mooly",
+   "text": "或是你之後需不需要維護，"
+  },
+  {
+   "start": 184.34,
+   "end": 185.72,
+   "speaker": "Mooly",
+   "text": "或它的 quality 怎麼樣。"
+  },
+  {
+   "start": 186.58,
+   "end": 190.72,
+   "speaker": "Mooly",
+   "text": "它都會影響到每個人對 vibe coding 不同的定義。"
+  },
+  {
+   "start": 190.72,
+   "end": 193.72,
+   "speaker": "Mooly",
+   "text": "所以我自己覺得這個名詞對於討論上來說，"
+  },
+  {
+   "start": 193.72,
+   "end": 195.88,
+   "speaker": "Mooly",
+   "text": "你好像大概可以知道他在講什麼，"
+  },
+  {
+   "start": 195.88,
+   "end": 199.62,
+   "speaker": "Mooly",
+   "text": "但你實際在討論的時候，每個人可能心裡想的是不同的東西。"
+  },
+  {
+   "start": 199.62,
+   "end": 201.84,
+   "speaker": "Mooly",
+   "text": "你眼中的 vibe coding 是什麼呢？"
+  },
+  {
+   "start": 203.26,
+   "end": 218.32,
+   "speaker": "Kalan",
+   "text": "因為 vibe coding 這個名稱是之前在 OpenAI 的一位 Andrej Karpathy 他提出來的，"
+  },
+  {
+   "start": 218.86,
+   "end": 222.8,
+   "speaker": "Kalan",
+   "text": "他的原推是這樣寫，"
+  },
+  {
+   "start": 222.8,
+   "end": 224.46,
+   "speaker": "Kalan",
+   "text": "它是有個定義的，"
+  },
+  {
+   "start": 224.46,
+   "end": 225.72,
+   "speaker": "Kalan",
+   "text": "也不算定義，"
+  },
+  {
+   "start": 225.72,
+   "end": 230.74,
+   "speaker": "Kalan",
+   "text": "就他覺得他這個方式可以叫做 vibe coding。"
+  },
+  {
+   "start": 230.74,
+   "end": 231.08,
+   "speaker": "Kalan",
+   "text": "就是說，"
+  },
+  {
+   "start": 231.08,
+   "end": 234.0,
+   "speaker": "Kalan",
+   "text": "他會提一些需求，"
+  },
+  {
+   "start": 234.0,
+   "end": 235.12,
+   "speaker": "Kalan",
+   "text": "愚蠢的需求，"
+  },
+  {
+   "start": 235.92,
+   "end": 238.48,
+   "speaker": "Kalan",
+   "text": "就直接問 AI，全部接受。"
+  },
+  {
+   "start": 238.48,
+   "end": 243.6,
+   "speaker": "Kalan",
+   "text": "我們在 IDE 不是會有說你要接受這個 AI 的編輯，"
+  },
+  {
+   "start": 243.6,
+   "end": 245.12,
+   "speaker": "Kalan",
+   "text": "他就是按全部接受這樣子，"
+  },
+  {
+   "start": 245.12,
+   "end": 246.12,
+   "speaker": "Kalan",
+   "text": "不看 diff，"
+  },
+  {
+   "start": 246.48,
+   "end": 249.44,
+   "speaker": "Kalan",
+   "text": "遇到錯誤訊息就請 AI 自己改。"
+  },
+  {
+   "start": 252.04,
+   "end": 253.16,
+   "speaker": "Kalan",
+   "text": "那他說，"
+  },
+  {
+   "start": 253.82,
+   "end": 256.48,
+   "speaker": "Kalan",
+   "text": "對於建立這種臨時專案來說，"
+  },
+  {
+   "start": 256.48,
+   "end": 260.06,
+   "speaker": "Kalan",
+   "text": "他覺得這個方式可以接受，"
+  },
+  {
+   "start": 260.06,
+   "end": 261.16,
+   "speaker": "Kalan",
+   "text": "也很有趣這樣子。"
+  },
+  {
+   "start": 263.18,
+   "end": 265.66,
+   "speaker": "Kalan",
+   "text": "所以就像 Mooly 所說的，"
+  },
+  {
+   "start": 266.8,
+   "end": 269.82,
+   "speaker": "Kalan",
+   "text": "有些人他們原本就會寫程式了，"
+  },
+  {
+   "start": 269.82,
+   "end": 271.88,
+   "speaker": "Kalan",
+   "text": "然後現在 AI coding 越來越好，"
+  },
+  {
+   "start": 273.7,
+   "end": 276.52,
+   "speaker": "Kalan",
+   "text": "他一樣會去看這個程式碼的運作這樣子，"
+  },
+  {
+   "start": 277.42,
+   "end": 280.08,
+   "speaker": "Kalan",
+   "text": "有些人也會把它叫做 vibe coding，"
+  },
+  {
+   "start": 280.08,
+   "end": 283.72,
+   "speaker": "Kalan",
+   "text": "但可能形式上會不太一樣，"
+  },
+  {
+   "start": 284.94,
+   "end": 285.74,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 286.18,
+   "end": 287.52,
+   "speaker": "Kalan",
+   "text": "我自己的話，"
+  },
+  {
+   "start": 288.2,
+   "end": 288.86,
+   "speaker": "Kalan",
+   "text": "的確，"
+  },
+  {
+   "start": 288.86,
+   "end": 290.5,
+   "speaker": "Kalan",
+   "text": "有些人在講 vibe coding，"
+  },
+  {
+   "start": 291.1,
+   "end": 292.14,
+   "speaker": "Kalan",
+   "text": "第一個是，"
+  },
+  {
+   "start": 292.14,
+   "end": 296.08,
+   "speaker": "Kalan",
+   "text": "你不確定他到底是一個完全不會寫程式的初心者，"
+  },
+  {
+   "start": 296.08,
+   "end": 300.28,
+   "speaker": "Kalan",
+   "text": "還是說是一個會寫程式的軟體工程師，"
+  },
+  {
+   "start": 300.28,
+   "end": 301.44,
+   "speaker": "Kalan",
+   "text": "然後再用 AI。"
+  },
+  {
+   "start": 301.44,
+   "end": 308.32,
+   "speaker": "Kalan",
+   "text": "因為我覺得這兩種類型的人，他們呈現出來的結果可能會蠻不一樣的。"
+  },
+  {
+   "start": 311.42,
+   "end": 317.64,
+   "speaker": "Mooly",
+   "text": "所以在最原始的 vibe coding 的定義裡面，是有包含一個不動腦的成分在裡面嗎？"
+  },
+  {
+   "start": 318.5,
+   "end": 319.62,
+   "speaker": "Kalan",
+   "text": "看起來是有，"
+  },
+  {
+   "start": 319.62,
+   "end": 325.7,
+   "speaker": "Kalan",
+   "text": "就基本上不會自己去改到程式碼。"
+  },
+  {
+   "start": 327.9,
+   "end": 330.58,
+   "speaker": "Mooly",
+   "text": "但它跟提需求的那個有關係，對不對？"
+  },
+  {
+   "start": 330.58,
+   "end": 334.44,
+   "speaker": "Mooly",
+   "text": "比如說像剛剛講的，你可能本來就是一個工程師，提的需求"
+  },
+  {
+   "start": 334.44,
+   "end": 343.48,
+   "speaker": "Mooly",
+   "text": "跟一般人提的需求，可能光是從提需求這個層面來講，它就會影響到你這個 vibe 的程度。"
+  },
+  {
+   "start": 344.5,
+   "end": 347.18,
+   "speaker": "Mooly",
+   "text": "其實這樣講，我已經很難想像一般人提需求會怎麼"
+  },
+  {
+   "start": 347.18,
+   "end": 348.02,
+   "speaker": "Mooly",
+   "text": "怎麼提。"
+  },
+  {
+   "start": 348.64,
+   "end": 353.08,
+   "speaker": "Mooly",
+   "text": "我可能會直接跟他說，這個 UI 幫我用 flexbox 把它分開，"
+  },
+  {
+   "start": 353.08,
+   "end": 354.88,
+   "speaker": "Mooly",
+   "text": "然後幫我用 Tailwind CSS"
+  },
+  {
+   "start": 355.72,
+   "end": 358.16,
+   "speaker": "Mooly",
+   "text": "加上一些顏色什麼之類的。"
+  },
+  {
+   "start": 358.16,
+   "end": 361.74,
+   "speaker": "Mooly",
+   "text": "但一般人提需求，他可能完全不會講到這些東西，"
+  },
+  {
+   "start": 361.74,
+   "end": 365.48,
+   "speaker": "Mooly",
+   "text": "他可能就會說這個要分開一點、這個要怎樣怎樣這樣。"
+  },
+  {
+   "start": 365.48,
+   "end": 366.26,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 367.32,
+   "end": 370.62,
+   "speaker": "Kalan",
+   "text": "因為你剛剛講的就是所謂前端的東西嘛，"
+  },
+  {
+   "start": 370.62,
+   "end": 375.66,
+   "speaker": "Kalan",
+   "text": "那一般人沒有學過這些東西的話，"
+  },
+  {
+   "start": 375.66,
+   "end": 378.58,
+   "speaker": "Kalan",
+   "text": "他可能就只會講說我要一個 UI，"
+  },
+  {
+   "start": 380.88,
+   "end": 385.9,
+   "speaker": "Kalan",
+   "text": "那這時候有可能 AI 給你的結果是用 GUI 的方式來寫這樣，"
+  },
+  {
+   "start": 385.9,
+   "end": 387.16,
+   "speaker": "Kalan",
+   "text": "可能不是網頁。"
+  },
+  {
+   "start": 387.16,
+   "end": 387.94,
+   "speaker": "Kalan",
+   "text": "Maybe。"
+  },
+  {
+   "start": 391.7,
+   "end": 392.18,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 395.48,
+   "end": 397.3,
+   "speaker": "Mooly",
+   "text": "那接下來聊一下，"
+  },
+  {
+   "start": 398.24,
+   "end": 401.5,
+   "speaker": "Mooly",
+   "text": "那如果是以這個不動腦的前提為主，"
+  },
+  {
+   "start": 401.5,
+   "end": 403.28,
+   "speaker": "Mooly",
+   "text": "作為 vibe coding 的前提的話，"
+  },
+  {
+   "start": 403.9,
+   "end": 406.4,
+   "speaker": "Mooly",
+   "text": "愷在工作上有 vibe coding 過嗎？"
+  },
+  {
+   "start": 407.18,
+   "end": 409.9,
+   "speaker": "Kalan",
+   "text": "不動腦的話有耶。"
+  },
+  {
+   "start": 409.9,
+   "end": 416.46,
+   "speaker": "Kalan",
+   "text": "就有時候你會想要去驗證一些可行性的時候，"
+  },
+  {
+   "start": 417.92,
+   "end": 420.22,
+   "speaker": "Kalan",
+   "text": "我覺得 vibe coding 完全不動腦，"
+  },
+  {
+   "start": 420.22,
+   "end": 425.22,
+   "speaker": "Kalan",
+   "text": "就能直接產出一坨程式碼這件事情是非常棒的。"
+  },
+  {
+   "start": 425.22,
+   "end": 427.34,
+   "speaker": "Mooly",
+   "text": "對對，確實。"
+  },
+  {
+   "start": 427.98,
+   "end": 431.28,
+   "speaker": "Kalan",
+   "text": "你想要去驗證一些資料的準確度好了，"
+  },
+  {
+   "start": 431.28,
+   "end": 435.46,
+   "speaker": "Kalan",
+   "text": "那可能你已經有一些驗證集，"
+  },
+  {
+   "start": 435.92,
+   "end": 437.9,
+   "speaker": "Kalan",
+   "text": "那你想要做的事情就是，"
+  },
+  {
+   "start": 437.9,
+   "end": 440.5,
+   "speaker": "Kalan",
+   "text": "你把資料拿出來去比對說，"
+  },
+  {
+   "start": 440.5,
+   "end": 446.24,
+   "speaker": "Kalan",
+   "text": "這個資料、這個 value 有沒有相等，相等的話我們就把它視為正確的，"
+  },
+  {
+   "start": 446.24,
+   "end": 447.34,
+   "speaker": "Kalan",
+   "text": "就把它加 1，"
+  },
+  {
+   "start": 447.34,
+   "end": 454.6,
+   "speaker": "Kalan",
+   "text": "然後你可能想要算一些準確度啊，或者是你想要算一些 precision 跟 recall 之類的。"
+  },
+  {
+   "start": 455.22,
+   "end": 459.04,
+   "speaker": "Kalan",
+   "text": "那這個時候當然你也可以自己寫，但自己寫很麻煩，"
+  },
+  {
+   "start": 459.04,
+   "end": 461.06,
+   "speaker": "Kalan",
+   "text": "你可能還要考慮一些 edge case。"
+  },
+  {
+   "start": 461.06,
+   "end": 463.58,
+   "speaker": "Kalan",
+   "text": "因為這種操作往往會是，"
+  },
+  {
+   "start": 463.58,
+   "end": 464.46,
+   "speaker": "Kalan",
+   "text": "你有一個，"
+  },
+  {
+   "start": 464.46,
+   "end": 467.26,
+   "speaker": "Kalan",
+   "text": "maybe CSV 或是一些 JSON，"
+  },
+  {
+   "start": 467.26,
+   "end": 469.02,
+   "speaker": "Kalan",
+   "text": "你要去讀這些檔案。"
+  },
+  {
+   "start": 470.36,
+   "end": 472.56,
+   "speaker": "Kalan",
+   "text": "那這個時候呢，"
+  },
+  {
+   "start": 472.56,
+   "end": 475.02,
+   "speaker": "Kalan",
+   "text": "AI 可以幫你很好地做到這件事情，"
+  },
+  {
+   "start": 475.02,
+   "end": 478.72,
+   "speaker": "Kalan",
+   "text": "而且往往都是大概一次就可以中的這樣子，"
+  },
+  {
+   "start": 478.72,
+   "end": 483.96,
+   "speaker": "Kalan",
+   "text": "頂多就是你的統計的格式你可能會想要自己調一下。"
+  },
+  {
+   "start": 483.96,
+   "end": 486.34,
+   "speaker": "Kalan",
+   "text": "像在做這種驗證的時候，"
+  },
+  {
+   "start": 487.44,
+   "end": 489.26,
+   "speaker": "Kalan",
+   "text": "個人是覺得蠻好用的。"
+  },
+  {
+   "start": 489.26,
+   "end": 491.7,
+   "speaker": "Kalan",
+   "text": "Vibe coding 是完全不需要動腦，"
+  },
+  {
+   "start": 491.7,
+   "end": 492.7,
+   "speaker": "Kalan",
+   "text": "太棒了！"
+  },
+  {
+   "start": 494.72,
+   "end": 495.52,
+   "speaker": "Kalan",
+   "text": "還有什麼？"
+  },
+  {
+   "start": 498.32,
+   "end": 499.86,
+   "speaker": "Kalan",
+   "text": "那就剛剛那個例子好了，"
+  },
+  {
+   "start": 501.26,
+   "end": 505.3,
+   "speaker": "Kalan",
+   "text": "那 Mooly 這邊有什麼類似的經驗嗎？"
+  },
+  {
+   "start": 505.3,
+   "end": 507.5,
+   "speaker": "Mooly",
+   "text": "有，如果是 vibe coding 完全不動腦，"
+  },
+  {
+   "start": 507.5,
+   "end": 513.66,
+   "speaker": "Mooly",
+   "text": "我完全全部都接受的那種，是有，就確實是那種一次性的小東西。"
+  },
+  {
+   "start": 514.18,
+   "end": 515.74,
+   "speaker": "Mooly",
+   "text": "比如說可能有很多檔案，"
+  },
+  {
+   "start": 516.32,
+   "end": 522.46,
+   "speaker": "Mooly",
+   "text": "然後我想要測試一下，比如說用不同的壓縮演算法搭配不同的⋯⋯"
+  },
+  {
+   "start": 522.46,
+   "end": 525.24,
+   "speaker": "Mooly",
+   "text": "因為壓縮演算法都有一個參數可以調，"
+  },
+  {
+   "start": 525.24,
+   "end": 526.52,
+   "speaker": "Mooly",
+   "text": "就是它壓的程度，"
+  },
+  {
+   "start": 526.52,
+   "end": 529.74,
+   "speaker": "Mooly",
+   "text": "就你壓縮率越大的話它要壓越久，"
+  },
+  {
+   "start": 529.74,
+   "end": 531.54,
+   "speaker": "Mooly",
+   "text": "但它出來的體積會越小。"
+  },
+  {
+   "start": 531.54,
+   "end": 535.88,
+   "speaker": "Mooly",
+   "text": "然後我想看比如說 gzip 跟 Brotli 這兩個在不同 level 底下，"
+  },
+  {
+   "start": 535.88,
+   "end": 538.02,
+   "speaker": "Mooly",
+   "text": "壓出來的東西大小是多少，"
+  },
+  {
+   "start": 538.02,
+   "end": 540.62,
+   "speaker": "Mooly",
+   "text": "我可能就把這需求講給 AI，"
+  },
+  {
+   "start": 540.62,
+   "end": 543.86,
+   "speaker": "Mooly",
+   "text": "它就自己幫我寫出一個可以動的東西。"
+  },
+  {
+   "start": 543.86,
+   "end": 544.54,
+   "speaker": "Mooly",
+   "text": "像這種，"
+  },
+  {
+   "start": 545.86,
+   "end": 549.48,
+   "speaker": "Mooly",
+   "text": "需求清楚，然後一次性的、你也不用維護的這種，"
+  },
+  {
+   "start": 549.48,
+   "end": 550.86,
+   "speaker": "Mooly",
+   "text": "我覺得非常適合。"
+  },
+  {
+   "start": 550.86,
+   "end": 553.5,
+   "speaker": "Kalan",
+   "text": "你這個算 vibe coding 嗎？"
+  },
+  {
+   "start": 554.08,
+   "end": 556.64,
+   "speaker": "Kalan",
+   "text": "你講到的 gzip 跟 Brotli。"
+  },
+  {
+   "start": 559.36,
+   "end": 560.94,
+   "speaker": "Mooly",
+   "text": "看你怎麼定義。"
+  },
+  {
+   "start": 564.06,
+   "end": 571.14,
+   "speaker": "Mooly",
+   "text": "我這個是屬於工程師的 vibe coding，它的需求已經很明確，是只有工程師開得出來的需求。"
+  },
+  {
+   "start": 573.96,
+   "end": 576.66,
+   "speaker": "Mooly",
+   "text": "但如果是那種非工程師的話，"
+  },
+  {
+   "start": 578.1,
+   "end": 580.58,
+   "speaker": "Mooly",
+   "text": "就已經沒辦法提出那種需求了。"
+  },
+  {
+   "start": 581.98,
+   "end": 583.22,
+   "speaker": "Kalan",
+   "text": "這倒是讓我想到，"
+  },
+  {
+   "start": 583.22,
+   "end": 587.94,
+   "speaker": "Kalan",
+   "text": "我有時候比如說我要去資料庫撈資料的時候，我也會用 vibe coding，"
+  },
+  {
+   "start": 587.94,
+   "end": 590.76,
+   "speaker": "Kalan",
+   "text": "但聽你這麼一說的確，"
+  },
+  {
+   "start": 591.5,
+   "end": 595.6,
+   "speaker": "Kalan",
+   "text": "我通常也會知道說這個 SQL 大概會長什麼樣子，"
+  },
+  {
+   "start": 595.6,
+   "end": 599.3,
+   "speaker": "Kalan",
+   "text": "然後我只是懶得把它寫完，然後請 AI 幫我生這樣。"
+  },
+  {
+   "start": 599.3,
+   "end": 601.8,
+   "speaker": "Kalan",
+   "text": "所以它也有一個先備條件，"
+  },
+  {
+   "start": 601.8,
+   "end": 606.22,
+   "speaker": "Kalan",
+   "text": "就是你可能要知道 SQL 跟資料庫是來幹嘛的。"
+  },
+  {
+   "start": 607.14,
+   "end": 609.84,
+   "speaker": "Mooly",
+   "text": "像你剛剛講用 AI 產 SQL，那個我有時候也會做。"
+  },
+  {
+   "start": 609.84,
+   "end": 610.92,
+   "speaker": "Mooly",
+   "text": "但我會直接跟他說什麼，"
+  },
+  {
+   "start": 610.92,
+   "end": 616.1,
+   "speaker": "Mooly",
+   "text": "幫我照什麼排序，然後幫我照遊戲 group by 什麼的，"
+  },
+  {
+   "start": 616.1,
+   "end": 618.32,
+   "speaker": "Mooly",
+   "text": "所以我會連 group by 這個關鍵字都給他。"
+  },
+  {
+   "start": 618.86,
+   "end": 619.26,
+   "speaker": "Kalan",
+   "text": "是。"
+  },
+  {
+   "start": 622.2,
+   "end": 622.6,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 623.52,
+   "end": 630.5,
+   "speaker": "Kalan",
+   "text": "如果你是一位有經驗的工程師，你可能很難做到這個很 pure 的 vibe coding，"
+  },
+  {
+   "start": 632.0,
+   "end": 635.12,
+   "speaker": "Mooly",
+   "text": "因為很多東西已經內化在你的腦中了。"
+  },
+  {
+   "start": 635.12,
+   "end": 638.56,
+   "speaker": "Mooly",
+   "text": "所以你以為你在 vibe coding，但其實你還是有在動腦，"
+  },
+  {
+   "start": 638.56,
+   "end": 641.48,
+   "speaker": "Mooly",
+   "text": "你光是從下需求那一步就跟別人不一樣。"
+  },
+  {
+   "start": 642.18,
+   "end": 642.94,
+   "speaker": "Kalan",
+   "text": "的確。"
+  },
+  {
+   "start": 643.94,
+   "end": 646.5,
+   "speaker": "Kalan",
+   "text": "不過我倒是會蠻好奇說，假設"
+  },
+  {
+   "start": 647.3,
+   "end": 650.56,
+   "speaker": "Kalan",
+   "text": "真的是一位完全沒有學過的初學者，"
+  },
+  {
+   "start": 650.56,
+   "end": 655.02,
+   "speaker": "Kalan",
+   "text": "那他們在面對這樣的工具，"
+  },
+  {
+   "start": 655.58,
+   "end": 658.68,
+   "speaker": "Kalan",
+   "text": "然後跟 AI 的時候，他們到底會怎麼去下 prompt，"
+  },
+  {
+   "start": 658.68,
+   "end": 660.5,
+   "speaker": "Kalan",
+   "text": "然後跟 AI 互動這樣子，"
+  },
+  {
+   "start": 660.5,
+   "end": 661.98,
+   "speaker": "Kalan",
+   "text": "我其實還蠻好奇的。"
+  },
+  {
+   "start": 662.78,
+   "end": 666.5,
+   "speaker": "Mooly",
+   "text": "我也蠻好奇，但還沒有機會看到。"
+  },
+  {
+   "start": 666.5,
+   "end": 668.78,
+   "speaker": "Kalan",
+   "text": "歡迎大家投稿給我們。"
+  },
+  {
+   "start": 670.7,
+   "end": 673.58,
+   "speaker": "Kalan",
+   "text": "那說到這個 vibe coding 喔，"
+  },
+  {
+   "start": 675.52,
+   "end": 680.82,
+   "speaker": "Kalan",
+   "text": "2025 年我覺得算是 AI 進步蠻多的一年吧。"
+  },
+  {
+   "start": 682.0,
+   "end": 686.8,
+   "speaker": "Kalan",
+   "text": "年初的時候我有買 Cursor 的，算是什麼，"
+  },
+  {
+   "start": 686.8,
+   "end": 687.32,
+   "speaker": "Kalan",
+   "text": "年，"
+  },
+  {
+   "start": 688.12,
+   "end": 688.76,
+   "speaker": "Kalan",
+   "text": "年費。"
+  },
+  {
+   "start": 690.98,
+   "end": 694.9,
+   "speaker": "Kalan",
+   "text": "我記得 ChatGPT 是不是還在 3.5 啊？"
+  },
+  {
+   "start": 694.9,
+   "end": 695.68,
+   "speaker": "Mooly",
+   "text": "3.5。"
+  },
+  {
+   "start": 696.8,
+   "end": 705.06,
+   "speaker": "Kalan",
+   "text": "現在已經 5.2 了，ChatGPT，然後跟 Claude，"
+  },
+  {
+   "start": 706.12,
+   "end": 707.64,
+   "speaker": "Kalan",
+   "text": "我有點忘記了，"
+  },
+  {
+   "start": 707.64,
+   "end": 713.24,
+   "speaker": "Kalan",
+   "text": "因為我大概是年中的時候才開始用 Claude，"
+  },
+  {
+   "start": 714.34,
+   "end": 717.14,
+   "speaker": "Kalan",
+   "text": "那我記得那時候是 Sonnet 3.5，"
+  },
+  {
+   "start": 717.68,
+   "end": 718.9,
+   "speaker": "Kalan",
+   "text": "現在已經是 4.5。"
+  },
+  {
+   "start": 721.5,
+   "end": 723.22,
+   "speaker": "Kalan",
+   "text": "Gemini 是什麼時候出的？"
+  },
+  {
+   "start": 724.54,
+   "end": 727.5,
+   "speaker": "Mooly",
+   "text": "Gemini 要查一下，"
+  },
+  {
+   "start": 727.5,
+   "end": 733.32,
+   "speaker": "Mooly",
+   "text": "但我記得也是應該半年前左右，"
+  },
+  {
+   "start": 734.48,
+   "end": 737.8,
+   "speaker": "Mooly",
+   "text": "七八個月前，2.5 Pro 的那個時候吧。"
+  },
+  {
+   "start": 737.8,
+   "end": 740.42,
+   "speaker": "Kalan",
+   "text": "現在已經變成 3 了。"
+  },
+  {
+   "start": 740.42,
+   "end": 741.84,
+   "speaker": "Kalan",
+   "text": "現在也 3 了這樣子，"
+  },
+  {
+   "start": 741.84,
+   "end": 744.18,
+   "speaker": "Kalan",
+   "text": "然後還有各種有的沒的功能，"
+  },
+  {
+   "start": 744.18,
+   "end": 746.38,
+   "speaker": "Kalan",
+   "text": "像是什麼 Nano Banana，"
+  },
+  {
+   "start": 747.62,
+   "end": 749.94,
+   "speaker": "Kalan",
+   "text": "可以用來生圖這樣子。"
+  },
+  {
+   "start": 751.16,
+   "end": 753.0,
+   "speaker": "Kalan",
+   "text": "因為我記得之前很紅的，"
+  },
+  {
+   "start": 754.76,
+   "end": 756.76,
+   "speaker": "Kalan",
+   "text": "第一個是 Stable Diffusion，"
+  },
+  {
+   "start": 758.08,
+   "end": 759.16,
+   "speaker": "Kalan",
+   "text": "可以拿來生圖，"
+  },
+  {
+   "start": 759.66,
+   "end": 765.86,
+   "speaker": "Kalan",
+   "text": "還有一個我記得是你要去 Discord 裡面，然後請它生喔，"
+  },
+  {
+   "start": 767.5,
+   "end": 770.7,
+   "speaker": "Mooly",
+   "text": "叫什麼我忘記了，但反正它也是一個生圖的服務。"
+  },
+  {
+   "start": 771.98,
+   "end": 777.02,
+   "speaker": "Mooly",
+   "text": "但在那個年代的生圖服務比較像是你給它關鍵字，它就從 0 開始生，"
+  },
+  {
+   "start": 777.76,
+   "end": 781.66,
+   "speaker": "Mooly",
+   "text": "那 Nano Banana 是你可以給它一個圖，"
+  },
+  {
+   "start": 781.66,
+   "end": 784.62,
+   "speaker": "Mooly",
+   "text": "讓它幫你藉由那個圖去改，"
+  },
+  {
+   "start": 785.3,
+   "end": 788.34,
+   "speaker": "Mooly",
+   "text": "這我覺得蠻不一樣的，"
+  },
+  {
+   "start": 788.34,
+   "end": 792.86,
+   "speaker": "Mooly",
+   "text": "尤其是它改得非常逼真這件事情。"
+  },
+  {
+   "start": 795.18,
+   "end": 797.34,
+   "speaker": "Kalan",
+   "text": "所以可能還不到一年，"
+  },
+  {
+   "start": 797.34,
+   "end": 800.62,
+   "speaker": "Kalan",
+   "text": "或者說一年就有這樣子的變化。"
+  },
+  {
+   "start": 804.0,
+   "end": 808.56,
+   "speaker": "Kalan",
+   "text": "至少在年初，我對 AI 那時候的想法還是，"
+  },
+  {
+   "start": 810.36,
+   "end": 815.94,
+   "speaker": "Kalan",
+   "text": "它雖然可以寫一些 function，可以寫一些功能，"
+  },
+  {
+   "start": 815.94,
+   "end": 817.92,
+   "speaker": "Kalan",
+   "text": "但是它很容易出錯，"
+  },
+  {
+   "start": 817.92,
+   "end": 821.26,
+   "speaker": "Kalan",
+   "text": "或者說你要頻繁地去修改這樣子。"
+  },
+  {
+   "start": 821.82,
+   "end": 828.18,
+   "speaker": "Kalan",
+   "text": "那它所造成的結果就是，我可能只有某些函數想要重構，"
+  },
+  {
+   "start": 828.18,
+   "end": 831.32,
+   "speaker": "Kalan",
+   "text": "或者說這個函數我大概知道它長什麼樣子，"
+  },
+  {
+   "start": 831.32,
+   "end": 833.44,
+   "speaker": "Kalan",
+   "text": "然後我請 AI 幫忙代勞這樣子。"
+  },
+  {
+   "start": 834.1,
+   "end": 836.88,
+   "speaker": "Kalan",
+   "text": "但大概到了年中，"
+  },
+  {
+   "start": 836.88,
+   "end": 840.36,
+   "speaker": "Kalan",
+   "text": "5 月份、4 月份那時候，"
+  },
+  {
+   "start": 841.04,
+   "end": 843.28,
+   "speaker": "Kalan",
+   "text": "欸，開始發現這個，"
+  },
+  {
+   "start": 843.28,
+   "end": 846.62,
+   "speaker": "Kalan",
+   "text": "我覺得第一個有驚豔到的就是 Claude Code。"
+  },
+  {
+   "start": 848.28,
+   "end": 848.8,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 849.5,
+   "end": 853.2,
+   "speaker": "Kalan",
+   "text": "它會去幫你看你的專案裡面的各種檔案，"
+  },
+  {
+   "start": 853.88,
+   "end": 855.7,
+   "speaker": "Kalan",
+   "text": "然後去找到對應的 file，"
+  },
+  {
+   "start": 855.7,
+   "end": 857.9,
+   "speaker": "Kalan",
+   "text": "然後去做對應的編輯這樣子。"
+  },
+  {
+   "start": 857.9,
+   "end": 861.34,
+   "speaker": "Kalan",
+   "text": "然後再加上那時候可以用 Opus，"
+  },
+  {
+   "start": 863.74,
+   "end": 865.72,
+   "speaker": "Kalan",
+   "text": "你就會發現說，欸，它，"
+  },
+  {
+   "start": 865.72,
+   "end": 869.38,
+   "speaker": "Kalan",
+   "text": "我竟然可以直接下一個指令說我要做什麼，"
+  },
+  {
+   "start": 869.98,
+   "end": 872.36,
+   "speaker": "Kalan",
+   "text": "AI 就幫我找到對應的檔案，"
+  },
+  {
+   "start": 872.36,
+   "end": 874.18,
+   "speaker": "Kalan",
+   "text": "修好之後發現，"
+  },
+  {
+   "start": 874.18,
+   "end": 876.5,
+   "speaker": "Kalan",
+   "text": "欸，功能竟然是我想要的，"
+  },
+  {
+   "start": 877.2,
+   "end": 879.92,
+   "speaker": "Kalan",
+   "text": "跟寫出來的方式也不會太差這樣子。"
+  },
+  {
+   "start": 879.92,
+   "end": 885.3,
+   "speaker": "Kalan",
+   "text": "那個算是我第一次有被驚豔到的時刻吧，"
+  },
+  {
+   "start": 885.3,
+   "end": 888.74,
+   "speaker": "Kalan",
+   "text": "欸，原來現在 AI 這麼進步這樣子。"
+  },
+  {
+   "start": 891.1,
+   "end": 893.94,
+   "speaker": "Kalan",
+   "text": "那 Mooly 有類似的，"
+  },
+  {
+   "start": 894.46,
+   "end": 896.22,
+   "speaker": "Kalan",
+   "text": "算是轉折點嗎？"
+  },
+  {
+   "start": 896.22,
+   "end": 898.74,
+   "speaker": "Kalan",
+   "text": "覺得說原本 AI 輔助居多，"
+  },
+  {
+   "start": 898.74,
+   "end": 902.46,
+   "speaker": "Kalan",
+   "text": "然後變成說現在是讓 AI 去 navigate 這樣子。"
+  },
+  {
+   "start": 904.34,
+   "end": 909.6,
+   "speaker": "Mooly",
+   "text": "算是有，之前是有一個算小的，"
+  },
+  {
+   "start": 909.6,
+   "end": 913.96,
+   "speaker": "Mooly",
+   "text": "也不小的需求，就比如說這個需求我自己評估，我可能需要做個"
+  },
+  {
+   "start": 914.82,
+   "end": 918.02,
+   "speaker": "Mooly",
+   "text": "至少一兩天應該是跑不掉的。"
+  },
+  {
+   "start": 918.02,
+   "end": 921.64,
+   "speaker": "Mooly",
+   "text": "那時候我就嘗試直接把我的需求整理一下，直接丟給 AI，"
+  },
+  {
+   "start": 921.64,
+   "end": 922.44,
+   "speaker": "Mooly",
+   "text": "它可能"
+  },
+  {
+   "start": 923.1,
+   "end": 927.5,
+   "speaker": "Mooly",
+   "text": "兩分鐘就幫我變出一個可以動的版本，"
+  },
+  {
+   "start": 927.5,
+   "end": 929.56,
+   "speaker": "Mooly",
+   "text": "看起來是 OK 的。"
+  },
+  {
+   "start": 930.1,
+   "end": 931.46,
+   "speaker": "Mooly",
+   "text": "我就想說，哇，"
+  },
+  {
+   "start": 931.46,
+   "end": 934.66,
+   "speaker": "Mooly",
+   "text": "原來現在 AI 已經進化到這樣子了嗎？"
+  },
+  {
+   "start": 934.66,
+   "end": 941.08,
+   "speaker": "Mooly",
+   "text": "一個我評估至少要一兩天的需求，居然不到兩個小時就可以把它搞定，"
+  },
+  {
+   "start": 941.08,
+   "end": 944.48,
+   "speaker": "Mooly",
+   "text": "那確實在這部分是非常厲害的。"
+  },
+  {
+   "start": 944.48,
+   "end": 950.54,
+   "speaker": "Mooly",
+   "text": "從那之後就可能有更多需求會傾向先讓 AI 寫寫看。"
+  },
+  {
+   "start": 951.4,
+   "end": 956.94,
+   "speaker": "Mooly",
+   "text": "我自己覺得很多東西之所以前面不敢交給 AI，是因為我打從心底就不相信它做得到，"
+  },
+  {
+   "start": 956.94,
+   "end": 959.8,
+   "speaker": "Mooly",
+   "text": "因為那個需求可能描述起來就比較複雜，"
+  },
+  {
+   "start": 960.28,
+   "end": 964.54,
+   "speaker": "Mooly",
+   "text": "比如說有些我可能需要描述說，我要去改什麼檔案、改什麼檔案，然後什麼什麼，"
+  },
+  {
+   "start": 964.54,
+   "end": 968.96,
+   "speaker": "Mooly",
+   "text": "就是它會跨不同檔案，然後還有跨不同的功能，會比較麻煩。"
+  },
+  {
+   "start": 968.96,
+   "end": 974.92,
+   "speaker": "Mooly",
+   "text": "但現在可能就會先整理一下之後丟給 AI，讓它去做，"
+  },
+  {
+   "start": 975.42,
+   "end": 977.56,
+   "speaker": "Mooly",
+   "text": "你可能也不需要跟它講細節，"
+  },
+  {
+   "start": 977.56,
+   "end": 979.64,
+   "speaker": "Mooly",
+   "text": "就你一樣把方向跟它講就好，"
+  },
+  {
+   "start": 979.64,
+   "end": 981.84,
+   "speaker": "Mooly",
+   "text": "就說我要加一個什麼功能，這邊怎樣、這邊怎樣，"
+  },
+  {
+   "start": 981.84,
+   "end": 984.62,
+   "speaker": "Mooly",
+   "text": "那可能就會變出一個東西給你。自己"
+  },
+  {
+   "start": 984.62,
+   "end": 989.14,
+   "speaker": "Mooly",
+   "text": "最理想的當然是它寫出來的細節跟你想像的是一樣的，"
+  },
+  {
+   "start": 989.14,
+   "end": 994.08,
+   "speaker": "Mooly",
+   "text": "但這個可能就還要一些更精準的調教才做得到。"
+  },
+  {
+   "start": 994.08,
+   "end": 999.58,
+   "speaker": "Mooly",
+   "text": "但反正現在以普通的需求來說，我覺得 AI 確實已經做得足夠好。"
+  },
+  {
+   "start": 1002.94,
+   "end": 1006.22,
+   "speaker": "Kalan",
+   "text": "Mooly 平常是用什麼？"
+  },
+  {
+   "start": 1006.86,
+   "end": 1008.74,
+   "speaker": "Kalan",
+   "text": "比如說用什麼工具做開發，"
+  },
+  {
+   "start": 1008.74,
+   "end": 1010.16,
+   "speaker": "Kalan",
+   "text": "用什麼模型去做等等。"
+  },
+  {
+   "start": 1010.95,
+   "end": 1014.86,
+   "speaker": "Mooly",
+   "text": "我是用 Cursor，搭配最近是 Claude 4.5，"
+  },
+  {
+   "start": 1014.86,
+   "end": 1018.52,
+   "speaker": "Mooly",
+   "text": "偶爾用 Cursor 自己的 Composer 1 的那個模型。"
+  },
+  {
+   "start": 1019.72,
+   "end": 1023.16,
+   "speaker": "Kalan",
+   "text": "Claude 4.5 是 Sonnet 還是 Opus？"
+  },
+  {
+   "start": 1023.16,
+   "end": 1025.0,
+   "speaker": "Kalan",
+   "text": "Opus。"
+  },
+  {
+   "start": 1025.41,
+   "end": 1027.4,
+   "speaker": "Mooly",
+   "text": "對，Opus。"
+  },
+  {
+   "start": 1027.4,
+   "end": 1028.9,
+   "speaker": "Kalan",
+   "text": "喔，OK。"
+  },
+  {
+   "start": 1029.54,
+   "end": 1030.7,
+   "speaker": "Kalan",
+   "text": "我的話，"
+  },
+  {
+   "start": 1031.22,
+   "end": 1034.48,
+   "speaker": "Kalan",
+   "text": "我兩個都會用，Claude Code"
+  },
+  {
+   "start": 1034.48,
+   "end": 1036.14,
+   "speaker": "Kalan",
+   "text": "也會用 Cursor，"
+  },
+  {
+   "start": 1036.14,
+   "end": 1038.22,
+   "speaker": "Kalan",
+   "text": "然後搭配 thinking 的模型這樣子。"
+  },
+  {
+   "start": 1038.22,
+   "end": 1042.08,
+   "speaker": "Kalan",
+   "text": "那發現有些小東西可以用 Composer 1，"
+  },
+  {
+   "start": 1042.08,
+   "end": 1044.9,
+   "speaker": "Kalan",
+   "text": "我覺得還蠻好用的，而且速度很快。"
+  },
+  {
+   "start": 1045.42,
+   "end": 1045.86,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1045.86,
+   "end": 1048.42,
+   "speaker": "Mooly",
+   "text": "因為 Composer 1 速度實在是太快了。"
+  },
+  {
+   "start": 1048.42,
+   "end": 1051.42,
+   "speaker": "Mooly",
+   "text": "這個讓我覺得它在一些小東西特別好用，"
+  },
+  {
+   "start": 1051.42,
+   "end": 1055.08,
+   "speaker": "Mooly",
+   "text": "不然每次你改一個小東西，你自己懶得改叫 AI，"
+  },
+  {
+   "start": 1055.08,
+   "end": 1060.38,
+   "speaker": "Mooly",
+   "text": "結果它在這邊 thinking 老半天，結果就改了一行程式嗎？"
+  },
+  {
+   "start": 1062.2,
+   "end": 1064.28,
+   "speaker": "Kalan",
+   "text": "那時候有發現說，"
+  },
+  {
+   "start": 1064.92,
+   "end": 1067.48,
+   "speaker": "Kalan",
+   "text": "那時候網路上有些評價是，"
+  },
+  {
+   "start": 1067.48,
+   "end": 1068.94,
+   "speaker": "Kalan",
+   "text": "Gemini 3"
+  },
+  {
+   "start": 1069.54,
+   "end": 1072.92,
+   "speaker": "Kalan",
+   "text": "它對前端或是說這種視覺的理解是蠻好的。"
+  },
+  {
+   "start": 1072.92,
+   "end": 1073.96,
+   "speaker": "Kalan",
+   "text": "我自己試了一下，我覺得"
+  },
+  {
+   "start": 1074.74,
+   "end": 1076.36,
+   "speaker": "Kalan",
+   "text": "的確還蠻不錯的。"
+  },
+  {
+   "start": 1076.36,
+   "end": 1080.1,
+   "speaker": "Kalan",
+   "text": "所以假設你有前端，然後想要改 UI 的話，"
+  },
+  {
+   "start": 1080.1,
+   "end": 1081.9,
+   "speaker": "Kalan",
+   "text": "可以試試看用 Gemini 3，"
+  },
+  {
+   "start": 1081.9,
+   "end": 1084.4,
+   "speaker": "Kalan",
+   "text": "或許會有一些不錯的效果。"
+  },
+  {
+   "start": 1086.3,
+   "end": 1089.86,
+   "speaker": "Mooly",
+   "text": "因為我們現在有些小專案可能就不配設計師了，"
+  },
+  {
+   "start": 1089.86,
+   "end": 1094.08,
+   "speaker": "Mooly",
+   "text": "直接 AI 產出來的畫面如果 OK 的話就直接用。"
+  },
+  {
+   "start": 1094.52,
+   "end": 1097.26,
+   "speaker": "Mooly",
+   "text": "有些確實 AI 自己本身產出來就已經"
+  },
+  {
+   "start": 1097.48,
+   "end": 1100.08,
+   "speaker": "Mooly",
+   "text": "是一個還 OK 的 UI。"
+  },
+  {
+   "start": 1100.08,
+   "end": 1100.48,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1102.6,
+   "end": 1103.68,
+   "speaker": "Kalan",
+   "text": "Claude Code 的話，"
+  },
+  {
+   "start": 1103.68,
+   "end": 1105.3,
+   "speaker": "Kalan",
+   "text": "比如說我接到一個需求，"
+  },
+  {
+   "start": 1105.3,
+   "end": 1111.16,
+   "speaker": "Kalan",
+   "text": "或者是我想要改的東西比較多的時候，我就會用 Claude Code，"
+  },
+  {
+   "start": 1111.16,
+   "end": 1114.96,
+   "speaker": "Kalan",
+   "text": "然後我會先用 plan mode 來"
+  },
+  {
+   "start": 1116.86,
+   "end": 1118.76,
+   "speaker": "Kalan",
+   "text": "讓 LLM 產一版"
+  },
+  {
+   "start": 1118.76,
+   "end": 1119.62,
+   "speaker": "Kalan",
+   "text": "大概要怎麼改，"
+  },
+  {
+   "start": 1119.62,
+   "end": 1122.94,
+   "speaker": "Kalan",
+   "text": "我先 review 之後再請它開始做修改這樣子。"
+  },
+  {
+   "start": 1124.88,
+   "end": 1126.38,
+   "speaker": "Kalan",
+   "text": "現在 Claude Code 有，"
+  },
+  {
+   "start": 1126.38,
+   "end": 1128.9,
+   "speaker": "Kalan",
+   "text": "其實有蠻多算是子功能，"
+  },
+  {
+   "start": 1128.9,
+   "end": 1132.34,
+   "speaker": "Kalan",
+   "text": "比如說它有所謂的 sub-agent，"
+  },
+  {
+   "start": 1132.34,
+   "end": 1137.52,
+   "speaker": "Kalan",
+   "text": "你可以根據不同的場景去切換你想要使用的 agent。"
+  },
+  {
+   "start": 1138.2,
+   "end": 1140.3,
+   "speaker": "Kalan",
+   "text": "它有這個 slash command，"
+  },
+  {
+   "start": 1140.3,
+   "end": 1143.76,
+   "speaker": "Kalan",
+   "text": "slash command 比較像是你已經有一個特定的場景了，"
+  },
+  {
+   "start": 1143.76,
+   "end": 1147.72,
+   "speaker": "Kalan",
+   "text": "那你可以直接用 slash command 去載入 prompt，"
+  },
+  {
+   "start": 1147.72,
+   "end": 1150.46,
+   "speaker": "Kalan",
+   "text": "然後請 Claude Code 幫你做事這樣。"
+  },
+  {
+   "start": 1150.46,
+   "end": 1154.26,
+   "speaker": "Kalan",
+   "text": "然後最近一個比較紅的叫做 skills，"
+  },
+  {
+   "start": 1155.58,
+   "end": 1158.18,
+   "speaker": "Kalan",
+   "text": "那 skills 它的機制是，"
+  },
+  {
+   "start": 1159.04,
+   "end": 1164.26,
+   "speaker": "Kalan",
+   "text": "它會先幫你把你的 skill 的一些 name 還有 description，"
+  },
+  {
+   "start": 1164.88,
+   "end": 1170.0,
+   "speaker": "Kalan",
+   "text": "就是比較短、比較精簡的版本，先 preload 到它的 context 當中，"
+  },
+  {
+   "start": 1170.0,
+   "end": 1182.36,
+   "speaker": "Kalan",
+   "text": "當這個 LLM 判斷說你的 intention 是想要使用這個 skill 的時候，它才會去載入這個更詳細的內容。"
+  },
+  {
+   "start": 1182.36,
+   "end": 1183.9,
+   "speaker": "Kalan",
+   "text": "它會允許你，"
+  },
+  {
+   "start": 1183.9,
+   "end": 1185.28,
+   "speaker": "Kalan",
+   "text": "比如說寫一些腳本，"
+  },
+  {
+   "start": 1185.9,
+   "end": 1193.52,
+   "speaker": "Kalan",
+   "text": "你可以在你的 description 去要求你的 agent 在某些情況下要去使用這樣子。"
+  },
+  {
+   "start": 1193.52,
+   "end": 1200.24,
+   "speaker": "Kalan",
+   "text": "所以它可以讓你，比如說在一些比較固定的 workflow 當中，"
+  },
+  {
+   "start": 1200.94,
+   "end": 1203.84,
+   "speaker": "Kalan",
+   "text": "你可以有一個比較有確定性的成果這樣子，"
+  },
+  {
+   "start": 1203.84,
+   "end": 1209.22,
+   "speaker": "Kalan",
+   "text": "那同時保有這個 LLM 判斷的彈性在。"
+  },
+  {
+   "start": 1209.8,
+   "end": 1210.6,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 1213.82,
+   "end": 1217.3,
+   "speaker": "Kalan",
+   "text": "對，所以我現在是 Claude Code 跟 Cursor 都用。"
+  },
+  {
+   "start": 1220.0,
+   "end": 1224.2,
+   "speaker": "Kalan",
+   "text": "好，那像這種工具出現之後啊，"
+  },
+  {
+   "start": 1224.2,
+   "end": 1226.58,
+   "speaker": "Kalan",
+   "text": "我覺得有一個蠻明顯的問題，"
+  },
+  {
+   "start": 1227.92,
+   "end": 1229.48,
+   "speaker": "Kalan",
+   "text": "它們寫 code 的速度很快，"
+  },
+  {
+   "start": 1229.48,
+   "end": 1231.22,
+   "speaker": "Kalan",
+   "text": "然後產出的速度也很快，"
+  },
+  {
+   "start": 1231.96,
+   "end": 1233.86,
+   "speaker": "Kalan",
+   "text": "那這時候你提 PR"
+  },
+  {
+   "start": 1234.74,
+   "end": 1236.14,
+   "speaker": "Kalan",
+   "text": "也會很快吧？"
+  },
+  {
+   "start": 1236.14,
+   "end": 1239.78,
+   "speaker": "Kalan",
+   "text": "那這時候其實 code review 就會變成一個 bottleneck。"
+  },
+  {
+   "start": 1239.78,
+   "end": 1246.14,
+   "speaker": "Kalan",
+   "text": "那你覺得這件事情會不會有一些典範轉移？"
+  },
+  {
+   "start": 1246.14,
+   "end": 1249.84,
+   "speaker": "Kalan",
+   "text": "就是我們之後人類應該要怎麼去 review 這些 code，"
+  },
+  {
+   "start": 1250.3,
+   "end": 1253.76,
+   "speaker": "Kalan",
+   "text": "跟我們怎麼去定義 code quality 這樣。"
+  },
+  {
+   "start": 1254.54,
+   "end": 1257.64,
+   "speaker": "Mooly",
+   "text": "我覺得滿有可能的。"
+  },
+  {
+   "start": 1257.64,
+   "end": 1259.68,
+   "speaker": "Mooly",
+   "text": "首先 code quality 這個東西，"
+  },
+  {
+   "start": 1259.68,
+   "end": 1262.08,
+   "speaker": "Mooly",
+   "text": "因為比如說假設你程式碼"
+  },
+  {
+   "start": 1262.74,
+   "end": 1263.8,
+   "speaker": "Mooly",
+   "text": "以前本來都是人寫，"
+  },
+  {
+   "start": 1263.8,
+   "end": 1266.04,
+   "speaker": "Mooly",
+   "text": "現在如果就是 AI 寫的話，"
+  },
+  {
+   "start": 1266.04,
+   "end": 1268.06,
+   "speaker": "Mooly",
+   "text": "或是 AI 看 AI 寫的話，"
+  },
+  {
+   "start": 1268.06,
+   "end": 1269.66,
+   "speaker": "Mooly",
+   "text": "那是不是代表說，其實"
+  },
+  {
+   "start": 1269.66,
+   "end": 1273.82,
+   "speaker": "Mooly",
+   "text": "比起人看懂，可能讓 AI 看懂是更重要的。"
+  },
+  {
+   "start": 1273.82,
+   "end": 1276.28,
+   "speaker": "Mooly",
+   "text": "所以像有些模式就會，比如說寫一些 rules，"
+  },
+  {
+   "start": 1276.28,
+   "end": 1279.24,
+   "speaker": "Mooly",
+   "text": "或是把一些規格寫在這個 code 裡面。"
+  },
+  {
+   "start": 1280.2,
+   "end": 1284.06,
+   "speaker": "Mooly",
+   "text": "那這個我覺得算是一個現在進行式，"
+  },
+  {
+   "start": 1284.06,
+   "end": 1287.24,
+   "speaker": "Mooly",
+   "text": "就我覺得還沒有到一個很完整的定論，"
+  },
+  {
+   "start": 1287.24,
+   "end": 1288.46,
+   "speaker": "Mooly",
+   "text": "畢竟還是有不同"
+  },
+  {
+   "start": 1289.04,
+   "end": 1291.32,
+   "speaker": "Mooly",
+   "text": "派別的人抱持不同的想法。"
+  },
+  {
+   "start": 1291.32,
+   "end": 1294.38,
+   "speaker": "Mooly",
+   "text": "就是說有些人覺得，可能人還是……"
+  },
+  {
+   "start": 1295.1,
+   "end": 1296.64,
+   "speaker": "Mooly",
+   "text": "AI 只是輔助你寫 code，"
+  },
+  {
+   "start": 1296.64,
+   "end": 1298.68,
+   "speaker": "Mooly",
+   "text": "那人還是主要的角色。"
+  },
+  {
+   "start": 1298.68,
+   "end": 1301.58,
+   "speaker": "Mooly",
+   "text": "但有些人覺得現在是 AI 寫 code，"
+  },
+  {
+   "start": 1301.58,
+   "end": 1306.46,
+   "speaker": "Mooly",
+   "text": "然後人是輔助的角色，就是它的那個主從地位是不一樣的。"
+  },
+  {
+   "start": 1307.1,
+   "end": 1310.58,
+   "speaker": "Mooly",
+   "text": "嗯，我自己現在還沒有一個很明確的立場，"
+  },
+  {
+   "start": 1310.58,
+   "end": 1314.7,
+   "speaker": "Mooly",
+   "text": "但比如說關於 review 這一點的話，我覺得它確實是個問題。"
+  },
+  {
+   "start": 1314.7,
+   "end": 1319.58,
+   "speaker": "Mooly",
+   "text": "因為以前可能比如說你兩、三天出一個 PR，"
+  },
+  {
+   "start": 1319.58,
+   "end": 1321.12,
+   "speaker": "Mooly",
+   "text": "PR 內容也不多，"
+  },
+  {
+   "start": 1321.12,
+   "end": 1322.28,
+   "speaker": "Mooly",
+   "text": "那你可以人去 review。"
+  },
+  {
+   "start": 1322.28,
+   "end": 1322.88,
+   "speaker": "Mooly",
+   "text": "現在可能，"
+  },
+  {
+   "start": 1322.88,
+   "end": 1324.12,
+   "speaker": "Mooly",
+   "text": "我有些同事可能"
+  },
+  {
+   "start": 1324.12,
+   "end": 1328.02,
+   "speaker": "Mooly",
+   "text": "一天出個將近一萬行的 PR，"
+  },
+  {
+   "start": 1328.5,
+   "end": 1330.0,
+   "speaker": "Mooly",
+   "text": "人來看的話可能"
+  },
+  {
+   "start": 1331.56,
+   "end": 1333.22,
+   "speaker": "Mooly",
+   "text": "不是那麼好看吧。"
+  },
+  {
+   "start": 1333.22,
+   "end": 1333.98,
+   "speaker": "Mooly",
+   "text": "所以，"
+  },
+  {
+   "start": 1334.86,
+   "end": 1338.48,
+   "speaker": "Mooly",
+   "text": "這個我同事也是有分兩個派別。"
+  },
+  {
+   "start": 1338.48,
+   "end": 1340.78,
+   "speaker": "Mooly",
+   "text": "這我覺得其實也關乎到這個，"
+  },
+  {
+   "start": 1341.32,
+   "end": 1346.2,
+   "speaker": "Mooly",
+   "text": "它是一個很本質上的問題，是這個 code 到底它的 owner 是誰嘛。"
+  },
+  {
+   "start": 1346.2,
+   "end": 1350.48,
+   "speaker": "Mooly",
+   "text": "就比如說，假設你覺得一萬行的 code 你 review 看不過來的話，很有可能"
+  },
+  {
+   "start": 1350.48,
+   "end": 1352.58,
+   "speaker": "Mooly",
+   "text": "提 PR 的那個同事他自己也沒有看。"
+  },
+  {
+   "start": 1354.42,
+   "end": 1355.88,
+   "speaker": "Kalan",
+   "text": "這個觀點其實不錯。"
+  },
+  {
+   "start": 1356.46,
+   "end": 1360.32,
+   "speaker": "Mooly",
+   "text": "那就代表說根本沒有人理解這段 code 到底在做什麼。"
+  },
+  {
+   "start": 1360.8,
+   "end": 1366.46,
+   "speaker": "Mooly",
+   "text": "AI 真的到了足夠好的時候，確實我覺得這樣是 OK 的嘛，"
+  },
+  {
+   "start": 1366.46,
+   "end": 1367.5,
+   "speaker": "Mooly",
+   "text": "就看你怎麼想。"
+  },
+  {
+   "start": 1367.5,
+   "end": 1371.68,
+   "speaker": "Mooly",
+   "text": "畢竟 AI 本來就是一個不確定性的東西，不管你的 rules 寫得再怎麼好，"
+  },
+  {
+   "start": 1372.12,
+   "end": 1374.78,
+   "speaker": "Mooly",
+   "text": "再怎麼叫它不要改壞東西，它還是有可能改壞。"
+  },
+  {
+   "start": 1374.78,
+   "end": 1377.08,
+   "speaker": "Mooly",
+   "text": "因為 AI 本來就是有隨機性，"
+  },
+  {
+   "start": 1377.08,
+   "end": 1380.76,
+   "speaker": "Mooly",
+   "text": "具有隨機性的這種東西，它不是一個確定性的。"
+  },
+  {
+   "start": 1380.76,
+   "end": 1381.28,
+   "speaker": "Mooly",
+   "text": "那，"
+  },
+  {
+   "start": 1381.28,
+   "end": 1383.92,
+   "speaker": "Mooly",
+   "text": "假設你如果相信 AI 做得足夠好的話，"
+  },
+  {
+   "start": 1384.74,
+   "end": 1388.36,
+   "speaker": "Mooly",
+   "text": "甚至比如說現在有些人可能提倡是 AI 寫、AI review。"
+  },
+  {
+   "start": 1388.36,
+   "end": 1393.64,
+   "speaker": "Mooly",
+   "text": "你 review 的時候，現在有很多各個 AI 工具，包含 Claude Code 也可以接進去，"
+  },
+  {
+   "start": 1393.64,
+   "end": 1396.54,
+   "speaker": "Mooly",
+   "text": "包含你可能有一些 review 的模式，你可以讓它幫你 review PR，"
+  },
+  {
+   "start": 1396.54,
+   "end": 1397.64,
+   "speaker": "Mooly",
+   "text": "然後看問題在哪裡，"
+  },
+  {
+   "start": 1397.64,
+   "end": 1400.2,
+   "speaker": "Mooly",
+   "text": "讓你只看它 review 出來的問題那些部分。"
+  },
+  {
+   "start": 1400.64,
+   "end": 1403.78,
+   "speaker": "Mooly",
+   "text": "這就是走一個全 AI 自動化的路線。"
+  },
+  {
+   "start": 1404.9,
+   "end": 1410.14,
+   "speaker": "Mooly",
+   "text": "另外一種路線就是，人還是要理解 AI 寫出來的程式，"
+  },
+  {
+   "start": 1410.14,
+   "end": 1410.7,
+   "speaker": "Mooly",
+   "text": "所以"
+  },
+  {
+   "start": 1411.18,
+   "end": 1414.9,
+   "speaker": "Mooly",
+   "text": "你可能還是需要去做最後的把關，"
+  },
+  {
+   "start": 1414.9,
+   "end": 1416.44,
+   "speaker": "Mooly",
+   "text": "最後的 review 這件事情。"
+  },
+  {
+   "start": 1416.44,
+   "end": 1418.36,
+   "speaker": "Mooly",
+   "text": "你還是可以用 AI 輔助，"
+  },
+  {
+   "start": 1418.36,
+   "end": 1424.16,
+   "speaker": "Mooly",
+   "text": "但是它可能加速歸加速，還是會成為某種程度的 bottleneck。"
+  },
+  {
+   "start": 1424.16,
+   "end": 1428.08,
+   "speaker": "Mooly",
+   "text": "那我自己是覺得不管是哪一種，"
+  },
+  {
+   "start": 1428.58,
+   "end": 1434.12,
+   "speaker": "Mooly",
+   "text": "它反而都更強調了另一個領域的重要性，就是測試。"
+  },
+  {
+   "start": 1434.62,
+   "end": 1436.68,
+   "speaker": "Mooly",
+   "text": "當你的測試做得足夠好、"
+  },
+  {
+   "start": 1437.22,
+   "end": 1439.76,
+   "speaker": "Mooly",
+   "text": "涵蓋率足夠高的時候，其實不管是哪一種，"
+  },
+  {
+   "start": 1439.76,
+   "end": 1445.84,
+   "speaker": "Mooly",
+   "text": "你都可以保證至少你的這個產品的品質是有一定的水準。"
+  },
+  {
+   "start": 1446.44,
+   "end": 1447.22,
+   "speaker": "Kalan",
+   "text": "同意。"
+  },
+  {
+   "start": 1447.22,
+   "end": 1448.66,
+   "speaker": "Kalan",
+   "text": "高度同意。"
+  },
+  {
+   "start": 1449.16,
+   "end": 1449.54,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 1450.14,
+   "end": 1454.68,
+   "speaker": "Kalan",
+   "text": "我覺得這邊有一個結論蠻重要，就是測試這件事情的重要性，"
+  },
+  {
+   "start": 1455.11,
+   "end": 1459.96,
+   "speaker": "Kalan",
+   "text": "會隨著這個 AI 的進化越來越高這樣子。"
+  },
+  {
+   "start": 1460.76,
+   "end": 1464.26,
+   "speaker": "Kalan",
+   "text": "這個測試是指哪一種測試啊？"
+  },
+  {
+   "start": 1464.26,
+   "end": 1466.7,
+   "speaker": "Kalan",
+   "text": "你是說 QA 的這種測試，還是指，"
+  },
+  {
+   "start": 1466.7,
+   "end": 1469.0,
+   "speaker": "Kalan",
+   "text": "比如說單元測試、整合，"
+  },
+  {
+   "start": 1469.0,
+   "end": 1470.2,
+   "speaker": "Kalan",
+   "text": "integration 這樣子？"
+  },
+  {
+   "start": 1471.5,
+   "end": 1472.54,
+   "speaker": "Mooly",
+   "text": "應該都有吧。"
+  },
+  {
+   "start": 1472.54,
+   "end": 1477.2,
+   "speaker": "Mooly",
+   "text": "反正可以保證你產品不出事的那種測試。"
+  },
+  {
+   "start": 1477.2,
+   "end": 1480.92,
+   "speaker": "Mooly",
+   "text": "不管你 unit test 就夠了，還是……"
+  },
+  {
+   "start": 1481.46,
+   "end": 1484.64,
+   "speaker": "Mooly",
+   "text": "我覺得 unit test 反而不是這麼重要了，"
+  },
+  {
+   "start": 1484.64,
+   "end": 1487.46,
+   "speaker": "Mooly",
+   "text": "因為你的底層實作很可能會變嘛，"
+  },
+  {
+   "start": 1488.22,
+   "end": 1491.36,
+   "speaker": "Mooly",
+   "text": "尤其是在 AI 的狀況下，可能這邊改一點、那邊改一點。"
+  },
+  {
+   "start": 1491.36,
+   "end": 1492.3,
+   "speaker": "Mooly",
+   "text": "所以可能是，"
+  },
+  {
+   "start": 1492.88,
+   "end": 1498.16,
+   "speaker": "Mooly",
+   "text": "如果 AI 能夠把 end-to-end 測試快速地做好的話，我覺得是很有幫助的。"
+  },
+  {
+   "start": 1499.12,
+   "end": 1499.96,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1503.46,
+   "end": 1503.94,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 1503.94,
+   "end": 1506.56,
+   "speaker": "Kalan",
+   "text": "我覺得這也是另外一個可以提的一點。"
+  },
+  {
+   "start": 1507.12,
+   "end": 1509.62,
+   "speaker": "Kalan",
+   "text": "AI 的這個進化，可能之後，"
+  },
+  {
+   "start": 1510.14,
+   "end": 1512.84,
+   "speaker": "Kalan",
+   "text": "軟體工程師的邊界會越來越模糊嗎？"
+  },
+  {
+   "start": 1512.84,
+   "end": 1516.96,
+   "speaker": "Kalan",
+   "text": "比如說我們現在可能會有所謂的前端啊，"
+  },
+  {
+   "start": 1516.96,
+   "end": 1518.84,
+   "speaker": "Kalan",
+   "text": "跟後端的工程師嘛。"
+  },
+  {
+   "start": 1518.84,
+   "end": 1522.76,
+   "speaker": "Kalan",
+   "text": "那隨著 AI 的能力越來越強，"
+  },
+  {
+   "start": 1523.24,
+   "end": 1526.1,
+   "speaker": "Kalan",
+   "text": "可能之後這個界線會越來越模糊嗎？你覺得呢？"
+  },
+  {
+   "start": 1526.92,
+   "end": 1527.36,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 1528.58,
+   "end": 1530.54,
+   "speaker": "Mooly",
+   "text": "確實，就像我剛剛講的，它就是，"
+  },
+  {
+   "start": 1531.14,
+   "end": 1533.26,
+   "speaker": "Mooly",
+   "text": "人的這個定位到底要放在哪裡，"
+  },
+  {
+   "start": 1533.26,
+   "end": 1538.92,
+   "speaker": "Mooly",
+   "text": "這個 AI 到底是主角，還是它是一個輔助的角色，這件事情它……"
+  },
+  {
+   "start": 1538.92,
+   "end": 1541.2,
+   "speaker": "Mooly",
+   "text": "隨著 AI 能力越來越強，我相信，"
+  },
+  {
+   "start": 1541.98,
+   "end": 1543.68,
+   "speaker": "Mooly",
+   "text": "以現在這時間點看來，"
+  },
+  {
+   "start": 1543.68,
+   "end": 1549.58,
+   "speaker": "Mooly",
+   "text": "AI 如果再繼續這樣的速度進化下去的話，很有可能就會變成 AI 是主角，"
+  },
+  {
+   "start": 1549.58,
+   "end": 1550.52,
+   "speaker": "Mooly",
+   "text": "人的話，"
+  },
+  {
+   "start": 1551.28,
+   "end": 1553.92,
+   "speaker": "Mooly",
+   "text": "可能負責一些大方向的東西嘛。"
+  },
+  {
+   "start": 1553.92,
+   "end": 1554.98,
+   "speaker": "Mooly",
+   "text": "其他我覺得，"
+  },
+  {
+   "start": 1555.96,
+   "end": 1559.58,
+   "speaker": "Mooly",
+   "text": "現在的趨勢比較像是 AI 產生、AI review、"
+  },
+  {
+   "start": 1560.12,
+   "end": 1561.26,
+   "speaker": "Mooly",
+   "text": "AI 測試，"
+  },
+  {
+   "start": 1561.26,
+   "end": 1563.06,
+   "speaker": "Mooly",
+   "text": "就可能都交給 AI。"
+  },
+  {
+   "start": 1565.44,
+   "end": 1565.92,
+   "speaker": "Kalan",
+   "text": "我覺得，"
+  },
+  {
+   "start": 1566.72,
+   "end": 1568.6,
+   "speaker": "Kalan",
+   "text": "的確它的界線會有點模糊。"
+  },
+  {
+   "start": 1569.3,
+   "end": 1570.32,
+   "speaker": "Kalan",
+   "text": "我想說的是，"
+  },
+  {
+   "start": 1570.32,
+   "end": 1571.28,
+   "speaker": "Kalan",
+   "text": "比如說，"
+  },
+  {
+   "start": 1571.82,
+   "end": 1576.14,
+   "speaker": "Kalan",
+   "text": "如果一個工程師他可能相對沒有那麼熟前端好了，"
+  },
+  {
+   "start": 1576.14,
+   "end": 1581.0,
+   "speaker": "Kalan",
+   "text": "那今天 AI 給出來的 solution，它可能不一定是最好的解法。"
+  },
+  {
+   "start": 1581.0,
+   "end": 1583.04,
+   "speaker": "Kalan",
+   "text": "我們以這個 React 來舉例，"
+  },
+  {
+   "start": 1583.04,
+   "end": 1586.66,
+   "speaker": "Kalan",
+   "text": "可能一直用這個 useEffect 啊，"
+  },
+  {
+   "start": 1586.66,
+   "end": 1591.88,
+   "speaker": "Kalan",
+   "text": "但可能你可以用其他方式來減少這個 useEffect 的使用，"
+  },
+  {
+   "start": 1592.88,
+   "end": 1595.0,
+   "speaker": "Kalan",
+   "text": "或者是說這樣的寫法，"
+  },
+  {
+   "start": 1595.0,
+   "end": 1598.52,
+   "speaker": "Kalan",
+   "text": "尤其是 useEffect 很容易造成這個無限迴圈，"
+  },
+  {
+   "start": 1600.34,
+   "end": 1603.08,
+   "speaker": "Kalan",
+   "text": "你就要為了這件事情去 debug，"
+  },
+  {
+   "start": 1603.08,
+   "end": 1606.1,
+   "speaker": "Kalan",
+   "text": "然後可能他們測的時候也沒有測出來，"
+  },
+  {
+   "start": 1606.1,
+   "end": 1609.66,
+   "speaker": "Kalan",
+   "text": "或者說在正常情況下是不會發生的。"
+  },
+  {
+   "start": 1609.66,
+   "end": 1610.7,
+   "speaker": "Kalan",
+   "text": "但是可能你，"
+  },
+  {
+   "start": 1610.7,
+   "end": 1612.04,
+   "speaker": "Kalan",
+   "text": "因為你有這個經驗，"
+  },
+  {
+   "start": 1612.04,
+   "end": 1613.24,
+   "speaker": "Kalan",
+   "text": "可能你比較熟 React，"
+  },
+  {
+   "start": 1613.24,
+   "end": 1618.02,
+   "speaker": "Kalan",
+   "text": "你可能一看就知道這樣的程式碼可能是有問題的。"
+  },
+  {
+   "start": 1619.58,
+   "end": 1621.38,
+   "speaker": "Kalan",
+   "text": "可能換成後端也一樣，"
+  },
+  {
+   "start": 1621.38,
+   "end": 1631.24,
+   "speaker": "Kalan",
+   "text": "就是我發現 AI 可能會比較容易去寫一些沒有考量過效能這件事情的程式碼。"
+  },
+  {
+   "start": 1632.5,
+   "end": 1635.32,
+   "speaker": "Kalan",
+   "text": "那我覺得這些都會是，"
+  },
+  {
+   "start": 1635.9,
+   "end": 1638.76,
+   "speaker": "Kalan",
+   "text": "假設你沒有那麼熟悉這些領域的話，"
+  },
+  {
+   "start": 1639.42,
+   "end": 1640.88,
+   "speaker": "Kalan",
+   "text": "那可能你自己也"
+  },
+  {
+   "start": 1640.88,
+   "end": 1643.86,
+   "speaker": "Kalan",
+   "text": "看不出什麼毛病來。"
+  },
+  {
+   "start": 1644.38,
+   "end": 1644.66,
+   "speaker": "Mooly",
+   "text": "嗯。"
+  },
+  {
+   "start": 1645.28,
+   "end": 1646.7,
+   "speaker": "Mooly",
+   "text": "對對，確實。"
+  },
+  {
+   "start": 1647.6,
+   "end": 1648.58,
+   "speaker": "Kalan",
+   "text": "那我覺得，"
+  },
+  {
+   "start": 1649.56,
+   "end": 1652.72,
+   "speaker": "Kalan",
+   "text": "這個就可以帶到下一個問題嘛，"
+  },
+  {
+   "start": 1653.48,
+   "end": 1661.84,
+   "speaker": "Kalan",
+   "text": "你覺得初階工程師會被取代嗎？還有軟體工程師會被取代嗎？這件事。"
+  },
+  {
+   "start": 1663.12,
+   "end": 1665.08,
+   "speaker": "Mooly",
+   "text": "軟體工程師我覺得還是會在，"
+  },
+  {
+   "start": 1665.9,
+   "end": 1670.1,
+   "speaker": "Mooly",
+   "text": "畢竟你還是要有些人來設計這些東西。"
+  },
+  {
+   "start": 1670.1,
+   "end": 1674.8,
+   "speaker": "Mooly",
+   "text": "比如說你用 Claude Code，然後 Claude Code 也是一個軟體，所以 Claude Code 還是要有人去寫它。"
+  },
+  {
+   "start": 1675.68,
+   "end": 1681.16,
+   "speaker": "Mooly",
+   "text": "當然全 AI 不是不可能，但你還是要有人最後做一些東西。"
+  },
+  {
+   "start": 1681.16,
+   "end": 1686.1,
+   "speaker": "Mooly",
+   "text": "所以我覺得全部都靠 AI 可以，但你最後還是要有一個人去負責，"
+  },
+  {
+   "start": 1686.1,
+   "end": 1689.2,
+   "speaker": "Mooly",
+   "text": "或還是要有一個人去做這個 owner 這件事情。"
+  },
+  {
+   "start": 1689.2,
+   "end": 1691.84,
+   "speaker": "Mooly",
+   "text": "那人可能會變少，"
+  },
+  {
+   "start": 1691.84,
+   "end": 1693.26,
+   "speaker": "Mooly",
+   "text": "但可能還是需要有一個人在。"
+  },
+  {
+   "start": 1693.9,
+   "end": 1697.88,
+   "speaker": "Mooly",
+   "text": "那初階工程師，我覺得就是處於一個比較尷尬的地位了，"
+  },
+  {
+   "start": 1697.88,
+   "end": 1702.86,
+   "speaker": "Mooly",
+   "text": "因為你要學經驗嘛，你如果現在都用 AI 寫的話，你好像也學不到太多東西。"
+  },
+  {
+   "start": 1703.74,
+   "end": 1712.26,
+   "speaker": "Mooly",
+   "text": "那也有可能在你成長到足夠厲害之前，可能就已經很多人被 AI 取代掉了，"
+  },
+  {
+   "start": 1712.26,
+   "end": 1714.42,
+   "speaker": "Mooly",
+   "text": "這也是有可能的。"
+  },
+  {
+   "start": 1714.42,
+   "end": 1714.82,
+   "speaker": "Mooly",
+   "text": "但是，"
+  },
+  {
+   "start": 1716.02,
+   "end": 1716.82,
+   "speaker": "Mooly",
+   "text": "現在其實，"
+  },
+  {
+   "start": 1717.44,
+   "end": 1721.84,
+   "speaker": "Mooly",
+   "text": "我覺得用 AI 的比例反而還沒有到這麼高嘛，"
+  },
+  {
+   "start": 1721.84,
+   "end": 1724.6,
+   "speaker": "Mooly",
+   "text": "或是說我們可能本來就處於風暴的中心，"
+  },
+  {
+   "start": 1724.6,
+   "end": 1727.24,
+   "speaker": "Mooly",
+   "text": "所以我們會覺得身邊很多人都開始用 AI。"
+  },
+  {
+   "start": 1727.24,
+   "end": 1735.5,
+   "speaker": "Mooly",
+   "text": "但說不定在一些比較傳統的產業，或是一些比較保守的產業，AI 的滲透率還是沒有這麼高，或是有一些別的問題，"
+  },
+  {
+   "start": 1735.5,
+   "end": 1737.74,
+   "speaker": "Mooly",
+   "text": "可能是資安問題或什麼。"
+  },
+  {
+   "start": 1737.74,
+   "end": 1738.3,
+   "speaker": "Mooly",
+   "text": "比如說那些，"
+  },
+  {
+   "start": 1738.73,
+   "end": 1741.3,
+   "speaker": "Mooly",
+   "text": "比如說我有朋友在台積電好了，"
+  },
+  {
+   "start": 1741.98,
+   "end": 1746.06,
+   "speaker": "Mooly",
+   "text": "那他們台積電對於保密這件事情做得非常非常嚴格，"
+  },
+  {
+   "start": 1746.62,
+   "end": 1748.4,
+   "speaker": "Mooly",
+   "text": "所以他們裡面，我聽說，"
+  },
+  {
+   "start": 1748.92,
+   "end": 1751.4,
+   "speaker": "Mooly",
+   "text": "他們好像是跟 Google 有合作還是什麼的，"
+  },
+  {
+   "start": 1751.4,
+   "end": 1754.96,
+   "speaker": "Mooly",
+   "text": "然後好像只能用 Gemini，"
+  },
+  {
+   "start": 1755.86,
+   "end": 1759.48,
+   "speaker": "Mooly",
+   "text": "2.5 Flash 還是 1.5 Flash 喔？"
+  },
+  {
+   "start": 1759.48,
+   "end": 1761.46,
+   "speaker": "Kalan",
+   "text": "這麼老的模型！"
+  },
+  {
+   "start": 1761.46,
+   "end": 1766.4,
+   "speaker": "Mooly",
+   "text": "對，這是一個你不太能用的模型。"
+  },
+  {
+   "start": 1766.4,
+   "end": 1772.5,
+   "speaker": "Mooly",
+   "text": "所以在某些地方，說不定 AI 模型其實還沒有到這麼普遍，"
+  },
+  {
+   "start": 1772.5,
+   "end": 1777.16,
+   "speaker": "Mooly",
+   "text": "所以可能還有一些時間可以想想該怎麼辦。"
+  },
+  {
+   "start": 1777.96,
+   "end": 1780.42,
+   "speaker": "Kalan",
+   "text": "你剛剛那個算公開消息嗎？還是……"
+  },
+  {
+   "start": 1781.36,
+   "end": 1784.12,
+   "speaker": "Mooly",
+   "text": "應該也不算太內幕的消息吧，"
+  },
+  {
+   "start": 1784.12,
+   "end": 1784.56,
+   "speaker": "Mooly",
+   "text": "就可能，"
+  },
+  {
+   "start": 1785.14,
+   "end": 1787.24,
+   "speaker": "Mooly",
+   "text": "就不會刻意公開在外面，"
+  },
+  {
+   "start": 1787.24,
+   "end": 1791.58,
+   "speaker": "Mooly",
+   "text": "但也不是一個機密到需要保密的消息吧，"
+  },
+  {
+   "start": 1792.02,
+   "end": 1796.16,
+   "speaker": "Mooly",
+   "text": "就我們平常只能用 Gemini 2.5 Flash 這件事情這樣。"
+  },
+  {
+   "start": 1796.68,
+   "end": 1797.38,
+   "speaker": "Kalan",
+   "text": "OK，好。"
+  },
+  {
+   "start": 1803.19,
+   "end": 1803.67,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 1804.51,
+   "end": 1805.87,
+   "speaker": "Kalan",
+   "text": "我想一下喔。"
+  },
+  {
+   "start": 1805.87,
+   "end": 1808.87,
+   "speaker": "Kalan",
+   "text": "那承接剛剛 Mooly 說的喔，"
+  },
+  {
+   "start": 1810.13,
+   "end": 1813.75,
+   "speaker": "Kalan",
+   "text": "剛好之前有看過一部影片，"
+  },
+  {
+   "start": 1813.75,
+   "end": 1818.37,
+   "speaker": "Kalan",
+   "text": "是 Stanford 大學 CS230 的一個課程，"
+  },
+  {
+   "start": 1819.03,
+   "end": 1824.11,
+   "speaker": "Kalan",
+   "text": "那它的標題叫做 Career Advice in AI，就是職涯建議這樣子。"
+  },
+  {
+   "start": 1824.11,
+   "end": 1826.45,
+   "speaker": "Kalan",
+   "text": "它裡面其實就有講到說，"
+  },
+  {
+   "start": 1826.45,
+   "end": 1831.67,
+   "speaker": "Kalan",
+   "text": "現在工程師跟 PM 的這個界線其實會越來越模糊，"
+  },
+  {
+   "start": 1832.24,
+   "end": 1838.71,
+   "speaker": "Kalan",
+   "text": "因為可能在這個 AI 模型越來越進步的情況下，"
+  },
+  {
+   "start": 1839.47,
+   "end": 1842.23,
+   "speaker": "Kalan",
+   "text": "可能工程師要更 focus 在"
+  },
+  {
+   "start": 1843.75,
+   "end": 1845.81,
+   "speaker": "Kalan",
+   "text": "你對產品的理解，"
+  },
+  {
+   "start": 1845.81,
+   "end": 1849.87,
+   "speaker": "Kalan",
+   "text": "以及這個 business 的 focus，"
+  },
+  {
+   "start": 1849.87,
+   "end": 1852.11,
+   "speaker": "Kalan",
+   "text": "你現在做的這些東西，"
+  },
+  {
+   "start": 1852.11,
+   "end": 1855.89,
+   "speaker": "Kalan",
+   "text": "你的輸出怎麼去跟商業需求對齊，"
+  },
+  {
+   "start": 1855.89,
+   "end": 1859.73,
+   "speaker": "Kalan",
+   "text": "還有可能對一些功能的想法等等，"
+  },
+  {
+   "start": 1859.73,
+   "end": 1862.61,
+   "speaker": "Kalan",
+   "text": "你是不是可以很 match 到你們現在"
+  },
+  {
+   "start": 1863.71,
+   "end": 1867.79,
+   "speaker": "Kalan",
+   "text": "可能公司的戰略，以及公司接下來想要前進的目標，"
+  },
+  {
+   "start": 1867.79,
+   "end": 1870.39,
+   "speaker": "Kalan",
+   "text": "是不是有很好的 match 到這件事情。"
+  },
+  {
+   "start": 1870.39,
+   "end": 1873.11,
+   "speaker": "Kalan",
+   "text": "跟產品思維吧。"
+  },
+  {
+   "start": 1873.11,
+   "end": 1874.21,
+   "speaker": "Kalan",
+   "text": "今天你有一個功能，"
+  },
+  {
+   "start": 1874.79,
+   "end": 1877.83,
+   "speaker": "Kalan",
+   "text": "你想要去上線，或者說使用者有一個需求，"
+  },
+  {
+   "start": 1877.83,
+   "end": 1881.05,
+   "speaker": "Kalan",
+   "text": "你在想要怎麼解決它，"
+  },
+  {
+   "start": 1881.71,
+   "end": 1886.23,
+   "speaker": "Kalan",
+   "text": "那你可能會去做一些假設，"
+  },
+  {
+   "start": 1886.89,
+   "end": 1890.27,
+   "speaker": "Kalan",
+   "text": "或是說你有一些假說，你想要去驗證它。"
+  },
+  {
+   "start": 1890.27,
+   "end": 1893.25,
+   "speaker": "Kalan",
+   "text": "那怎麼去驗證它呢？"
+  },
+  {
+   "start": 1893.25,
+   "end": 1894.89,
+   "speaker": "Kalan",
+   "text": "也有一些方法，比如說，"
+  },
+  {
+   "start": 1896.21,
+   "end": 1899.69,
+   "speaker": "Kalan",
+   "text": "可能這個 feature 上了之後，你想要去看一下使用者的"
+  },
+  {
+   "start": 1900.47,
+   "end": 1901.29,
+   "speaker": "Kalan",
+   "text": "使用率，"
+  },
+  {
+   "start": 1901.29,
+   "end": 1904.47,
+   "speaker": "Kalan",
+   "text": "或是說你想要看使用者 retention 等等，"
+  },
+  {
+   "start": 1905.03,
+   "end": 1914.41,
+   "speaker": "Kalan",
+   "text": "可能這些更產品方面的東西，會是接下來工程師需要去學習，或者是需要去了解的一部分。"
+  },
+  {
+   "start": 1917.23,
+   "end": 1918.77,
+   "speaker": "Mooly",
+   "text": "確實現在感覺，"
+  },
+  {
+   "start": 1919.49,
+   "end": 1922.71,
+   "speaker": "Mooly",
+   "text": "有了 AI 工具之後，很多角色都越來越模糊。"
+  },
+  {
+   "start": 1923.41,
+   "end": 1925.57,
+   "speaker": "Mooly",
+   "text": "像我們自己公司的 PM 已經，"
+  },
+  {
+   "start": 1926.13,
+   "end": 1928.13,
+   "speaker": "Mooly",
+   "text": "PM 用 Cursor 是標準配備，"
+  },
+  {
+   "start": 1928.13,
+   "end": 1934.89,
+   "speaker": "Mooly",
+   "text": "他們做 prototype 都不畫圖了，直接用 Cursor 做一個 prototype 出來，可以點、可以動，"
+  },
+  {
+   "start": 1935.45,
+   "end": 1936.43,
+   "speaker": "Mooly",
+   "text": "可以直接看成果。"
+  },
+  {
+   "start": 1937.51,
+   "end": 1941.45,
+   "speaker": "Mooly",
+   "text": "以前可能是，比如說 PM 可能畫一個 mockup，"
+  },
+  {
+   "start": 1941.45,
+   "end": 1943.13,
+   "speaker": "Mooly",
+   "text": "就一個簡單的東西，"
+  },
+  {
+   "start": 1943.13,
+   "end": 1944.75,
+   "speaker": "Mooly",
+   "text": "讓你看大概是長怎樣，"
+  },
+  {
+   "start": 1944.75,
+   "end": 1949.63,
+   "speaker": "Mooly",
+   "text": "那現在已經可以越來越貼近實際工程上會出來的東西了。"
+  },
+  {
+   "start": 1951.87,
+   "end": 1952.95,
+   "speaker": "Kalan",
+   "text": "算 JD，"
+  },
+  {
+   "start": 1953.15,
+   "end": 1957.27,
+   "speaker": "Kalan",
+   "text": "在招募的時候需要你會用 Cursor 去建這個 prototype 這樣？"
+  },
+  {
+   "start": 1958.43,
+   "end": 1961.09,
+   "speaker": "Mooly",
+   "text": "應該也不會直接列在 JD 裡面，"
+  },
+  {
+   "start": 1961.09,
+   "end": 1965.85,
+   "speaker": "Mooly",
+   "text": "但因為我覺得現在 AI 已經厲害到有些東西用起來蠻簡單的，"
+  },
+  {
+   "start": 1965.85,
+   "end": 1967.07,
+   "speaker": "Mooly",
+   "text": "所以其實你只要跟它講一下，"
+  },
+  {
+   "start": 1967.07,
+   "end": 1968.07,
+   "speaker": "Mooly",
+   "text": "不管你是誰，"
+  },
+  {
+   "start": 1968.07,
+   "end": 1969.19,
+   "speaker": "Mooly",
+   "text": "其實你都可以 build 起來。"
+  },
+  {
+   "start": 1969.77,
+   "end": 1971.33,
+   "speaker": "Mooly",
+   "text": "像剛剛我們一開始有談，"
+  },
+  {
+   "start": 1971.33,
+   "end": 1975.63,
+   "speaker": "Mooly",
+   "text": "現在其實已經很多不懂寫 code 的人可以 vibe coding 出一個東西，"
+  },
+  {
+   "start": 1975.63,
+   "end": 1979.61,
+   "speaker": "Mooly",
+   "text": "所以對 PM 來說，我覺得是沒什麼問題的，"
+  },
+  {
+   "start": 1981.93,
+   "end": 1986.35,
+   "speaker": "Mooly",
+   "text": "所以確實有些角色越來越模糊。"
+  },
+  {
+   "start": 1988.3,
+   "end": 1989.02,
+   "speaker": "Kalan",
+   "text": "沒錯。"
+  },
+  {
+   "start": 1993.65,
+   "end": 1995.15,
+   "speaker": "Kalan",
+   "text": "我突然想到，"
+  },
+  {
+   "start": 1995.83,
+   "end": 1996.09,
+   "speaker": "Kalan",
+   "text": "欸，"
+  },
+  {
+   "start": 1996.69,
+   "end": 1998.91,
+   "speaker": "Kalan",
+   "text": "Mooly 你有看《葬送的芙莉蓮》嗎？"
+  },
+  {
+   "start": 1998.91,
+   "end": 2000.47,
+   "speaker": "Mooly",
+   "text": "有有。"
+  },
+  {
+   "start": 2001.13,
+   "end": 2004.21,
+   "speaker": "Kalan",
+   "text": "我有時候會想到芙莉蓮她跟"
+  },
+  {
+   "start": 2004.21,
+   "end": 2007.43,
+   "speaker": "Kalan",
+   "text": "她師父討論魔法的那個橋段，"
+  },
+  {
+   "start": 2008.73,
+   "end": 2011.41,
+   "speaker": "Kalan",
+   "text": "就是芙莉蓮說她很喜歡魔法，"
+  },
+  {
+   "start": 2012.09,
+   "end": 2012.61,
+   "speaker": "Kalan",
+   "text": "然後，"
+  },
+  {
+   "start": 2014.93,
+   "end": 2016.65,
+   "speaker": "Kalan",
+   "text": "所以她那時候就覺得說，"
+  },
+  {
+   "start": 2017.15,
+   "end": 2019.71,
+   "speaker": "Kalan",
+   "text": "你這個用限制魔力的方式"
+  },
+  {
+   "start": 2019.71,
+   "end": 2025.69,
+   "speaker": "Kalan",
+   "text": "去騙這個魔族，是很卑劣的一個行為這樣子。"
+  },
+  {
+   "start": 2026.35,
+   "end": 2027.79,
+   "speaker": "Kalan",
+   "text": "師父就回答說，"
+  },
+  {
+   "start": 2028.51,
+   "end": 2031.65,
+   "speaker": "Kalan",
+   "text": "因為魔族很卑劣，所以我們要比它更卑劣，"
+  },
+  {
+   "start": 2031.65,
+   "end": 2034.47,
+   "speaker": "Kalan",
+   "text": "這個污名只要由我們來承接就好了。"
+  },
+  {
+   "start": 2035.35,
+   "end": 2037.57,
+   "speaker": "Kalan",
+   "text": "有時候就會想到，"
+  },
+  {
+   "start": 2038.21,
+   "end": 2045.35,
+   "speaker": "Kalan",
+   "text": "會不會在這個 AI 進步的時代下，也有一點這種感覺？"
+  },
+  {
+   "start": 2046.69,
+   "end": 2047.87,
+   "speaker": "Kalan",
+   "text": "我要怎麼講才好，"
+  },
+  {
+   "start": 2049.47,
+   "end": 2052.85,
+   "speaker": "Kalan",
+   "text": "AI 對我們來講就像是一個魔法這樣子。"
+  },
+  {
+   "start": 2054.85,
+   "end": 2059.61,
+   "speaker": "Mooly",
+   "text": "我本來還以為你想到的橋段是，我記得好像有另外一個是，"
+  },
+  {
+   "start": 2060.03,
+   "end": 2063.81,
+   "speaker": "Mooly",
+   "text": "本來魔法是只有少數人可以用的東西，"
+  },
+  {
+   "start": 2063.81,
+   "end": 2069.61,
+   "speaker": "Mooly",
+   "text": "後來是她試圖讓魔法變得普及，讓大家都可以使用魔法。"
+  },
+  {
+   "start": 2070.87,
+   "end": 2072.25,
+   "speaker": "Mooly",
+   "text": "有這個劇情嗎？"
+  },
+  {
+   "start": 2073.11,
+   "end": 2076.43,
+   "speaker": "Mooly",
+   "text": "印象中 ECT 的好像有，但我不是很確定。"
+  },
+  {
+   "start": 2076.91,
+   "end": 2078.45,
+   "speaker": "Kalan",
+   "text": "喔，OK OK，好。"
+  },
+  {
+   "start": 2078.45,
+   "end": 2083.79,
+   "speaker": "Mooly",
+   "text": "就是魔法可能本來是少數人的專利，就可能某些人才能用，"
+  },
+  {
+   "start": 2084.57,
+   "end": 2087.33,
+   "speaker": "Mooly",
+   "text": "但她想讓大家都能夠使用魔法。"
+  },
+  {
+   "start": 2087.33,
+   "end": 2090.29,
+   "speaker": "Mooly",
+   "text": "那我覺得比較像類似的一個東西，"
+  },
+  {
+   "start": 2090.29,
+   "end": 2090.69,
+   "speaker": "Mooly",
+   "text": "就是可能，"
+  },
+  {
+   "start": 2090.69,
+   "end": 2091.99,
+   "speaker": "Kalan",
+   "text": "原本是，"
+  },
+  {
+   "start": 2092.87,
+   "end": 2094.37,
+   "speaker": "Kalan",
+   "text": "進入的門檻有點高，"
+  },
+  {
+   "start": 2094.37,
+   "end": 2099.49,
+   "speaker": "Mooly",
+   "text": "對，只有少數人可以去使用這個東西。"
+  },
+  {
+   "start": 2099.49,
+   "end": 2100.11,
+   "speaker": "Mooly",
+   "text": "但現在，"
+  },
+  {
+   "start": 2100.65,
+   "end": 2105.05,
+   "speaker": "Mooly",
+   "text": "你不需要會寫程式，你也可以直接用魔法把東西給變出來。"
+  },
+  {
+   "start": 2106.59,
+   "end": 2108.97,
+   "speaker": "Kalan",
+   "text": "這的確也是一點。"
+  },
+  {
+   "start": 2109.93,
+   "end": 2112.43,
+   "speaker": "Kalan",
+   "text": "不過我剛剛比較想要講的是說，"
+  },
+  {
+   "start": 2112.43,
+   "end": 2113.65,
+   "speaker": "Kalan",
+   "text": "AI 出現的時候，"
+  },
+  {
+   "start": 2113.65,
+   "end": 2116.21,
+   "speaker": "Kalan",
+   "text": "其實對我們來講算是魔法，"
+  },
+  {
+   "start": 2116.21,
+   "end": 2118.19,
+   "speaker": "Kalan",
+   "text": "有些人可能就會覺得，"
+  },
+  {
+   "start": 2118.77,
+   "end": 2121.67,
+   "speaker": "Kalan",
+   "text": "有點嗤之以鼻，"
+  },
+  {
+   "start": 2121.67,
+   "end": 2122.87,
+   "speaker": "Kalan",
+   "text": "或是說他覺得，"
+  },
+  {
+   "start": 2123.41,
+   "end": 2125.61,
+   "speaker": "Kalan",
+   "text": "為什麼你要用 AI？"
+  },
+  {
+   "start": 2125.61,
+   "end": 2130.17,
+   "speaker": "Kalan",
+   "text": "我們應該要堅持我們這個 geek 的精神等等。"
+  },
+  {
+   "start": 2131.03,
+   "end": 2133.55,
+   "speaker": "Kalan",
+   "text": "但假設它是真的有幫助，"
+  },
+  {
+   "start": 2134.33,
+   "end": 2134.77,
+   "speaker": "Mooly",
+   "text": "然後，"
+  },
+  {
+   "start": 2136.11,
+   "end": 2140.07,
+   "speaker": "Kalan",
+   "text": "在劇情當中是對打敗魔族有幫助的話，"
+  },
+  {
+   "start": 2140.07,
+   "end": 2141.55,
+   "speaker": "Kalan",
+   "text": "那我們其實就可以去用，"
+  },
+  {
+   "start": 2141.55,
+   "end": 2143.19,
+   "speaker": "Kalan",
+   "text": "不管它的手法有多麼卑劣。"
+  },
+  {
+   "start": 2144.85,
+   "end": 2146.27,
+   "speaker": "Kalan",
+   "text": "我覺得這也可以套用，"
+  },
+  {
+   "start": 2146.27,
+   "end": 2149.97,
+   "speaker": "Kalan",
+   "text": "雖然我們這邊的話，我們不算是有一個魔族，"
+  },
+  {
+   "start": 2149.97,
+   "end": 2151.13,
+   "speaker": "Kalan",
+   "text": "有點像是，"
+  },
+  {
+   "start": 2151.59,
+   "end": 2153.89,
+   "speaker": "Kalan",
+   "text": "我把它想成是讓世界變得更好的話，"
+  },
+  {
+   "start": 2153.89,
+   "end": 2156.17,
+   "speaker": "Kalan",
+   "text": "那這個手段卑劣一點，"
+  },
+  {
+   "start": 2156.17,
+   "end": 2159.91,
+   "speaker": "Kalan",
+   "text": "雖然說用 AI 寫程式這個手段算不算卑劣，"
+  },
+  {
+   "start": 2159.91,
+   "end": 2161.93,
+   "speaker": "Kalan",
+   "text": "是有討論空間的。"
+  },
+  {
+   "start": 2161.93,
+   "end": 2162.23,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 2162.23,
+   "end": 2164.89,
+   "speaker": "Kalan",
+   "text": "但我想表達的大概就是這個意思。"
+  },
+  {
+   "start": 2165.99,
+   "end": 2167.95,
+   "speaker": "Mooly",
+   "text": "對，確實我覺得，"
+  },
+  {
+   "start": 2170.09,
+   "end": 2173.81,
+   "speaker": "Mooly",
+   "text": "可能某些已經會寫程式的人就偏守舊派的感覺，"
+  },
+  {
+   "start": 2173.81,
+   "end": 2178.95,
+   "speaker": "Mooly",
+   "text": "有些人可能沒有辦法接受他自己學了一輩子的東西，"
+  },
+  {
+   "start": 2178.95,
+   "end": 2182.33,
+   "speaker": "Mooly",
+   "text": "這麼輕易地就被取代了，"
+  },
+  {
+   "start": 2182.33,
+   "end": 2183.65,
+   "speaker": "Mooly",
+   "text": "所以會有一些反抗的那個。"
+  },
+  {
+   "start": 2184.19,
+   "end": 2186.15,
+   "speaker": "Mooly",
+   "text": "但對於某些人來說，"
+  },
+  {
+   "start": 2187.09,
+   "end": 2188.89,
+   "speaker": "Mooly",
+   "text": "他很清楚意識到，"
+  },
+  {
+   "start": 2188.89,
+   "end": 2190.55,
+   "speaker": "Mooly",
+   "text": "寫程式只是一個"
+  },
+  {
+   "start": 2190.97,
+   "end": 2192.67,
+   "speaker": "Mooly",
+   "text": "把產品做出來的手段，"
+  },
+  {
+   "start": 2193.35,
+   "end": 2196.91,
+   "speaker": "Mooly",
+   "text": "既然你也可以有別的方式把產品做出來的話，"
+  },
+  {
+   "start": 2198.03,
+   "end": 2199.97,
+   "speaker": "Mooly",
+   "text": "好像不一定要寫程式也可以，"
+  },
+  {
+   "start": 2200.49,
+   "end": 2201.95,
+   "speaker": "Mooly",
+   "text": "或是不一定要自己動手。"
+  },
+  {
+   "start": 2201.95,
+   "end": 2203.59,
+   "speaker": "Mooly",
+   "text": "但同時當然，"
+  },
+  {
+   "start": 2204.01,
+   "end": 2208.03,
+   "speaker": "Mooly",
+   "text": "有部分的我自己是把自己當作一個工匠精神，就是"
+  },
+  {
+   "start": 2208.65,
+   "end": 2214.55,
+   "speaker": "Mooly",
+   "text": "寫程式這件事情本身是我樂在其中，我想要寫程式，我想要去做這件事情。"
+  },
+  {
+   "start": 2214.55,
+   "end": 2218.73,
+   "speaker": "Mooly",
+   "text": "它就有點像是，某種程度啦，有點像是以前比如說你"
+  },
+  {
+   "start": 2218.73,
+   "end": 2222.97,
+   "speaker": "Mooly",
+   "text": "自動做一些東西跟手動做一些東西，比如說現在"
+  },
+  {
+   "start": 2223.39,
+   "end": 2225.91,
+   "speaker": "Mooly",
+   "text": "你很多東西都可以進工廠自動化，"
+  },
+  {
+   "start": 2226.53,
+   "end": 2228.71,
+   "speaker": "Mooly",
+   "text": "工廠直接流水線生產做好，"
+  },
+  {
+   "start": 2229.17,
+   "end": 2230.69,
+   "speaker": "Mooly",
+   "text": "但同時你也還是有一些標榜"
+  },
+  {
+   "start": 2230.69,
+   "end": 2232.43,
+   "speaker": "Mooly",
+   "text": "純手工製造或什麼的，"
+  },
+  {
+   "start": 2232.43,
+   "end": 2238.17,
+   "speaker": "Mooly",
+   "text": "可能手動還是有某一些價值跟意義在吧。"
+  },
+  {
+   "start": 2239.03,
+   "end": 2242.19,
+   "speaker": "Mooly",
+   "text": "但當然大部分可能都會被自動化掉，"
+  },
+  {
+   "start": 2242.19,
+   "end": 2244.01,
+   "speaker": "Mooly",
+   "text": "畢竟它就是比較快、比較好，"
+  },
+  {
+   "start": 2244.01,
+   "end": 2245.39,
+   "speaker": "Mooly",
+   "text": "這個是沒有辦法的。"
+  },
+  {
+   "start": 2247.16,
+   "end": 2247.6,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 2247.6,
+   "end": 2248.02,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 2248.02,
+   "end": 2250.9,
+   "speaker": "Kalan",
+   "text": "喔對，突然想到，"
+  },
+  {
+   "start": 2250.9,
+   "end": 2255.3,
+   "speaker": "Kalan",
+   "text": "就是另外一段劇情可能比較符合你這個，"
+  },
+  {
+   "start": 2255.3,
+   "end": 2258.16,
+   "speaker": "Kalan",
+   "text": "就是師父背著這個芙莉蓮"
+  },
+  {
+   "start": 2260.88,
+   "end": 2266.42,
+   "speaker": "Kalan",
+   "text": "師父那時候就跟芙莉蓮說，她不懂這些很強的魔法師的感受。"
+  },
+  {
+   "start": 2267.14,
+   "end": 2268.6,
+   "speaker": "Kalan",
+   "text": "後來那個師父就說，"
+  },
+  {
+   "start": 2269.9,
+   "end": 2273.42,
+   "speaker": "Kalan",
+   "text": "她當然知道這些強大魔法師的感受，"
+  },
+  {
+   "start": 2274.9,
+   "end": 2280.4,
+   "speaker": "Kalan",
+   "text": "他們對自己苦練至今的魔法充滿著信任還有自信，"
+  },
+  {
+   "start": 2281.54,
+   "end": 2285.68,
+   "speaker": "Kalan",
+   "text": "但是這不過是虛張聲勢的傲慢和魯莽。"
+  },
+  {
+   "start": 2287.22,
+   "end": 2291.4,
+   "speaker": "Kalan",
+   "text": "我覺得大概可以套用在這個情況下。"
+  },
+  {
+   "start": 2291.4,
+   "end": 2293.0,
+   "speaker": "Mooly",
+   "text": "對，這個比較像。"
+  },
+  {
+   "start": 2297.14,
+   "end": 2298.72,
+   "speaker": "Kalan",
+   "text": "那的確，"
+  },
+  {
+   "start": 2299.42,
+   "end": 2300.56,
+   "speaker": "Kalan",
+   "text": "在這個"
+  },
+  {
+   "start": 2301.54,
+   "end": 2304.58,
+   "speaker": "Kalan",
+   "text": "AI 算是標準配備的時代下，"
+  },
+  {
+   "start": 2305.26,
+   "end": 2307.88,
+   "speaker": "Kalan",
+   "text": "你覺得有什麼建議嗎？"
+  },
+  {
+   "start": 2307.88,
+   "end": 2313.98,
+   "speaker": "Kalan",
+   "text": "假設對未來想要進軟體開發的人來說。"
+  },
+  {
+   "start": 2316.02,
+   "end": 2317.68,
+   "speaker": "Mooly",
+   "text": "建議喔，"
+  },
+  {
+   "start": 2318.96,
+   "end": 2325.48,
+   "speaker": "Mooly",
+   "text": "我自己覺得好像很難提什麼建議，"
+  },
+  {
+   "start": 2327.86,
+   "end": 2331.46,
+   "speaker": "Mooly",
+   "text": "畢竟我自己對這個未來還不是很"
+  },
+  {
+   "start": 2331.46,
+   "end": 2332.88,
+   "speaker": "Mooly",
+   "text": "確定。"
+  },
+  {
+   "start": 2334.68,
+   "end": 2338.06,
+   "speaker": "Mooly",
+   "text": "那愷愷有什麼建議可以給他們嗎？"
+  },
+  {
+   "start": 2339.42,
+   "end": 2341.0,
+   "speaker": "Kalan",
+   "text": "我的建議的話是，"
+  },
+  {
+   "start": 2342.08,
+   "end": 2345.06,
+   "speaker": "Kalan",
+   "text": "我覺得打好基礎這件事情是蠻重要的，"
+  },
+  {
+   "start": 2345.06,
+   "end": 2347.84,
+   "speaker": "Kalan",
+   "text": "尤其是在 AI native 的年代下，"
+  },
+  {
+   "start": 2348.48,
+   "end": 2349.94,
+   "speaker": "Kalan",
+   "text": "可能遇到什麼問題，"
+  },
+  {
+   "start": 2350.74,
+   "end": 2352.9,
+   "speaker": "Kalan",
+   "text": "第一個反應就是問 AI，"
+  },
+  {
+   "start": 2352.9,
+   "end": 2354.74,
+   "speaker": "Kalan",
+   "text": "那你可能不會去 verify，"
+  },
+  {
+   "start": 2354.74,
+   "end": 2358.0,
+   "speaker": "Kalan",
+   "text": "或者說你不會再繼續探究它背後的原理，"
+  },
+  {
+   "start": 2358.0,
+   "end": 2360.66,
+   "speaker": "Kalan",
+   "text": "而是你把當下的問題搞定了，你可能就"
+  },
+  {
+   "start": 2360.66,
+   "end": 2364.9,
+   "speaker": "Kalan",
+   "text": "再也不會去想它，或者是去理解它了。"
+  },
+  {
+   "start": 2366.48,
+   "end": 2370.92,
+   "speaker": "Kalan",
+   "text": "我覺得我們都算是對這件事情相對比較重視一點的人，"
+  },
+  {
+   "start": 2370.92,
+   "end": 2373.74,
+   "speaker": "Kalan",
+   "text": "那我覺得學好基礎這件事情，"
+  },
+  {
+   "start": 2374.52,
+   "end": 2381.08,
+   "speaker": "Kalan",
+   "text": "在之後的職涯當中，或者說在寫程式這條路上，"
+  },
+  {
+   "start": 2382.06,
+   "end": 2383.36,
+   "speaker": "Kalan",
+   "text": "是會有收穫的，"
+  },
+  {
+   "start": 2383.36,
+   "end": 2386.24,
+   "speaker": "Kalan",
+   "text": "至少你在遇到一些問題的時候，"
+  },
+  {
+   "start": 2386.24,
+   "end": 2389.88,
+   "speaker": "Kalan",
+   "text": "你是有辦法去拆解它、去 figure out。"
+  },
+  {
+   "start": 2391.36,
+   "end": 2395.0,
+   "speaker": "Kalan",
+   "text": "另外一個就是，現在 AI 很容易生成了，"
+  },
+  {
+   "start": 2396.06,
+   "end": 2399.32,
+   "speaker": "Kalan",
+   "text": "我覺得基本的東西應該要做好，就是"
+  },
+  {
+   "start": 2399.32,
+   "end": 2400.98,
+   "speaker": "Kalan",
+   "text": "欸，你的程式碼至少會動。"
+  },
+  {
+   "start": 2400.98,
+   "end": 2405.84,
+   "speaker": "Kalan",
+   "text": "你在提 pull request 的時候，不是請對方幫你抓問題，而是……"
+  },
+  {
+   "start": 2405.84,
+   "end": 2407.84,
+   "speaker": "Kalan",
+   "text": "當然抓問題是很好，"
+  },
+  {
+   "start": 2407.84,
+   "end": 2411.38,
+   "speaker": "Kalan",
+   "text": "但主要的目的應該是交流，以及"
+  },
+  {
+   "start": 2412.24,
+   "end": 2414.7,
+   "speaker": "Kalan",
+   "text": "對方的 insight 可以幫助到你這樣子，"
+  },
+  {
+   "start": 2414.7,
+   "end": 2415.46,
+   "speaker": "Kalan",
+   "text": "而不是說，"
+  },
+  {
+   "start": 2415.46,
+   "end": 2417.38,
+   "speaker": "Kalan",
+   "text": "我就直接提這個 pull request，"
+  },
+  {
+   "start": 2417.38,
+   "end": 2418.08,
+   "speaker": "Kalan",
+   "text": "然後看一下"
+  },
+  {
+   "start": 2418.08,
+   "end": 2420.06,
+   "speaker": "Kalan",
+   "text": "其他人可以幫我抓出什麼 bug。"
+  },
+  {
+   "start": 2420.98,
+   "end": 2424.66,
+   "speaker": "Kalan",
+   "text": "這 bug 應該是你已經先抓好，"
+  },
+  {
+   "start": 2424.66,
+   "end": 2425.36,
+   "speaker": "Kalan",
+   "text": "然後修好，"
+  },
+  {
+   "start": 2425.36,
+   "end": 2426.58,
+   "speaker": "Kalan",
+   "text": "然後再提出來這樣。"
+  },
+  {
+   "start": 2426.58,
+   "end": 2427.38,
+   "speaker": "Mooly",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 2437.52,
+   "end": 2438.72,
+   "speaker": "Kalan",
+   "text": "也不是最後。"
+  },
+  {
+   "start": 2440.08,
+   "end": 2443.22,
+   "speaker": "Kalan",
+   "text": "那我們今天就先聊到這邊吧。"
+  },
+  {
+   "start": 2443.22,
+   "end": 2444.08,
+   "speaker": "Mooly",
+   "text": "好，沒問題。"
+  },
+  {
+   "start": 2444.62,
+   "end": 2448.48,
+   "speaker": "Kalan",
+   "text": "感覺 AI coding 這件事情還有蠻多事情可以討論的，"
+  },
+  {
+   "start": 2448.48,
+   "end": 2451.2,
+   "speaker": "Kalan",
+   "text": "那我們就下集待續，"
+  },
+  {
+   "start": 2451.2,
+   "end": 2452.82,
+   "speaker": "Mooly",
+   "text": "下集待續！"
+  },
+  {
+   "start": 2454.2,
+   "end": 2455.78,
+   "speaker": "Kalan",
+   "text": "請大家多多期待。"
+  },
+  {
+   "start": 2457.8,
+   "end": 2460.08,
+   "speaker": "Kalan",
+   "text": "這集節目我們就先到這邊結束啦。"
+  },
+  {
+   "start": 2460.08,
+   "end": 2463.18,
+   "speaker": "Kalan",
+   "text": "如果有興趣的話呢，歡迎訂閱跟分享，"
+  },
+  {
+   "start": 2463.18,
+   "end": 2467.42,
+   "speaker": "Kalan",
+   "text": "那如果有任何問題的話呢，都可以透過下方的表單連結聯絡我們喔。"
+  },
+  {
+   "start": 2467.42,
+   "end": 2468.06,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 2468.06,
+   "end": 2468.6,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 2470.02,
+   "end": 2471.32,
+   "speaker": "Kalan",
+   "text": "我們下次見！"
+  },
+  {
+   "start": 2471.32,
+   "end": 2471.98,
+   "speaker": "Kalan",
+   "text": "拜拜。"
+  }
+ ]
+}

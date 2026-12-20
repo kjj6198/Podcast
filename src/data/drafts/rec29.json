@@ -1,0 +1,3378 @@
+{
+ "recording": "rec29",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 分享五月抽中住家附近市民農園的經驗，從除草、翻土、施堆肥，講到種小番茄與小黃瓜的過程和遇到的問題。Mooly 一路追問細節，兩人最後聊到農業重資本、低毛利的產業結構，以及把硬體 DIY 用在農地上的可能。",
+  "points": [
+   "市民農園是自治體的制度，讓居民用低成本體驗農業，需要抽選，一塊地約 30 平方公尺，年租金約 6 到 7 千日圓。",
+   "整地要先除草、翻土、施完熟堆肥，只靠鋤頭做是很重的體力活，一天大概只能有效工作兩小時。",
+   "市面上的苗多半是接木苗，抗病力強又容易結出好吃的果實，比從種子開始種更適合新手。",
+   "小番茄生命力旺盛，不太需要水，但要搭支架，還會被鳥偷吃紅的果實；小黃瓜需要較多水和肥料，不夠就會長得彎、皮厚又苦。",
+   "Kalan 認為把時間成本算進去，去超市買還是比較便宜，當休閒每天只要 10 到 20 分鐘，但大規模務農需要大量設備投資。",
+   "兩人討論日本務農人口高齡化、收入偏低的現況，Mooly 建議 Kalan 用硬體技術做自動灑水或趕鳥裝置。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與市民農園介紹"
+   },
+   {
+    "start": 115.0,
+    "title": "申請動機"
+   },
+   {
+    "start": 171.0,
+    "title": "除草、翻土與堆肥"
+   },
+   {
+    "start": 460.0,
+    "title": "種子與接木苗"
+   },
+   {
+    "start": 578.0,
+    "title": "小番茄種植心得"
+   },
+   {
+    "start": 959.0,
+    "title": "小黃瓜與害蟲黃守瓜"
+   },
+   {
+    "start": 1225.0,
+    "title": "知識來源與成本體悟"
+   },
+   {
+    "start": 1367.0,
+    "title": "農業產業結構與未來"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 1.8,
+   "speaker": "Kalan",
+   "text": "Hello，大家好，我是 Kalan。"
+  },
+  {
+   "start": 1.8,
+   "end": 2.72,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.34,
+   "end": 5.42,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 7.27,
+   "end": 12.31,
+   "speaker": "Kalan",
+   "text": "今天我們要來聊我最近在做的一些事情，"
+  },
+  {
+   "start": 12.99,
+   "end": 17.91,
+   "speaker": "Kalan",
+   "text": "我在五月份的時候有申請到市民農園，"
+  },
+  {
+   "start": 18.51,
+   "end": 26.53,
+   "speaker": "Kalan",
+   "text": "所以想跟大家來分享一下市民農園是什麼東西，以及我種了哪些東西這樣子。"
+  },
+  {
+   "start": 29.09,
+   "end": 36.35,
+   "speaker": "Kalan",
+   "text": "市民農園，它是一個很多地方的自治體都有的一個制度，"
+  },
+  {
+   "start": 37.35,
+   "end": 42.75,
+   "speaker": "Kalan",
+   "text": "它主要的目的是讓住民可以去，"
+  },
+  {
+   "start": 43.37,
+   "end": 47.05,
+   "speaker": "Kalan",
+   "text": "算是以低成本的方式來享受農業，"
+  },
+  {
+   "start": 49.36,
+   "end": 52.9,
+   "speaker": "Kalan",
+   "text": "進而達到讓更多人認識農業這件事情，"
+  },
+  {
+   "start": 53.44,
+   "end": 55.22,
+   "speaker": "Kalan",
+   "text": "它是有一個這樣的目的在。"
+  },
+  {
+   "start": 56.34,
+   "end": 60.26,
+   "speaker": "Kalan",
+   "text": "剛好我住的地方附近就有一個農田，"
+  },
+  {
+   "start": 60.26,
+   "end": 61.78,
+   "speaker": "Kalan",
+   "text": "市民農園，"
+  },
+  {
+   "start": 61.78,
+   "end": 65.56,
+   "speaker": "Kalan",
+   "text": "而且蠻近的喔，大概騎車三分鐘就到了。"
+  },
+  {
+   "start": 66.54,
+   "end": 67.02,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 67.68,
+   "end": 68.94,
+   "speaker": "Kalan",
+   "text": "我就去申請了一下，"
+  },
+  {
+   "start": 69.62,
+   "end": 71.74,
+   "speaker": "Kalan",
+   "text": "後來有申請到。"
+  },
+  {
+   "start": 71.74,
+   "end": 74.1,
+   "speaker": "Kalan",
+   "text": "它是需要抽選的，"
+  },
+  {
+   "start": 74.1,
+   "end": 77.16,
+   "speaker": "Kalan",
+   "text": "會有很多人去申請，"
+  },
+  {
+   "start": 77.16,
+   "end": 78.36,
+   "speaker": "Kalan",
+   "text": "那就會抽選。"
+  },
+  {
+   "start": 78.36,
+   "end": 83.24,
+   "speaker": "Kalan",
+   "text": "那一個月它會給你一個大概 30 平方公尺大小的田地，"
+  },
+  {
+   "start": 85.44,
+   "end": 89.32,
+   "speaker": "Kalan",
+   "text": "每年的租金大概是 6 到 7 千塊，"
+  },
+  {
+   "start": 89.32,
+   "end": 91.48,
+   "speaker": "Kalan",
+   "text": "就每個自治體可能會不太一樣。"
+  },
+  {
+   "start": 91.48,
+   "end": 93.6,
+   "speaker": "Mooly",
+   "text": "那還蠻便宜的耶。"
+  },
+  {
+   "start": 93.6,
+   "end": 94.56,
+   "speaker": "Kalan",
+   "text": "對，蠻便宜的。"
+  },
+  {
+   "start": 94.56,
+   "end": 98.22,
+   "speaker": "Kalan",
+   "text": "對，我也覺得蠻便宜，所以我就去申請。"
+  },
+  {
+   "start": 99.08,
+   "end": 102.12,
+   "speaker": "Mooly",
+   "text": "但它的申請是只要住那邊，"
+  },
+  {
+   "start": 102.12,
+   "end": 104.14,
+   "speaker": "Mooly",
+   "text": "住民票在那邊就可以申請是不是？"
+  },
+  {
+   "start": 104.14,
+   "end": 107.8,
+   "speaker": "Mooly",
+   "text": "就不管你是拿什麼在留資格，反正你就只要……"
+  },
+  {
+   "start": 107.8,
+   "end": 109.56,
+   "speaker": "Mooly",
+   "text": "OK，OK，了解。"
+  },
+  {
+   "start": 109.56,
+   "end": 110.2,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 112.76,
+   "end": 114.9,
+   "speaker": "Kalan",
+   "text": "它就是一個這樣的制度。"
+  },
+  {
+   "start": 115.44,
+   "end": 117.08,
+   "speaker": "Kalan",
+   "text": "當初為什麼要申請呢？首先就是，"
+  },
+  {
+   "start": 117.94,
+   "end": 119.88,
+   "speaker": "Kalan",
+   "text": "欸，不曉得 Mooly 你有沒有收過，"
+  },
+  {
+   "start": 119.88,
+   "end": 122.92,
+   "speaker": "Kalan",
+   "text": "日本好像很多自治體都會有，"
+  },
+  {
+   "start": 123.8,
+   "end": 125.92,
+   "speaker": "Kalan",
+   "text": "算是月報嗎？"
+  },
+  {
+   "start": 127.86,
+   "end": 134.58,
+   "speaker": "Mooly",
+   "text": "月報那種是不是？你說就會每個月寄來說這個區發生什麼事情，然後有一些活動什麼的那種。"
+  },
+  {
+   "start": 134.58,
+   "end": 135.18,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 135.18,
+   "end": 136.58,
+   "speaker": "Kalan",
+   "text": "我就是在那邊看到，"
+  },
+  {
+   "start": 136.58,
+   "end": 139.4,
+   "speaker": "Kalan",
+   "text": "喔，有一個市民農園，感覺蠻有趣的，"
+  },
+  {
+   "start": 139.4,
+   "end": 140.56,
+   "speaker": "Kalan",
+   "text": "就來申請一下。"
+  },
+  {
+   "start": 143.43,
+   "end": 148.47,
+   "speaker": "Kalan",
+   "text": "之前其實就對種菜這件事情有點興趣，"
+  },
+  {
+   "start": 149.01,
+   "end": 149.59,
+   "speaker": "Kalan",
+   "text": "想說，"
+  },
+  {
+   "start": 151.09,
+   "end": 153.13,
+   "speaker": "Kalan",
+   "text": "這個畢竟民以食為天，"
+  },
+  {
+   "start": 155.63,
+   "end": 159.91,
+   "speaker": "Kalan",
+   "text": "那我想說如果我可以自己種一些東西來吃的話，"
+  },
+  {
+   "start": 160.41,
+   "end": 161.77,
+   "speaker": "Kalan",
+   "text": "感覺應該會蠻好玩的，"
+  },
+  {
+   "start": 164.09,
+   "end": 165.65,
+   "speaker": "Kalan",
+   "text": "所以這個算是一個"
+  },
+  {
+   "start": 166.85,
+   "end": 169.41,
+   "speaker": "Kalan",
+   "text": "當初為什麼要申請的一個動機。"
+  },
+  {
+   "start": 170.13,
+   "end": 170.65,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 170.65,
+   "end": 171.69,
+   "speaker": "Kalan",
+   "text": "不過呢，"
+  },
+  {
+   "start": 173.81,
+   "end": 176.55,
+   "speaker": "Kalan",
+   "text": "你申請完這個市民農園之後啊，"
+  },
+  {
+   "start": 176.55,
+   "end": 177.89,
+   "speaker": "Kalan",
+   "text": "你也付完錢了，"
+  },
+  {
+   "start": 178.38,
+   "end": 179.63,
+   "speaker": "Kalan",
+   "text": "它就會給你一塊地，"
+  },
+  {
+   "start": 180.19,
+   "end": 181.53,
+   "speaker": "Kalan",
+   "text": "那個地呢是，"
+  },
+  {
+   "start": 182.05,
+   "end": 184.55,
+   "speaker": "Kalan",
+   "text": "通常它可能已經 run 一陣子了嘛，"
+  },
+  {
+   "start": 184.55,
+   "end": 189.75,
+   "speaker": "Kalan",
+   "text": "所以會有一些上一個人留下來的那個田地這樣子。"
+  },
+  {
+   "start": 191.11,
+   "end": 194.49,
+   "speaker": "Kalan",
+   "text": "那我們去的時候是長滿雜草的狀態，"
+  },
+  {
+   "start": 195.33,
+   "end": 196.75,
+   "speaker": "Kalan",
+   "text": "因為剛好是五月份，"
+  },
+  {
+   "start": 196.75,
+   "end": 199.51,
+   "speaker": "Kalan",
+   "text": "所以是夏天嘛，"
+  },
+  {
+   "start": 199.51,
+   "end": 201.03,
+   "speaker": "Kalan",
+   "text": "那時候雜草長得很茂盛。"
+  },
+  {
+   "start": 201.03,
+   "end": 206.69,
+   "speaker": "Kalan",
+   "text": "所以第一件事情，你要把那邊的田地做整理，"
+  },
+  {
+   "start": 206.69,
+   "end": 209.83,
+   "speaker": "Kalan",
+   "text": "整理的話包含要先除草，"
+  },
+  {
+   "start": 210.35,
+   "end": 214.13,
+   "speaker": "Kalan",
+   "text": "那這個大概花了一天的時間。"
+  },
+  {
+   "start": 214.13,
+   "end": 215.65,
+   "speaker": "Kalan",
+   "text": "雖然講一天，"
+  },
+  {
+   "start": 216.51,
+   "end": 220.67,
+   "speaker": "Kalan",
+   "text": "如果你是在沒有設備的情況下去做這件事情，"
+  },
+  {
+   "start": 220.67,
+   "end": 222.57,
+   "speaker": "Kalan",
+   "text": "就拿著鋤頭什麼的，"
+  },
+  {
+   "start": 222.57,
+   "end": 223.81,
+   "speaker": "Kalan",
+   "text": "直接除草的話，"
+  },
+  {
+   "start": 225.95,
+   "end": 228.57,
+   "speaker": "Kalan",
+   "text": "你的有效工作時長，"
+  },
+  {
+   "start": 228.57,
+   "end": 232.01,
+   "speaker": "Kalan",
+   "text": "大概就只會在兩小時之內。"
+  },
+  {
+   "start": 233.15,
+   "end": 237.09,
+   "speaker": "Kalan",
+   "text": "因為你大概做超過這個時數的話，"
+  },
+  {
+   "start": 237.09,
+   "end": 239.53,
+   "speaker": "Kalan",
+   "text": "你大概會非常的累，"
+  },
+  {
+   "start": 239.53,
+   "end": 240.95,
+   "speaker": "Kalan",
+   "text": "然後你會沒有力氣，"
+  },
+  {
+   "start": 241.99,
+   "end": 244.09,
+   "speaker": "Kalan",
+   "text": "它是蠻重勞動的。"
+  },
+  {
+   "start": 244.71,
+   "end": 246.87,
+   "speaker": "Kalan",
+   "text": "反正我們就把那個雜草都清完了，"
+  },
+  {
+   "start": 247.41,
+   "end": 248.79,
+   "speaker": "Kalan",
+   "text": "三、四平方公尺。"
+  },
+  {
+   "start": 248.79,
+   "end": 251.11,
+   "speaker": "Mooly",
+   "text": "所以你們是有設備的嗎？"
+  },
+  {
+   "start": 251.11,
+   "end": 251.53,
+   "speaker": "Kalan",
+   "text": "沒有。"
+  },
+  {
+   "start": 252.31,
+   "end": 255.97,
+   "speaker": "Kalan",
+   "text": "它沒有提供設備，它只有提供鋤頭。"
+  },
+  {
+   "start": 256.77,
+   "end": 260.87,
+   "speaker": "Mooly",
+   "text": "所以你們就是真的用鋤頭，然後鋤了兩、三個小時這樣？"
+  },
+  {
+   "start": 260.87,
+   "end": 261.37,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 261.97,
+   "end": 265.11,
+   "speaker": "Kalan",
+   "text": "而且對一般的家庭來說，"
+  },
+  {
+   "start": 266.73,
+   "end": 270.61,
+   "speaker": "Kalan",
+   "text": "你要去投資設備，感覺有點蠻不划算的。"
+  },
+  {
+   "start": 271.17,
+   "end": 275.33,
+   "speaker": "Mooly",
+   "text": "所以他們也沒有地方可以讓你借那些設備，是不是？"
+  },
+  {
+   "start": 275.93,
+   "end": 278.73,
+   "speaker": "Kalan",
+   "text": "對，除非你是已經要玩真的了，"
+  },
+  {
+   "start": 278.73,
+   "end": 282.97,
+   "speaker": "Kalan",
+   "text": "你不是用平方公尺來計算，你是用公頃來計算。"
+  },
+  {
+   "start": 284.15,
+   "end": 284.87,
+   "speaker": "Mooly",
+   "text": "了解。"
+  },
+  {
+   "start": 286.77,
+   "end": 289.49,
+   "speaker": "Kalan",
+   "text": "好，那除完草就花了一天，"
+  },
+  {
+   "start": 289.95,
+   "end": 293.33,
+   "speaker": "Kalan",
+   "text": "第二天來整土跟翻土。"
+  },
+  {
+   "start": 295.33,
+   "end": 296.79,
+   "speaker": "Kalan",
+   "text": "那種田的話，"
+  },
+  {
+   "start": 299.05,
+   "end": 303.91,
+   "speaker": "Kalan",
+   "text": "它的邏輯就是你的農作物的根長得越好，"
+  },
+  {
+   "start": 303.91,
+   "end": 306.97,
+   "speaker": "Kalan",
+   "text": "那通常你的農作物就可以長得越好這樣子。"
+  },
+  {
+   "start": 306.97,
+   "end": 309.27,
+   "speaker": "Kalan",
+   "text": "那你要怎麼讓你的根長得好呢？"
+  },
+  {
+   "start": 309.27,
+   "end": 310.69,
+   "speaker": "Kalan",
+   "text": "就是你的土要夠鬆。"
+  },
+  {
+   "start": 312.27,
+   "end": 312.71,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 312.71,
+   "end": 314.23,
+   "speaker": "Kalan",
+   "text": "通常你對這個農田，"
+  },
+  {
+   "start": 314.23,
+   "end": 317.17,
+   "speaker": "Kalan",
+   "text": "第一件你要做的事情就是把土弄鬆，"
+  },
+  {
+   "start": 317.17,
+   "end": 320.51,
+   "speaker": "Kalan",
+   "text": "那我們就去把那個土都翻了一遍這樣子。"
+  },
+  {
+   "start": 321.51,
+   "end": 323.77,
+   "speaker": "Kalan",
+   "text": "好，那翻完土之後呢，"
+  },
+  {
+   "start": 324.21,
+   "end": 326.21,
+   "speaker": "Kalan",
+   "text": "你要開始去做堆肥，"
+  },
+  {
+   "start": 327.45,
+   "end": 331.27,
+   "speaker": "Kalan",
+   "text": "你的農作物要吸收好好的養分才能長得好。"
+  },
+  {
+   "start": 331.87,
+   "end": 333.53,
+   "speaker": "Kalan",
+   "text": "那堆肥的話呢，"
+  },
+  {
+   "start": 333.53,
+   "end": 334.69,
+   "speaker": "Kalan",
+   "text": "這也蠻有趣的，"
+  },
+  {
+   "start": 334.69,
+   "end": 337.99,
+   "speaker": "Kalan",
+   "text": "通常你會用一個叫做完熟堆肥的東西，"
+  },
+  {
+   "start": 337.99,
+   "end": 341.57,
+   "speaker": "Kalan",
+   "text": "那它其實是牛的便便這樣子。"
+  },
+  {
+   "start": 342.79,
+   "end": 345.25,
+   "speaker": "Kalan",
+   "text": "剛開始我們以為它會很臭，"
+  },
+  {
+   "start": 345.79,
+   "end": 347.57,
+   "speaker": "Kalan",
+   "text": "但其實它沒有什麼味道。"
+  },
+  {
+   "start": 349.64,
+   "end": 352.8,
+   "speaker": "Mooly",
+   "text": "那這個東西是去哪裡買的啊？"
+  },
+  {
+   "start": 352.8,
+   "end": 355.5,
+   "speaker": "Kalan",
+   "text": "這個呢，我們去 home center 買的。"
+  },
+  {
+   "start": 355.5,
+   "end": 355.78,
+   "speaker": "Kalan",
+   "text": "那個，"
+  },
+  {
+   "start": 357.12,
+   "end": 358.06,
+   "speaker": "Kalan",
+   "text": "那叫什麼？"
+  },
+  {
+   "start": 358.5,
+   "end": 360.08,
+   "speaker": "Kalan",
+   "text": "我也不確定中文要怎麼翻，"
+  },
+  {
+   "start": 360.64,
+   "end": 366.8,
+   "speaker": "Kalan",
+   "text": "但我們家附近有一個算是大型的 home center。"
+  },
+  {
+   "start": 367.96,
+   "end": 370.2,
+   "speaker": "Mooly",
+   "text": "Home center 算是什麼？"
+  },
+  {
+   "start": 371.0,
+   "end": 372.46,
+   "speaker": "Kalan",
+   "text": "我看一下喔。"
+  },
+  {
+   "start": 373.3,
+   "end": 376.04,
+   "speaker": "Mooly",
+   "text": "它是算那種大賣場嗎？還是……"
+  },
+  {
+   "start": 377.52,
+   "end": 385.8,
+   "speaker": "Kalan",
+   "text": "對，算是大賣場，但是它主要在賣的東西就是日用品，跟家庭會用到的一些設備、機器。"
+  },
+  {
+   "start": 385.8,
+   "end": 390.26,
+   "speaker": "Kalan",
+   "text": "那它在那邊也會賣，舉例來講，有點像五金行嗎？"
+  },
+  {
+   "start": 390.26,
+   "end": 392.92,
+   "speaker": "Mooly",
+   "text": "喔，就那種小北百貨或什麼。"
+  },
+  {
+   "start": 393.5,
+   "end": 396.28,
+   "speaker": "Kalan",
+   "text": "對，可是它的規模又再更大一點，"
+  },
+  {
+   "start": 396.28,
+   "end": 397.86,
+   "speaker": "Kalan",
+   "text": "比如說它有賣木材，"
+  },
+  {
+   "start": 400.16,
+   "end": 401.1,
+   "speaker": "Kalan",
+   "text": "賣那種，"
+  },
+  {
+   "start": 401.1,
+   "end": 405.42,
+   "speaker": "Kalan",
+   "text": "螺絲、driver 之類的這些東西，"
+  },
+  {
+   "start": 405.42,
+   "end": 406.56,
+   "speaker": "Kalan",
+   "text": "電動工具，"
+  },
+  {
+   "start": 406.56,
+   "end": 409.28,
+   "speaker": "Kalan",
+   "text": "然後也有賣農作，"
+  },
+  {
+   "start": 410.06,
+   "end": 414.16,
+   "speaker": "Mooly",
+   "text": "像這種的是不是比較少見？"
+  },
+  {
+   "start": 414.16,
+   "end": 419.74,
+   "speaker": "Mooly",
+   "text": "就至少我在東京、神奈川，好像市區裡面沒有什麼見過。"
+  },
+  {
+   "start": 420.48,
+   "end": 424.1,
+   "speaker": "Kalan",
+   "text": "它可能要到比較郊區的地方才會有。"
+  },
+  {
+   "start": 424.64,
+   "end": 426.82,
+   "speaker": "Kalan",
+   "text": "剛好我們家附近就有一個，"
+  },
+  {
+   "start": 427.92,
+   "end": 430.36,
+   "speaker": "Kalan",
+   "text": "那它除了賣這些東西以外，"
+  },
+  {
+   "start": 430.36,
+   "end": 433.78,
+   "speaker": "Kalan",
+   "text": "也會賣農業相關的材料，"
+  },
+  {
+   "start": 433.78,
+   "end": 436.24,
+   "speaker": "Kalan",
+   "text": "像比如說你要買苗，"
+  },
+  {
+   "start": 436.76,
+   "end": 438.5,
+   "speaker": "Kalan",
+   "text": "或者是甚至是買種子、"
+  },
+  {
+   "start": 438.5,
+   "end": 439.56,
+   "speaker": "Kalan",
+   "text": "買農藥，"
+  },
+  {
+   "start": 439.56,
+   "end": 441.76,
+   "speaker": "Kalan",
+   "text": "跟我們剛剛講的肥料，它都有賣這樣。"
+  },
+  {
+   "start": 445.1,
+   "end": 445.58,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 446.36,
+   "end": 448.02,
+   "speaker": "Kalan",
+   "text": "那做完堆肥"
+  },
+  {
+   "start": 449.46,
+   "end": 451.8,
+   "speaker": "Kalan",
+   "text": "之後呢，就先把它放著，"
+  },
+  {
+   "start": 451.8,
+   "end": 454.4,
+   "speaker": "Kalan",
+   "text": "它大概要放一個禮拜，讓那個"
+  },
+  {
+   "start": 454.9,
+   "end": 455.88,
+   "speaker": "Mooly",
+   "text": "去吸收，是不是？"
+  },
+  {
+   "start": 455.88,
+   "end": 456.82,
+   "speaker": "Kalan",
+   "text": "對，去吸收，"
+  },
+  {
+   "start": 457.26,
+   "end": 458.48,
+   "speaker": "Kalan",
+   "text": "讓土壤去吸收一下。"
+  },
+  {
+   "start": 458.48,
+   "end": 459.08,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 460.22,
+   "end": 464.08,
+   "speaker": "Kalan",
+   "text": "那過完一個禮拜之後，我們就來種了小番茄。"
+  },
+  {
+   "start": 466.06,
+   "end": 467.3,
+   "speaker": "Kalan",
+   "text": "那這邊呢，"
+  },
+  {
+   "start": 467.3,
+   "end": 472.12,
+   "speaker": "Kalan",
+   "text": "當時我有一個很浪漫的想法，就是我就直接從種子開始種，"
+  },
+  {
+   "start": 473.6,
+   "end": 477.4,
+   "speaker": "Kalan",
+   "text": "但後來發現這件事情其實不太好。"
+  },
+  {
+   "start": 477.4,
+   "end": 479.36,
+   "speaker": "Kalan",
+   "text": "第一個是種子種出來的，"
+  },
+  {
+   "start": 480.12,
+   "end": 481.5,
+   "speaker": "Kalan",
+   "text": "它需要時間，"
+  },
+  {
+   "start": 482.24,
+   "end": 483.52,
+   "speaker": "Kalan",
+   "text": "你去養你的苗，"
+  },
+  {
+   "start": 483.52,
+   "end": 488.28,
+   "speaker": "Kalan",
+   "text": "就等它發芽，然後長到可以真的下到田裡，需要一點時間。"
+  },
+  {
+   "start": 488.28,
+   "end": 489.12,
+   "speaker": "Kalan",
+   "text": "跟"
+  },
+  {
+   "start": 490.54,
+   "end": 495.68,
+   "speaker": "Kalan",
+   "text": "一般市面上見到的，滿多會是接枝苗，"
+  },
+  {
+   "start": 497.3,
+   "end": 499.36,
+   "speaker": "Kalan",
+   "text": "那接枝苗的話，"
+  },
+  {
+   "start": 500.26,
+   "end": 503.2,
+   "speaker": "Kalan",
+   "text": "因為我對這邊的專業理解沒有到很高，"
+  },
+  {
+   "start": 505.64,
+   "end": 509.26,
+   "speaker": "Kalan",
+   "text": "有比較容易去抗這些病的這些苗呢，"
+  },
+  {
+   "start": 509.94,
+   "end": 511.34,
+   "speaker": "Kalan",
+   "text": "把它接到另一根，"
+  },
+  {
+   "start": 511.92,
+   "end": 513.22,
+   "speaker": "Kalan",
+   "text": "可能比較強壯。"
+  },
+  {
+   "start": 514.46,
+   "end": 515.88,
+   "speaker": "Kalan",
+   "text": "你可能會有兩種苗，"
+  },
+  {
+   "start": 515.88,
+   "end": 516.46,
+   "speaker": "Kalan",
+   "text": "一種是"
+  },
+  {
+   "start": 517.22,
+   "end": 519.18,
+   "speaker": "Kalan",
+   "text": "它的根系是比較強的，"
+  },
+  {
+   "start": 519.18,
+   "end": 522.02,
+   "speaker": "Kalan",
+   "text": "比較不容易得到疾病的苗；"
+  },
+  {
+   "start": 522.6,
+   "end": 529.22,
+   "speaker": "Kalan",
+   "text": "另外一個苗是它比較容易去生出一個好吃的果實的苗。"
+  },
+  {
+   "start": 529.72,
+   "end": 531.58,
+   "speaker": "Kalan",
+   "text": "那它就會把這兩個苗接在一起，"
+  },
+  {
+   "start": 532.14,
+   "end": 535.6,
+   "speaker": "Kalan",
+   "text": "它就會變成一個更厲害的苗，"
+  },
+  {
+   "start": 535.6,
+   "end": 538.14,
+   "speaker": "Kalan",
+   "text": "一方面它可以去抗疾病，"
+  },
+  {
+   "start": 538.14,
+   "end": 540.28,
+   "speaker": "Kalan",
+   "text": "一方面它又可以長出好吃的果實。"
+  },
+  {
+   "start": 541.62,
+   "end": 544.06,
+   "speaker": "Kalan",
+   "text": "所以市面上的這種，"
+  },
+  {
+   "start": 544.06,
+   "end": 547.3,
+   "speaker": "Kalan",
+   "text": "就會有很多都是買這種接枝苗，"
+  },
+  {
+   "start": 547.3,
+   "end": 549.14,
+   "speaker": "Kalan",
+   "text": "應該說接木苗。"
+  },
+  {
+   "start": 551.62,
+   "end": 555.44,
+   "speaker": "Kalan",
+   "text": "那如果你是用種子種出來的話，就不一定會有這樣的效果，"
+  },
+  {
+   "start": 556.98,
+   "end": 561.06,
+   "speaker": "Kalan",
+   "text": "所以一般在種的話，都是直接去買苗。"
+  },
+  {
+   "start": 561.06,
+   "end": 563.72,
+   "speaker": "Kalan",
+   "text": "我兩個都有買啦，就想說都嘗鮮嘛。"
+  },
+  {
+   "start": 563.72,
+   "end": 566.26,
+   "speaker": "Kalan",
+   "text": "那我就買了小番茄跟小黃瓜，"
+  },
+  {
+   "start": 567.38,
+   "end": 571.34,
+   "speaker": "Kalan",
+   "text": "是被認為最適合新手來種的。"
+  },
+  {
+   "start": 571.34,
+   "end": 572.72,
+   "speaker": "Mooly",
+   "text": "最好種了，是不是？"
+  },
+  {
+   "start": 572.72,
+   "end": 573.76,
+   "speaker": "Kalan",
+   "text": "最好種了。"
+  },
+  {
+   "start": 575.4,
+   "end": 575.84,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 577.04,
+   "end": 578.32,
+   "speaker": "Kalan",
+   "text": "就開始下苗。"
+  },
+  {
+   "start": 578.32,
+   "end": 581.42,
+   "speaker": "Kalan",
+   "text": "我覺得蠻驚訝的，第一個就是肥料的重要性。"
+  },
+  {
+   "start": 583.24,
+   "end": 584.24,
+   "speaker": "Kalan",
+   "text": "什麼意思呢？"
+  },
+  {
+   "start": 584.24,
+   "end": 586.42,
+   "speaker": "Kalan",
+   "text": "就是你肥料放下去之後，你會發現，"
+  },
+  {
+   "start": 586.92,
+   "end": 590.96,
+   "speaker": "Kalan",
+   "text": "你的農作物真的開始長得又大又壯這樣子。"
+  },
+  {
+   "start": 592.1,
+   "end": 595.98,
+   "speaker": "Mooly",
+   "text": "但你不是沒有實驗組跟對照組嗎？"
+  },
+  {
+   "start": 595.98,
+   "end": 598.36,
+   "speaker": "Mooly",
+   "text": "你是沒有肥料之前先種，還是……"
+  },
+  {
+   "start": 598.84,
+   "end": 601.1,
+   "speaker": "Kalan",
+   "text": "喔，對，我沒有實驗組跟對照組，"
+  },
+  {
+   "start": 601.1,
+   "end": 602.26,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 606.28,
+   "end": 609.94,
+   "speaker": "Kalan",
+   "text": "通常你在做肥料的時候會有兩個階段，"
+  },
+  {
+   "start": 609.94,
+   "end": 612.3,
+   "speaker": "Kalan",
+   "text": "一個是我們把它叫做元肥，"
+  },
+  {
+   "start": 612.3,
+   "end": 616.34,
+   "speaker": "Kalan",
+   "text": "原本就有的那些堆肥，跟追肥。"
+  },
+  {
+   "start": 616.34,
+   "end": 617.4,
+   "speaker": "Mooly",
+   "text": "追肥就是說，"
+  },
+  {
+   "start": 618.16,
+   "end": 619.3,
+   "speaker": "Kalan",
+   "text": "之後追加的肥，"
+  },
+  {
+   "start": 620.54,
+   "end": 623.84,
+   "speaker": "Kalan",
+   "text": "比如說你的農作物開始要結果了，"
+  },
+  {
+   "start": 623.84,
+   "end": 625.68,
+   "speaker": "Kalan",
+   "text": "那它們可能會消耗大量的養分，"
+  },
+  {
+   "start": 625.68,
+   "end": 627.32,
+   "speaker": "Kalan",
+   "text": "那這時候你就會去做追肥。"
+  },
+  {
+   "start": 627.83,
+   "end": 629.72,
+   "speaker": "Kalan",
+   "text": "我有一些是有放追肥，"
+  },
+  {
+   "start": 629.72,
+   "end": 631.0,
+   "speaker": "Kalan",
+   "text": "有一些是沒有放追肥，"
+  },
+  {
+   "start": 632.4,
+   "end": 634.08,
+   "speaker": "Kalan",
+   "text": "兩個是有差這樣子。"
+  },
+  {
+   "start": 637.88,
+   "end": 638.8,
+   "speaker": "Kalan",
+   "text": "另外一個，"
+  },
+  {
+   "start": 639.96,
+   "end": 643.2,
+   "speaker": "Kalan",
+   "text": "小番茄它會比想像中長得快，"
+  },
+  {
+   "start": 643.73,
+   "end": 647.58,
+   "speaker": "Kalan",
+   "text": "不知道 Mooly 你有沒有看過小番茄植物的那種？"
+  },
+  {
+   "start": 649.6,
+   "end": 652.3,
+   "speaker": "Mooly",
+   "text": "好像沒什麼印象耶。"
+  },
+  {
+   "start": 653.88,
+   "end": 654.96,
+   "speaker": "Kalan",
+   "text": "它蠻有趣的，"
+  },
+  {
+   "start": 655.43,
+   "end": 656.2,
+   "speaker": "Kalan",
+   "text": "它是一株，"
+  },
+  {
+   "start": 656.2,
+   "end": 659.28,
+   "speaker": "Kalan",
+   "text": "它的長法就是，比如說左邊長葉子，"
+  },
+  {
+   "start": 659.28,
+   "end": 660.32,
+   "speaker": "Kalan",
+   "text": "然後右邊長葉子，"
+  },
+  {
+   "start": 662.02,
+   "end": 664.74,
+   "speaker": "Kalan",
+   "text": "然後再上一層它會開花，"
+  },
+  {
+   "start": 664.74,
+   "end": 666.0,
+   "speaker": "Kalan",
+   "text": "然後再結果，"
+  },
+  {
+   "start": 666.0,
+   "end": 670.5,
+   "speaker": "Kalan",
+   "text": "然後它又會再照一樣的順序，就左邊一個葉子，然後右邊一個葉子，"
+  },
+  {
+   "start": 670.5,
+   "end": 672.08,
+   "speaker": "Kalan",
+   "text": "再長出一個花房，"
+  },
+  {
+   "start": 672.08,
+   "end": 674.4,
+   "speaker": "Kalan",
+   "text": "我們把它叫花房，就是開花結果。"
+  },
+  {
+   "start": 674.96,
+   "end": 677.1,
+   "speaker": "Kalan",
+   "text": "它會一直按照這個順序往上長，"
+  },
+  {
+   "start": 677.66,
+   "end": 681.86,
+   "speaker": "Kalan",
+   "text": "像你在種小番茄的時候，你是需要支架的，"
+  },
+  {
+   "start": 681.86,
+   "end": 683.6,
+   "speaker": "Kalan",
+   "text": "它會無限地往上長。"
+  },
+  {
+   "start": 685.32,
+   "end": 686.7,
+   "speaker": "Kalan",
+   "text": "而我覺得，哇，這個"
+  },
+  {
+   "start": 687.4,
+   "end": 690.38,
+   "speaker": "Kalan",
+   "text": "小番茄的生命力真的是非常旺盛，"
+  },
+  {
+   "start": 692.02,
+   "end": 694.2,
+   "speaker": "Kalan",
+   "text": "跟為什麼小番茄那麼便宜，"
+  },
+  {
+   "start": 696.3,
+   "end": 698.0,
+   "speaker": "Kalan",
+   "text": "因為它真的蠻好種的。"
+  },
+  {
+   "start": 698.54,
+   "end": 701.64,
+   "speaker": "Kalan",
+   "text": "你基本上支架架上去，然後加個水，"
+  },
+  {
+   "start": 701.64,
+   "end": 703.56,
+   "speaker": "Kalan",
+   "text": "它也不太會有什麼蟲害。"
+  },
+  {
+   "start": 704.28,
+   "end": 708.14,
+   "speaker": "Mooly",
+   "text": "所以種的時候也不需要農藥或什麼嗎？"
+  },
+  {
+   "start": 709.26,
+   "end": 714.16,
+   "speaker": "Kalan",
+   "text": "不過我們是有噴一些算是天然的農藥。"
+  },
+  {
+   "start": 717.56,
+   "end": 718.04,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 718.04,
+   "end": 720.6,
+   "speaker": "Kalan",
+   "text": "那我把小番茄先講完好了。"
+  },
+  {
+   "start": 721.6,
+   "end": 726.66,
+   "speaker": "Kalan",
+   "text": "大概是在四月下旬的時候，算是種小番茄的季節，"
+  },
+  {
+   "start": 727.64,
+   "end": 730.26,
+   "speaker": "Kalan",
+   "text": "那大概到六月份的時候，"
+  },
+  {
+   "start": 730.26,
+   "end": 733.48,
+   "speaker": "Kalan",
+   "text": "六月中旬的時候會開始結果，"
+  },
+  {
+   "start": 734.9,
+   "end": 736.46,
+   "speaker": "Kalan",
+   "text": "應該說可以開始收成，"
+  },
+  {
+   "start": 736.46,
+   "end": 738.1,
+   "speaker": "Kalan",
+   "text": "那結果可能是更早以前。"
+  },
+  {
+   "start": 739.94,
+   "end": 742.94,
+   "speaker": "Kalan",
+   "text": "我這邊有實際遇到一件事情，"
+  },
+  {
+   "start": 743.66,
+   "end": 746.42,
+   "speaker": "Kalan",
+   "text": "我有幾顆小番茄已經開始變紅了，"
+  },
+  {
+   "start": 746.42,
+   "end": 748.42,
+   "speaker": "Kalan",
+   "text": "它會從最下面開始慢慢變紅，"
+  },
+  {
+   "start": 751.44,
+   "end": 754.14,
+   "speaker": "Kalan",
+   "text": "好像有一兩顆被鳥偷吃了。"
+  },
+  {
+   "start": 755.36,
+   "end": 756.96,
+   "speaker": "Kalan",
+   "text": "你為什麼知道是鳥呢？"
+  },
+  {
+   "start": 756.96,
+   "end": 759.14,
+   "speaker": "Kalan",
+   "text": "因為拔起來之後，"
+  },
+  {
+   "start": 759.14,
+   "end": 761.92,
+   "speaker": "Kalan",
+   "text": "牠吃完的那個殘渣就留在附近，"
+  },
+  {
+   "start": 761.92,
+   "end": 762.76,
+   "speaker": "Mooly",
+   "text": "還在上面這樣。"
+  },
+  {
+   "start": 765.82,
+   "end": 767.42,
+   "speaker": "Kalan",
+   "text": "而且牠們還很懂，"
+  },
+  {
+   "start": 767.42,
+   "end": 769.12,
+   "speaker": "Kalan",
+   "text": "牠們知道要吃紅的，"
+  },
+  {
+   "start": 771.16,
+   "end": 774.06,
+   "speaker": "Mooly",
+   "text": "牠們都已經很厲害了這樣。"
+  },
+  {
+   "start": 774.06,
+   "end": 775.6,
+   "speaker": "Kalan",
+   "text": "對，綠的都沒有動。"
+  },
+  {
+   "start": 779.72,
+   "end": 782.76,
+   "speaker": "Kalan",
+   "text": "我們目前還在等小番茄變紅，"
+  },
+  {
+   "start": 782.76,
+   "end": 785.84,
+   "speaker": "Kalan",
+   "text": "聽說一株好像有三、四百顆的收穫量，"
+  },
+  {
+   "start": 785.84,
+   "end": 788.16,
+   "speaker": "Kalan",
+   "text": "然後我們大概種了五、六株。"
+  },
+  {
+   "start": 788.16,
+   "end": 788.74,
+   "speaker": "Mooly",
+   "text": "哇！"
+  },
+  {
+   "start": 788.74,
+   "end": 791.4,
+   "speaker": "Mooly",
+   "text": "那這樣不就吃不完了？"
+  },
+  {
+   "start": 791.4,
+   "end": 791.82,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 791.82,
+   "end": 794.64,
+   "speaker": "Kalan",
+   "text": "這樣就整個夏天都吃不完，"
+  },
+  {
+   "start": 799.11,
+   "end": 800.05,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 800.05,
+   "end": 803.65,
+   "speaker": "Kalan",
+   "text": "我前幾天有收成兩顆紅的，"
+  },
+  {
+   "start": 804.81,
+   "end": 806.63,
+   "speaker": "Kalan",
+   "text": "我覺得很好吃耶！"
+  },
+  {
+   "start": 806.63,
+   "end": 810.83,
+   "speaker": "Mooly",
+   "text": "所以現在已經差不多漸漸可以收成了。"
+  },
+  {
+   "start": 810.83,
+   "end": 815.21,
+   "speaker": "Mooly",
+   "text": "所以你的那些小番茄上面現在已經結了，"
+  },
+  {
+   "start": 815.21,
+   "end": 816.93,
+   "speaker": "Mooly",
+   "text": "就你剛剛講的，"
+  },
+  {
+   "start": 816.93,
+   "end": 820.43,
+   "speaker": "Mooly",
+   "text": "那幾株已經結了快一千顆在上面嗎？"
+  },
+  {
+   "start": 822.81,
+   "end": 824.43,
+   "speaker": "Kalan",
+   "text": "它的邏輯是這樣，"
+  },
+  {
+   "start": 825.13,
+   "end": 829.39,
+   "speaker": "Kalan",
+   "text": "就我剛剛講的，左邊一個葉子、右邊一個葉子，然後長那個花房，"
+  },
+  {
+   "start": 829.39,
+   "end": 831.19,
+   "speaker": "Kalan",
+   "text": "再來一層一層的。"
+  },
+  {
+   "start": 831.19,
+   "end": 834.19,
+   "speaker": "Kalan",
+   "text": "它不是瞬間的，"
+  },
+  {
+   "start": 834.19,
+   "end": 836.03,
+   "speaker": "Kalan",
+   "text": "它不是說一顆同時"
+  },
+  {
+   "start": 836.03,
+   "end": 836.87,
+   "speaker": "Kalan",
+   "text": "存在的，小，"
+  },
+  {
+   "start": 837.43,
+   "end": 838.69,
+   "speaker": "Mooly",
+   "text": "慢慢一顆一顆出現。"
+  },
+  {
+   "start": 838.69,
+   "end": 839.47,
+   "speaker": "Kalan",
+   "text": "對對對，"
+  },
+  {
+   "start": 839.47,
+   "end": 840.97,
+   "speaker": "Kalan",
+   "text": "一層一層這樣。"
+  },
+  {
+   "start": 840.97,
+   "end": 844.67,
+   "speaker": "Kalan",
+   "text": "現在的話是幾乎每一層都有結果了，"
+  },
+  {
+   "start": 844.67,
+   "end": 848.19,
+   "speaker": "Kalan",
+   "text": "我種到現在大概已經有五、六層了吧。"
+  },
+  {
+   "start": 848.75,
+   "end": 852.91,
+   "speaker": "Kalan",
+   "text": "一層大概可以想像會有六到八，"
+  },
+  {
+   "start": 852.91,
+   "end": 854.89,
+   "speaker": "Kalan",
+   "text": "六到十個小番茄。"
+  },
+  {
+   "start": 855.87,
+   "end": 857.47,
+   "speaker": "Kalan",
+   "text": "欸，不過這樣算的話，"
+  },
+  {
+   "start": 858.05,
+   "end": 860.79,
+   "speaker": "Kalan",
+   "text": "如果要到三、四百的話，等於說，"
+  },
+  {
+   "start": 860.79,
+   "end": 863.73,
+   "speaker": "Kalan",
+   "text": "如果樂觀一點算十好了，"
+  },
+  {
+   "start": 863.73,
+   "end": 865.83,
+   "speaker": "Kalan",
+   "text": "那就三、四十層耶！"
+  },
+  {
+   "start": 865.83,
+   "end": 866.47,
+   "speaker": "Mooly",
+   "text": "對啊。"
+  },
+  {
+   "start": 866.47,
+   "end": 868.09,
+   "speaker": "Kalan",
+   "text": "欸，那它這樣好高喔！"
+  },
+  {
+   "start": 868.09,
+   "end": 869.77,
+   "speaker": "Mooly",
+   "text": "對，感覺很多層，"
+  },
+  {
+   "start": 870.87,
+   "end": 873.55,
+   "speaker": "Mooly",
+   "text": "可能會需要支架吧，跟你說的一樣。"
+  },
+  {
+   "start": 875.66,
+   "end": 877.66,
+   "speaker": "Kalan",
+   "text": "大概是這種感覺，"
+  },
+  {
+   "start": 879.72,
+   "end": 881.74,
+   "speaker": "Kalan",
+   "text": "現在的話都是綠色的，"
+  },
+  {
+   "start": 881.74,
+   "end": 883.12,
+   "speaker": "Kalan",
+   "text": "等它們變紅這樣。"
+  },
+  {
+   "start": 886.04,
+   "end": 888.96,
+   "speaker": "Kalan",
+   "text": "我研究了一下小番茄這個東西，其實"
+  },
+  {
+   "start": 889.57,
+   "end": 891.52,
+   "speaker": "Kalan",
+   "text": "你不一定要種在田裡面，"
+  },
+  {
+   "start": 892.12,
+   "end": 893.74,
+   "speaker": "Kalan",
+   "text": "比如說你種在陽台，"
+  },
+  {
+   "start": 894.2,
+   "end": 895.38,
+   "speaker": "Kalan",
+   "text": "也是 OK 的。"
+  },
+  {
+   "start": 896.74,
+   "end": 898.62,
+   "speaker": "Kalan",
+   "text": "日文的說法叫做「一本仕立て」，"
+  },
+  {
+   "start": 900.84,
+   "end": 902.66,
+   "speaker": "Kalan",
+   "text": "你的主幹只有一根，"
+  },
+  {
+   "start": 904.14,
+   "end": 906.1,
+   "speaker": "Kalan",
+   "text": "然後讓它持續地往上長。"
+  },
+  {
+   "start": 906.1,
+   "end": 907.34,
+   "speaker": "Kalan",
+   "text": "那有些人呢，"
+  },
+  {
+   "start": 907.34,
+   "end": 908.86,
+   "speaker": "Kalan",
+   "text": "假設你的空間比較小的話，"
+  },
+  {
+   "start": 908.86,
+   "end": 912.16,
+   "speaker": "Kalan",
+   "text": "他們會用繞圈圈的方式，"
+  },
+  {
+   "start": 912.66,
+   "end": 913.26,
+   "speaker": "Kalan",
+   "text": "懂意思嗎？"
+  },
+  {
+   "start": 913.26,
+   "end": 914.54,
+   "speaker": "Mooly",
+   "text": "繞圈上去這樣。"
+  },
+  {
+   "start": 914.54,
+   "end": 916.88,
+   "speaker": "Kalan",
+   "text": "你原本是垂直的高度，"
+  },
+  {
+   "start": 916.88,
+   "end": 919.88,
+   "speaker": "Kalan",
+   "text": "把它分散成用轉圈圈的方式，"
+  },
+  {
+   "start": 919.88,
+   "end": 921.38,
+   "speaker": "Kalan",
+   "text": "螺旋式的，"
+  },
+  {
+   "start": 921.38,
+   "end": 923.76,
+   "speaker": "Kalan",
+   "text": "那會更容易種在陽台中。"
+  },
+  {
+   "start": 927.19,
+   "end": 932.07,
+   "speaker": "Kalan",
+   "text": "那小番茄它其實是不太需要水的。"
+  },
+  {
+   "start": 932.07,
+   "end": 936.29,
+   "speaker": "Kalan",
+   "text": "你開始會注意一些農作物的特性嘛，"
+  },
+  {
+   "start": 937.37,
+   "end": 940.21,
+   "speaker": "Kalan",
+   "text": "像小番茄它可能不太吃水，"
+  },
+  {
+   "start": 940.21,
+   "end": 942.95,
+   "speaker": "Kalan",
+   "text": "也不太需要澆這麼多水。"
+  },
+  {
+   "start": 945.37,
+   "end": 949.15,
+   "speaker": "Kalan",
+   "text": "可能每一個農作物想要的肥料，"
+  },
+  {
+   "start": 949.69,
+   "end": 953.57,
+   "speaker": "Kalan",
+   "text": "跟是不是真的非常需要肥料這件事情，也會不太一樣。"
+  },
+  {
+   "start": 955.83,
+   "end": 958.55,
+   "speaker": "Kalan",
+   "text": "好，那這個是小番茄的部分。"
+  },
+  {
+   "start": 958.55,
+   "end": 960.37,
+   "speaker": "Kalan",
+   "text": "那再來講一下小黃瓜，"
+  },
+  {
+   "start": 961.41,
+   "end": 962.71,
+   "speaker": "Kalan",
+   "text": "小黃瓜也很好玩。"
+  },
+  {
+   "start": 965.57,
+   "end": 968.83,
+   "speaker": "Kalan",
+   "text": "小黃瓜的話，我是全部都是買苗的。"
+  },
+  {
+   "start": 970.85,
+   "end": 973.91,
+   "speaker": "Kalan",
+   "text": "這個在中文叫什麼？它是算那種藤蔓，"
+  },
+  {
+   "start": 973.91,
+   "end": 975.43,
+   "speaker": "Kalan",
+   "text": "就是它會爬。"
+  },
+  {
+   "start": 979.15,
+   "end": 981.23,
+   "speaker": "Kalan",
+   "text": "小黃瓜也很好種，"
+  },
+  {
+   "start": 984.04,
+   "end": 987.96,
+   "speaker": "Kalan",
+   "text": "不過小黃瓜它是比較需要吃水跟肥料的。"
+  },
+  {
+   "start": 989.12,
+   "end": 993.76,
+   "speaker": "Kalan",
+   "text": "好，那這邊就要開始分享，小黃瓜它在結果期，它"
+  },
+  {
+   "start": 995.4,
+   "end": 996.68,
+   "speaker": "Kalan",
+   "text": "生長得非常快，"
+  },
+  {
+   "start": 997.36,
+   "end": 1003.14,
+   "speaker": "Kalan",
+   "text": "可能第一天你去看的時候，怎麼還短短的一根，然後可能第二天就突然變超級長這樣子。"
+  },
+  {
+   "start": 1004.46,
+   "end": 1008.04,
+   "speaker": "Kalan",
+   "text": "小黃瓜真的長蠻快的。"
+  },
+  {
+   "start": 1008.04,
+   "end": 1008.44,
+   "speaker": "Kalan",
+   "text": "那，"
+  },
+  {
+   "start": 1009.42,
+   "end": 1012.92,
+   "speaker": "Kalan",
+   "text": "Mooly 你有沒有常去超市買小黃瓜？"
+  },
+  {
+   "start": 1014.08,
+   "end": 1015.4,
+   "speaker": "Mooly",
+   "text": "有看過幾次。"
+  },
+  {
+   "start": 1016.48,
+   "end": 1020.86,
+   "speaker": "Kalan",
+   "text": "我們評斷小黃瓜的一個標準，就是它長得直不直。"
+  },
+  {
+   "start": 1022.38,
+   "end": 1028.34,
+   "speaker": "Kalan",
+   "text": "因為假設你是在農田看的話，通常剛開始長的時候，你的小黃瓜是彎彎的，"
+  },
+  {
+   "start": 1028.88,
+   "end": 1034.52,
+   "speaker": "Kalan",
+   "text": "那彎彎的可能又代表幾點，第一個是你水分不足，或者是你的肥料不足。"
+  },
+  {
+   "start": 1036.88,
+   "end": 1040.76,
+   "speaker": "Kalan",
+   "text": "那我發現小黃瓜會是一個比較，"
+  },
+  {
+   "start": 1042.06,
+   "end": 1044.1,
+   "speaker": "Kalan",
+   "text": "如果你種好之後可以吃，"
+  },
+  {
+   "start": 1044.8,
+   "end": 1048.4,
+   "speaker": "Kalan",
+   "text": "但是你會覺得跟超市差蠻多的。"
+  },
+  {
+   "start": 1048.4,
+   "end": 1050.44,
+   "speaker": "Mooly",
+   "text": "就不太好吃嗎？"
+  },
+  {
+   "start": 1050.44,
+   "end": 1051.66,
+   "speaker": "Kalan",
+   "text": "對，不太好吃。"
+  },
+  {
+   "start": 1052.8,
+   "end": 1058.2,
+   "speaker": "Kalan",
+   "text": "因為我後來查了一下，發現小黃瓜是比較吃肥料的農作物。"
+  },
+  {
+   "start": 1060.14,
+   "end": 1062.96,
+   "speaker": "Kalan",
+   "text": "我現在才發現說，原來超市的是"
+  },
+  {
+   "start": 1062.96,
+   "end": 1064.66,
+   "speaker": "Kalan",
+   "text": "很好吃的小黃瓜，"
+  },
+  {
+   "start": 1064.66,
+   "end": 1065.4,
+   "speaker": "Kalan",
+   "text": "它很脆，"
+  },
+  {
+   "start": 1066.56,
+   "end": 1068.72,
+   "speaker": "Kalan",
+   "text": "裡面算是味道嗎？"
+  },
+  {
+   "start": 1068.72,
+   "end": 1070.26,
+   "speaker": "Kalan",
+   "text": "瓜味，"
+  },
+  {
+   "start": 1070.26,
+   "end": 1074.04,
+   "speaker": "Kalan",
+   "text": "不知道怎麼講，瓜的苦味比較沒有那麼重。"
+  },
+  {
+   "start": 1075.56,
+   "end": 1077.96,
+   "speaker": "Kalan",
+   "text": "但是像我那時候種的時候，"
+  },
+  {
+   "start": 1078.54,
+   "end": 1080.74,
+   "speaker": "Kalan",
+   "text": "剛開始拔它的那幾根，"
+  },
+  {
+   "start": 1081.36,
+   "end": 1082.98,
+   "speaker": "Kalan",
+   "text": "第一個，那個皮很厚，"
+  },
+  {
+   "start": 1082.98,
+   "end": 1083.78,
+   "speaker": "Kalan",
+   "text": "不脆。"
+  },
+  {
+   "start": 1084.66,
+   "end": 1085.78,
+   "speaker": "Mooly",
+   "text": "不脆喔？"
+  },
+  {
+   "start": 1085.78,
+   "end": 1087.3,
+   "speaker": "Mooly",
+   "text": "就比較軟軟的是不是？"
+  },
+  {
+   "start": 1087.3,
+   "end": 1090.4,
+   "speaker": "Kalan",
+   "text": "就是沒有像超市那樣脆脆的，"
+  },
+  {
+   "start": 1091.34,
+   "end": 1093.16,
+   "speaker": "Kalan",
+   "text": "有一些苦味這樣子。"
+  },
+  {
+   "start": 1093.16,
+   "end": 1096.36,
+   "speaker": "Kalan",
+   "text": "然後我就開始看說到底是哪邊出問題，"
+  },
+  {
+   "start": 1097.26,
+   "end": 1099.32,
+   "speaker": "Kalan",
+   "text": "其實我也不知道哪邊出問題，"
+  },
+  {
+   "start": 1099.32,
+   "end": 1103.82,
+   "speaker": "Kalan",
+   "text": "但多加點肥料跟多澆點水這樣子，"
+  },
+  {
+   "start": 1103.82,
+   "end": 1105.62,
+   "speaker": "Mooly",
+   "text": "再繼續挑戰 40 個小時。"
+  },
+  {
+   "start": 1108.14,
+   "end": 1108.7,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1108.7,
+   "end": 1111.22,
+   "speaker": "Kalan",
+   "text": "那剩下的話呢，"
+  },
+  {
+   "start": 1111.22,
+   "end": 1112.64,
+   "speaker": "Kalan",
+   "text": "我還有種了玉米、"
+  },
+  {
+   "start": 1112.64,
+   "end": 1116.64,
+   "speaker": "Kalan",
+   "text": "西瓜跟 edamame，就是毛豆，"
+  },
+  {
+   "start": 1117.36,
+   "end": 1119.34,
+   "speaker": "Kalan",
+   "text": "那這些都還在種的途中，"
+  },
+  {
+   "start": 1119.34,
+   "end": 1121.62,
+   "speaker": "Kalan",
+   "text": "所以就不多分享。"
+  },
+  {
+   "start": 1121.62,
+   "end": 1122.08,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1124.18,
+   "end": 1126.36,
+   "speaker": "Kalan",
+   "text": "我覺得蠻好玩的一件事情就是，"
+  },
+  {
+   "start": 1126.84,
+   "end": 1131.26,
+   "speaker": "Kalan",
+   "text": "每一個農作物，它們有自己的一些特色跟種的要領，"
+  },
+  {
+   "start": 1132.06,
+   "end": 1134.12,
+   "speaker": "Kalan",
+   "text": "那你可能要自己去摸清楚，"
+  },
+  {
+   "start": 1134.12,
+   "end": 1138.38,
+   "speaker": "Kalan",
+   "text": "甚至你到了最後，你會發展出自己的一套體系。"
+  },
+  {
+   "start": 1138.38,
+   "end": 1140.82,
+   "speaker": "Kalan",
+   "text": "就每個農民，他們可能都有自己的"
+  },
+  {
+   "start": 1140.82,
+   "end": 1141.84,
+   "speaker": "Mooly",
+   "text": "邏輯這樣，"
+  },
+  {
+   "start": 1141.84,
+   "end": 1144.64,
+   "speaker": "Mooly",
+   "text": "就怎麼種、什麼時候加什麼東西。"
+  },
+  {
+   "start": 1144.64,
+   "end": 1145.68,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 1146.38,
+   "end": 1147.98,
+   "speaker": "Kalan",
+   "text": "我覺得這是一件蠻好玩的事情，"
+  },
+  {
+   "start": 1147.98,
+   "end": 1150.98,
+   "speaker": "Kalan",
+   "text": "就是大家都有自己的 know how 這樣子。"
+  },
+  {
+   "start": 1153.12,
+   "end": 1153.58,
+   "speaker": "Kalan",
+   "text": "然後，"
+  },
+  {
+   "start": 1154.48,
+   "end": 1156.3,
+   "speaker": "Kalan",
+   "text": "我補充一個，就是小黃瓜，"
+  },
+  {
+   "start": 1156.9,
+   "end": 1160.48,
+   "speaker": "Kalan",
+   "text": "它的葉子會有害蟲，"
+  },
+  {
+   "start": 1160.99,
+   "end": 1163.14,
+   "speaker": "Kalan",
+   "text": "這個害蟲還蠻惱人的。"
+  },
+  {
+   "start": 1163.75,
+   "end": 1165.5,
+   "speaker": "Kalan",
+   "text": "它的中文叫做黃守瓜。"
+  },
+  {
+   "start": 1166.72,
+   "end": 1169.18,
+   "speaker": "Mooly",
+   "text": "黃守瓜？你說它也是一個瓜嗎？"
+  },
+  {
+   "start": 1169.18,
+   "end": 1171.32,
+   "speaker": "Kalan",
+   "text": "黃守瓜是一個蟲。"
+  },
+  {
+   "start": 1173.24,
+   "end": 1175.78,
+   "speaker": "Kalan",
+   "text": "這個中文我覺得蠻好玩，"
+  },
+  {
+   "start": 1175.78,
+   "end": 1177.16,
+   "speaker": "Kalan",
+   "text": "就是它是黃色的嘛，"
+  },
+  {
+   "start": 1177.16,
+   "end": 1178.86,
+   "speaker": "Kalan",
+   "text": "所以叫黃守瓜，"
+  },
+  {
+   "start": 1179.44,
+   "end": 1182.14,
+   "speaker": "Mooly",
+   "text": "它會去守住那個瓜，是不是？"
+  },
+  {
+   "start": 1182.14,
+   "end": 1184.64,
+   "speaker": "Kalan",
+   "text": "但其實不是，它就是吃那個葉子，"
+  },
+  {
+   "start": 1184.64,
+   "end": 1187.18,
+   "speaker": "Kalan",
+   "text": "就吃那個小黃瓜的葉子，很煩，"
+  },
+  {
+   "start": 1187.18,
+   "end": 1188.46,
+   "speaker": "Kalan",
+   "text": "而且很多隻。"
+  },
+  {
+   "start": 1190.54,
+   "end": 1194.78,
+   "speaker": "Kalan",
+   "text": "早上的時候會去把牠們摘掉，"
+  },
+  {
+   "start": 1194.78,
+   "end": 1196.12,
+   "speaker": "Kalan",
+   "text": "把牠們殺掉。"
+  },
+  {
+   "start": 1197.18,
+   "end": 1200.84,
+   "speaker": "Mooly",
+   "text": "那這個是什麼？噴農藥之類的可以解決嗎？"
+  },
+  {
+   "start": 1201.62,
+   "end": 1205.5,
+   "speaker": "Kalan",
+   "text": "我們這次沒有噴農藥，想說就走有機的，"
+  },
+  {
+   "start": 1206.06,
+   "end": 1207.84,
+   "speaker": "Kalan",
+   "text": "但我噴了一個醋，"
+  },
+  {
+   "start": 1207.84,
+   "end": 1211.66,
+   "speaker": "Kalan",
+   "text": "醋稀釋之後，好像多少有防禦的效果，"
+  },
+  {
+   "start": 1212.76,
+   "end": 1214.5,
+   "speaker": "Kalan",
+   "text": "其實是有用的，"
+  },
+  {
+   "start": 1215.38,
+   "end": 1218.38,
+   "speaker": "Kalan",
+   "text": "只是說還是會有零星幾隻喔，"
+  },
+  {
+   "start": 1219.05,
+   "end": 1221.16,
+   "speaker": "Kalan",
+   "text": "這時候就要手動去把牠抓起來。"
+  },
+  {
+   "start": 1225.15,
+   "end": 1226.49,
+   "speaker": "Kalan",
+   "text": "那你剛剛想問什麼？"
+  },
+  {
+   "start": 1226.49,
+   "end": 1233.15,
+   "speaker": "Mooly",
+   "text": "像是這一些農業知識，包含說你一開始整地、翻土，"
+  },
+  {
+   "start": 1233.15,
+   "end": 1234.39,
+   "speaker": "Mooly",
+   "text": "包含說後面怎麼種，"
+  },
+  {
+   "start": 1234.87,
+   "end": 1237.15,
+   "speaker": "Mooly",
+   "text": "你這些知識是在哪裡獲得的？"
+  },
+  {
+   "start": 1237.15,
+   "end": 1238.49,
+   "speaker": "Mooly",
+   "text": "是網路上？"
+  },
+  {
+   "start": 1238.49,
+   "end": 1240.39,
+   "speaker": "Kalan",
+   "text": "這個我有兩個，第一個是，"
+  },
+  {
+   "start": 1240.39,
+   "end": 1242.07,
+   "speaker": "Kalan",
+   "text": "我先問了我的"
+  },
+  {
+   "start": 1242.55,
+   "end": 1247.79,
+   "speaker": "Kalan",
+   "text": "ChatGPT，說我有這塊田，那你幫我規劃一下。這個，"
+  },
+  {
+   "start": 1248.75,
+   "end": 1251.95,
+   "speaker": "Kalan",
+   "text": "我剛剛少講到，"
+  },
+  {
+   "start": 1251.95,
+   "end": 1253.53,
+   "speaker": "Kalan",
+   "text": "你田弄好了，"
+  },
+  {
+   "start": 1253.53,
+   "end": 1255.07,
+   "speaker": "Kalan",
+   "text": "你通常會把你的田"
+  },
+  {
+   "start": 1256.95,
+   "end": 1257.89,
+   "speaker": "Kalan",
+   "text": "做成畝，"
+  },
+  {
+   "start": 1258.45,
+   "end": 1260.15,
+   "speaker": "Kalan",
+   "text": "你可能會分成好幾條，"
+  },
+  {
+   "start": 1260.73,
+   "end": 1263.53,
+   "speaker": "Kalan",
+   "text": "可能這一條是種什麼什麼，"
+  },
+  {
+   "start": 1263.53,
+   "end": 1267.69,
+   "speaker": "Kalan",
+   "text": "會把它分成走道跟種農作物的地方，"
+  },
+  {
+   "start": 1267.69,
+   "end": 1269.35,
+   "speaker": "Kalan",
+   "text": "它會實際的鼓起來這樣子。"
+  },
+  {
+   "start": 1269.93,
+   "end": 1272.93,
+   "speaker": "Kalan",
+   "text": "那我們日文把它叫做 うね（une），就是畝，"
+  },
+  {
+   "start": 1272.93,
+   "end": 1275.37,
+   "speaker": "Kalan",
+   "text": "它寫成漢字叫做畝，"
+  },
+  {
+   "start": 1280.14,
+   "end": 1281.1,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 1281.86,
+   "end": 1284.64,
+   "speaker": "Kalan",
+   "text": "那我就問了 ChatGPT 說我要怎麼種，"
+  },
+  {
+   "start": 1284.64,
+   "end": 1286.4,
+   "speaker": "Kalan",
+   "text": "我要怎麼規劃這樣子，"
+  },
+  {
+   "start": 1287.7,
+   "end": 1291.88,
+   "speaker": "Kalan",
+   "text": "根據我的季節來幫我規劃，說它推薦種哪些農作物，"
+  },
+  {
+   "start": 1291.88,
+   "end": 1292.48,
+   "speaker": "Kalan",
+   "text": "那這是第一個。"
+  },
+  {
+   "start": 1292.48,
+   "end": 1295.28,
+   "speaker": "Kalan",
+   "text": "第二個就是看 YouTube 這樣，"
+  },
+  {
+   "start": 1296.0,
+   "end": 1299.32,
+   "speaker": "Mooly",
+   "text": "有一些 YouTube 有教學這樣。"
+  },
+  {
+   "start": 1299.32,
+   "end": 1300.34,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1306.96,
+   "end": 1308.42,
+   "speaker": "Kalan",
+   "text": "種到現在我發現，"
+  },
+  {
+   "start": 1309.04,
+   "end": 1311.5,
+   "speaker": "Kalan",
+   "text": "假設你把時間成本算進去，"
+  },
+  {
+   "start": 1313.08,
+   "end": 1316.68,
+   "speaker": "Kalan",
+   "text": "你大概率還是去超市買會更便宜。"
+  },
+  {
+   "start": 1317.4,
+   "end": 1318.32,
+   "speaker": "Mooly",
+   "text": "確實。"
+  },
+  {
+   "start": 1320.02,
+   "end": 1323.34,
+   "speaker": "Kalan",
+   "text": "對，這是滿深的體悟，"
+  },
+  {
+   "start": 1323.34,
+   "end": 1324.96,
+   "speaker": "Kalan",
+   "text": "就除非你有情懷。"
+  },
+  {
+   "start": 1325.88,
+   "end": 1330.52,
+   "speaker": "Kalan",
+   "text": "因為假設你看現在小黃瓜三根也才 100，"
+  },
+  {
+   "start": 1331.89,
+   "end": 1333.36,
+   "speaker": "Kalan",
+   "text": "那你去種田、"
+  },
+  {
+   "start": 1333.36,
+   "end": 1334.38,
+   "speaker": "Kalan",
+   "text": "澆水，"
+  },
+  {
+   "start": 1334.9,
+   "end": 1338.34,
+   "speaker": "Kalan",
+   "text": "然後你還要翻土啊什麼的，"
+  },
+  {
+   "start": 1338.34,
+   "end": 1342.88,
+   "speaker": "Kalan",
+   "text": "初期成本跟你去照顧它的成本，可能就不止這些錢了這樣子。"
+  },
+  {
+   "start": 1343.9,
+   "end": 1347.6,
+   "speaker": "Mooly",
+   "text": "那你們這些東西是每天去看嗎？還是……"
+  },
+  {
+   "start": 1347.6,
+   "end": 1349.6,
+   "speaker": "Kalan",
+   "text": "對，我幾乎是每天都會去看。"
+  },
+  {
+   "start": 1352.87,
+   "end": 1353.35,
+   "speaker": "Kalan",
+   "text": "對啊。"
+  },
+  {
+   "start": 1354.37,
+   "end": 1356.21,
+   "speaker": "Mooly",
+   "text": "成本確實蠻高的，"
+  },
+  {
+   "start": 1356.21,
+   "end": 1357.91,
+   "speaker": "Mooly",
+   "text": "每天都去的話。"
+  },
+  {
+   "start": 1357.91,
+   "end": 1364.41,
+   "speaker": "Kalan",
+   "text": "對，那這大概就是我的，"
+  },
+  {
+   "start": 1364.41,
+   "end": 1365.39,
+   "speaker": "Kalan",
+   "text": "種到現在，"
+  },
+  {
+   "start": 1365.95,
+   "end": 1367.15,
+   "speaker": "Kalan",
+   "text": "目前為止的心得。"
+  },
+  {
+   "start": 1367.15,
+   "end": 1368.45,
+   "speaker": "Kalan",
+   "text": "然後就開始查了一下，"
+  },
+  {
+   "start": 1369.97,
+   "end": 1374.35,
+   "speaker": "Kalan",
+   "text": "我發現農業其實也是蠻重資本的產業。"
+  },
+  {
+   "start": 1375.19,
+   "end": 1378.03,
+   "speaker": "Kalan",
+   "text": "因為我們現在是 30 平方公尺而已，"
+  },
+  {
+   "start": 1378.03,
+   "end": 1381.17,
+   "speaker": "Kalan",
+   "text": "那你用人力或許還說得過去，"
+  },
+  {
+   "start": 1381.17,
+   "end": 1383.83,
+   "speaker": "Kalan",
+   "text": "但你可能超過一定的規模的時候，"
+  },
+  {
+   "start": 1383.83,
+   "end": 1386.77,
+   "speaker": "Kalan",
+   "text": "你用人力是完全不現實的。"
+  },
+  {
+   "start": 1388.59,
+   "end": 1389.95,
+   "speaker": "Kalan",
+   "text": "那這時候你需要什麼？"
+  },
+  {
+   "start": 1389.95,
+   "end": 1391.63,
+   "speaker": "Kalan",
+   "text": "你就需要設備，"
+  },
+  {
+   "start": 1393.33,
+   "end": 1394.95,
+   "speaker": "Kalan",
+   "text": "跟你需要有一塊田，"
+  },
+  {
+   "start": 1396.05,
+   "end": 1400.15,
+   "speaker": "Kalan",
+   "text": "那這些都算是相對重資本，尤其是設備，"
+  },
+  {
+   "start": 1400.15,
+   "end": 1402.39,
+   "speaker": "Kalan",
+   "text": "你可能初期就要花個三四百萬。"
+  },
+  {
+   "start": 1402.95,
+   "end": 1404.77,
+   "speaker": "Kalan",
+   "text": "那我就在想，"
+  },
+  {
+   "start": 1404.77,
+   "end": 1408.21,
+   "speaker": "Kalan",
+   "text": "假設你要花個三四百萬去做這種東西的話，"
+  },
+  {
+   "start": 1408.21,
+   "end": 1411.39,
+   "speaker": "Kalan",
+   "text": "那，不知道耶，"
+  },
+  {
+   "start": 1411.39,
+   "end": 1418.99,
+   "speaker": "Kalan",
+   "text": "就是這樣的特性，可能會很難讓人想要進入這個產業嗎？"
+  },
+  {
+   "start": 1418.99,
+   "end": 1420.29,
+   "speaker": "Kalan",
+   "text": "第一個，它重資本；"
+  },
+  {
+   "start": 1420.29,
+   "end": 1421.81,
+   "speaker": "Kalan",
+   "text": "第二個，它低毛利，"
+  },
+  {
+   "start": 1422.43,
+   "end": 1424.89,
+   "speaker": "Kalan",
+   "text": "你可能種一種，你還要看老天、"
+  },
+  {
+   "start": 1424.89,
+   "end": 1425.77,
+   "speaker": "Mooly",
+   "text": "天氣，"
+  },
+  {
+   "start": 1427.47,
+   "end": 1430.75,
+   "speaker": "Kalan",
+   "text": "你可能利潤也沒辦法做到很高，"
+  },
+  {
+   "start": 1430.75,
+   "end": 1433.47,
+   "speaker": "Kalan",
+   "text": "你可能要嘛靠量去堆起來。"
+  },
+  {
+   "start": 1434.03,
+   "end": 1438.45,
+   "speaker": "Kalan",
+   "text": "所以我就覺得，哇，這個產業好難喔！"
+  },
+  {
+   "start": 1438.45,
+   "end": 1441.73,
+   "speaker": "Kalan",
+   "text": "但也有可能是因為我只有現在這樣的認知，"
+  },
+  {
+   "start": 1441.73,
+   "end": 1444.01,
+   "speaker": "Kalan",
+   "text": "所以我不知道背後還有什麼"
+  },
+  {
+   "start": 1444.61,
+   "end": 1446.19,
+   "speaker": "Kalan",
+   "text": "我沒注意到的事情。"
+  },
+  {
+   "start": 1447.15,
+   "end": 1449.21,
+   "speaker": "Mooly",
+   "text": "確實感覺蠻難的。"
+  },
+  {
+   "start": 1449.21,
+   "end": 1450.43,
+   "speaker": "Mooly",
+   "text": "就我有聽到的，"
+  },
+  {
+   "start": 1450.43,
+   "end": 1451.07,
+   "speaker": "Mooly",
+   "text": "要嘛，"
+  },
+  {
+   "start": 1451.63,
+   "end": 1456.67,
+   "speaker": "Mooly",
+   "text": "家裡本來就有在做這個，就可能爸媽本來就是務農或什麼，然後再接下來。"
+  },
+  {
+   "start": 1456.67,
+   "end": 1465.11,
+   "speaker": "Mooly",
+   "text": "就好像比較少聽到一個完全沒有踏足過這個領域的，然後專門去做這個事情。"
+  },
+  {
+   "start": 1465.59,
+   "end": 1466.03,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 1466.03,
+   "end": 1466.67,
+   "speaker": "Kalan",
+   "text": "對啊。"
+  },
+  {
+   "start": 1467.27,
+   "end": 1470.71,
+   "speaker": "Kalan",
+   "text": "Mooly 不知道你有沒有聽過《納瓦爾寶典》？"
+  },
+  {
+   "start": 1472.45,
+   "end": 1475.67,
+   "speaker": "Mooly",
+   "text": "你以前也有提過這本書是不是？"
+  },
+  {
+   "start": 1475.67,
+   "end": 1476.37,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1476.37,
+   "end": 1479.37,
+   "speaker": "Kalan",
+   "text": "它就是說你要做，就要去做這種"
+  },
+  {
+   "start": 1480.83,
+   "end": 1483.17,
+   "speaker": "Kalan",
+   "text": "邊際成本趨近於零的東西，"
+  },
+  {
+   "start": 1484.43,
+   "end": 1486.77,
+   "speaker": "Kalan",
+   "text": "像軟體開發就是嘛。"
+  },
+  {
+   "start": 1487.65,
+   "end": 1488.77,
+   "speaker": "Kalan",
+   "text": "那我就想，"
+  },
+  {
+   "start": 1488.77,
+   "end": 1492.47,
+   "speaker": "Kalan",
+   "text": "如果大家都去做邊際成本趨近於零的東西，"
+  },
+  {
+   "start": 1493.01,
+   "end": 1495.27,
+   "speaker": "Kalan",
+   "text": "那誰在做這件事情？"
+  },
+  {
+   "start": 1495.81,
+   "end": 1498.37,
+   "speaker": "Kalan",
+   "text": "所以我就蠻好奇這個的。"
+  },
+  {
+   "start": 1498.93,
+   "end": 1499.73,
+   "speaker": "Mooly",
+   "text": "確實。"
+  },
+  {
+   "start": 1499.73,
+   "end": 1502.39,
+   "speaker": "Kalan",
+   "text": "那我查了一下日本目前的資料，"
+  },
+  {
+   "start": 1503.71,
+   "end": 1505.07,
+   "speaker": "Kalan",
+   "text": "數字我有點不記得，"
+  },
+  {
+   "start": 1505.07,
+   "end": 1507.97,
+   "speaker": "Kalan",
+   "text": "他說目前大部分務農的，"
+  },
+  {
+   "start": 1508.57,
+   "end": 1510.31,
+   "speaker": "Kalan",
+   "text": "都是老年人，"
+  },
+  {
+   "start": 1510.31,
+   "end": 1511.75,
+   "speaker": "Kalan",
+   "text": "都是在 65 歲以上，"
+  },
+  {
+   "start": 1513.29,
+   "end": 1517.71,
+   "speaker": "Kalan",
+   "text": "平均的收入大概兩三百萬日幣左右。"
+  },
+  {
+   "start": 1521.35,
+   "end": 1524.71,
+   "speaker": "Mooly",
+   "text": "那確實還不太高。"
+  },
+  {
+   "start": 1524.71,
+   "end": 1525.31,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1525.31,
+   "end": 1531.67,
+   "speaker": "Kalan",
+   "text": "我就在想，這好像聽起來不是一個很 sustainable 的那個，"
+  },
+  {
+   "start": 1532.61,
+   "end": 1536.27,
+   "speaker": "Mooly",
+   "text": "因為它又吃體力，然後又看天氣。"
+  },
+  {
+   "start": 1537.55,
+   "end": 1538.05,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 1540.14,
+   "end": 1540.64,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1541.07,
+   "end": 1543.08,
+   "speaker": "Kalan",
+   "text": "就大概想到這邊，就覺得哇，"
+  },
+  {
+   "start": 1543.94,
+   "end": 1546.82,
+   "speaker": "Kalan",
+   "text": "software development 還是不錯的。"
+  },
+  {
+   "start": 1549.48,
+   "end": 1553.52,
+   "speaker": "Mooly",
+   "text": "那比如說，像你之前不是有在玩一些硬體的東西嗎？"
+  },
+  {
+   "start": 1553.52,
+   "end": 1566.18,
+   "speaker": "Mooly",
+   "text": "你之後有沒有考慮把這些東西跟你的農地結合一下？比如說做個自動灑水，或是自動趕鳥的一些機器什麼的。"
+  },
+  {
+   "start": 1567.88,
+   "end": 1569.72,
+   "speaker": "Kalan",
+   "text": "感覺是個不錯的想法。"
+  },
+  {
+   "start": 1570.96,
+   "end": 1572.4,
+   "speaker": "Mooly",
+   "text": "感覺可以試試。"
+  },
+  {
+   "start": 1572.4,
+   "end": 1574.34,
+   "speaker": "Kalan",
+   "text": "可以試試看 DIY。"
+  },
+  {
+   "start": 1576.6,
+   "end": 1577.12,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1578.72,
+   "end": 1580.6,
+   "speaker": "Kalan",
+   "text": "可以，我覺得可以試試看，"
+  },
+  {
+   "start": 1580.6,
+   "end": 1582.56,
+   "speaker": "Kalan",
+   "text": "這也是一個難得的機會。"
+  },
+  {
+   "start": 1584.44,
+   "end": 1587.94,
+   "speaker": "Mooly",
+   "text": "那像這個農地，它是租多久？"
+  },
+  {
+   "start": 1588.4,
+   "end": 1589.46,
+   "speaker": "Kalan",
+   "text": "每一年，"
+  },
+  {
+   "start": 1589.46,
+   "end": 1591.9,
+   "speaker": "Kalan",
+   "text": "然後最多可以更新五次。"
+  },
+  {
+   "start": 1591.9,
+   "end": 1594.18,
+   "speaker": "Kalan",
+   "text": "所以就是你可以做五年的意思，"
+  },
+  {
+   "start": 1594.18,
+   "end": 1595.18,
+   "speaker": "Kalan",
+   "text": "假設你續到的話。"
+  },
+  {
+   "start": 1596.92,
+   "end": 1598.28,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 1600.68,
+   "end": 1605.12,
+   "speaker": "Mooly",
+   "text": "那目前你會想再續下一年嗎？"
+  },
+  {
+   "start": 1605.12,
+   "end": 1607.16,
+   "speaker": "Kalan",
+   "text": "我還在，"
+  },
+  {
+   "start": 1607.16,
+   "end": 1608.78,
+   "speaker": "Mooly",
+   "text": "在考慮，還在觀望。"
+  },
+  {
+   "start": 1608.78,
+   "end": 1613.22,
+   "speaker": "Mooly",
+   "text": "等你的西瓜種出來之後再來看看，是不是？"
+  },
+  {
+   "start": 1613.22,
+   "end": 1614.34,
+   "speaker": "Kalan",
+   "text": "嗯，對。"
+  },
+  {
+   "start": 1614.34,
+   "end": 1616.88,
+   "speaker": "Kalan",
+   "text": "但我覺得西瓜也蠻難的，"
+  },
+  {
+   "start": 1617.52,
+   "end": 1618.58,
+   "speaker": "Kalan",
+   "text": "對新手來說。"
+  },
+  {
+   "start": 1619.28,
+   "end": 1625.3,
+   "speaker": "Mooly",
+   "text": "對，或我覺得最難的，搞不好是可能之後七、八月夏天的時候，"
+  },
+  {
+   "start": 1625.3,
+   "end": 1634.56,
+   "speaker": "Mooly",
+   "text": "比如說可能有時候一些午後雷陣雨或什麼，就一些天氣比較極端的狀況出現，可能就不確定會什麼樣子。"
+  },
+  {
+   "start": 1637.38,
+   "end": 1642.42,
+   "speaker": "Kalan",
+   "text": "Willie，你覺得你聽完，你有興趣想要試試看嗎？"
+  },
+  {
+   "start": 1642.94,
+   "end": 1646.44,
+   "speaker": "Mooly",
+   "text": "我覺得看別人種可能蠻有趣的，但自己種，感覺……"
+  },
+  {
+   "start": 1648.98,
+   "end": 1650.84,
+   "speaker": "Mooly",
+   "text": "感覺是不錯的體驗啦，"
+  },
+  {
+   "start": 1650.84,
+   "end": 1653.62,
+   "speaker": "Mooly",
+   "text": "但如果是我的話，我還要再想一下。"
+  },
+  {
+   "start": 1653.62,
+   "end": 1655.18,
+   "speaker": "Kalan",
+   "text": "OK，OK。"
+  },
+  {
+   "start": 1656.82,
+   "end": 1657.38,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1657.98,
+   "end": 1661.32,
+   "speaker": "Kalan",
+   "text": "那這個就是以上市民農園的分享，我覺得"
+  },
+  {
+   "start": 1662.28,
+   "end": 1668.86,
+   "speaker": "Kalan",
+   "text": "這個算是讓我以一個蠻低成本的方式來體驗農業這件事情。"
+  },
+  {
+   "start": 1669.3,
+   "end": 1670.92,
+   "speaker": "Kalan",
+   "text": "那我覺得體驗到現在，"
+  },
+  {
+   "start": 1671.92,
+   "end": 1673.44,
+   "speaker": "Kalan",
+   "text": "假設你說，"
+  },
+  {
+   "start": 1674.38,
+   "end": 1677.84,
+   "speaker": "Kalan",
+   "text": "我如果以後要務農的話呢，"
+  },
+  {
+   "start": 1677.84,
+   "end": 1680.56,
+   "speaker": "Kalan",
+   "text": "就這個方向是不是有可能的？"
+  },
+  {
+   "start": 1680.56,
+   "end": 1682.64,
+   "speaker": "Kalan",
+   "text": "我會覺得目前偏低，"
+  },
+  {
+   "start": 1684.9,
+   "end": 1688.32,
+   "speaker": "Kalan",
+   "text": "因為它這個體力活真的有點重，"
+  },
+  {
+   "start": 1688.32,
+   "end": 1691.94,
+   "speaker": "Kalan",
+   "text": "跟你要付出的時間成本跟你能獲得的回報，"
+  },
+  {
+   "start": 1692.66,
+   "end": 1694.0,
+   "speaker": "Kalan",
+   "text": "其實落差還蠻大的，"
+  },
+  {
+   "start": 1696.14,
+   "end": 1698.58,
+   "speaker": "Kalan",
+   "text": "大概是這樣的感想。"
+  },
+  {
+   "start": 1698.58,
+   "end": 1701.68,
+   "speaker": "Mooly",
+   "text": "但它的那個時間成本，除了一開始之外，"
+  },
+  {
+   "start": 1701.68,
+   "end": 1705.7,
+   "speaker": "Mooly",
+   "text": "比如說你可能現在每天去看一看，"
+  },
+  {
+   "start": 1705.7,
+   "end": 1706.94,
+   "speaker": "Mooly",
+   "text": "大概花多久？"
+  },
+  {
+   "start": 1706.94,
+   "end": 1708.76,
+   "speaker": "Mooly",
+   "text": "就它應該不是整天都……"
+  },
+  {
+   "start": 1708.76,
+   "end": 1710.68,
+   "speaker": "Kalan",
+   "text": "對，沒錯，你有提到重點。"
+  },
+  {
+   "start": 1710.68,
+   "end": 1713.42,
+   "speaker": "Kalan",
+   "text": "比如說剛開始的時候，你可能要做一些翻土什麼的，"
+  },
+  {
+   "start": 1713.42,
+   "end": 1714.88,
+   "speaker": "Kalan",
+   "text": "但它可能是一次性的。"
+  },
+  {
+   "start": 1715.58,
+   "end": 1717.52,
+   "speaker": "Kalan",
+   "text": "之後的話就是澆水，"
+  },
+  {
+   "start": 1718.6,
+   "end": 1721.82,
+   "speaker": "Kalan",
+   "text": "像小番茄，它會長出一些枝芽，"
+  },
+  {
+   "start": 1721.82,
+   "end": 1724.12,
+   "speaker": "Kalan",
+   "text": "那些枝芽可能是不必要的，"
+  },
+  {
+   "start": 1724.12,
+   "end": 1725.68,
+   "speaker": "Kalan",
+   "text": "那你可能就會把它剪掉，"
+  },
+  {
+   "start": 1726.18,
+   "end": 1727.14,
+   "speaker": "Kalan",
+   "text": "大概就做這件事情。"
+  },
+  {
+   "start": 1727.14,
+   "end": 1731.84,
+   "speaker": "Kalan",
+   "text": "所以就變成一天大概 10 到 20 分鐘就可以了，"
+  },
+  {
+   "start": 1731.84,
+   "end": 1732.58,
+   "speaker": "Kalan",
+   "text": "澆水啊，"
+  },
+  {
+   "start": 1732.58,
+   "end": 1735.78,
+   "speaker": "Kalan",
+   "text": "然後看一下農作物的狀況這樣子。"
+  },
+  {
+   "start": 1737.26,
+   "end": 1738.78,
+   "speaker": "Kalan",
+   "text": "所以其實還算蠻短。"
+  },
+  {
+   "start": 1738.78,
+   "end": 1742.04,
+   "speaker": "Kalan",
+   "text": "所以說，如果你是要當這種休閒，"
+  },
+  {
+   "start": 1742.8,
+   "end": 1744.9,
+   "speaker": "Kalan",
+   "text": "是完全 OK 的。"
+  },
+  {
+   "start": 1744.9,
+   "end": 1745.92,
+   "speaker": "Kalan",
+   "text": "但假設你是今天，"
+  },
+  {
+   "start": 1746.62,
+   "end": 1748.94,
+   "speaker": "Kalan",
+   "text": "我不是要看 30 平方公尺的田，"
+  },
+  {
+   "start": 1748.94,
+   "end": 1749.76,
+   "speaker": "Kalan",
+   "text": "而且我還沒有種，"
+  },
+  {
+   "start": 1749.76,
+   "end": 1752.42,
+   "speaker": "Kalan",
+   "text": "我是要看 1 公頃的田的話，"
+  },
+  {
+   "start": 1752.42,
+   "end": 1753.7,
+   "speaker": "Kalan",
+   "text": "那可能就不是這樣的。"
+  },
+  {
+   "start": 1753.7,
+   "end": 1755.2,
+   "speaker": "Mooly",
+   "text": "喔，對，確實。"
+  },
+  {
+   "start": 1757.58,
+   "end": 1763.86,
+   "speaker": "Kalan",
+   "text": "好，那這個就是今天的，算是種菜的一些小心得分享。"
+  },
+  {
+   "start": 1764.44,
+   "end": 1767.84,
+   "speaker": "Kalan",
+   "text": "大家如果有興趣的話，歡迎訂閱或分享，"
+  },
+  {
+   "start": 1767.84,
+   "end": 1771.16,
+   "speaker": "Kalan",
+   "text": "如果有任何問題的話，都可以透過下方表單留言喔。"
+  },
+  {
+   "start": 1771.7,
+   "end": 1772.58,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 1772.58,
+   "end": 1773.66,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 1774.1,
+   "end": 1776.04,
+   "speaker": "Kalan",
+   "text": "我們下次見囉，bye bye！"
+  }
+ ]
+}

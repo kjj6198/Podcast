@@ -1,0 +1,3264 @@
+{
+ "recording": "rec20",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 與 Mooly 這集完整介紹日本的高度人才制度，說明點數怎麼算、持有後有哪些優待，其中最大的好處是可以大幅縮短申請永住的時間。Kalan 分享自己在福岡申請的經驗，Mooly 則用一般軟體工程師的條件試算怎麼湊到 70 分，最後也談到 J-Skip、J-Find，以及不持有簽證也能用點數申請永住的做法和換工作時的風險。",
+  "points": [
+   "高度人才依學歷、工作經歷、年收、年齡等項目計分，70 分可在 3 年後申請永住，80 分只要 1 年。",
+   "持有高度人才簽證可以自由發展副業，配偶可以直接取得就勞資格，在留期間也直接給到最長的 5 年。",
+   "年收是點數表中上限最高的項目，年收 1000 萬日圓以上就有 40 分。",
+   "大學畢業、34 歲以下、工作 5 年、年收 600 萬的人，加上日檢 N2 和兩張日本 IT 證照，就能湊到 70 分。",
+   "不持有高度人才簽證也能申請永住，只要能證明一年前或三年前已達 80 分或 70 分，入管局也會看之後的年收。",
+   "高度人才簽證和公司綁定，換工作必須重新申請，彈性不如一般工作簽證。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與本集主題"
+   },
+   {
+    "start": 55.0,
+    "title": "高度人才是什麼"
+   },
+   {
+    "start": 131.0,
+    "title": "高度人才的優待"
+   },
+   {
+    "start": 406.0,
+    "title": "Kalan 的申請經驗"
+   },
+   {
+    "start": 608.0,
+    "title": "點數計算表解說"
+   },
+   {
+    "start": 794.0,
+    "title": "70 分試算範例"
+   },
+   {
+    "start": 1176.0,
+    "title": "J-Skip 與 J-Find"
+   },
+   {
+    "start": 1409.0,
+    "title": "不持簽證申請永住與風險"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.12,
+   "speaker": "Kalan",
+   "text": "Hello，大家好，我是 Kalan。"
+  },
+  {
+   "start": 2.12,
+   "end": 2.92,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.48,
+   "end": 5.56,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 8.48,
+   "end": 21.58,
+   "speaker": "Kalan",
+   "text": "今天我們要來聊這個題目，其實在之前的一些集數都有稍微提過，"
+  },
+  {
+   "start": 21.58,
+   "end": 24.54,
+   "speaker": "Kalan",
+   "text": "但好像一直沒有很完整地去提，"
+  },
+  {
+   "start": 24.54,
+   "end": 27.88,
+   "speaker": "Kalan",
+   "text": "所以這一集我們主要就會來講"
+  },
+  {
+   "start": 28.3,
+   "end": 29.18,
+   "speaker": "Kalan",
+   "text": "高度人才"
+  },
+  {
+   "start": 29.18,
+   "end": 31.34,
+   "speaker": "Kalan",
+   "text": "這個制度這樣子。"
+  },
+  {
+   "start": 32.58,
+   "end": 33.86,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 33.86,
+   "end": 37.54,
+   "speaker": "Kalan",
+   "text": "那 Mooly，你目前有去申請這個高度人才嗎？"
+  },
+  {
+   "start": 37.54,
+   "end": 39.6,
+   "speaker": "Mooly",
+   "text": "目前其實沒有，"
+  },
+  {
+   "start": 39.6,
+   "end": 42.18,
+   "speaker": "Mooly",
+   "text": "目前是拿普通的工作簽證。"
+  },
+  {
+   "start": 42.78,
+   "end": 43.5,
+   "speaker": "Kalan",
+   "text": "OK，好。"
+  },
+  {
+   "start": 43.5,
+   "end": 52.16,
+   "speaker": "Kalan",
+   "text": "那這個我們等一下也可以稍微談一下，到底申請跟不申請有哪些好處，以及要注意的地方好了。"
+  },
+  {
+   "start": 54.48,
+   "end": 54.8,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 54.8,
+   "end": 58.78,
+   "speaker": "Kalan",
+   "text": "那我們就先從高度人才"
+  },
+  {
+   "start": 58.78,
+   "end": 61.94,
+   "speaker": "Kalan",
+   "text": "到底是什麼這件事情開始好了。"
+  },
+  {
+   "start": 64.6,
+   "end": 67.58,
+   "speaker": "Kalan",
+   "text": "那這邊是我來講嗎？"
+  },
+  {
+   "start": 67.58,
+   "end": 70.2,
+   "speaker": "Mooly",
+   "text": "你來講好了，你比較了解一點。"
+  },
+  {
+   "start": 72.2,
+   "end": 81.12,
+   "speaker": "Kalan",
+   "text": "高度人才，它是日本政府為了鼓勵優秀的外國人才"
+  },
+  {
+   "start": 81.12,
+   "end": 84.5,
+   "speaker": "Kalan",
+   "text": "來日本工作而推出的一個簽證制度。"
+  },
+  {
+   "start": 85.5,
+   "end": 87.24,
+   "speaker": "Kalan",
+   "text": "那它的日文"
+  },
+  {
+   "start": 87.24,
+   "end": 89.82,
+   "speaker": "Kalan",
+   "text": "其實就是「高度人材」。"
+  },
+  {
+   "start": 90.98,
+   "end": 93.44,
+   "speaker": "Kalan",
+   "text": "那它的計算方式是這樣，"
+  },
+  {
+   "start": 94.09,
+   "end": 98.58,
+   "speaker": "Kalan",
+   "text": "你要取得它的話，你要符合它的點數，"
+  },
+  {
+   "start": 98.58,
+   "end": 102.0,
+   "speaker": "Kalan",
+   "text": "它在裡面有一些點數的項目，"
+  },
+  {
+   "start": 103.14,
+   "end": 105.9,
+   "speaker": "Kalan",
+   "text": "那舉例來說，有年齡啊，"
+  },
+  {
+   "start": 105.9,
+   "end": 107.56,
+   "speaker": "Kalan",
+   "text": "或者年收、學歷、"
+  },
+  {
+   "start": 108.01,
+   "end": 108.9,
+   "speaker": "Kalan",
+   "text": "日語能力、"
+  },
+  {
+   "start": 108.9,
+   "end": 110.06,
+   "speaker": "Kalan",
+   "text": "國家資格、"
+  },
+  {
+   "start": 110.66,
+   "end": 113.1,
+   "speaker": "Kalan",
+   "text": "工作經歷等等。"
+  },
+  {
+   "start": 114.23,
+   "end": 117.04,
+   "speaker": "Kalan",
+   "text": "但只要你符合了那個點數"
+  },
+  {
+   "start": 117.04,
+   "end": 121.62,
+   "speaker": "Kalan",
+   "text": "計算的話呢，你就可以有這個申請高度人才的資格，"
+  },
+  {
+   "start": 123.48,
+   "end": 124.36,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 127.26,
+   "end": 127.7,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 129.2,
+   "end": 129.64,
+   "speaker": "Kalan",
+   "text": "那麼，"
+  },
+  {
+   "start": 131.12,
+   "end": 137.1,
+   "speaker": "Kalan",
+   "text": "就假設你真的拿到這個高度人才簽證，它跟一般的工作簽證有什麼不一樣？"
+  },
+  {
+   "start": 139.26,
+   "end": 140.62,
+   "speaker": "Mooly",
+   "text": "就我知道的，"
+  },
+  {
+   "start": 141.1,
+   "end": 142.58,
+   "speaker": "Mooly",
+   "text": "第一個應該是，"
+  },
+  {
+   "start": 144.14,
+   "end": 145.26,
+   "speaker": "Mooly",
+   "text": "好像你可能在"
+  },
+  {
+   "start": 146.84,
+   "end": 150.96,
+   "speaker": "Mooly",
+   "text": "申請一些東西的時候會比較快嗎？"
+  },
+  {
+   "start": 150.96,
+   "end": 155.14,
+   "speaker": "Mooly",
+   "text": "就比如說高度人才的審核通道之類的，"
+  },
+  {
+   "start": 155.14,
+   "end": 158.6,
+   "speaker": "Mooly",
+   "text": "我記得好像官方已經有提到說，它跟一般的可能是分開的，"
+  },
+  {
+   "start": 158.6,
+   "end": 161.42,
+   "speaker": "Mooly",
+   "text": "就比如說跟入管局有關的東西的時候會比較快，"
+  },
+  {
+   "start": 161.42,
+   "end": 163.8,
+   "speaker": "Mooly",
+   "text": "無論是更新或是申請，"
+  },
+  {
+   "start": 163.8,
+   "end": 166.02,
+   "speaker": "Mooly",
+   "text": "似乎是會快一點點，"
+  },
+  {
+   "start": 166.02,
+   "end": 167.6,
+   "speaker": "Mooly",
+   "text": "給高度人才的一些優惠。"
+  },
+  {
+   "start": 168.12,
+   "end": 170.58,
+   "speaker": "Mooly",
+   "text": "這個愷愷有聽過嗎？"
+  },
+  {
+   "start": 170.58,
+   "end": 174.5,
+   "speaker": "Kalan",
+   "text": "有，但我有點不確定。"
+  },
+  {
+   "start": 174.5,
+   "end": 179.9,
+   "speaker": "Kalan",
+   "text": "因為基本上你申請到了高度人才這個簽證之後呢，"
+  },
+  {
+   "start": 180.5,
+   "end": 183.68,
+   "speaker": "Kalan",
+   "text": "你應該沒事也不太會再去跑入管了，"
+  },
+  {
+   "start": 185.44,
+   "end": 187.14,
+   "speaker": "Kalan",
+   "text": "大概是這種感覺。"
+  },
+  {
+   "start": 188.36,
+   "end": 191.54,
+   "speaker": "Kalan",
+   "text": "那剛剛 Mooly 提到的這個是一點，"
+  },
+  {
+   "start": 192.4,
+   "end": 193.36,
+   "speaker": "Kalan",
+   "text": "再來是，"
+  },
+  {
+   "start": 194.02,
+   "end": 196.0,
+   "speaker": "Kalan",
+   "text": "我覺得有幾個蠻特別的，"
+  },
+  {
+   "start": 196.0,
+   "end": 198.48,
+   "speaker": "Kalan",
+   "text": "比如說像是你可以去經營副業。"
+  },
+  {
+   "start": 199.1,
+   "end": 200.52,
+   "speaker": "Kalan",
+   "text": "這是什麼意思呢？"
+  },
+  {
+   "start": 200.52,
+   "end": 203.14,
+   "speaker": "Kalan",
+   "text": "其實我們在之前的集數有提到說，"
+  },
+  {
+   "start": 203.14,
+   "end": 206.24,
+   "speaker": "Kalan",
+   "text": "如果你是只有持有工作簽證的話，"
+  },
+  {
+   "start": 207.9,
+   "end": 212.24,
+   "speaker": "Kalan",
+   "text": "你的工作範圍是受到簽證的種類限制的。"
+  },
+  {
+   "start": 212.96,
+   "end": 217.38,
+   "speaker": "Kalan",
+   "text": "那如果你有高度人才簽證的話，你可以自由發展副業，"
+  },
+  {
+   "start": 217.96,
+   "end": 220.88,
+   "speaker": "Kalan",
+   "text": "而不受簽證的種類限制。"
+  },
+  {
+   "start": 220.88,
+   "end": 226.92,
+   "speaker": "Mooly",
+   "text": "所以高度人才是有這個優惠，是不是？"
+  },
+  {
+   "start": 226.92,
+   "end": 228.74,
+   "speaker": "Kalan",
+   "text": "是有這個優待。"
+  },
+  {
+   "start": 229.68,
+   "end": 231.1,
+   "speaker": "Mooly",
+   "text": "原來有這個優惠，"
+  },
+  {
+   "start": 231.1,
+   "end": 232.5,
+   "speaker": "Mooly",
+   "text": "這個我不知道。"
+  },
+  {
+   "start": 235.16,
+   "end": 237.58,
+   "speaker": "Kalan",
+   "text": "還有一個是你的配偶，"
+  },
+  {
+   "start": 238.1,
+   "end": 240.94,
+   "speaker": "Kalan",
+   "text": "一般來說，假設你有配偶，"
+  },
+  {
+   "start": 241.54,
+   "end": 245.4,
+   "speaker": "Kalan",
+   "text": "你的配偶來日本的話，通常會是用這個家族滯在"
+  },
+  {
+   "start": 245.4,
+   "end": 247.36,
+   "speaker": "Kalan",
+   "text": "這一個在留資格。"
+  },
+  {
+   "start": 247.36,
+   "end": 251.76,
+   "speaker": "Kalan",
+   "text": "那假設你有高度人才簽證的話，"
+  },
+  {
+   "start": 251.76,
+   "end": 252.68,
+   "speaker": "Kalan",
+   "text": "一般來說，"
+  },
+  {
+   "start": 252.68,
+   "end": 254.38,
+   "speaker": "Kalan",
+   "text": "如果你的配偶也想要去工作，"
+  },
+  {
+   "start": 254.38,
+   "end": 256.36,
+   "speaker": "Kalan",
+   "text": "要嘛就是你的配偶有一個證照，"
+  },
+  {
+   "start": 256.36,
+   "end": 258.22,
+   "speaker": "Kalan",
+   "text": "然後他自己去申請一個工作簽，"
+  },
+  {
+   "start": 258.22,
+   "end": 260.18,
+   "speaker": "Kalan",
+   "text": "那另外一個就是他"
+  },
+  {
+   "start": 260.18,
+   "end": 263.24,
+   "speaker": "Kalan",
+   "text": "去用一個資格外活動許可，"
+  },
+  {
+   "start": 263.88,
+   "end": 266.56,
+   "speaker": "Kalan",
+   "text": "那你就可以去打工嘛，但是它有時數限制。"
+  },
+  {
+   "start": 267.04,
+   "end": 268.84,
+   "speaker": "Kalan",
+   "text": "但如果你有高度人才的話呢，"
+  },
+  {
+   "start": 268.84,
+   "end": 272.26,
+   "speaker": "Kalan",
+   "text": "你的配偶可以直接擁有就勞資格。"
+  },
+  {
+   "start": 273.24,
+   "end": 275.0,
+   "speaker": "Mooly",
+   "text": "感覺蠻好的耶。"
+  },
+  {
+   "start": 275.0,
+   "end": 278.4,
+   "speaker": "Kalan",
+   "text": "這個概念就是，假設你是高度人才，"
+  },
+  {
+   "start": 278.4,
+   "end": 280.78,
+   "speaker": "Kalan",
+   "text": "你的配偶也可能是個人才，"
+  },
+  {
+   "start": 283.3,
+   "end": 285.22,
+   "speaker": "Kalan",
+   "text": "應該是這種感覺。"
+  },
+  {
+   "start": 286.5,
+   "end": 288.92,
+   "speaker": "Mooly",
+   "text": "它這個感覺應該比較像說，你如果是高度人才，"
+  },
+  {
+   "start": 288.92,
+   "end": 290.24,
+   "speaker": "Mooly",
+   "text": "他們為了吸引你，就可以"
+  },
+  {
+   "start": 291.64,
+   "end": 293.48,
+   "speaker": "Mooly",
+   "text": "願意給你多多回饋，"
+  },
+  {
+   "start": 293.48,
+   "end": 294.88,
+   "speaker": "Mooly",
+   "text": "配偶來工作這樣，"
+  },
+  {
+   "start": 296.72,
+   "end": 298.32,
+   "speaker": "Kalan",
+   "text": "大概是這種感覺。"
+  },
+  {
+   "start": 298.32,
+   "end": 298.94,
+   "speaker": "Kalan",
+   "text": "沒錯。"
+  },
+  {
+   "start": 298.94,
+   "end": 304.38,
+   "speaker": "Kalan",
+   "text": "那還有其他的好處，可能比較少見，就是"
+  },
+  {
+   "start": 304.38,
+   "end": 306.6,
+   "speaker": "Kalan",
+   "text": "你可以帶你的父母來日本，"
+  },
+  {
+   "start": 306.6,
+   "end": 308.08,
+   "speaker": "Kalan",
+   "text": "但是有條件的。"
+  },
+  {
+   "start": 308.08,
+   "end": 318.14,
+   "speaker": "Kalan",
+   "text": "如果是為了照顧 7 歲以下的小孩，或者是為了幫忙照顧正在懷孕的高度人才的配偶或是本人，"
+  },
+  {
+   "start": 318.14,
+   "end": 321.84,
+   "speaker": "Kalan",
+   "text": "你就可以讓你的爸媽也可以來日本這樣子。"
+  },
+  {
+   "start": 323.44,
+   "end": 324.56,
+   "speaker": "Kalan",
+   "text": "再來就是，"
+  },
+  {
+   "start": 324.56,
+   "end": 329.58,
+   "speaker": "Kalan",
+   "text": "如果你的年收是有到一定的範圍以上的話，你可以請管家，"
+  },
+  {
+   "start": 332.86,
+   "end": 336.6,
+   "speaker": "Kalan",
+   "text": "我記得好像是外籍的管家來日本這樣子。"
+  },
+  {
+   "start": 339.36,
+   "end": 339.92,
+   "speaker": "Kalan",
+   "text": "一個，"
+  },
+  {
+   "start": 340.48,
+   "end": 342.2,
+   "speaker": "Kalan",
+   "text": "其實最大的好處呢，"
+  },
+  {
+   "start": 342.62,
+   "end": 344.28,
+   "speaker": "Kalan",
+   "text": "都不是剛剛講的那幾點，"
+  },
+  {
+   "start": 345.88,
+   "end": 347.54,
+   "speaker": "Kalan",
+   "text": "最大的好處就是，"
+  },
+  {
+   "start": 347.54,
+   "end": 353.82,
+   "speaker": "Kalan",
+   "text": "你可以大幅地縮短你去申請永住的時間。"
+  },
+  {
+   "start": 353.82,
+   "end": 355.24,
+   "speaker": "Kalan",
+   "text": "比如說一般來說，"
+  },
+  {
+   "start": 355.94,
+   "end": 362.24,
+   "speaker": "Kalan",
+   "text": "如果你是拿一般工作簽的話，你可能要在日本待滿 10 年，其中 5 年以上要有活動，"
+  },
+  {
+   "start": 362.24,
+   "end": 363.72,
+   "speaker": "Kalan",
+   "text": "比如說工作等等。"
+  },
+  {
+   "start": 364.4,
+   "end": 366.74,
+   "speaker": "Kalan",
+   "text": "但如果是高度人才的話呢，"
+  },
+  {
+   "start": 368.16,
+   "end": 370.6,
+   "speaker": "Kalan",
+   "text": "假設你是拿到 70 分的話，"
+  },
+  {
+   "start": 371.14,
+   "end": 374.46,
+   "speaker": "Kalan",
+   "text": "你最多是 3 年就可以申請永住，"
+  },
+  {
+   "start": 374.96,
+   "end": 376.98,
+   "speaker": "Kalan",
+   "text": "那如果是拿到 80 分的話呢，"
+  },
+  {
+   "start": 376.98,
+   "end": 379.18,
+   "speaker": "Kalan",
+   "text": "1 年就可以申請永住了。"
+  },
+  {
+   "start": 383.28,
+   "end": 385.78,
+   "speaker": "Kalan",
+   "text": "這個也是高度人才最大的好處，"
+  },
+  {
+   "start": 386.72,
+   "end": 389.28,
+   "speaker": "Kalan",
+   "text": "剛剛講的其實都算是附加的吧。"
+  },
+  {
+   "start": 389.88,
+   "end": 391.74,
+   "speaker": "Kalan",
+   "text": "對一些人來講是有用的，"
+  },
+  {
+   "start": 391.74,
+   "end": 395.04,
+   "speaker": "Kalan",
+   "text": "但可能對大部分的人來說，"
+  },
+  {
+   "start": 395.56,
+   "end": 396.04,
+   "speaker": "Kalan",
+   "text": "我們"
+  },
+  {
+   "start": 396.76,
+   "end": 399.08,
+   "speaker": "Kalan",
+   "text": "想要的都是永住，"
+  },
+  {
+   "start": 399.7,
+   "end": 403.52,
+   "speaker": "Kalan",
+   "text": "我猜 Mooly 或許也是這樣的想法。"
+  },
+  {
+   "start": 405.54,
+   "end": 410.98,
+   "speaker": "Kalan",
+   "text": "那我們接下來就來稍微聊一下這個申請的經驗談好了。"
+  },
+  {
+   "start": 412.46,
+   "end": 414.76,
+   "speaker": "Kalan",
+   "text": "那就以我來說的話呢，"
+  },
+  {
+   "start": 416.36,
+   "end": 420.8,
+   "speaker": "Kalan",
+   "text": "我之前反正有達到那個門檻，那我就去申請了。"
+  },
+  {
+   "start": 420.8,
+   "end": 421.92,
+   "speaker": "Kalan",
+   "text": "那申請的話，"
+  },
+  {
+   "start": 424.68,
+   "end": 426.6,
+   "speaker": "Kalan",
+   "text": "它會需要一些文件，"
+  },
+  {
+   "start": 426.6,
+   "end": 431.28,
+   "speaker": "Kalan",
+   "text": "那這個文件其實按照這個入國管理局的要求，"
+  },
+  {
+   "start": 431.28,
+   "end": 433.6,
+   "speaker": "Kalan",
+   "text": "那它其實都寫在上面了。"
+  },
+  {
+   "start": 434.38,
+   "end": 435.68,
+   "speaker": "Kalan",
+   "text": "只是說呢，"
+  },
+  {
+   "start": 435.68,
+   "end": 438.9,
+   "speaker": "Kalan",
+   "text": "我覺得入國管理局的 SEO 很爛，"
+  },
+  {
+   "start": 439.58,
+   "end": 443.0,
+   "speaker": "Kalan",
+   "text": "你要去申請，你都是看到別人的 blog 或網頁，"
+  },
+  {
+   "start": 443.54,
+   "end": 447.68,
+   "speaker": "Kalan",
+   "text": "可能隔了很久才看到入國管理局的網站這樣子。"
+  },
+  {
+   "start": 449.04,
+   "end": 451.58,
+   "speaker": "Kalan",
+   "text": "那這邊有幾個要特別注意的就是，"
+  },
+  {
+   "start": 451.58,
+   "end": 455.92,
+   "speaker": "Kalan",
+   "text": "如果你是在台灣已經有工作的話呢，"
+  },
+  {
+   "start": 456.68,
+   "end": 457.98,
+   "speaker": "Kalan",
+   "text": "工作經歷的話，"
+  },
+  {
+   "start": 457.98,
+   "end": 460.16,
+   "speaker": "Kalan",
+   "text": "那你可能會想要把，"
+  },
+  {
+   "start": 460.16,
+   "end": 463.94,
+   "speaker": "Kalan",
+   "text": "不管是合約也好，或者是這個離職證明書也好，"
+  },
+  {
+   "start": 463.94,
+   "end": 465.84,
+   "speaker": "Kalan",
+   "text": "都先保留下來。"
+  },
+  {
+   "start": 465.84,
+   "end": 471.58,
+   "speaker": "Kalan",
+   "text": "這樣子的話，在你去申請的時候，去做這個工作經歷的認定，"
+  },
+  {
+   "start": 472.84,
+   "end": 474.26,
+   "speaker": "Kalan",
+   "text": "會比較方便一點。"
+  },
+  {
+   "start": 474.84,
+   "end": 475.32,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 475.94,
+   "end": 477.32,
+   "speaker": "Mooly",
+   "text": "這個蠻重要的。"
+  },
+  {
+   "start": 477.32,
+   "end": 478.6,
+   "speaker": "Kalan",
+   "text": "對，這個蠻重要。"
+  },
+  {
+   "start": 478.6,
+   "end": 479.64,
+   "speaker": "Kalan",
+   "text": "那如果你是，"
+  },
+  {
+   "start": 480.44,
+   "end": 485.7,
+   "speaker": "Kalan",
+   "text": "未來已經有開始有做這個想要來日本佈局的打算的話，"
+  },
+  {
+   "start": 485.7,
+   "end": 487.88,
+   "speaker": "Kalan",
+   "text": "那這個可能會是蠻重要的一點，"
+  },
+  {
+   "start": 487.88,
+   "end": 489.76,
+   "speaker": "Kalan",
+   "text": "就是離職證明書拿一下。"
+  },
+  {
+   "start": 490.8,
+   "end": 493.82,
+   "speaker": "Kalan",
+   "text": "因為有時候過了幾年之後呢，"
+  },
+  {
+   "start": 494.9,
+   "end": 498.0,
+   "speaker": "Mooly",
+   "text": "公司可能就不見了。"
+  },
+  {
+   "start": 498.0,
+   "end": 499.92,
+   "speaker": "Kalan",
+   "text": "這是有可能發生的，沒錯。"
+  },
+  {
+   "start": 500.94,
+   "end": 507.16,
+   "speaker": "Kalan",
+   "text": "再來的話，就像是一些比較常見的課稅證明書、納稅證明書，這些其實都很簡單，"
+  },
+  {
+   "start": 507.16,
+   "end": 510.52,
+   "speaker": "Kalan",
+   "text": "就是去市役所申請一下就可以了。"
+  },
+  {
+   "start": 511.26,
+   "end": 514.14,
+   "speaker": "Kalan",
+   "text": "那再來的話就是，"
+  },
+  {
+   "start": 514.76,
+   "end": 517.28,
+   "speaker": "Kalan",
+   "text": "它會要有一個保證書。"
+  },
+  {
+   "start": 517.98,
+   "end": 518.9,
+   "speaker": "Mooly",
+   "text": "保證書？"
+  },
+  {
+   "start": 519.98,
+   "end": 520.48,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 520.91,
+   "end": 523.4,
+   "speaker": "Kalan",
+   "text": "欸，sorry，不是，不需要，沒事。"
+  },
+  {
+   "start": 525.62,
+   "end": 529.54,
+   "speaker": "Kalan",
+   "text": "那還有一些像是點數計算表等等，"
+  },
+  {
+   "start": 529.54,
+   "end": 532.4,
+   "speaker": "Kalan",
+   "text": "那像這些就是蠻基本的資料。"
+  },
+  {
+   "start": 533.56,
+   "end": 534.06,
+   "speaker": "Kalan",
+   "text": "所以呢，"
+  },
+  {
+   "start": 534.06,
+   "end": 538.5,
+   "speaker": "Kalan",
+   "text": "基本上只要弄好，當天給他就可以了。"
+  },
+  {
+   "start": 539.5,
+   "end": 542.7,
+   "speaker": "Kalan",
+   "text": "那我大概申請的時候等了一個多月，"
+  },
+  {
+   "start": 542.7,
+   "end": 544.48,
+   "speaker": "Kalan",
+   "text": "因為我是在福岡申請，"
+  },
+  {
+   "start": 544.48,
+   "end": 547.72,
+   "speaker": "Kalan",
+   "text": "那有可能在其他的地方等的時長不一樣，"
+  },
+  {
+   "start": 547.72,
+   "end": 551.74,
+   "speaker": "Kalan",
+   "text": "但我那時候在福岡的時候，是大概等了一個多月這樣子。"
+  },
+  {
+   "start": 553.52,
+   "end": 557.04,
+   "speaker": "Kalan",
+   "text": "那這是我自己的一些經驗分享。"
+  },
+  {
+   "start": 558.48,
+   "end": 565.62,
+   "speaker": "Mooly",
+   "text": "那換成高度人才之後，它的在留資格的時間是固定的嗎？就是直接給最長的五年這樣嗎？"
+  },
+  {
+   "start": 565.62,
+   "end": 567.38,
+   "speaker": "Kalan",
+   "text": "對，就是直接給五年這樣子。"
+  },
+  {
+   "start": 568.76,
+   "end": 576.68,
+   "speaker": "Mooly",
+   "text": "這個順便提一下，日本比如說你拿一般的工作簽證，俗稱技人國，技術人文與科學什麼什麼的工作簽證的話，"
+  },
+  {
+   "start": 576.68,
+   "end": 580.74,
+   "speaker": "Mooly",
+   "text": "我記得它的在留資格好像是一年、三年、五年之類的，"
+  },
+  {
+   "start": 581.24,
+   "end": 584.6,
+   "speaker": "Mooly",
+   "text": "你不一定可以直接申請到五年這麼長，"
+  },
+  {
+   "start": 584.6,
+   "end": 586.28,
+   "speaker": "Mooly",
+   "text": "就還是看入管局給你多久。"
+  },
+  {
+   "start": 586.28,
+   "end": 590.22,
+   "speaker": "Mooly",
+   "text": "但如果你是高度人才的話，它就直接給到上限五年。"
+  },
+  {
+   "start": 591.16,
+   "end": 595.52,
+   "speaker": "Kalan",
+   "text": "這個好處就是你不用一直跑去入管局更新，"
+  },
+  {
+   "start": 595.52,
+   "end": 596.64,
+   "speaker": "Mooly",
+   "text": "更新簽證這樣。"
+  },
+  {
+   "start": 599.06,
+   "end": 599.46,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 602.42,
+   "end": 603.22,
+   "speaker": "Kalan",
+   "text": "那大概，"
+  },
+  {
+   "start": 604.4,
+   "end": 605.84,
+   "speaker": "Kalan",
+   "text": "整個高度人才"
+  },
+  {
+   "start": 605.84,
+   "end": 607.66,
+   "speaker": "Kalan",
+   "text": "簽證的制度大概是這樣子。"
+  },
+  {
+   "start": 607.66,
+   "end": 612.78,
+   "speaker": "Kalan",
+   "text": "那我們接下來就來聊一些範例好了，"
+  },
+  {
+   "start": 612.78,
+   "end": 616.4,
+   "speaker": "Kalan",
+   "text": "因為可能講這個點數，大家可能沒有太大的概念，"
+  },
+  {
+   "start": 616.98,
+   "end": 619.86,
+   "speaker": "Kalan",
+   "text": "所以我們實際來稍微舉例一下。"
+  },
+  {
+   "start": 620.84,
+   "end": 623.58,
+   "speaker": "Kalan",
+   "text": "這個點數表其實你去也是一樣，"
+  },
+  {
+   "start": 623.58,
+   "end": 628.18,
+   "speaker": "Kalan",
+   "text": "要嘛你去看一些部落格的文章，要嘛你去到入管局的，"
+  },
+  {
+   "start": 628.72,
+   "end": 630.62,
+   "speaker": "Kalan",
+   "text": "應該是法務局，"
+  },
+  {
+   "start": 630.62,
+   "end": 634.6,
+   "speaker": "Mooly",
+   "text": "法務省什麼的，"
+  },
+  {
+   "start": 634.6,
+   "end": 638.1,
+   "speaker": "Kalan",
+   "text": "去，反正可以看到這個點數計算表。"
+  },
+  {
+   "start": 639.1,
+   "end": 644.08,
+   "speaker": "Kalan",
+   "text": "好，那 Mooly 要不要來稍微講一下這些點數計算表有哪些東東？"
+  },
+  {
+   "start": 644.08,
+   "end": 644.74,
+   "speaker": "Mooly",
+   "text": "好啊。"
+  },
+  {
+   "start": 644.74,
+   "end": 650.52,
+   "speaker": "Mooly",
+   "text": "簡單來講，反正它的大方向基本上就是你越年輕、收入越高、學歷越好、"
+  },
+  {
+   "start": 650.52,
+   "end": 651.52,
+   "speaker": "Mooly",
+   "text": "資歷越好，"
+  },
+  {
+   "start": 651.52,
+   "end": 652.94,
+   "speaker": "Mooly",
+   "text": "你的分數就會越多。"
+  },
+  {
+   "start": 652.94,
+   "end": 654.98,
+   "speaker": "Mooly",
+   "text": "這個是一個大前提。"
+  },
+  {
+   "start": 654.98,
+   "end": 658.76,
+   "speaker": "Mooly",
+   "text": "所以基本上它算分數的方向有幾個，"
+  },
+  {
+   "start": 658.76,
+   "end": 659.8,
+   "speaker": "Mooly",
+   "text": "一個是你的學歷，"
+  },
+  {
+   "start": 659.8,
+   "end": 661.64,
+   "speaker": "Mooly",
+   "text": "一個是你的工作經歷，"
+  },
+  {
+   "start": 661.64,
+   "end": 663.38,
+   "speaker": "Mooly",
+   "text": "一個是你的收入，"
+  },
+  {
+   "start": 663.38,
+   "end": 664.78,
+   "speaker": "Mooly",
+   "text": "一個是年齡，"
+  },
+  {
+   "start": 664.78,
+   "end": 667.04,
+   "speaker": "Mooly",
+   "text": "就是四個大分類。"
+  },
+  {
+   "start": 667.48,
+   "end": 670.68,
+   "speaker": "Mooly",
+   "text": "它還有一些額外加分的，那個我們可以待會再談。"
+  },
+  {
+   "start": 671.18,
+   "end": 677.64,
+   "speaker": "Mooly",
+   "text": "但基本上學歷部分來看的話，比如說你一般大學畢業可能就是 10 分，"
+  },
+  {
+   "start": 678.16,
+   "end": 680.34,
+   "speaker": "Mooly",
+   "text": "你可能碩士 20、博士 30。"
+  },
+  {
+   "start": 681.0,
+   "end": 684.62,
+   "speaker": "Mooly",
+   "text": "工作經驗的話，基本上 3 年以下都不算，"
+  },
+  {
+   "start": 684.62,
+   "end": 687.06,
+   "speaker": "Mooly",
+   "text": "都沒有分數，從 3 年開始做一個坎。"
+  },
+  {
+   "start": 687.06,
+   "end": 689.52,
+   "speaker": "Mooly",
+   "text": "所以比如說可能 3 年是 5 分，"
+  },
+  {
+   "start": 689.52,
+   "end": 692.3,
+   "speaker": "Mooly",
+   "text": "然後可能每多兩三年再多個 5 分，"
+  },
+  {
+   "start": 692.3,
+   "end": 696.06,
+   "speaker": "Mooly",
+   "text": "比如說 5 年就是 10 分、7 年 15 分，以此類推。"
+  },
+  {
+   "start": 696.06,
+   "end": 702.22,
+   "speaker": "Mooly",
+   "text": "年齡的話，基本上 29 歲以下都是可以拿到最高分的 15 分，"
+  },
+  {
+   "start": 703.0,
+   "end": 706.8,
+   "speaker": "Mooly",
+   "text": "你再大一點，比如說它是以每 5 歲作為一個坎，"
+  },
+  {
+   "start": 706.8,
+   "end": 710.8,
+   "speaker": "Mooly",
+   "text": "所以比如說你如果超過 29 歲，你是 30 歲，你就只剩 10 分，"
+  },
+  {
+   "start": 710.8,
+   "end": 715.76,
+   "speaker": "Mooly",
+   "text": "一直到 34 歲都是 10 分這樣子。"
+  },
+  {
+   "start": 716.34,
+   "end": 721.66,
+   "speaker": "Mooly",
+   "text": "年收的話倒是比較重要的一個部分，因為剛剛我們看到，比如說你學歷拿滿，"
+  },
+  {
+   "start": 721.66,
+   "end": 723.5,
+   "speaker": "Mooly",
+   "text": "你拿博士 30 分，"
+  },
+  {
+   "start": 723.5,
+   "end": 727.56,
+   "speaker": "Mooly",
+   "text": "你工作經歷你拿滿，拿到 10 年以上 20 分，"
+  },
+  {
+   "start": 727.56,
+   "end": 729.88,
+   "speaker": "Mooly",
+   "text": "你年齡拿滿你 15 分，"
+  },
+  {
+   "start": 729.88,
+   "end": 732.28,
+   "speaker": "Mooly",
+   "text": "它那些的上限都是比較低的，"
+  },
+  {
+   "start": 732.28,
+   "end": 734.82,
+   "speaker": "Mooly",
+   "text": "年收的上限是最高的。"
+  },
+  {
+   "start": 736.88,
+   "end": 741.22,
+   "speaker": "Mooly",
+   "text": "29 歲工作經歷 10 年的話就滿厲害的。"
+  },
+  {
+   "start": 742.54,
+   "end": 744.7,
+   "speaker": "Mooly",
+   "text": "但我說就比如說你年齡，"
+  },
+  {
+   "start": 744.7,
+   "end": 747.54,
+   "speaker": "Mooly",
+   "text": "你再怎麼年輕，你就最多就是 15 分，"
+  },
+  {
+   "start": 748.14,
+   "end": 751.58,
+   "speaker": "Mooly",
+   "text": "它沒有特別再開一個，比如說你 25 歲以下"
+  },
+  {
+   "start": 751.58,
+   "end": 752.84,
+   "speaker": "Mooly",
+   "text": "給你 20 分這樣，"
+  },
+  {
+   "start": 752.84,
+   "end": 754.82,
+   "speaker": "Mooly",
+   "text": "你多年輕你最多就是 15 分。"
+  },
+  {
+   "start": 755.34,
+   "end": 759.74,
+   "speaker": "Mooly",
+   "text": "但是年收的話，基本上只要你年收 1000 萬日幣以上，"
+  },
+  {
+   "start": 760.3,
+   "end": 761.4,
+   "speaker": "Mooly",
+   "text": "就是 40 分，"
+  },
+  {
+   "start": 761.84,
+   "end": 763.0,
+   "speaker": "Mooly",
+   "text": "它就直接佔了。"
+  },
+  {
+   "start": 763.0,
+   "end": 765.24,
+   "speaker": "Mooly",
+   "text": "比如說你要拿永住的話，你"
+  },
+  {
+   "start": 765.72,
+   "end": 767.7,
+   "speaker": "Mooly",
+   "text": "底線是 70 分起跳，"
+  },
+  {
+   "start": 767.7,
+   "end": 773.78,
+   "speaker": "Mooly",
+   "text": "那你年收如果你拿到 1000 萬以上，你就拿 40 分，你就只需要再湊 30 分出來就可以了。"
+  },
+  {
+   "start": 773.78,
+   "end": 778.1,
+   "speaker": "Mooly",
+   "text": "所以收入這個是表格裡面最重要的一環。"
+  },
+  {
+   "start": 778.1,
+   "end": 780.36,
+   "speaker": "Mooly",
+   "text": "基本上你只要年收有 1000 萬以上，"
+  },
+  {
+   "start": 780.36,
+   "end": 782.5,
+   "speaker": "Mooly",
+   "text": "你其他東西加加減減，"
+  },
+  {
+   "start": 783.08,
+   "end": 785.58,
+   "speaker": "Mooly",
+   "text": "通常至少也會有 70 分。"
+  },
+  {
+   "start": 786.88,
+   "end": 789.92,
+   "speaker": "Mooly",
+   "text": "這個是表格大概的東西。"
+  },
+  {
+   "start": 789.92,
+   "end": 790.36,
+   "speaker": "Mooly",
+   "text": "那當然，"
+  },
+  {
+   "start": 790.36,
+   "end": 792.2,
+   "speaker": "Mooly",
+   "text": "細節可以自己去看表格，"
+  },
+  {
+   "start": 792.2,
+   "end": 793.9,
+   "speaker": "Mooly",
+   "text": "因為這樣也講得不太清楚。"
+  },
+  {
+   "start": 794.33,
+   "end": 803.48,
+   "speaker": "Mooly",
+   "text": "那接下來就直接舉個我們覺得一般大部分的人應該都可以達成的這個 70 分的條件可能會長什麼樣子。"
+  },
+  {
+   "start": 803.48,
+   "end": 803.88,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 803.88,
+   "end": 804.4,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 804.4,
+   "end": 805.7,
+   "speaker": "Mooly",
+   "text": "基本上的話，"
+  },
+  {
+   "start": 806.42,
+   "end": 808.7,
+   "speaker": "Mooly",
+   "text": "你如果只是大學畢業，"
+  },
+  {
+   "start": 809.36,
+   "end": 810.36,
+   "speaker": "Mooly",
+   "text": "大學畢業，"
+  },
+  {
+   "start": 810.36,
+   "end": 812.38,
+   "speaker": "Mooly",
+   "text": "碩士，沒有博士，這樣就 10 分。"
+  },
+  {
+   "start": 812.86,
+   "end": 813.84,
+   "speaker": "Kalan",
+   "text": "喔，10 分，好。"
+  },
+  {
+   "start": 814.28,
+   "end": 816.54,
+   "speaker": "Mooly",
+   "text": "然後你年齡 34 歲以下，"
+  },
+  {
+   "start": 816.54,
+   "end": 817.84,
+   "speaker": "Mooly",
+   "text": "再加 10 分。"
+  },
+  {
+   "start": 817.84,
+   "end": 818.64,
+   "speaker": "Kalan",
+   "text": "20。"
+  },
+  {
+   "start": 818.64,
+   "end": 819.9,
+   "speaker": "Mooly",
+   "text": "對，這樣有 20。"
+  },
+  {
+   "start": 820.6,
+   "end": 823.04,
+   "speaker": "Mooly",
+   "text": "假設你工作 5 年好了，"
+  },
+  {
+   "start": 823.6,
+   "end": 827.08,
+   "speaker": "Mooly",
+   "text": "5 年以上、7 年以下，"
+  },
+  {
+   "start": 827.08,
+   "end": 828.62,
+   "speaker": "Mooly",
+   "text": "這樣再加 10 分。"
+  },
+  {
+   "start": 829.14,
+   "end": 829.96,
+   "speaker": "Kalan",
+   "text": "10 分，30。"
+  },
+  {
+   "start": 829.96,
+   "end": 830.9,
+   "speaker": "Mooly",
+   "text": "對，30。"
+  },
+  {
+   "start": 830.9,
+   "end": 833.28,
+   "speaker": "Mooly",
+   "text": "好，這樣有 30 分了。"
+  },
+  {
+   "start": 833.28,
+   "end": 836.12,
+   "speaker": "Mooly",
+   "text": "那這個時候你就有幾條路可以選擇，"
+  },
+  {
+   "start": 836.12,
+   "end": 838.04,
+   "speaker": "Mooly",
+   "text": "假設你來日本，"
+  },
+  {
+   "start": 838.04,
+   "end": 840.4,
+   "speaker": "Mooly",
+   "text": "你年薪就千萬了，"
+  },
+  {
+   "start": 840.4,
+   "end": 841.78,
+   "speaker": "Mooly",
+   "text": "那就直接加 40 分。"
+  },
+  {
+   "start": 841.78,
+   "end": 842.26,
+   "speaker": "Kalan",
+   "text": "恭喜！"
+  },
+  {
+   "start": 842.26,
+   "end": 844.64,
+   "speaker": "Mooly",
+   "text": "70，就直接達成門檻。"
+  },
+  {
+   "start": 845.56,
+   "end": 847.98,
+   "speaker": "Mooly",
+   "text": "那如果年收沒那麼高的話呢？"
+  },
+  {
+   "start": 847.98,
+   "end": 850.36,
+   "speaker": "Mooly",
+   "text": "比如說如果你年收只有 600 萬，"
+  },
+  {
+   "start": 850.36,
+   "end": 852.56,
+   "speaker": "Mooly",
+   "text": "那它是 20 分，"
+  },
+  {
+   "start": 852.96,
+   "end": 856.46,
+   "speaker": "Mooly",
+   "text": "這樣加起來是 50 分，還差 20 分。"
+  },
+  {
+   "start": 856.46,
+   "end": 859.1,
+   "speaker": "Mooly",
+   "text": "那差的這個分數，剛剛有講說，"
+  },
+  {
+   "start": 859.1,
+   "end": 865.84,
+   "speaker": "Mooly",
+   "text": "基本上學歷、工作經歷、年收、年齡這四個，如果都已經沒辦法再上去的話，"
+  },
+  {
+   "start": 865.84,
+   "end": 867.12,
+   "speaker": "Mooly",
+   "text": "它有其他的一些"
+  },
+  {
+   "start": 867.74,
+   "end": 869.1,
+   "speaker": "Mooly",
+   "text": "方法還可以再加分。"
+  },
+  {
+   "start": 869.58,
+   "end": 873.16,
+   "speaker": "Mooly",
+   "text": "比如說最重要的一個，應該是日文能力測驗，"
+  },
+  {
+   "start": 873.16,
+   "end": 876.88,
+   "speaker": "Mooly",
+   "text": "你如果日文 N2 的話加 10 分，"
+  },
+  {
+   "start": 877.7,
+   "end": 879.34,
+   "speaker": "Mooly",
+   "text": "N1 的話加 15 分。"
+  },
+  {
+   "start": 879.34,
+   "end": 885.8,
+   "speaker": "Mooly",
+   "text": "所以去考個日文檢定，認真學日文的話，它會認可你的學習成果。"
+  },
+  {
+   "start": 886.44,
+   "end": 889.62,
+   "speaker": "Mooly",
+   "text": "所以這樣加就 60 分了嘛。"
+  },
+  {
+   "start": 889.62,
+   "end": 891.76,
+   "speaker": "Mooly",
+   "text": "如果你去考 N2 的話就 60 分，"
+  },
+  {
+   "start": 891.76,
+   "end": 894.68,
+   "speaker": "Kalan",
+   "text": "而且台灣人人均 N1 嘛，"
+  },
+  {
+   "start": 896.18,
+   "end": 901.6,
+   "speaker": "Mooly",
+   "text": "所以只要花點時間心力去練習的話，是有機會的。"
+  },
+  {
+   "start": 902.6,
+   "end": 911.1,
+   "speaker": "Mooly",
+   "text": "假設你 N1 考到了，那剛剛 50 分加 15 分，65 分，你還差 5 分嘛。"
+  },
+  {
+   "start": 911.1,
+   "end": 912.12,
+   "speaker": "Mooly",
+   "text": "那這時候怎麼辦呢？"
+  },
+  {
+   "start": 912.12,
+   "end": 919.36,
+   "speaker": "Mooly",
+   "text": "這時候就有一個軟體工程師的優勢，就是有日本的證照，"
+  },
+  {
+   "start": 919.36,
+   "end": 921.08,
+   "speaker": "Mooly",
+   "text": "軟體相關證照可以考，"
+  },
+  {
+   "start": 921.08,
+   "end": 924.18,
+   "speaker": "Mooly",
+   "text": "每考一個加 5 分，最多加 10 分。"
+  },
+  {
+   "start": 924.18,
+   "end": 927.1,
+   "speaker": "Mooly",
+   "text": "所以說你去考兩個證照，你就有 10 分，"
+  },
+  {
+   "start": 927.1,
+   "end": 930.34,
+   "speaker": "Mooly",
+   "text": "你就可以順利達到那個門檻。"
+  },
+  {
+   "start": 930.8,
+   "end": 933.68,
+   "speaker": "Mooly",
+   "text": "那這個證照，因為兩個我都去考過了，"
+  },
+  {
+   "start": 933.68,
+   "end": 935.06,
+   "speaker": "Mooly",
+   "text": "我只能說難度……"
+  },
+  {
+   "start": 935.92,
+   "end": 938.52,
+   "speaker": "Mooly",
+   "text": "難度不高，就是你還是要念書，但難度不高。"
+  },
+  {
+   "start": 938.52,
+   "end": 943.26,
+   "speaker": "Mooly",
+   "text": "尤其是大家有閱讀漢字的優勢跟閱讀程式碼的優勢，"
+  },
+  {
+   "start": 943.26,
+   "end": 946.16,
+   "speaker": "Mooly",
+   "text": "所以你不一定要日文很厲害才能去考。"
+  },
+  {
+   "start": 946.6,
+   "end": 947.32,
+   "speaker": "Mooly",
+   "text": "再加上，"
+  },
+  {
+   "start": 948.06,
+   "end": 950.06,
+   "speaker": "Mooly",
+   "text": "如果你願意花一點錢的話，"
+  },
+  {
+   "start": 950.06,
+   "end": 952.26,
+   "speaker": "Mooly",
+   "text": "它每個月可以考一次。"
+  },
+  {
+   "start": 952.26,
+   "end": 953.0,
+   "speaker": "Mooly",
+   "text": "它是那種……"
+  },
+  {
+   "start": 953.0,
+   "end": 955.7,
+   "speaker": "Mooly",
+   "text": "它不是像日檢那種統一時間、"
+  },
+  {
+   "start": 955.7,
+   "end": 956.82,
+   "speaker": "Mooly",
+   "text": "每半年考一次的，"
+  },
+  {
+   "start": 956.82,
+   "end": 957.56,
+   "speaker": "Mooly",
+   "text": "它是你自己"
+  },
+  {
+   "start": 958.03,
+   "end": 959.54,
+   "speaker": "Mooly",
+   "text": "上網報名，"
+  },
+  {
+   "start": 959.54,
+   "end": 961.18,
+   "speaker": "Mooly",
+   "text": "然後去某個電腦教室考，"
+  },
+  {
+   "start": 961.18,
+   "end": 962.52,
+   "speaker": "Mooly",
+   "text": "有很多考場可以選，"
+  },
+  {
+   "start": 962.52,
+   "end": 963.64,
+   "speaker": "Mooly",
+   "text": "每個月可以考一次。"
+  },
+  {
+   "start": 963.64,
+   "end": 964.68,
+   "speaker": "Mooly",
+   "text": "如果你沒有過的話，"
+  },
+  {
+   "start": 966.22,
+   "end": 970.26,
+   "speaker": "Mooly",
+   "text": "你邊念邊考，考個六次總會過了吧？"
+  },
+  {
+   "start": 970.26,
+   "end": 973.4,
+   "speaker": "Mooly",
+   "text": "那你可能半年就可以拿到這 10 分。"
+  },
+  {
+   "start": 973.4,
+   "end": 974.92,
+   "speaker": "Mooly",
+   "text": "這也是不無小補。"
+  },
+  {
+   "start": 974.92,
+   "end": 979.66,
+   "speaker": "Mooly",
+   "text": "所以除了這些之外，它是有其他一些管道可以讓你加分的，"
+  },
+  {
+   "start": 979.66,
+   "end": 981.92,
+   "speaker": "Mooly",
+   "text": "而且是我覺得相對"
+  },
+  {
+   "start": 981.92,
+   "end": 984.76,
+   "speaker": "Mooly",
+   "text": "可以達成的一個目標。"
+  },
+  {
+   "start": 985.36,
+   "end": 988.04,
+   "speaker": "Kalan",
+   "text": "對，剛剛 Mooly 講到那個證照，"
+  },
+  {
+   "start": 990.8,
+   "end": 993.54,
+   "speaker": "Kalan",
+   "text": "因為 Mooly 已經有考通過了，"
+  },
+  {
+   "start": 997.8,
+   "end": 1007.94,
+   "speaker": "Kalan",
+   "text": "可能對一些比較有經驗的工程師來說，或者是你已經有在軟體開發這邊工作過，然後有經驗的話，"
+  },
+  {
+   "start": 1007.94,
+   "end": 1010.46,
+   "speaker": "Kalan",
+   "text": "基本上來講就不會這麼的困難，"
+  },
+  {
+   "start": 1011.42,
+   "end": 1013.94,
+   "speaker": "Kalan",
+   "text": "所以是可以嘗試的。"
+  },
+  {
+   "start": 1015.4,
+   "end": 1018.94,
+   "speaker": "Kalan",
+   "text": "那剛剛 Mooly 有講到這個，"
+  },
+  {
+   "start": 1018.94,
+   "end": 1023.5,
+   "speaker": "Kalan",
+   "text": "這一條，我們剛剛模擬的那個狀況，"
+  },
+  {
+   "start": 1023.5,
+   "end": 1025.3,
+   "speaker": "Kalan",
+   "text": "那這樣加起來就有多少分？"
+  },
+  {
+   "start": 1025.3,
+   "end": 1028.12,
+   "speaker": "Mooly",
+   "text": "比如說你大學畢業，34 歲以下，"
+  },
+  {
+   "start": 1028.52,
+   "end": 1029.62,
+   "speaker": "Mooly",
+   "text": "你考個 N2，"
+  },
+  {
+   "start": 1029.62,
+   "end": 1030.9,
+   "speaker": "Mooly",
+   "text": "再去考個證照，"
+  },
+  {
+   "start": 1031.32,
+   "end": 1032.46,
+   "speaker": "Mooly",
+   "text": "然後你工作 5 年，"
+  },
+  {
+   "start": 1032.46,
+   "end": 1033.46,
+   "speaker": "Mooly",
+   "text": "年收 600，"
+  },
+  {
+   "start": 1033.46,
+   "end": 1035.32,
+   "speaker": "Mooly",
+   "text": "這樣加起來就有 70 分，"
+  },
+  {
+   "start": 1035.32,
+   "end": 1038.2,
+   "speaker": "Mooly",
+   "text": "達到最低的申請永住的門檻。"
+  },
+  {
+   "start": 1038.2,
+   "end": 1041.2,
+   "speaker": "Kalan",
+   "text": "喔，那看起來是有機會的。"
+  },
+  {
+   "start": 1044.08,
+   "end": 1049.68,
+   "speaker": "Kalan",
+   "text": "那我剛剛想到一個，就是它這個點數表啊，"
+  },
+  {
+   "start": 1049.68,
+   "end": 1053.6,
+   "speaker": "Kalan",
+   "text": "它其實後面好像有寫到說什麼，"
+  },
+  {
+   "start": 1056.28,
+   "end": 1058.4,
+   "speaker": "Kalan",
+   "text": "我看一下喔，"
+  },
+  {
+   "start": 1062.2,
+   "end": 1064.02,
+   "speaker": "Kalan",
+   "text": "我怎麼現在這邊看不到？"
+  },
+  {
+   "start": 1070.92,
+   "end": 1072.32,
+   "speaker": "Kalan",
+   "text": "還是它不知道有寫在哪邊，"
+  },
+  {
+   "start": 1072.32,
+   "end": 1073.32,
+   "speaker": "Kalan",
+   "text": "它有寫說什麼"
+  },
+  {
+   "start": 1074.0,
+   "end": 1077.26,
+   "speaker": "Kalan",
+   "text": "全國排名百大"
+  },
+  {
+   "start": 1077.26,
+   "end": 1080.16,
+   "speaker": "Mooly",
+   "text": "學校的那個嗎？它應該寫在別的上面。"
+  },
+  {
+   "start": 1080.94,
+   "end": 1083.86,
+   "speaker": "Kalan",
+   "text": "台大好像是有在那個表裡面，"
+  },
+  {
+   "start": 1083.86,
+   "end": 1090.52,
+   "speaker": "Mooly",
+   "text": "我記得好像某一個裡面，台大好像是唯一一個在裡面的台灣的大學。"
+  },
+  {
+   "start": 1090.52,
+   "end": 1091.4,
+   "speaker": "Kalan",
+   "text": "是的。"
+  },
+  {
+   "start": 1091.92,
+   "end": 1095.6,
+   "speaker": "Kalan",
+   "text": "所以假設你是台大的話呢，恭喜你，又可以再加一點分，"
+  },
+  {
+   "start": 1099.22,
+   "end": 1104.38,
+   "speaker": "Mooly",
+   "text": "又可以再加，好像是 10 分左右吧。"
+  },
+  {
+   "start": 1105.02,
+   "end": 1109.58,
+   "speaker": "Mooly",
+   "text": "它應該是寫在法務大臣公告的大學畢業的那個裡面，"
+  },
+  {
+   "start": 1109.58,
+   "end": 1110.7,
+   "speaker": "Mooly",
+   "text": "它應該會給一個表。"
+  },
+  {
+   "start": 1112.0,
+   "end": 1113.56,
+   "speaker": "Kalan",
+   "text": "對，大概是這樣子。"
+  },
+  {
+   "start": 1114.0,
+   "end": 1115.64,
+   "speaker": "Kalan",
+   "text": "那假設呢，"
+  },
+  {
+   "start": 1116.16,
+   "end": 1117.66,
+   "speaker": "Kalan",
+   "text": "你是個小學霸，"
+  },
+  {
+   "start": 1118.76,
+   "end": 1121.38,
+   "speaker": "Kalan",
+   "text": "你唸到碩士或是唸到博士的話，"
+  },
+  {
+   "start": 1121.38,
+   "end": 1123.6,
+   "speaker": "Kalan",
+   "text": "那當然你的分數又可以拿更高這樣子。"
+  },
+  {
+   "start": 1123.6,
+   "end": 1124.16,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1124.16,
+   "end": 1127.76,
+   "speaker": "Mooly",
+   "text": "尤其是如果你有一些論文或是專利的話，"
+  },
+  {
+   "start": 1127.76,
+   "end": 1132.34,
+   "speaker": "Mooly",
+   "text": "如果有在投稿一些學術雜誌或什麼，或是在有名的地方發表的話，"
+  },
+  {
+   "start": 1132.34,
+   "end": 1134.12,
+   "speaker": "Mooly",
+   "text": "你可能就可以拿個"
+  },
+  {
+   "start": 1134.12,
+   "end": 1135.62,
+   "speaker": "Mooly",
+   "text": "15 分。"
+  },
+  {
+   "start": 1136.9,
+   "end": 1143.14,
+   "speaker": "Kalan",
+   "text": "剛剛我們講的這個是高度專門職，或者是技術分野這一塊，"
+  },
+  {
+   "start": 1143.54,
+   "end": 1147.82,
+   "speaker": "Kalan",
+   "text": "那其實高度人才它還有分另外兩塊，"
+  },
+  {
+   "start": 1147.82,
+   "end": 1149.92,
+   "speaker": "Kalan",
+   "text": "一個是經營管理，"
+  },
+  {
+   "start": 1150.54,
+   "end": 1152.96,
+   "speaker": "Kalan",
+   "text": "就是你是老闆，"
+  },
+  {
+   "start": 1152.96,
+   "end": 1155.1,
+   "speaker": "Kalan",
+   "text": "你去經營的話，"
+  },
+  {
+   "start": 1155.1,
+   "end": 1157.98,
+   "speaker": "Kalan",
+   "text": "它的分數計算方式又有點不一樣，"
+  },
+  {
+   "start": 1158.68,
+   "end": 1161.54,
+   "speaker": "Kalan",
+   "text": "那這個的話我們就不額外贅述了，"
+  },
+  {
+   "start": 1161.54,
+   "end": 1162.82,
+   "speaker": "Kalan",
+   "text": "就請大家再去看一下。"
+  },
+  {
+   "start": 1162.82,
+   "end": 1165.24,
+   "speaker": "Kalan",
+   "text": "那另外的話是學術研究的部分，"
+  },
+  {
+   "start": 1165.24,
+   "end": 1166.46,
+   "speaker": "Kalan",
+   "text": "那也是一樣，"
+  },
+  {
+   "start": 1166.46,
+   "end": 1170.06,
+   "speaker": "Kalan",
+   "text": "因為它可能是相對比較少人去走的一條路，"
+  },
+  {
+   "start": 1170.06,
+   "end": 1171.7,
+   "speaker": "Kalan",
+   "text": "所以我們這邊也先省略。"
+  },
+  {
+   "start": 1173.2,
+   "end": 1173.64,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1175.32,
+   "end": 1176.36,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1176.36,
+   "end": 1176.76,
+   "speaker": "Mooly",
+   "text": "再⋯⋯"
+  },
+  {
+   "start": 1176.76,
+   "end": 1178.16,
+   "speaker": "Mooly",
+   "text": "補充一個，"
+  },
+  {
+   "start": 1178.16,
+   "end": 1182.74,
+   "speaker": "Mooly",
+   "text": "愷愷有聽過前兩三年多了一個特別高度人才，"
+  },
+  {
+   "start": 1182.74,
+   "end": 1184.64,
+   "speaker": "Mooly",
+   "text": "J-Skip 跟 J-Find 的嗎？"
+  },
+  {
+   "start": 1184.64,
+   "end": 1185.92,
+   "speaker": "Kalan",
+   "text": "喔，好像有聽過。"
+  },
+  {
+   "start": 1185.92,
+   "end": 1186.44,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1186.44,
+   "end": 1187.08,
+   "speaker": "Mooly",
+   "text": "這個，"
+  },
+  {
+   "start": 1187.66,
+   "end": 1191.78,
+   "speaker": "Mooly",
+   "text": "它基本上算是特別高度人才，"
+  },
+  {
+   "start": 1192.84,
+   "end": 1195.8,
+   "speaker": "Mooly",
+   "text": "因為剛剛講的那個，它要看表格算分數，"
+  },
+  {
+   "start": 1196.26,
+   "end": 1200.24,
+   "speaker": "Mooly",
+   "text": "那這個特別高度人才，它分數基本上不看了，"
+  },
+  {
+   "start": 1200.24,
+   "end": 1202.08,
+   "speaker": "Mooly",
+   "text": "它就定一個規則出來。"
+  },
+  {
+   "start": 1202.66,
+   "end": 1203.48,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 1203.98,
+   "end": 1205.36,
+   "speaker": "Mooly",
+   "text": "你可能工作 10 年，"
+  },
+  {
+   "start": 1205.36,
+   "end": 1207.1,
+   "speaker": "Mooly",
+   "text": "在表格上是 20 分，"
+  },
+  {
+   "start": 1207.72,
+   "end": 1209.54,
+   "speaker": "Mooly",
+   "text": "你年收 2000 萬，"
+  },
+  {
+   "start": 1209.54,
+   "end": 1212.7,
+   "speaker": "Mooly",
+   "text": "表格上你頂多只能到 40，"
+  },
+  {
+   "start": 1212.7,
+   "end": 1214.14,
+   "speaker": "Mooly",
+   "text": "40 分，加起來 60。"
+  },
+  {
+   "start": 1214.62,
+   "end": 1219.82,
+   "speaker": "Mooly",
+   "text": "它有特別高度人才，是你工作 10 年以上、年收 2000 萬以上，"
+  },
+  {
+   "start": 1219.82,
+   "end": 1221.2,
+   "speaker": "Mooly",
+   "text": "你只要符合，兩個同時符合，"
+  },
+  {
+   "start": 1221.2,
+   "end": 1223.8,
+   "speaker": "Mooly",
+   "text": "你就可以直接拿高度的簽，"
+  },
+  {
+   "start": 1223.8,
+   "end": 1226.36,
+   "speaker": "Mooly",
+   "text": "你就不用看其他的分數了。"
+  },
+  {
+   "start": 1227.46,
+   "end": 1228.34,
+   "speaker": "Mooly",
+   "text": "但感覺，"
+  },
+  {
+   "start": 1230.12,
+   "end": 1237.62,
+   "speaker": "Mooly",
+   "text": "現在想有點怪怪的，因為你如果工作 10 年以上，你拿 20 分，然後你年收 2000 萬，你再拿 40 分，已經 60 分了，"
+  },
+  {
+   "start": 1237.62,
+   "end": 1241.36,
+   "speaker": "Mooly",
+   "text": "感覺其他的，你學歷或什麼，"
+  },
+  {
+   "start": 1241.36,
+   "end": 1242.74,
+   "speaker": "Kalan",
+   "text": "東湊西湊還是有。"
+  },
+  {
+   "start": 1242.74,
+   "end": 1247.9,
+   "speaker": "Mooly",
+   "text": "對，你好像不用這個制度，你通常也可以直接拿到這個分數。"
+  },
+  {
+   "start": 1248.94,
+   "end": 1250.28,
+   "speaker": "Kalan",
+   "text": "是有點雞肋。"
+  },
+  {
+   "start": 1250.28,
+   "end": 1253.82,
+   "speaker": "Mooly",
+   "text": "對，感覺好像沒有這麼那個。這個是一個 J-Skip，"
+  },
+  {
+   "start": 1253.82,
+   "end": 1259.26,
+   "speaker": "Mooly",
+   "text": "另外一個，那個 J-Find，它是針對那種大學剛畢業的，"
+  },
+  {
+   "start": 1259.88,
+   "end": 1269.08,
+   "speaker": "Mooly",
+   "text": "那種大學名校畢業的人來日本找工作。這個倒是我有認識的朋友的朋友是拿這個簽證，"
+  },
+  {
+   "start": 1269.08,
+   "end": 1269.76,
+   "speaker": "Kalan",
+   "text": "他比如說，"
+  },
+  {
+   "start": 1270.52,
+   "end": 1275.28,
+   "speaker": "Mooly",
+   "text": "比如說第一個要求，就是你畢業的那個大學要排名很前面。"
+  },
+  {
+   "start": 1275.28,
+   "end": 1275.62,
+   "speaker": "Mooly",
+   "text": "他說，"
+  },
+  {
+   "start": 1275.62,
+   "end": 1278.88,
+   "speaker": "Mooly",
+   "text": "它條件是寫什麼，在三個世界大學排行榜中，"
+  },
+  {
+   "start": 1278.88,
+   "end": 1280.86,
+   "speaker": "Mooly",
+   "text": "兩個位在前 100 名，"
+  },
+  {
+   "start": 1280.86,
+   "end": 1286.18,
+   "speaker": "Mooly",
+   "text": "反正就是那種名校之類的，至於哪些算名校，這個我就不是很確定了，"
+  },
+  {
+   "start": 1286.18,
+   "end": 1289.36,
+   "speaker": "Mooly",
+   "text": "但我記得台大可能沒有到這麼前面，"
+  },
+  {
+   "start": 1289.36,
+   "end": 1293.1,
+   "speaker": "Mooly",
+   "text": "所以你可能只能，"
+  },
+  {
+   "start": 1293.76,
+   "end": 1299.08,
+   "speaker": "Mooly",
+   "text": "比如說別的國家的學校，比如說你可能什麼新加坡大學畢業或什麼，"
+  },
+  {
+   "start": 1299.08,
+   "end": 1304.24,
+   "speaker": "Mooly",
+   "text": "就你可能要去國外留學。我記得台灣好像不在這裡面，這個等一下可以查一下。"
+  },
+  {
+   "start": 1304.8,
+   "end": 1306.06,
+   "speaker": "Mooly",
+   "text": "就像你只要符合這個，"
+  },
+  {
+   "start": 1306.06,
+   "end": 1307.78,
+   "speaker": "Mooly",
+   "text": "你畢業後五年以內，"
+  },
+  {
+   "start": 1308.68,
+   "end": 1312.12,
+   "speaker": "Mooly",
+   "text": "基本上你就可以拿著這個高度人才簽證了，"
+  },
+  {
+   "start": 1312.12,
+   "end": 1320.12,
+   "speaker": "Mooly",
+   "text": "所以它是特別針對這個厲害的大學的畢業生，有開這個制度出來，"
+  },
+  {
+   "start": 1320.12,
+   "end": 1322.06,
+   "speaker": "Mooly",
+   "text": "你就可以不用在那邊算分數，"
+  },
+  {
+   "start": 1322.68,
+   "end": 1323.84,
+   "speaker": "Mooly",
+   "text": "算是一個優惠。"
+  },
+  {
+   "start": 1324.36,
+   "end": 1325.88,
+   "speaker": "Kalan",
+   "text": "欸，我剛剛看到啊，"
+  },
+  {
+   "start": 1325.88,
+   "end": 1328.88,
+   "speaker": "Kalan",
+   "text": "就是它這邊好像有寫說，你在出入國的時候，"
+  },
+  {
+   "start": 1329.58,
+   "end": 1333.0,
+   "speaker": "Kalan",
+   "text": "可以使用這個優先的通道耶，"
+  },
+  {
+   "start": 1333.56,
+   "end": 1335.06,
+   "speaker": "Kalan",
+   "text": "如果你是 J-Skip 的話。"
+  },
+  {
+   "start": 1335.06,
+   "end": 1335.48,
+   "speaker": "Mooly",
+   "text": "對，"
+  },
+  {
+   "start": 1335.48,
+   "end": 1336.38,
+   "speaker": "Mooly",
+   "text": "但我其實"
+  },
+  {
+   "start": 1336.86,
+   "end": 1343.88,
+   "speaker": "Mooly",
+   "text": "不是很確定這一個通道是不是那種商務艙走的那種通道。"
+  },
+  {
+   "start": 1345.24,
+   "end": 1347.54,
+   "speaker": "Kalan",
+   "text": "欸，有那種通道嗎？"
+  },
+  {
+   "start": 1347.54,
+   "end": 1349.96,
+   "speaker": "Mooly",
+   "text": "有啊，什麼羽田還成田，"
+  },
+  {
+   "start": 1351.02,
+   "end": 1356.56,
+   "speaker": "Mooly",
+   "text": "可能福岡我不確定，它會不會機場不夠大所以沒有，但羽田跟成田有。"
+  },
+  {
+   "start": 1357.12,
+   "end": 1362.82,
+   "speaker": "Mooly",
+   "text": "你如果是商務艙的話，你排安檢，它會有一個不同的通道給你走。"
+  },
+  {
+   "start": 1363.3,
+   "end": 1364.78,
+   "speaker": "Kalan",
+   "text": "連安檢都是喔？"
+  },
+  {
+   "start": 1364.78,
+   "end": 1367.94,
+   "speaker": "Kalan",
+   "text": "那如果有安檢的話，那還蠻讚的，"
+  },
+  {
+   "start": 1367.94,
+   "end": 1369.0,
+   "speaker": "Kalan",
+   "text": "因為我想說我是過，"
+  },
+  {
+   "start": 1369.0,
+   "end": 1370.18,
+   "speaker": "Mooly",
+   "text": "出入境的時候是不是，"
+  },
+  {
+   "start": 1370.18,
+   "end": 1371.26,
+   "speaker": "Kalan",
+   "text": "對，出入境的話，"
+  },
+  {
+   "start": 1371.26,
+   "end": 1373.26,
+   "speaker": "Kalan",
+   "text": "因為基本上都是觀光客嘛，"
+  },
+  {
+   "start": 1373.26,
+   "end": 1376.1,
+   "speaker": "Kalan",
+   "text": "那好像在留卡就已經幫你分流，"
+  },
+  {
+   "start": 1376.56,
+   "end": 1378.62,
+   "speaker": "Kalan",
+   "text": "那個時候其實就不會很多人了。"
+  },
+  {
+   "start": 1378.62,
+   "end": 1379.92,
+   "speaker": "Mooly",
+   "text": "對，那個時候其實就已經沒差，"
+  },
+  {
+   "start": 1379.92,
+   "end": 1381.76,
+   "speaker": "Mooly",
+   "text": "比如說你回來日本的時候，"
+  },
+  {
+   "start": 1382.24,
+   "end": 1383.5,
+   "speaker": "Mooly",
+   "text": "在留卡本來就有分流，"
+  },
+  {
+   "start": 1383.5,
+   "end": 1385.4,
+   "speaker": "Mooly",
+   "text": "所以你不會跟那些觀光客一起排嘛。"
+  },
+  {
+   "start": 1385.4,
+   "end": 1387.96,
+   "speaker": "Mooly",
+   "text": "你出去的時候基本上也是，"
+  },
+  {
+   "start": 1388.56,
+   "end": 1393.72,
+   "speaker": "Mooly",
+   "text": "觀光客現在也是直接掃護照、掃臉什麼的就直接出去，他也不會過那個人工。"
+  },
+  {
+   "start": 1394.88,
+   "end": 1395.36,
+   "speaker": "Mooly",
+   "text": "喔。"
+  },
+  {
+   "start": 1395.8,
+   "end": 1400.34,
+   "speaker": "Kalan",
+   "text": "會不會出去的時候反而是有在留卡的要比較久？因為你要填那個。"
+  },
+  {
+   "start": 1400.34,
+   "end": 1403.2,
+   "speaker": "Mooly",
+   "text": "啊對，你要填那個再入國許可。"
+  },
+  {
+   "start": 1403.2,
+   "end": 1404.68,
+   "speaker": "Mooly",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 1406.36,
+   "end": 1407.68,
+   "speaker": "Mooly",
+   "text": "我是這樣覺得。"
+  },
+  {
+   "start": 1409.02,
+   "end": 1409.5,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1409.98,
+   "end": 1410.78,
+   "speaker": "Kalan",
+   "text": "題外話。"
+  },
+  {
+   "start": 1411.34,
+   "end": 1411.82,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1411.82,
+   "end": 1416.88,
+   "speaker": "Kalan",
+   "text": "那剛剛我們有提到嘛，"
+  },
+  {
+   "start": 1416.88,
+   "end": 1418.06,
+   "speaker": "Kalan",
+   "text": "這個高度人才，"
+  },
+  {
+   "start": 1418.64,
+   "end": 1420.22,
+   "speaker": "Kalan",
+   "text": "它最大的好處就是，"
+  },
+  {
+   "start": 1420.22,
+   "end": 1423.4,
+   "speaker": "Kalan",
+   "text": "你只要擁有它一年或三年，"
+  },
+  {
+   "start": 1423.4,
+   "end": 1425.32,
+   "speaker": "Kalan",
+   "text": "你就有資格去申請永住。"
+  },
+  {
+   "start": 1426.46,
+   "end": 1427.56,
+   "speaker": "Kalan",
+   "text": "不過呢，"
+  },
+  {
+   "start": 1428.48,
+   "end": 1429.04,
+   "speaker": "Kalan",
+   "text": "其實，"
+  },
+  {
+   "start": 1429.86,
+   "end": 1432.68,
+   "speaker": "Kalan",
+   "text": "這個高度人才還有另外一個機制，就是"
+  },
+  {
+   "start": 1433.46,
+   "end": 1435.24,
+   "speaker": "Kalan",
+   "text": "就算你不持有，"
+  },
+  {
+   "start": 1435.24,
+   "end": 1438.06,
+   "speaker": "Kalan",
+   "text": "或者是你沒有高度人才簽證，"
+  },
+  {
+   "start": 1439.12,
+   "end": 1442.82,
+   "speaker": "Kalan",
+   "text": "你一樣可以去申請永住。"
+  },
+  {
+   "start": 1442.82,
+   "end": 1444.22,
+   "speaker": "Kalan",
+   "text": "這是什麼意思呢？"
+  },
+  {
+   "start": 1444.22,
+   "end": 1448.96,
+   "speaker": "Kalan",
+   "text": "假設你在一年前已經達到了高度人才，"
+  },
+  {
+   "start": 1448.96,
+   "end": 1451.74,
+   "speaker": "Kalan",
+   "text": "假設 80 分或 70 分的條件，"
+  },
+  {
+   "start": 1452.36,
+   "end": 1452.92,
+   "speaker": "Kalan",
+   "text": "好了，"
+  },
+  {
+   "start": 1452.92,
+   "end": 1453.92,
+   "speaker": "Kalan",
+   "text": "我們以 80 分，"
+  },
+  {
+   "start": 1453.92,
+   "end": 1455.36,
+   "speaker": "Kalan",
+   "text": "這樣一年比較好算。"
+  },
+  {
+   "start": 1456.26,
+   "end": 1459.78,
+   "speaker": "Kalan",
+   "text": "假設你在一年前達到了高度人才 80 分的條件，"
+  },
+  {
+   "start": 1460.66,
+   "end": 1464.9,
+   "speaker": "Kalan",
+   "text": "你可以直接在一年後跟入管局申請，"
+  },
+  {
+   "start": 1465.44,
+   "end": 1466.96,
+   "speaker": "Kalan",
+   "text": "說我要申請永住，"
+  },
+  {
+   "start": 1466.96,
+   "end": 1470.98,
+   "speaker": "Kalan",
+   "text": "因為我一年前已經達到了高度人才 80 分的條件了。"
+  },
+  {
+   "start": 1472.64,
+   "end": 1477.8,
+   "speaker": "Kalan",
+   "text": "所以這樣子你就不需要實際去申請這個高度人才簽證，"
+  },
+  {
+   "start": 1479.32,
+   "end": 1482.22,
+   "speaker": "Kalan",
+   "text": "但換句話說，你要有辦法證明"
+  },
+  {
+   "start": 1482.22,
+   "end": 1483.4,
+   "speaker": "Kalan",
+   "text": "你真的在一年前"
+  },
+  {
+   "start": 1483.4,
+   "end": 1485.0,
+   "speaker": "Kalan",
+   "text": "就有 80 分了。"
+  },
+  {
+   "start": 1485.7,
+   "end": 1487.04,
+   "speaker": "Kalan",
+   "text": "而且我記得，"
+  },
+  {
+   "start": 1487.9,
+   "end": 1490.06,
+   "speaker": "Kalan",
+   "text": "我那時候去申請永住的時候，"
+  },
+  {
+   "start": 1491.42,
+   "end": 1493.78,
+   "speaker": "Kalan",
+   "text": "他還是會去看你之後的年收，"
+  },
+  {
+   "start": 1494.68,
+   "end": 1495.94,
+   "speaker": "Kalan",
+   "text": "所以你不能說"
+  },
+  {
+   "start": 1496.48,
+   "end": 1498.48,
+   "speaker": "Kalan",
+   "text": "我達到條件了，我馬上離職。"
+  },
+  {
+   "start": 1499.74,
+   "end": 1502.38,
+   "speaker": "Kalan",
+   "text": "可能你之後的年收沒有辦法保證"
+  },
+  {
+   "start": 1503.0,
+   "end": 1506.72,
+   "speaker": "Kalan",
+   "text": "的話，你可能還是沒辦法去申請，"
+  },
+  {
+   "start": 1506.72,
+   "end": 1508.12,
+   "speaker": "Kalan",
+   "text": "沒辦法通過這樣子。"
+  },
+  {
+   "start": 1508.12,
+   "end": 1509.24,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 1510.16,
+   "end": 1511.6,
+   "speaker": "Mooly",
+   "text": "我覺得這其實蠻重要的，"
+  },
+  {
+   "start": 1511.6,
+   "end": 1515.36,
+   "speaker": "Mooly",
+   "text": "有些人看到這制度會以為你一定要先申請了這個簽證，"
+  },
+  {
+   "start": 1515.84,
+   "end": 1519.28,
+   "speaker": "Mooly",
+   "text": "然後才能比如說 70 分滿 3 年，"
+  },
+  {
+   "start": 1519.28,
+   "end": 1521.72,
+   "speaker": "Mooly",
+   "text": "或 80 分滿 1 年後申請，"
+  },
+  {
+   "start": 1522.42,
+   "end": 1526.62,
+   "speaker": "Mooly",
+   "text": "但其實你不需要有這個簽證，你也可以靠著這個制度去申請。"
+  },
+  {
+   "start": 1526.62,
+   "end": 1533.0,
+   "speaker": "Mooly",
+   "text": "那有沒有這個簽證，聽起來似乎就沒有這麼重要了？"
+  },
+  {
+   "start": 1533.0,
+   "end": 1533.7,
+   "speaker": "Kalan",
+   "text": "是，"
+  },
+  {
+   "start": 1535.96,
+   "end": 1536.4,
+   "speaker": "Kalan",
+   "text": "所以，"
+  },
+  {
+   "start": 1537.3,
+   "end": 1540.9,
+   "speaker": "Kalan",
+   "text": "Mooly 的話，應該目前是考慮以這種方式做，"
+  },
+  {
+   "start": 1540.9,
+   "end": 1543.16,
+   "speaker": "Kalan",
+   "text": "就是做永住申請嗎？"
+  },
+  {
+   "start": 1543.16,
+   "end": 1544.28,
+   "speaker": "Mooly",
+   "text": "對，沒錯沒錯。"
+  },
+  {
+   "start": 1544.73,
+   "end": 1548.93,
+   "speaker": "Kalan",
+   "text": "那可能有些人會想說，"
+  },
+  {
+   "start": 1548.93,
+   "end": 1551.39,
+   "speaker": "Kalan",
+   "text": "那既然有沒有申請都沒差，"
+  },
+  {
+   "start": 1551.87,
+   "end": 1553.13,
+   "speaker": "Kalan",
+   "text": "那就申請下來，"
+  },
+  {
+   "start": 1553.13,
+   "end": 1555.73,
+   "speaker": "Kalan",
+   "text": "比如說拿著也好。"
+  },
+  {
+   "start": 1556.3,
+   "end": 1558.79,
+   "speaker": "Kalan",
+   "text": "那這邊的話有一個注意事項，就是，"
+  },
+  {
+   "start": 1559.51,
+   "end": 1566.29,
+   "speaker": "Kalan",
+   "text": "高度人才簽證它跟工作簽證比較不一樣的地方是，它是跟公司做綁定的，"
+  },
+  {
+   "start": 1569.05,
+   "end": 1571.29,
+   "speaker": "Kalan",
+   "text": "等於就是你有一個認定的公司嘛，"
+  },
+  {
+   "start": 1571.29,
+   "end": 1576.79,
+   "speaker": "Kalan",
+   "text": "那他的這個高度人才認定是根據你的公司綁定的，"
+  },
+  {
+   "start": 1577.37,
+   "end": 1581.87,
+   "speaker": "Kalan",
+   "text": "所以說假設你今天離職了，或者是你想要換公司了，"
+  },
+  {
+   "start": 1582.67,
+   "end": 1587.57,
+   "speaker": "Kalan",
+   "text": "那你的這個高度人才簽證其實是要去重新審核的。"
+  },
+  {
+   "start": 1588.73,
+   "end": 1590.31,
+   "speaker": "Kalan",
+   "text": "那假設呢，"
+  },
+  {
+   "start": 1590.31,
+   "end": 1594.27,
+   "speaker": "Kalan",
+   "text": "你新的公司也符合了高度人才的簽證，"
+  },
+  {
+   "start": 1594.27,
+   "end": 1595.59,
+   "speaker": "Kalan",
+   "text": "你還是要重新申請，"
+  },
+  {
+   "start": 1596.09,
+   "end": 1596.87,
+   "speaker": "Kalan",
+   "text": "否則，"
+  },
+  {
+   "start": 1597.79,
+   "end": 1599.47,
+   "speaker": "Kalan",
+   "text": "你就必須要換成，"
+  },
+  {
+   "start": 1599.47,
+   "end": 1601.43,
+   "speaker": "Kalan",
+   "text": "換回工作簽證。"
+  },
+  {
+   "start": 1602.71,
+   "end": 1604.99,
+   "speaker": "Kalan",
+   "text": "那假設很不巧的，"
+  },
+  {
+   "start": 1604.99,
+   "end": 1607.91,
+   "speaker": "Kalan",
+   "text": "你這個新的公司，你沒有達到高度人才簽證，"
+  },
+  {
+   "start": 1608.53,
+   "end": 1611.05,
+   "speaker": "Kalan",
+   "text": "你的工作簽證又不夠的話呢，"
+  },
+  {
+   "start": 1611.05,
+   "end": 1612.05,
+   "speaker": "Kalan",
+   "text": "那很抱歉，"
+  },
+  {
+   "start": 1612.65,
+   "end": 1614.25,
+   "speaker": "Kalan",
+   "text": "你只能回家了。"
+  },
+  {
+   "start": 1614.67,
+   "end": 1618.73,
+   "speaker": "Kalan",
+   "text": "對，這是如果你要走高度人才簽證的話，你需要考量的一個風險。"
+  },
+  {
+   "start": 1619.59,
+   "end": 1623.59,
+   "speaker": "Kalan",
+   "text": "當然這個風險可能對每個人來講是不一定的，"
+  },
+  {
+   "start": 1623.59,
+   "end": 1627.57,
+   "speaker": "Kalan",
+   "text": "比如說你的公司就已經很穩定了，或是說很大，"
+  },
+  {
+   "start": 1627.57,
+   "end": 1628.97,
+   "speaker": "Kalan",
+   "text": "所以沒差。"
+  },
+  {
+   "start": 1629.77,
+   "end": 1631.87,
+   "speaker": "Kalan",
+   "text": "那可能對有些人來講，"
+  },
+  {
+   "start": 1632.45,
+   "end": 1634.63,
+   "speaker": "Kalan",
+   "text": "你可能拿到高度人才簽證之後，"
+  },
+  {
+   "start": 1635.13,
+   "end": 1638.01,
+   "speaker": "Kalan",
+   "text": "公司裡面發生一些事情，導致你想要離職的話，"
+  },
+  {
+   "start": 1638.01,
+   "end": 1641.17,
+   "speaker": "Kalan",
+   "text": "他可能就不會像工作簽證那麼自由，"
+  },
+  {
+   "start": 1641.85,
+   "end": 1644.75,
+   "speaker": "Kalan",
+   "text": "因為工作簽證是有三個月的期間，"
+  },
+  {
+   "start": 1644.75,
+   "end": 1646.49,
+   "speaker": "Kalan",
+   "text": "你可以去找下一家，"
+  },
+  {
+   "start": 1647.67,
+   "end": 1648.79,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1649.65,
+   "end": 1653.83,
+   "speaker": "Mooly",
+   "text": "如果拿一般工作簽證，你換工作只要跟入管局報備一下說，"
+  },
+  {
+   "start": 1654.37,
+   "end": 1655.71,
+   "speaker": "Mooly",
+   "text": "你換工作了，"
+  },
+  {
+   "start": 1655.71,
+   "end": 1658.87,
+   "speaker": "Mooly",
+   "text": "但高度人才就要重新申請，"
+  },
+  {
+   "start": 1658.87,
+   "end": 1659.23,
+   "speaker": "Mooly",
+   "text": "是不是？"
+  },
+  {
+   "start": 1659.82,
+   "end": 1661.15,
+   "speaker": "Kalan",
+   "text": "對，就要重新申請。"
+  },
+  {
+   "start": 1661.15,
+   "end": 1664.89,
+   "speaker": "Mooly",
+   "text": "對，感覺蠻麻煩的，會讓你想離職，又"
+  },
+  {
+   "start": 1665.5,
+   "end": 1667.85,
+   "speaker": "Mooly",
+   "text": "因為這個不太敢離職，"
+  },
+  {
+   "start": 1668.55,
+   "end": 1669.75,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1670.73,
+   "end": 1671.19,
+   "speaker": "Mooly",
+   "text": "好。"
+  },
+  {
+   "start": 1675.26,
+   "end": 1679.88,
+   "speaker": "Kalan",
+   "text": "那關於高度人才的討論的話，大致上有這些地方。"
+  },
+  {
+   "start": 1679.88,
+   "end": 1688.46,
+   "speaker": "Kalan",
+   "text": "那今天我們討論了這個高度人才簽證有什麼好處啊，然後跟一些申請的經驗談，"
+  },
+  {
+   "start": 1689.5,
+   "end": 1691.68,
+   "speaker": "Kalan",
+   "text": "然後還有不申請跟申請的好處，"
+  },
+  {
+   "start": 1691.68,
+   "end": 1692.24,
+   "speaker": "Mooly",
+   "text": "還有，"
+  },
+  {
+   "start": 1693.38,
+   "end": 1694.9,
+   "speaker": "Kalan",
+   "text": "一些要注意的地方。"
+  },
+  {
+   "start": 1697.1,
+   "end": 1701.28,
+   "speaker": "Kalan",
+   "text": "好，那這集節目的話呢，就先到這邊為止啦。"
+  },
+  {
+   "start": 1701.28,
+   "end": 1707.14,
+   "speaker": "Kalan",
+   "text": "那如果有任何問題的話，都歡迎透過下方的表單留言，或者是直接寄信給我們喔！"
+  },
+  {
+   "start": 1707.14,
+   "end": 1708.18,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 1708.18,
+   "end": 1708.92,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 1709.7,
+   "end": 1710.8,
+   "speaker": "Kalan",
+   "text": "我們下次見，"
+  },
+  {
+   "start": 1710.8,
+   "end": 1711.6,
+   "speaker": "Kalan",
+   "text": "掰掰！"
+  }
+ ]
+}
