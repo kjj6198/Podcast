@@ -1,0 +1,3552 @@
+{
+ "recording": "rec17",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 與 Mooly 延續上一集的溝通話題，先補充怎麼把話說清楚，例如補上資訊落差、分清事實與觀點、避免全有或全無的二元思維，接著談向上管理。後半集兩人討論職場上的影響力，從球隊隊長與《我獨自升級》的例子，談到專業能力、團隊意識與個人魅力怎麼共同形成影響力。",
+  "points": [
+   "跟不同背景的人溝通時，要先補上資訊落差，用比喻代替技術細節，就像封裝一樣只說明東西能做什麼。",
+   "分清楚事實與觀點，才能判斷對方卡住的是知識落差還是立場不同，前者補資訊，後者才需要討論。",
+   "需求不必全盤接受或全盤拒絕，先對齊目標再討論做法，例如用手動寄信滿足行銷的一次性需求。",
+   "向上管理要理解主管的方向與資源，主動在一對一時提出目標與困難，並帶著解決方案回報，也就是日文的「報連相」。",
+   "影響力來自把團隊放在心上，例如同步討論結果，讓大家的資訊一致。",
+   "專業能力是影響力的基礎，但還需要合作態度、信任與個人魅力，理想上像六角形戰士一樣各面向均衡。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與補充把話說清楚"
+   },
+   {
+    "start": 195.0,
+    "title": "怕被評價而不敢溝通"
+   },
+   {
+    "start": 537.0,
+    "title": "分清事實與觀點"
+   },
+   {
+    "start": 610.0,
+    "title": "避免全有或全無"
+   },
+   {
+    "start": 856.0,
+    "title": "向上管理與報連相"
+   },
+   {
+    "start": 1159.0,
+    "title": "什麼是影響力"
+   },
+   {
+    "start": 1308.0,
+    "title": "隊長特質與我獨自升級"
+   },
+   {
+    "start": 1776.0,
+    "title": "如何發揮影響力"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.44,
+   "speaker": "Kalan",
+   "text": "Hello 大家好，我是 Kalan。我是 Mooly。"
+  },
+  {
+   "start": 3.66,
+   "end": 6.32,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 7.88,
+   "end": 12.12,
+   "speaker": "Kalan",
+   "text": "今天我們會延續上個禮拜溝通的話題，因為我們覺得，"
+  },
+  {
+   "start": 12.66,
+   "end": 15.7,
+   "speaker": "Kalan",
+   "text": "還有一些我們想聊的沒有聊到。"
+  },
+  {
+   "start": 15.7,
+   "end": 21.24,
+   "speaker": "Kalan",
+   "text": "今天這集就把我們上一集沒有聊到的東西把它聊完這樣子。"
+  },
+  {
+   "start": 23.06,
+   "end": 26.14,
+   "speaker": "Kalan",
+   "text": "首先我其實是想要補充一下，"
+  },
+  {
+   "start": 26.64,
+   "end": 28.22,
+   "speaker": "Kalan",
+   "text": "上禮拜有提到說，"
+  },
+  {
+   "start": 29.58,
+   "end": 31.86,
+   "speaker": "Kalan",
+   "text": "把話說清楚是基本，"
+  },
+  {
+   "start": 33.42,
+   "end": 38.24,
+   "speaker": "Kalan",
+   "text": "我那時候說，其實很多工程師都有把話說清楚的能力，"
+  },
+  {
+   "start": 38.24,
+   "end": 40.7,
+   "speaker": "Kalan",
+   "text": "但我後來想想，"
+  },
+  {
+   "start": 40.7,
+   "end": 43.16,
+   "speaker": "Kalan",
+   "text": "好像不一定，"
+  },
+  {
+   "start": 44.52,
+   "end": 46.92,
+   "speaker": "Kalan",
+   "text": "還是有很多人在這一關就卡住了。"
+  },
+  {
+   "start": 47.92,
+   "end": 51.36,
+   "speaker": "Kalan",
+   "text": "所以我覺得或許還是可以補充一下怎麼把話說清楚。"
+  },
+  {
+   "start": 53.96,
+   "end": 58.72,
+   "speaker": "Kalan",
+   "text": "我覺得有一個蠻大的原因是，工程師通常，"
+  },
+  {
+   "start": 58.72,
+   "end": 66.18,
+   "speaker": "Kalan",
+   "text": "假設你是在一個沒有太多奇怪狀況的環境下的話，"
+  },
+  {
+   "start": 67.52,
+   "end": 70.64,
+   "speaker": "Kalan",
+   "text": "通常跟你在一起的會是一些同溫層，"
+  },
+  {
+   "start": 70.64,
+   "end": 74.0,
+   "speaker": "Kalan",
+   "text": "你會預設這些同溫層他們跟你是有一樣的理解，"
+  },
+  {
+   "start": 74.0,
+   "end": 77.5,
+   "speaker": "Kalan",
+   "text": "或者是一樣的知識基礎。"
+  },
+  {
+   "start": 78.04,
+   "end": 83.14,
+   "speaker": "Kalan",
+   "text": "這時候你就會省掉很多前提要件，或是說所謂的脈絡等等，"
+  },
+  {
+   "start": 83.14,
+   "end": 85.52,
+   "speaker": "Kalan",
+   "text": "這時候你講出來的東西，可能"
+  },
+  {
+   "start": 85.52,
+   "end": 89.18,
+   "speaker": "Kalan",
+   "text": "對方就不一定是那麼容易聽懂的。"
+  },
+  {
+   "start": 89.18,
+   "end": 93.08,
+   "speaker": "Kalan",
+   "text": "就假設你今天是在跟非工程師背景的人說話的時候，"
+  },
+  {
+   "start": 93.7,
+   "end": 100.92,
+   "speaker": "Kalan",
+   "text": "又因為從小到大的環境影響，導致你面對這些不同的，所謂異溫層，"
+  },
+  {
+   "start": 100.92,
+   "end": 105.9,
+   "speaker": "Kalan",
+   "text": "就是不同產業或者是不同領域的人"
+  },
+  {
+   "start": 105.9,
+   "end": 111.14,
+   "speaker": "Kalan",
+   "text": "的時候，你沒有辦法很好地把自己想要傳達的資訊傳給他們。"
+  },
+  {
+   "start": 111.64,
+   "end": 115.16,
+   "speaker": "Kalan",
+   "text": "這個時候要怎麼把話說清楚呢？"
+  },
+  {
+   "start": 118.1,
+   "end": 121.28,
+   "speaker": "Kalan",
+   "text": "那其實就回到剛剛提到的那個原因，"
+  },
+  {
+   "start": 121.9,
+   "end": 126.98,
+   "speaker": "Kalan",
+   "text": "既然兩者是有所謂的資訊落差的話，我們就把這個資訊落差給補上。"
+  },
+  {
+   "start": 126.98,
+   "end": 136.18,
+   "speaker": "Kalan",
+   "text": "補上資訊落差這件事情，你並不一定要用很技術性的話語來解釋某一個技術。"
+  },
+  {
+   "start": 136.18,
+   "end": 138.84,
+   "speaker": "Kalan",
+   "text": "比如說，我們舉例資料庫好了，"
+  },
+  {
+   "start": 138.84,
+   "end": 143.72,
+   "speaker": "Kalan",
+   "text": "你不一定要細到說，你要把這個資料庫的原理是什麼、"
+  },
+  {
+   "start": 143.72,
+   "end": 145.52,
+   "speaker": "Kalan",
+   "text": "怎麼做 index，"
+  },
+  {
+   "start": 145.52,
+   "end": 148.92,
+   "speaker": "Kalan",
+   "text": "甚至把一些 B-tree 的原理都講給對方聽，"
+  },
+  {
+   "start": 149.58,
+   "end": 153.14,
+   "speaker": "Kalan",
+   "text": "你可以換個方式去比喻說資料庫大概是在做什麼。"
+  },
+  {
+   "start": 155.22,
+   "end": 165.48,
+   "speaker": "Mooly",
+   "text": "所以我覺得它其實某種部分有點像物件導向 OOP 裡面封裝的感覺，把細節隱藏起來，"
+  },
+  {
+   "start": 165.48,
+   "end": 170.96,
+   "speaker": "Mooly",
+   "text": "你只需要讓他知道這個東西可能可以幹嘛，或是它可以做什麼，"
+  },
+  {
+   "start": 170.96,
+   "end": 173.0,
+   "speaker": "Mooly",
+   "text": "其他的實作細節他是"
+  },
+  {
+   "start": 173.0,
+   "end": 174.5,
+   "speaker": "Mooly",
+   "text": "不需要關心的。"
+  },
+  {
+   "start": 177.94,
+   "end": 178.68,
+   "speaker": "Kalan",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 178.68,
+   "end": 179.46,
+   "speaker": "Kalan",
+   "text": "這個是一點。"
+  },
+  {
+   "start": 184.92,
+   "end": 190.36,
+   "speaker": "Kalan",
+   "text": "剛剛提到的有點像是怎麼跟不同背景，"
+  },
+  {
+   "start": 190.36,
+   "end": 194.16,
+   "speaker": "Kalan",
+   "text": "或是不同領域的人去解釋一個技術名詞的概念。"
+  },
+  {
+   "start": 194.78,
+   "end": 202.0,
+   "speaker": "Kalan",
+   "text": "另外一個我覺得也是蠻常見的，是比如說在專案進行當中，或是在日常溝通當中，"
+  },
+  {
+   "start": 203.02,
+   "end": 204.62,
+   "speaker": "Kalan",
+   "text": "也會出現這件事情。"
+  },
+  {
+   "start": 204.62,
+   "end": 209.44,
+   "speaker": "Kalan",
+   "text": "可能很多開發者會覺得，我只要把自己的任務做好"
+  },
+  {
+   "start": 209.44,
+   "end": 210.7,
+   "speaker": "Kalan",
+   "text": "就 OK 了，"
+  },
+  {
+   "start": 210.7,
+   "end": 211.84,
+   "speaker": "Kalan",
+   "text": "或者是說，"
+  },
+  {
+   "start": 212.32,
+   "end": 213.8,
+   "speaker": "Kalan",
+   "text": "我就覺得說，"
+  },
+  {
+   "start": 216.59,
+   "end": 220.31,
+   "speaker": "Kalan",
+   "text": "今天我可能在某個開發任務上遇到困難，"
+  },
+  {
+   "start": 220.31,
+   "end": 223.33,
+   "speaker": "Kalan",
+   "text": "那我怕我講出來這件事情，"
+  },
+  {
+   "start": 223.33,
+   "end": 227.15,
+   "speaker": "Kalan",
+   "text": "別人會覺得我是不是沒辦法把事情做好，"
+  },
+  {
+   "start": 227.15,
+   "end": 230.37,
+   "speaker": "Kalan",
+   "text": "或是我可能技術很爛等等，"
+  },
+  {
+   "start": 230.37,
+   "end": 233.51,
+   "speaker": "Kalan",
+   "text": "就不去做溝通這件事情，"
+  },
+  {
+   "start": 233.51,
+   "end": 236.29,
+   "speaker": "Kalan",
+   "text": "導致最後可能專案進度就這樣落後，"
+  },
+  {
+   "start": 236.29,
+   "end": 240.45,
+   "speaker": "Kalan",
+   "text": "或者是實作出來的東西並不符合需求。"
+  },
+  {
+   "start": 241.05,
+   "end": 248.17,
+   "speaker": "Kalan",
+   "text": "那這也是我覺得另外一個蠻重要的點，"
+  },
+  {
+   "start": 250.25,
+   "end": 255.21,
+   "speaker": "Kalan",
+   "text": "因為怕一些外部的評價，而不去把話說清楚。"
+  },
+  {
+   "start": 256.95,
+   "end": 259.51,
+   "speaker": "Mooly",
+   "text": "因為怕一些外部的評價，是不是"
+  },
+  {
+   "start": 261.47,
+   "end": 264.41,
+   "speaker": "Mooly",
+   "text": "有更具體的例子嗎？"
+  },
+  {
+   "start": 264.41,
+   "end": 266.39,
+   "speaker": "Kalan",
+   "text": "就我有時候會發現，"
+  },
+  {
+   "start": 269.21,
+   "end": 272.45,
+   "speaker": "Kalan",
+   "text": "有時候有些開發者，他們可能是拿到一個 task，"
+  },
+  {
+   "start": 272.45,
+   "end": 274.63,
+   "speaker": "Kalan",
+   "text": "就直接做做做，"
+  },
+  {
+   "start": 275.21,
+   "end": 280.23,
+   "speaker": "Kalan",
+   "text": "不會問說這個 task 背後有什麼目的等等，"
+  },
+  {
+   "start": 280.73,
+   "end": 285.03,
+   "speaker": "Kalan",
+   "text": "導致可能做出來的東西跟自己最後的落差很大。"
+  },
+  {
+   "start": 286.49,
+   "end": 296.19,
+   "speaker": "Kalan",
+   "text": "那這件事情我就會覺得，是可以透過把話說清楚，或者是把需求釐清楚這件事情來解決的。"
+  },
+  {
+   "start": 297.17,
+   "end": 299.73,
+   "speaker": "Mooly",
+   "text": "我大概能理解，確實有些，"
+  },
+  {
+   "start": 300.09,
+   "end": 300.97,
+   "speaker": "Mooly",
+   "text": "但我覺得這個，"
+  },
+  {
+   "start": 300.97,
+   "end": 303.41,
+   "speaker": "Mooly",
+   "text": "這可以牽涉到另外一個話題是，"
+  },
+  {
+   "start": 303.79,
+   "end": 306.87,
+   "speaker": "Mooly",
+   "text": "就可能每個團隊他的做事方法不太一樣。"
+  },
+  {
+   "start": 306.87,
+   "end": 308.01,
+   "speaker": "Mooly",
+   "text": "比如說可能有的團隊，"
+  },
+  {
+   "start": 308.01,
+   "end": 310.59,
+   "speaker": "Mooly",
+   "text": "反正 PM 叫你做什麼你就做，"
+  },
+  {
+   "start": 310.59,
+   "end": 313.07,
+   "speaker": "Mooly",
+   "text": "然後你就跟著那個做就行了。"
+  },
+  {
+   "start": 313.07,
+   "end": 321.05,
+   "speaker": "Mooly",
+   "text": "這個是在你如果類似瀑布流或什麼那種，你前期都規劃得很完整底下的話，"
+  },
+  {
+   "start": 321.05,
+   "end": 324.75,
+   "speaker": "Mooly",
+   "text": "有些時候確實工程師就當作一個機器人，"
+  },
+  {
+   "start": 324.75,
+   "end": 326.41,
+   "speaker": "Mooly",
+   "text": "他就只要照著那個做就可以了。"
+  },
+  {
+   "start": 326.41,
+   "end": 331.93,
+   "speaker": "Mooly",
+   "text": "但更多的小公司，或是更多的小團隊，可能都會傾向於說，"
+  },
+  {
+   "start": 332.49,
+   "end": 334.37,
+   "speaker": "Mooly",
+   "text": "工程師可能不只是真的，"
+  },
+  {
+   "start": 335.17,
+   "end": 336.77,
+   "speaker": "Mooly",
+   "text": "只有做工程師的東西，"
+  },
+  {
+   "start": 336.77,
+   "end": 341.33,
+   "speaker": "Mooly",
+   "text": "他如果看到產品上的一些功能或什麼有問題的時候，"
+  },
+  {
+   "start": 341.33,
+   "end": 342.89,
+   "speaker": "Mooly",
+   "text": "他其實可以去反應，"
+  },
+  {
+   "start": 342.89,
+   "end": 344.29,
+   "speaker": "Mooly",
+   "text": "可以跟 PM 去詢問、"
+  },
+  {
+   "start": 344.29,
+   "end": 345.27,
+   "speaker": "Mooly",
+   "text": "去討論的，"
+  },
+  {
+   "start": 345.27,
+   "end": 351.15,
+   "speaker": "Mooly",
+   "text": "可能在討論的過程中，就會有一個更完整的東西出來。"
+  },
+  {
+   "start": 351.15,
+   "end": 352.69,
+   "speaker": "Mooly",
+   "text": "或甚至是，"
+  },
+  {
+   "start": 353.49,
+   "end": 357.67,
+   "speaker": "Mooly",
+   "text": "有一些產品，其實雖然是工程師，但自己可能也是 user 嘛，"
+  },
+  {
+   "start": 357.67,
+   "end": 361.33,
+   "speaker": "Mooly",
+   "text": "所以就會對那個產品有一些意見，有些問題可以討論。"
+  },
+  {
+   "start": 361.33,
+   "end": 366.27,
+   "speaker": "Mooly",
+   "text": "或甚至有些是，如果 PM 開的那個規格可能沒有這麼清楚的話，"
+  },
+  {
+   "start": 367.21,
+   "end": 372.27,
+   "speaker": "Mooly",
+   "text": "可能工程師可以跟 PM 討論之後，稍微幫他補充或什麼的。"
+  },
+  {
+   "start": 372.27,
+   "end": 375.17,
+   "speaker": "Mooly",
+   "text": "但這個我覺得也算是溝通的一環，是"
+  },
+  {
+   "start": 375.17,
+   "end": 378.63,
+   "speaker": "Mooly",
+   "text": "有些工程師，他可能以前習慣待的環境就是，"
+  },
+  {
+   "start": 379.09,
+   "end": 381.89,
+   "speaker": "Mooly",
+   "text": "你 PM 就是要把規格開到非常非常清楚，"
+  },
+  {
+   "start": 381.89,
+   "end": 383.89,
+   "speaker": "Mooly",
+   "text": "開到 100% 清楚，"
+  },
+  {
+   "start": 383.89,
+   "end": 387.05,
+   "speaker": "Mooly",
+   "text": "如果沒有清楚的話，我東西是不做的這樣。"
+  },
+  {
+   "start": 387.59,
+   "end": 389.77,
+   "speaker": "Mooly",
+   "text": "就可能有些公司的規則是這樣。"
+  },
+  {
+   "start": 389.77,
+   "end": 391.19,
+   "speaker": "Mooly",
+   "text": "那老實說，"
+  },
+  {
+   "start": 391.19,
+   "end": 393.47,
+   "speaker": "Mooly",
+   "text": "如果你完全沒有任何彈性的話，"
+  },
+  {
+   "start": 393.47,
+   "end": 398.11,
+   "speaker": "Mooly",
+   "text": "它合作起來感覺就不是這麼的順暢嘛。"
+  },
+  {
+   "start": 398.11,
+   "end": 401.89,
+   "speaker": "Mooly",
+   "text": "不知道愷愷有沒有類似的經驗或是感受？"
+  },
+  {
+   "start": 406.24,
+   "end": 410.04,
+   "speaker": "Kalan",
+   "text": "的確會有這樣的情形，就是"
+  },
+  {
+   "start": 410.62,
+   "end": 412.98,
+   "speaker": "Kalan",
+   "text": "有時候我們要去釐清說，"
+  },
+  {
+   "start": 412.98,
+   "end": 414.96,
+   "speaker": "Kalan",
+   "text": "欸，這個需求它是一個"
+  },
+  {
+   "start": 415.56,
+   "end": 417.0,
+   "speaker": "Kalan",
+   "text": "假需求，還是"
+  },
+  {
+   "start": 417.6,
+   "end": 422.2,
+   "speaker": "Kalan",
+   "text": "它是真的值得被做，然後它是真的有很好地去達到目的。"
+  },
+  {
+   "start": 422.2,
+   "end": 426.98,
+   "speaker": "Kalan",
+   "text": "另外一點，當然也是比如說像瀑布流那個，在前期的時候已經"
+  },
+  {
+   "start": 428.0,
+   "end": 429.8,
+   "speaker": "Kalan",
+   "text": "規劃得很完整了，"
+  },
+  {
+   "start": 429.8,
+   "end": 436.04,
+   "speaker": "Kalan",
+   "text": "那這個時候，可能你到實作階段的時候，就真的按部就班把東西弄出來這樣子。"
+  },
+  {
+   "start": 436.76,
+   "end": 440.6,
+   "speaker": "Kalan",
+   "text": "只是我在這邊想要說的是，"
+  },
+  {
+   "start": 441.76,
+   "end": 444.42,
+   "speaker": "Kalan",
+   "text": "儘管是剛剛提到的"
+  },
+  {
+   "start": 444.42,
+   "end": 447.34,
+   "speaker": "Kalan",
+   "text": "規劃比較完整的那個階段，"
+  },
+  {
+   "start": 449.96,
+   "end": 452.26,
+   "speaker": "Kalan",
+   "text": "還是會發生需要溝通的情況。"
+  },
+  {
+   "start": 452.82,
+   "end": 455.46,
+   "speaker": "Kalan",
+   "text": "那他可能會有跨部門的溝通、"
+  },
+  {
+   "start": 455.46,
+   "end": 456.98,
+   "speaker": "Kalan",
+   "text": "跟上級的溝通、"
+  },
+  {
+   "start": 456.98,
+   "end": 459.24,
+   "speaker": "Kalan",
+   "text": "跟 PM 的溝通等等。"
+  },
+  {
+   "start": 461.62,
+   "end": 463.82,
+   "speaker": "Kalan",
+   "text": "所以我後來就在想一件事情，"
+  },
+  {
+   "start": 464.42,
+   "end": 468.92,
+   "speaker": "Kalan",
+   "text": "開發者不是常常都說，我就是不喜歡跟人"
+  },
+  {
+   "start": 469.56,
+   "end": 473.42,
+   "speaker": "Kalan",
+   "text": "合作，或者是跟人溝通，所以我才來當工程師。"
+  },
+  {
+   "start": 473.96,
+   "end": 474.48,
+   "speaker": "Kalan",
+   "text": "但是，"
+  },
+  {
+   "start": 474.86,
+   "end": 476.1,
+   "speaker": "Kalan",
+   "text": "欸，做一做你就會發現，"
+  },
+  {
+   "start": 476.98,
+   "end": 479.46,
+   "speaker": "Kalan",
+   "text": "如果你要一直往上爬的話，"
+  },
+  {
+   "start": 480.0,
+   "end": 484.9,
+   "speaker": "Kalan",
+   "text": "溝通，或者是與人一起協作這件事情，基本上是你沒有辦法避免的。"
+  },
+  {
+   "start": 484.9,
+   "end": 486.38,
+   "speaker": "Mooly",
+   "text": "沒錯，確實。"
+  },
+  {
+   "start": 488.22,
+   "end": 491.82,
+   "speaker": "Kalan",
+   "text": "除非你今天真的就決定你要一個人做到底，"
+  },
+  {
+   "start": 492.32,
+   "end": 494.42,
+   "speaker": "Kalan",
+   "text": "或許你可以考慮獨立開發，"
+  },
+  {
+   "start": 495.06,
+   "end": 501.46,
+   "speaker": "Mooly",
+   "text": "或是你可能是做研究的那種，感覺比較不太需要跟其他人溝通，"
+  },
+  {
+   "start": 502.0,
+   "end": 502.9,
+   "speaker": "Mooly",
+   "text": "專心在"
+  },
+  {
+   "start": 502.9,
+   "end": 506.28,
+   "speaker": "Mooly",
+   "text": "技術的某個地方的研究。然後理論上，"
+  },
+  {
+   "start": 506.8,
+   "end": 509.96,
+   "speaker": "Mooly",
+   "text": "通常會讓你專心做研究的公司，可能也只有比較大的公司，"
+  },
+  {
+   "start": 509.96,
+   "end": 519.8,
+   "speaker": "Mooly",
+   "text": "那可能會有一個 PM 或是 TPM，就是 technical PM，專門去幫你對外 handle 這些雜七雜八的事情，"
+  },
+  {
+   "start": 519.8,
+   "end": 522.92,
+   "speaker": "Mooly",
+   "text": "你就可以專心 focus 在你的技術上面做出研究。"
+  },
+  {
+   "start": 522.92,
+   "end": 526.76,
+   "speaker": "Mooly",
+   "text": "感覺在大公司，這種角色應該也是有的。"
+  },
+  {
+   "start": 527.62,
+   "end": 528.02,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 529.06,
+   "end": 530.76,
+   "speaker": "Kalan",
+   "text": "剛剛提到那個，"
+  },
+  {
+   "start": 531.56,
+   "end": 535.04,
+   "speaker": "Kalan",
+   "text": "就「把話說清楚」這一點，我還有一點想要補充的，就是"
+  },
+  {
+   "start": 536.76,
+   "end": 539.24,
+   "speaker": "Kalan",
+   "text": "分清楚事實跟觀點。"
+  },
+  {
+   "start": 541.46,
+   "end": 544.24,
+   "speaker": "Kalan",
+   "text": "這我覺得蠻重要的，原因是因為"
+  },
+  {
+   "start": 544.24,
+   "end": 550.22,
+   "speaker": "Kalan",
+   "text": "有時候我們溝通不清楚的原因，是因為我們會把這兩個東西混在一起。"
+  },
+  {
+   "start": 552.64,
+   "end": 554.88,
+   "speaker": "Kalan",
+   "text": "我舉個例子來講好了，"
+  },
+  {
+   "start": 556.0,
+   "end": 557.72,
+   "speaker": "Kalan",
+   "text": "有些事實它可能就，"
+  },
+  {
+   "start": 559.5,
+   "end": 559.94,
+   "speaker": "Kalan",
+   "text": "你知道，"
+  },
+  {
+   "start": 559.94,
+   "end": 562.24,
+   "speaker": "Kalan",
+   "text": "對方不知道。比如說，"
+  },
+  {
+   "start": 564.86,
+   "end": 566.32,
+   "speaker": "Kalan",
+   "text": "今天下雨了，"
+  },
+  {
+   "start": 566.32,
+   "end": 568.06,
+   "speaker": "Kalan",
+   "text": "這是一個事實；"
+  },
+  {
+   "start": 568.94,
+   "end": 570.52,
+   "speaker": "Kalan",
+   "text": "今天天氣不太好，"
+  },
+  {
+   "start": 570.52,
+   "end": 572.2,
+   "speaker": "Kalan",
+   "text": "那它可能就是一個觀點，"
+  },
+  {
+   "start": 572.2,
+   "end": 574.9,
+   "speaker": "Kalan",
+   "text": "因為可能有人覺得下雨他很喜歡，"
+  },
+  {
+   "start": 575.26,
+   "end": 577.2,
+   "speaker": "Kalan",
+   "text": "他覺得下雨是好天氣。"
+  },
+  {
+   "start": 578.08,
+   "end": 586.22,
+   "speaker": "Kalan",
+   "text": "這個就是有時候在溝通的時候可以去注意的點，就是你現在在講的東西是一個事實還是一個觀點，"
+  },
+  {
+   "start": 586.86,
+   "end": 589.0,
+   "speaker": "Kalan",
+   "text": "對方卡住的地方是"
+  },
+  {
+   "start": 589.0,
+   "end": 592.34,
+   "speaker": "Kalan",
+   "text": "他的觀點跟你不一樣，還是他的事實，"
+  },
+  {
+   "start": 592.34,
+   "end": 596.68,
+   "speaker": "Kalan",
+   "text": "就是他的知識理解跟你不一樣。"
+  },
+  {
+   "start": 596.68,
+   "end": 599.82,
+   "speaker": "Kalan",
+   "text": "假設是事實的話，那很簡單，就是把這個補起來；"
+  },
+  {
+   "start": 599.82,
+   "end": 601.48,
+   "speaker": "Kalan",
+   "text": "那假設是觀點的話，"
+  },
+  {
+   "start": 602.12,
+   "end": 604.12,
+   "speaker": "Kalan",
+   "text": "那其實就是有討論空間的地方。"
+  },
+  {
+   "start": 605.68,
+   "end": 608.82,
+   "speaker": "Kalan",
+   "text": "那我覺得這個是蠻實用的一點。"
+  },
+  {
+   "start": 610.1,
+   "end": 613.12,
+   "speaker": "Mooly",
+   "text": "那我也想再補充一個突然想到的。"
+  },
+  {
+   "start": 613.12,
+   "end": 615.44,
+   "speaker": "Mooly",
+   "text": "很多時候溝通的時候，我覺得有些人，"
+  },
+  {
+   "start": 615.94,
+   "end": 617.88,
+   "speaker": "Mooly",
+   "text": "跟我上次講的有點類似，"
+  },
+  {
+   "start": 617.88,
+   "end": 622.12,
+   "speaker": "Mooly",
+   "text": "就有些人是那種全有或全無的狀況，"
+  },
+  {
+   "start": 622.12,
+   "end": 623.02,
+   "speaker": "Mooly",
+   "text": "就對他來說，"
+  },
+  {
+   "start": 623.52,
+   "end": 625.88,
+   "speaker": "Mooly",
+   "text": "要嘛是全部都接受，"
+  },
+  {
+   "start": 625.88,
+   "end": 626.86,
+   "speaker": "Mooly",
+   "text": "不然就是全部都拒絕，"
+  },
+  {
+   "start": 627.28,
+   "end": 629.94,
+   "speaker": "Mooly",
+   "text": "就他沒有想要跟對方找到一個共識。"
+  },
+  {
+   "start": 629.94,
+   "end": 632.22,
+   "speaker": "Mooly",
+   "text": "因為畢竟很多需求，"
+  },
+  {
+   "start": 632.22,
+   "end": 636.54,
+   "speaker": "Mooly",
+   "text": "它其實是你可以分層次或是分階段來看的，"
+  },
+  {
+   "start": 636.54,
+   "end": 639.44,
+   "speaker": "Mooly",
+   "text": "你不一定要完全同意或是完全不同意，"
+  },
+  {
+   "start": 639.44,
+   "end": 641.6,
+   "speaker": "Mooly",
+   "text": "你可以有部分同意或部分不同意。"
+  },
+  {
+   "start": 641.6,
+   "end": 642.28,
+   "speaker": "Mooly",
+   "text": "舉例來說，"
+  },
+  {
+   "start": 642.84,
+   "end": 645.98,
+   "speaker": "Mooly",
+   "text": "假設可能 marketing 那邊說，"
+  },
+  {
+   "start": 645.98,
+   "end": 653.12,
+   "speaker": "Mooly",
+   "text": "他們要做一個活動，所以要在系統裡面多加一個功能，這樣他們才能應付這次的活動，"
+  },
+  {
+   "start": 653.12,
+   "end": 655.74,
+   "speaker": "Mooly",
+   "text": "比如說把推廣的 email 發出去等等。"
+  },
+  {
+   "start": 655.74,
+   "end": 657.26,
+   "speaker": "Mooly",
+   "text": "然後他就跟工程師講這個需求，"
+  },
+  {
+   "start": 657.26,
+   "end": 659.94,
+   "speaker": "Mooly",
+   "text": "工程師發現說，如果做這個需求的話，"
+  },
+  {
+   "start": 659.94,
+   "end": 662.56,
+   "speaker": "Mooly",
+   "text": "可能要花個兩三天，太久啊，"
+  },
+  {
+   "start": 662.56,
+   "end": 666.48,
+   "speaker": "Mooly",
+   "text": "然後你可能隔天就要或什麼，你可能需要加班把它弄啊。"
+  },
+  {
+   "start": 666.48,
+   "end": 671.76,
+   "speaker": "Mooly",
+   "text": "然後工程師主管就拒絕，說不行，這個不能做啊，這個你太晚提需求或什麼的。"
+  },
+  {
+   "start": 671.76,
+   "end": 674.44,
+   "speaker": "Mooly",
+   "text": "然後兩邊就會各有各的難處，"
+  },
+  {
+   "start": 674.44,
+   "end": 675.28,
+   "speaker": "Mooly",
+   "text": "整件事情就這樣"
+  },
+  {
+   "start": 675.28,
+   "end": 679.22,
+   "speaker": "Mooly",
+   "text": "不了了之，或是看誰的權力比較大就結束這樣。"
+  },
+  {
+   "start": 679.22,
+   "end": 686.24,
+   "speaker": "Mooly",
+   "text": "但其實假設他們有好好討論的話，其實搞不好可以得出一個結論是，"
+  },
+  {
+   "start": 686.76,
+   "end": 692.46,
+   "speaker": "Mooly",
+   "text": "對於行銷那邊，他想要的其實就只是這次活動把那個信件給發出去。"
+  },
+  {
+   "start": 693.12,
+   "end": 697.58,
+   "speaker": "Mooly",
+   "text": "工程師那邊可能也會同意說，其實站在公司的整體來看，"
+  },
+  {
+   "start": 697.58,
+   "end": 703.04,
+   "speaker": "Mooly",
+   "text": "因為我們有新的東西要上線，所以這件事情確實是重要的，所以他覺得是應該要做的。"
+  },
+  {
+   "start": 703.04,
+   "end": 705.24,
+   "speaker": "Mooly",
+   "text": "那如果兩邊都同意應該要做的話，"
+  },
+  {
+   "start": 705.24,
+   "end": 706.82,
+   "speaker": "Mooly",
+   "text": "就再來討論做法。"
+  },
+  {
+   "start": 707.22,
+   "end": 710.52,
+   "speaker": "Mooly",
+   "text": "對於行銷那邊，他可能會覺得說要做一個新功能，是因為"
+  },
+  {
+   "start": 710.52,
+   "end": 711.94,
+   "speaker": "Mooly",
+   "text": "以前都是這樣提嘛，"
+  },
+  {
+   "start": 711.94,
+   "end": 714.5,
+   "speaker": "Mooly",
+   "text": "你要做一個東西，就提一個新需求、做一個新功能。"
+  },
+  {
+   "start": 714.5,
+   "end": 716.56,
+   "speaker": "Mooly",
+   "text": "但事實上他們可能不太在意"
+  },
+  {
+   "start": 716.56,
+   "end": 725.0,
+   "speaker": "Mooly",
+   "text": "你們到底怎麼做這個功能，或是這個功能到底會不會持續地被改進、持續地被開發，他們關注的只有"
+  },
+  {
+   "start": 725.52,
+   "end": 728.32,
+   "speaker": "Mooly",
+   "text": "這一次需要把這東西給發出去這件事情。"
+  },
+  {
+   "start": 728.8,
+   "end": 732.48,
+   "speaker": "Mooly",
+   "text": "那如果 engineer 這邊能夠理解這件事情的話，"
+  },
+  {
+   "start": 732.48,
+   "end": 736.16,
+   "speaker": "Mooly",
+   "text": "他說不定就可以提出一個新的想法是，"
+  },
+  {
+   "start": 736.74,
+   "end": 740.08,
+   "speaker": "Mooly",
+   "text": "那既然你只是想要發這一個信件的話，"
+  },
+  {
+   "start": 740.08,
+   "end": 743.12,
+   "speaker": "Mooly",
+   "text": "那我就直接先手動幫你做掉，"
+  },
+  {
+   "start": 743.12,
+   "end": 747.42,
+   "speaker": "Mooly",
+   "text": "我就手動寫一些 code 或什麼，我就先不做進系統裡面，"
+  },
+  {
+   "start": 747.42,
+   "end": 750.46,
+   "speaker": "Mooly",
+   "text": "我用手動的方式先幫你把明天的信件給發掉。"
+  },
+  {
+   "start": 750.9,
+   "end": 753.52,
+   "speaker": "Mooly",
+   "text": "那這樣子可能兩邊的需求都可以滿足。"
+  },
+  {
+   "start": 753.52,
+   "end": 759.76,
+   "speaker": "Mooly",
+   "text": "對工程師來說，他不需要額外再為了這個東西花幾天開一個功能，然後又搞得自己那麼麻煩；"
+  },
+  {
+   "start": 759.76,
+   "end": 762.26,
+   "speaker": "Mooly",
+   "text": "對 marketing 那邊來說，他們又可以達成"
+  },
+  {
+   "start": 762.26,
+   "end": 763.38,
+   "speaker": "Mooly",
+   "text": "他們原本想要的目的。"
+  },
+  {
+   "start": 763.38,
+   "end": 766.54,
+   "speaker": "Mooly",
+   "text": "這個就是他們有在 same page 上面，"
+  },
+  {
+   "start": 766.54,
+   "end": 770.16,
+   "speaker": "Mooly",
+   "text": "他們彼此雙方都知道說，你今天就是要完成這個東西。"
+  },
+  {
+   "start": 770.16,
+   "end": 772.14,
+   "speaker": "Mooly",
+   "text": "那至於你的手段是什麼，"
+  },
+  {
+   "start": 772.14,
+   "end": 776.76,
+   "speaker": "Mooly",
+   "text": "這個可能是工程那邊來定的，不是你行銷那邊可以去參與的。"
+  },
+  {
+   "start": 776.76,
+   "end": 783.02,
+   "speaker": "Mooly",
+   "text": "所以我不需要去說，你想要我做一個新功能，我就一定要去做一個新功能，"
+  },
+  {
+   "start": 783.02,
+   "end": 784.94,
+   "speaker": "Mooly",
+   "text": "他們是可以討論的。"
+  },
+  {
+   "start": 784.94,
+   "end": 788.5,
+   "speaker": "Mooly",
+   "text": "那最後就會變成兩邊都相對比較滿意的一個狀況。"
+  },
+  {
+   "start": 788.5,
+   "end": 791.2,
+   "speaker": "Mooly",
+   "text": "這個是我覺得有些人溝通上可能會"
+  },
+  {
+   "start": 791.2,
+   "end": 794.52,
+   "speaker": "Mooly",
+   "text": "忽略的部分，他們覺得說如果對方提了那個，"
+  },
+  {
+   "start": 794.52,
+   "end": 797.1,
+   "speaker": "Mooly",
+   "text": "那我要嘛就全部做到，要嘛就全部沒做到，"
+  },
+  {
+   "start": 797.1,
+   "end": 798.78,
+   "speaker": "Mooly",
+   "text": "沒有討論空間。"
+  },
+  {
+   "start": 798.78,
+   "end": 803.8,
+   "speaker": "Mooly",
+   "text": "但其實是有很多地方你可以部分同意或部分不同意的。"
+  },
+  {
+   "start": 805.58,
+   "end": 806.38,
+   "speaker": "Kalan",
+   "text": "是沒錯。"
+  },
+  {
+   "start": 806.78,
+   "end": 808.04,
+   "speaker": "Kalan",
+   "text": "我剛剛想到那個，"
+  },
+  {
+   "start": 808.9,
+   "end": 810.48,
+   "speaker": "Kalan",
+   "text": "這就是所謂的二元論。"
+  },
+  {
+   "start": 810.48,
+   "end": 814.14,
+   "speaker": "Kalan",
+   "text": "那會不會其實這也是一個原因，"
+  },
+  {
+   "start": 814.14,
+   "end": 816.94,
+   "speaker": "Kalan",
+   "text": "就是因為工程師都跟 0 跟 1 打交道？"
+  },
+  {
+   "start": 816.94,
+   "end": 817.5,
+   "speaker": "Mooly",
+   "text": "很有可能。"
+  },
+  {
+   "start": 819.1,
+   "end": 819.5,
+   "speaker": "Kalan",
+   "text": "好啦，"
+  },
+  {
+   "start": 822.58,
+   "end": 823.46,
+   "speaker": "Kalan",
+   "text": "開玩笑的。"
+  },
+  {
+   "start": 824.06,
+   "end": 826.76,
+   "speaker": "Kalan",
+   "text": "Mooly 我覺得提到一個蠻重要的一點，就是"
+  },
+  {
+   "start": 827.54,
+   "end": 831.42,
+   "speaker": "Kalan",
+   "text": "好啦，我們也是一樣，就是在一個正常的職場環境下，我們應該要預設"
+  },
+  {
+   "start": 832.0,
+   "end": 835.52,
+   "speaker": "Kalan",
+   "text": "我們今天提出的某個東西都是為了達到一個目標，"
+  },
+  {
+   "start": 836.28,
+   "end": 840.12,
+   "speaker": "Kalan",
+   "text": "那我們不太應該預設說對方只是想要搞你。"
+  },
+  {
+   "start": 841.1,
+   "end": 841.5,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 843.62,
+   "end": 845.58,
+   "speaker": "Kalan",
+   "text": "好，那這時候我們就有比較"
+  },
+  {
+   "start": 845.58,
+   "end": 849.36,
+   "speaker": "Kalan",
+   "text": "多的同理心，可以一起去把一件事情給做好，"
+  },
+  {
+   "start": 852.28,
+   "end": 855.82,
+   "speaker": "Kalan",
+   "text": "大概是說清楚這件事情。"
+  },
+  {
+   "start": 856.23,
+   "end": 860.02,
+   "speaker": "Kalan",
+   "text": "好，那再來我想要談的一點是，"
+  },
+  {
+   "start": 860.8,
+   "end": 867.3,
+   "speaker": "Kalan",
+   "text": "其實上禮拜我覺得我們好像講的比較多是那種屬於上對下的一些概念，"
+  },
+  {
+   "start": 868.18,
+   "end": 869.88,
+   "speaker": "Kalan",
+   "text": "因為那時候有講到說"
+  },
+  {
+   "start": 870.47,
+   "end": 873.9,
+   "speaker": "Kalan",
+   "text": "你要怎麼去溝通。"
+  },
+  {
+   "start": 873.9,
+   "end": 879.72,
+   "speaker": "Kalan",
+   "text": "那我覺得就是，我有提到一個蠻重要的點，就是所謂的聆聽。"
+  },
+  {
+   "start": 879.72,
+   "end": 890.92,
+   "speaker": "Kalan",
+   "text": "那聆聽這件事情好像比較多會發生在上對下的階級或者是職位，"
+  },
+  {
+   "start": 891.7,
+   "end": 895.02,
+   "speaker": "Kalan",
+   "text": "但我想要反過來想一下，"
+  },
+  {
+   "start": 896.3,
+   "end": 898.1,
+   "speaker": "Kalan",
+   "text": "下對上的溝通"
+  },
+  {
+   "start": 898.74,
+   "end": 900.96,
+   "speaker": "Kalan",
+   "text": "應該會是怎樣做會比較好，"
+  },
+  {
+   "start": 901.5,
+   "end": 906.16,
+   "speaker": "Kalan",
+   "text": "或是它跟我們上禮拜提的那個方向有沒有什麼差別。"
+  },
+  {
+   "start": 907.4,
+   "end": 912.92,
+   "speaker": "Mooly",
+   "text": "我記得這個有個專有名詞，叫向上管理。"
+  },
+  {
+   "start": 913.74,
+   "end": 915.06,
+   "speaker": "Kalan",
+   "text": "喔，對，向上管理。"
+  },
+  {
+   "start": 915.06,
+   "end": 919.14,
+   "speaker": "Mooly",
+   "text": "就是一開始大家的溝通都是討論說，我要怎麼跟我的同事溝通，"
+  },
+  {
+   "start": 919.14,
+   "end": 920.7,
+   "speaker": "Mooly",
+   "text": "我怎麼跟我的下屬溝通。"
+  },
+  {
+   "start": 920.7,
+   "end": 922.32,
+   "speaker": "Mooly",
+   "text": "後來大家慢慢注意到說，"
+  },
+  {
+   "start": 922.32,
+   "end": 928.32,
+   "speaker": "Mooly",
+   "text": "原來其實向上管理，就是跟你的主管好好溝通，也是你自己需要去做的一件事情。"
+  },
+  {
+   "start": 928.78,
+   "end": 929.66,
+   "speaker": "Mooly",
+   "text": "那比如說，"
+  },
+  {
+   "start": 929.66,
+   "end": 931.24,
+   "speaker": "Mooly",
+   "text": "是我的話其實，"
+  },
+  {
+   "start": 932.08,
+   "end": 936.26,
+   "speaker": "Mooly",
+   "text": "如果跟上面溝通，第一個最重要的就是你要知道他的需求到底是什麼，"
+  },
+  {
+   "start": 937.3,
+   "end": 941.4,
+   "speaker": "Mooly",
+   "text": "他的核心的那個目的是要什麼。比如他可能想要"
+  },
+  {
+   "start": 944.08,
+   "end": 951.26,
+   "speaker": "Mooly",
+   "text": "整個團隊的工作氣氛比較好，或是說我想要我們很有那種研究的氛圍，"
+  },
+  {
+   "start": 951.26,
+   "end": 953.0,
+   "speaker": "Mooly",
+   "text": "或是說我想要我們東西做得比較快。"
+  },
+  {
+   "start": 954.18,
+   "end": 957.32,
+   "speaker": "Mooly",
+   "text": "如果他是主管的話，可能會有一個比較明確的方向，"
+  },
+  {
+   "start": 957.32,
+   "end": 958.64,
+   "speaker": "Mooly",
+   "text": "他可能不一定會有細節，"
+  },
+  {
+   "start": 958.64,
+   "end": 960.94,
+   "speaker": "Mooly",
+   "text": "因為細節是你必須要去規劃的。"
+  },
+  {
+   "start": 960.94,
+   "end": 961.96,
+   "speaker": "Mooly",
+   "text": "大家可能會有一些，"
+  },
+  {
+   "start": 962.38,
+   "end": 964.08,
+   "speaker": "Mooly",
+   "text": "通常是大方向的一些東西，"
+  },
+  {
+   "start": 964.08,
+   "end": 965.34,
+   "speaker": "Mooly",
+   "text": "他是看一些大的，"
+  },
+  {
+   "start": 965.84,
+   "end": 968.5,
+   "speaker": "Mooly",
+   "text": "所以你會需要知道那些大的東西是什麼。"
+  },
+  {
+   "start": 969.14,
+   "end": 971.86,
+   "speaker": "Mooly",
+   "text": "但我講的這個比較像是，"
+  },
+  {
+   "start": 972.36,
+   "end": 975.08,
+   "speaker": "Mooly",
+   "text": "我們假設我們現在是一個小主管的角色，"
+  },
+  {
+   "start": 975.08,
+   "end": 976.18,
+   "speaker": "Mooly",
+   "text": "你有下面可以溝通，"
+  },
+  {
+   "start": 976.18,
+   "end": 977.38,
+   "speaker": "Mooly",
+   "text": "你有上面需要溝通，"
+  },
+  {
+   "start": 977.38,
+   "end": 978.8,
+   "speaker": "Mooly",
+   "text": "你是夾在中間的那個。"
+  },
+  {
+   "start": 979.28,
+   "end": 983.0,
+   "speaker": "Mooly",
+   "text": "這個也是有些人進入職場三五年之後會碰到的一個狀況，"
+  },
+  {
+   "start": 983.0,
+   "end": 986.62,
+   "speaker": "Mooly",
+   "text": "他變成一個夾在中間的角色，不上不下的。"
+  },
+  {
+   "start": 986.62,
+   "end": 988.48,
+   "speaker": "Mooly",
+   "text": "這個時候你就同時要向上"
+  },
+  {
+   "start": 988.48,
+   "end": 990.68,
+   "speaker": "Mooly",
+   "text": "去知道說上面想要什麼東西，"
+  },
+  {
+   "start": 990.68,
+   "end": 995.66,
+   "speaker": "Mooly",
+   "text": "你要把比較細節的東西規劃出來，然後向下讓他們去做事。"
+  },
+  {
+   "start": 995.66,
+   "end": 1001.68,
+   "speaker": "Mooly",
+   "text": "這時候你可能就需要從你主管那邊知道說，他可以給你多少的權力，"
+  },
+  {
+   "start": 1001.68,
+   "end": 1003.5,
+   "speaker": "Mooly",
+   "text": "或是給你多少的資源，"
+  },
+  {
+   "start": 1003.5,
+   "end": 1005.84,
+   "speaker": "Mooly",
+   "text": "他可以到什麼程度。比如說"
+  },
+  {
+   "start": 1006.44,
+   "end": 1011.92,
+   "speaker": "Mooly",
+   "text": "如果真的缺人的時候能不能加人啊？加人可以加幾個啊？resource 的調度怎麼樣？"
+  },
+  {
+   "start": 1011.92,
+   "end": 1013.14,
+   "speaker": "Mooly",
+   "text": "或是說，"
+  },
+  {
+   "start": 1013.76,
+   "end": 1015.86,
+   "speaker": "Mooly",
+   "text": "公司最近、未來的一些方向是什麼，"
+  },
+  {
+   "start": 1015.86,
+   "end": 1017.64,
+   "speaker": "Mooly",
+   "text": "你好可以提早應付。"
+  },
+  {
+   "start": 1017.64,
+   "end": 1026.02,
+   "speaker": "Mooly",
+   "text": "我覺得這些大方向的東西，是比較需要從上面那邊得到的一些必要的資訊。"
+  },
+  {
+   "start": 1027.36,
+   "end": 1036.14,
+   "speaker": "Kalan",
+   "text": "剛剛提到的有點像是做同步資訊這件事情，還有"
+  },
+  {
+   "start": 1036.84,
+   "end": 1043.72,
+   "speaker": "Kalan",
+   "text": "我剛剛聽到的，還有像是理解上面的需求，和可能他的風格是怎樣子。"
+  },
+  {
+   "start": 1043.72,
+   "end": 1046.22,
+   "speaker": "Kalan",
+   "text": "那我覺得還有一個蠻重要的一點是，"
+  },
+  {
+   "start": 1047.32,
+   "end": 1048.98,
+   "speaker": "Kalan",
+   "text": "不要只丟問題，"
+  },
+  {
+   "start": 1048.98,
+   "end": 1053.32,
+   "speaker": "Kalan",
+   "text": "也可以順便去提供一些你的想法跟解決方案。"
+  },
+  {
+   "start": 1054.72,
+   "end": 1055.28,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1056.1,
+   "end": 1057.42,
+   "speaker": "Kalan",
+   "text": "日文裡面有一個詞，"
+  },
+  {
+   "start": 1057.42,
+   "end": 1058.48,
+   "speaker": "Kalan",
+   "text": "我覺得還不錯，"
+  },
+  {
+   "start": 1059.12,
+   "end": 1059.96,
+   "speaker": "Kalan",
+   "text": "報連相，"
+  },
+  {
+   "start": 1061.18,
+   "end": 1062.12,
+   "speaker": "Kalan",
+   "text": "報告，"
+  },
+  {
+   "start": 1062.12,
+   "end": 1064.52,
+   "speaker": "Kalan",
+   "text": "然後聯絡跟相談。"
+  },
+  {
+   "start": 1064.52,
+   "end": 1066.3,
+   "speaker": "Mooly",
+   "text": "喔，有，我有聽過。"
+  },
+  {
+   "start": 1066.92,
+   "end": 1067.2,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1067.76,
+   "end": 1068.9,
+   "speaker": "Kalan",
+   "text": "那這三件事情，"
+  },
+  {
+   "start": 1068.9,
+   "end": 1071.24,
+   "speaker": "Kalan",
+   "text": "我覺得大家可以考慮一下，"
+  },
+  {
+   "start": 1071.24,
+   "end": 1072.06,
+   "speaker": "Kalan",
+   "text": "可以做做看。"
+  },
+  {
+   "start": 1072.06,
+   "end": 1073.44,
+   "speaker": "Kalan",
+   "text": "但不是說叫你"
+  },
+  {
+   "start": 1073.44,
+   "end": 1076.66,
+   "speaker": "Kalan",
+   "text": "每次遇到事情就直接問問看，"
+  },
+  {
+   "start": 1077.24,
+   "end": 1078.2,
+   "speaker": "Kalan",
+   "text": "不是這個意思，"
+  },
+  {
+   "start": 1078.2,
+   "end": 1081.12,
+   "speaker": "Kalan",
+   "text": "而是你可以適時地去同步這些資訊這樣子。"
+  },
+  {
+   "start": 1082.18,
+   "end": 1083.6,
+   "speaker": "Kalan",
+   "text": "另外一個我覺得"
+  },
+  {
+   "start": 1084.38,
+   "end": 1086.36,
+   "speaker": "Kalan",
+   "text": "也可以試試看，"
+  },
+  {
+   "start": 1087.24,
+   "end": 1089.28,
+   "speaker": "Kalan",
+   "text": "就是你在公司裡面你有主管，"
+  },
+  {
+   "start": 1089.28,
+   "end": 1093.64,
+   "speaker": "Kalan",
+   "text": "這樣的情況下你應該會有一些定期的 one on one，"
+  },
+  {
+   "start": 1095.4,
+   "end": 1096.22,
+   "speaker": "Kalan",
+   "text": "一對一。"
+  },
+  {
+   "start": 1096.22,
+   "end": 1098.28,
+   "speaker": "Kalan",
+   "text": "那你可以在那個時間，"
+  },
+  {
+   "start": 1099.46,
+   "end": 1102.84,
+   "speaker": "Kalan",
+   "text": "順便把你想要做到的目標，"
+  },
+  {
+   "start": 1104.98,
+   "end": 1107.44,
+   "speaker": "Kalan",
+   "text": "跟你工作上遇到的問題，一起"
+  },
+  {
+   "start": 1108.74,
+   "end": 1110.28,
+   "speaker": "Kalan",
+   "text": "跟主管一起討論，"
+  },
+  {
+   "start": 1110.28,
+   "end": 1114.74,
+   "speaker": "Kalan",
+   "text": "而不是被動地去等主管跟你問這樣子，"
+  },
+  {
+   "start": 1114.74,
+   "end": 1116.24,
+   "speaker": "Kalan",
+   "text": "或者是跟你聊這樣。"
+  },
+  {
+   "start": 1116.68,
+   "end": 1123.62,
+   "speaker": "Kalan",
+   "text": "因為有時候主管他也不一定非常知道你現在卡關的地方是在哪裡，"
+  },
+  {
+   "start": 1123.62,
+   "end": 1126.8,
+   "speaker": "Kalan",
+   "text": "或者是他認為的跟你認為的不一樣這樣子。"
+  },
+  {
+   "start": 1130.32,
+   "end": 1132.78,
+   "speaker": "Kalan",
+   "text": "好，所以向上管理的本質，"
+  },
+  {
+   "start": 1134.36,
+   "end": 1136.22,
+   "speaker": "Kalan",
+   "text": "就是更主動啊，"
+  },
+  {
+   "start": 1136.22,
+   "end": 1138.72,
+   "speaker": "Kalan",
+   "text": "跟你的主管一起協作，"
+  },
+  {
+   "start": 1139.78,
+   "end": 1141.9,
+   "speaker": "Kalan",
+   "text": "還有剛剛提到的，"
+  },
+  {
+   "start": 1142.62,
+   "end": 1147.98,
+   "speaker": "Kalan",
+   "text": "去理解，"
+  },
+  {
+   "start": 1147.98,
+   "end": 1154.3,
+   "speaker": "Kalan",
+   "text": "你的主管現在正在朝向的方向是哪裡，"
+  },
+  {
+   "start": 1155.14,
+   "end": 1156.3,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1157.24,
+   "end": 1157.72,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1158.92,
+   "end": 1162.1,
+   "speaker": "Kalan",
+   "text": "那我覺得下一個可以來聊聊影響力，"
+  },
+  {
+   "start": 1163.66,
+   "end": 1167.26,
+   "speaker": "Kalan",
+   "text": "影響力也是在職場上蠻重要的一件事情。"
+  },
+  {
+   "start": 1170.36,
+   "end": 1170.84,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1175.28,
+   "end": 1176.5,
+   "speaker": "Kalan",
+   "text": "什麼是影響力？"
+  },
+  {
+   "start": 1178.9,
+   "end": 1187.22,
+   "speaker": "Mooly",
+   "text": "我覺得影響力是你從個人變成團隊的一個過程。"
+  },
+  {
+   "start": 1187.84,
+   "end": 1192.22,
+   "speaker": "Mooly",
+   "text": "之所以會有影響力，代表說你一定需要影響什麼東西吧，"
+  },
+  {
+   "start": 1192.22,
+   "end": 1194.78,
+   "speaker": "Mooly",
+   "text": "你才會有這個影響力出現。"
+  },
+  {
+   "start": 1195.18,
+   "end": 1198.66,
+   "speaker": "Mooly",
+   "text": "比如說整個團隊或整個社會只有你一個人的話，"
+  },
+  {
+   "start": 1198.66,
+   "end": 1200.68,
+   "speaker": "Mooly",
+   "text": "其實根本不需要影響力這個東西，"
+  },
+  {
+   "start": 1200.68,
+   "end": 1205.06,
+   "speaker": "Mooly",
+   "text": "所以影響力一定是影響他人，你才會有影響力這個東西。"
+  },
+  {
+   "start": 1205.06,
+   "end": 1208.46,
+   "speaker": "Mooly",
+   "text": "那在工作上，這個他人通常就是你的同事，"
+  },
+  {
+   "start": 1208.46,
+   "end": 1209.62,
+   "speaker": "Mooly",
+   "text": "比如說可能幾個同事，"
+  },
+  {
+   "start": 1209.62,
+   "end": 1211.68,
+   "speaker": "Mooly",
+   "text": "那你更放大一點，其實就是整個團隊，"
+  },
+  {
+   "start": 1211.68,
+   "end": 1213.12,
+   "speaker": "Mooly",
+   "text": "你再大一點就是整個公司，"
+  },
+  {
+   "start": 1213.12,
+   "end": 1213.7,
+   "speaker": "Mooly",
+   "text": "對吧？"
+  },
+  {
+   "start": 1213.7,
+   "end": 1215.5,
+   "speaker": "Mooly",
+   "text": "所以這個影響力就是，"
+  },
+  {
+   "start": 1215.5,
+   "end": 1219.02,
+   "speaker": "Mooly",
+   "text": "你做的事情或是你做事的方式，"
+  },
+  {
+   "start": 1219.66,
+   "end": 1221.14,
+   "speaker": "Mooly",
+   "text": "除了你自己之外，"
+  },
+  {
+   "start": 1221.14,
+   "end": 1228.66,
+   "speaker": "Mooly",
+   "text": "你還能夠怎麼樣去對團隊或是對公司造成整體的一個好的影響。"
+  },
+  {
+   "start": 1231.38,
+   "end": 1233.6,
+   "speaker": "Kalan",
+   "text": "把它概括一點來講就是，"
+  },
+  {
+   "start": 1234.9,
+   "end": 1235.9,
+   "speaker": "Kalan",
+   "text": "能⋯⋯"
+  },
+  {
+   "start": 1239.3,
+   "end": 1242.46,
+   "speaker": "Kalan",
+   "text": "能對他人或者是做事，"
+  },
+  {
+   "start": 1242.46,
+   "end": 1245.16,
+   "speaker": "Kalan",
+   "text": "或者是專案產生一些效果或改變。"
+  },
+  {
+   "start": 1247.64,
+   "end": 1250.92,
+   "speaker": "Mooly",
+   "text": "或是如果換一種方式講的話，"
+  },
+  {
+   "start": 1252.24,
+   "end": 1256.28,
+   "speaker": "Mooly",
+   "text": "我覺得你能夠發揮影響力，通常就是你有把團隊這件事情放在心中，"
+  },
+  {
+   "start": 1256.78,
+   "end": 1260.38,
+   "speaker": "Mooly",
+   "text": "你就會自然而然地有些影響力出現。"
+  },
+  {
+   "start": 1260.38,
+   "end": 1268.98,
+   "speaker": "Mooly",
+   "text": "講一個好了，比如說那種體育賽事，我覺得也是蠻需要影響力的一個東西，尤其是比如說隊長，"
+  },
+  {
+   "start": 1269.52,
+   "end": 1274.46,
+   "speaker": "Mooly",
+   "text": "對吧？就可能隊長會有一些信心喊話或是什麼，帶給團隊一些凝聚力，"
+  },
+  {
+   "start": 1274.46,
+   "end": 1276.88,
+   "speaker": "Mooly",
+   "text": "讓大家覺得自己都是團隊的一份子。"
+  },
+  {
+   "start": 1276.88,
+   "end": 1280.44,
+   "speaker": "Mooly",
+   "text": "我覺得像這個就是影響力的一個展現，"
+  },
+  {
+   "start": 1280.44,
+   "end": 1286.28,
+   "speaker": "Mooly",
+   "text": "透過某些方式或是某些東西去影響到整個團隊。"
+  },
+  {
+   "start": 1286.28,
+   "end": 1296.26,
+   "speaker": "Mooly",
+   "text": "我覺得用這種體育的角度來看，說不定這個影響力的那個感受或是那個定義會更明確一點，"
+  },
+  {
+   "start": 1296.26,
+   "end": 1298.1,
+   "speaker": "Mooly",
+   "text": "你會更有一個畫面在腦中，是"
+  },
+  {
+   "start": 1298.66,
+   "end": 1302.72,
+   "speaker": "Mooly",
+   "text": "原來就是像隊長帶著隊員那樣子的那種感覺，"
+  },
+  {
+   "start": 1302.72,
+   "end": 1303.88,
+   "speaker": "Mooly",
+   "text": "我自己是這樣覺得。"
+  },
+  {
+   "start": 1307.96,
+   "end": 1312.5,
+   "speaker": "Kalan",
+   "text": "好，那我們就以這個情境來討論好了。"
+  },
+  {
+   "start": 1312.5,
+   "end": 1317.44,
+   "speaker": "Kalan",
+   "text": "假設在一個球隊當中有一個非常讚的隊長，"
+  },
+  {
+   "start": 1318.4,
+   "end": 1326.12,
+   "speaker": "Kalan",
+   "text": "如果我們今天把它套用到開發這個領域的話，"
+  },
+  {
+   "start": 1327.42,
+   "end": 1330.4,
+   "speaker": "Kalan",
+   "text": "你覺得這個隊長應該會有怎樣的特質？"
+  },
+  {
+   "start": 1331.9,
+   "end": 1333.5,
+   "speaker": "Mooly",
+   "text": "第一個就是我剛剛講的嘛，"
+  },
+  {
+   "start": 1333.5,
+   "end": 1339.34,
+   "speaker": "Mooly",
+   "text": "有把團隊放在心中，這個是我覺得很重要的一個。"
+  },
+  {
+   "start": 1340.32,
+   "end": 1342.56,
+   "speaker": "Kalan",
+   "text": "有把團隊放在心中，"
+  },
+  {
+   "start": 1342.56,
+   "end": 1345.4,
+   "speaker": "Mooly",
+   "text": "舉個例子好了，比如說，"
+  },
+  {
+   "start": 1345.98,
+   "end": 1347.14,
+   "speaker": "Mooly",
+   "text": "因為整個團隊，"
+  },
+  {
+   "start": 1347.63,
+   "end": 1349.52,
+   "speaker": "Mooly",
+   "text": "既然會叫團隊，一定是有多個人，"
+  },
+  {
+   "start": 1350.18,
+   "end": 1355.1,
+   "speaker": "Mooly",
+   "text": "那多個人很明顯，你的資訊不同步的話，就會造成有些狀況，"
+  },
+  {
+   "start": 1355.84,
+   "end": 1357.82,
+   "speaker": "Mooly",
+   "text": "大家的理解不太一致。比如說，"
+  },
+  {
+   "start": 1357.82,
+   "end": 1360.86,
+   "speaker": "Mooly",
+   "text": "假設今天一個球隊，你下禮拜要比賽，"
+  },
+  {
+   "start": 1360.86,
+   "end": 1362.82,
+   "speaker": "Mooly",
+   "text": "可能隊長或什麼沒有跟其他人講，"
+  },
+  {
+   "start": 1362.82,
+   "end": 1366.28,
+   "speaker": "Mooly",
+   "text": "那其他人就不知道要比賽，這個就會有問題出現。"
+  },
+  {
+   "start": 1366.28,
+   "end": 1376.68,
+   "speaker": "Mooly",
+   "text": "或是說，甚至不是隊長也可以，比如說你某一個隊員，可能剛好知道，或是誰來找你講一些話，說你們下禮拜要幹嘛幹嘛，然後你忘了跟其他人講，"
+  },
+  {
+   "start": 1376.68,
+   "end": 1380.36,
+   "speaker": "Mooly",
+   "text": "那他是不是對整個團隊來說，他就不同步了？"
+  },
+  {
+   "start": 1380.36,
+   "end": 1385.84,
+   "speaker": "Mooly",
+   "text": "就是大家對某件事情的理解就不一致，像這個就很明顯是對一個團隊不好的事情。"
+  },
+  {
+   "start": 1385.84,
+   "end": 1390.42,
+   "speaker": "Mooly",
+   "text": "那把這個東西放在職場上，它其實就是你今天做某個需求，"
+  },
+  {
+   "start": 1390.42,
+   "end": 1392.38,
+   "speaker": "Mooly",
+   "text": "你可能跟 PM"
+  },
+  {
+   "start": 1392.38,
+   "end": 1396.28,
+   "speaker": "Mooly",
+   "text": "去溝通，或是跟需求方直接去溝通，"
+  },
+  {
+   "start": 1396.28,
+   "end": 1398.18,
+   "speaker": "Mooly",
+   "text": "溝通完之後，你們可能得出一個結論，"
+  },
+  {
+   "start": 1398.18,
+   "end": 1400.7,
+   "speaker": "Mooly",
+   "text": "你們兩個知道這個結論，但是其他人不知道。"
+  },
+  {
+   "start": 1401.06,
+   "end": 1405.12,
+   "speaker": "Mooly",
+   "text": "其他人可能在你東西最後做好的時候或什麼，"
+  },
+  {
+   "start": 1405.12,
+   "end": 1409.5,
+   "speaker": "Mooly",
+   "text": "他們才發現，怎麼跟一開始開會討論的不一樣了？是發生什麼事情？"
+  },
+  {
+   "start": 1409.5,
+   "end": 1411.2,
+   "speaker": "Mooly",
+   "text": "他們就會問，他們就不知道，"
+  },
+  {
+   "start": 1411.2,
+   "end": 1412.98,
+   "speaker": "Mooly",
+   "text": "喔，原來是你們溝通過的結果。"
+  },
+  {
+   "start": 1412.98,
+   "end": 1415.84,
+   "speaker": "Mooly",
+   "text": "所以假設你有把團隊這件事情放在心中的話，"
+  },
+  {
+   "start": 1415.84,
+   "end": 1420.74,
+   "speaker": "Mooly",
+   "text": "你就會在溝通完之後，至少在群組裡面，你可能發個結論說，"
+  },
+  {
+   "start": 1420.74,
+   "end": 1422.66,
+   "speaker": "Mooly",
+   "text": "喔，我們已經討論過後，然後怎樣怎樣，"
+  },
+  {
+   "start": 1422.66,
+   "end": 1426.9,
+   "speaker": "Mooly",
+   "text": "就是讓大家知道，讓大家的資訊是對的、是一致的。"
+  },
+  {
+   "start": 1426.9,
+   "end": 1433.0,
+   "speaker": "Mooly",
+   "text": "這件事情是我覺得在影響力或在團隊上蠻重要的一件事。"
+  },
+  {
+   "start": 1435.12,
+   "end": 1439.3,
+   "speaker": "Kalan",
+   "text": "把團隊放在心上，我覺得這個的確蠻重要的。"
+  },
+  {
+   "start": 1439.3,
+   "end": 1444.78,
+   "speaker": "Kalan",
+   "text": "我剛剛有想到一個蠻有趣的影響力的案例。"
+  },
+  {
+   "start": 1445.48,
+   "end": 1448.88,
+   "speaker": "Kalan",
+   "text": "Mooly，你有看那個《我獨自升級》嗎？"
+  },
+  {
+   "start": 1448.88,
+   "end": 1449.52,
+   "speaker": "Mooly",
+   "text": "有有有。"
+  },
+  {
+   "start": 1450.16,
+   "end": 1451.26,
+   "speaker": "Kalan",
+   "text": "那個主角，"
+  },
+  {
+   "start": 1451.92,
+   "end": 1454.08,
+   "speaker": "Kalan",
+   "text": "你覺得他的影響力很大嗎？"
+  },
+  {
+   "start": 1454.08,
+   "end": 1456.48,
+   "speaker": "Mooly",
+   "text": "主角的影響力很大嗎？"
+  },
+  {
+   "start": 1458.1,
+   "end": 1459.42,
+   "speaker": "Mooly",
+   "text": "我想一下喔。"
+  },
+  {
+   "start": 1459.42,
+   "end": 1461.74,
+   "speaker": "Mooly",
+   "text": "到最後是很大沒錯，"
+  },
+  {
+   "start": 1461.74,
+   "end": 1466.8,
+   "speaker": "Mooly",
+   "text": "但他就沒有什麼團隊溝通的感覺，對不對？"
+  },
+  {
+   "start": 1466.8,
+   "end": 1468.16,
+   "speaker": "Kalan",
+   "text": "喔，對。"
+  },
+  {
+   "start": 1468.16,
+   "end": 1470.58,
+   "speaker": "Kalan",
+   "text": "但我想講的是影響力這件事情，"
+  },
+  {
+   "start": 1470.58,
+   "end": 1475.22,
+   "speaker": "Kalan",
+   "text": "那這會不會也是影響力的一點？"
+  },
+  {
+   "start": 1475.84,
+   "end": 1476.32,
+   "speaker": "Mooly",
+   "text": "夠強。"
+  },
+  {
+   "start": 1476.32,
+   "end": 1476.82,
+   "speaker": "Kalan",
+   "text": "很強。"
+  },
+  {
+   "start": 1477.26,
+   "end": 1478.9,
+   "speaker": "Mooly",
+   "text": "你這樣講好像確實耶。"
+  },
+  {
+   "start": 1478.9,
+   "end": 1482.72,
+   "speaker": "Mooly",
+   "text": "你只要夠強的話，你的影響力自然就會出來，"
+  },
+  {
+   "start": 1482.72,
+   "end": 1485.06,
+   "speaker": "Mooly",
+   "text": "你甚至跟團隊也沒有關係。"
+  },
+  {
+   "start": 1485.06,
+   "end": 1487.02,
+   "speaker": "Mooly",
+   "text": "如果你一個人夠強的話，"
+  },
+  {
+   "start": 1487.68,
+   "end": 1489.44,
+   "speaker": "Mooly",
+   "text": "你就會有影響力在這裡。"
+  },
+  {
+   "start": 1491.28,
+   "end": 1491.8,
+   "speaker": "Kalan",
+   "text": "當然，"
+  },
+  {
+   "start": 1492.94,
+   "end": 1497.6,
+   "speaker": "Kalan",
+   "text": "他還有一些我覺得比較值得思考的地方是，"
+  },
+  {
+   "start": 1498.76,
+   "end": 1500.04,
+   "speaker": "Kalan",
+   "text": "他很強，"
+  },
+  {
+   "start": 1500.04,
+   "end": 1503.04,
+   "speaker": "Kalan",
+   "text": "但是他不是 asshole，"
+  },
+  {
+   "start": 1504.72,
+   "end": 1507.6,
+   "speaker": "Kalan",
+   "text": "他會願意去替人著想這樣子。"
+  },
+  {
+   "start": 1507.6,
+   "end": 1509.22,
+   "speaker": "Kalan",
+   "text": "那這樣的性格，"
+  },
+  {
+   "start": 1510.4,
+   "end": 1517.02,
+   "speaker": "Kalan",
+   "text": "其實再加上我們把它套到職場環境的話，那就是有足夠的專業能力好了，"
+  },
+  {
+   "start": 1517.84,
+   "end": 1522.68,
+   "speaker": "Kalan",
+   "text": "這兩件事情加起來，它就會是一個超級加分吧。"
+  },
+  {
+   "start": 1522.68,
+   "end": 1523.48,
+   "speaker": "Mooly",
+   "text": "確實，但，"
+  },
+  {
+   "start": 1523.48,
+   "end": 1530.64,
+   "speaker": "Mooly",
+   "text": "但我覺得用《我獨自升級》來舉例會讓我覺得有點小奇怪，是因為那個主角實在太強了，"
+  },
+  {
+   "start": 1530.64,
+   "end": 1533.58,
+   "speaker": "Mooly",
+   "text": "他強到他其實不需要其他人，"
+  },
+  {
+   "start": 1533.58,
+   "end": 1536.16,
+   "speaker": "Mooly",
+   "text": "他靠他自己一個人就可以把東西全部弄完。"
+  },
+  {
+   "start": 1537.22,
+   "end": 1540.34,
+   "speaker": "Mooly",
+   "text": "對，但我大概懂愷愷的意思。"
+  },
+  {
+   "start": 1540.34,
+   "end": 1541.6,
+   "speaker": "Kalan",
+   "text": "哈哈哈，是。"
+  },
+  {
+   "start": 1543.38,
+   "end": 1549.38,
+   "speaker": "Kalan",
+   "text": "那這個也是一個我覺得發揮影響力裡面蠻重要的一點啦。"
+  },
+  {
+   "start": 1549.38,
+   "end": 1553.2,
+   "speaker": "Kalan",
+   "text": "當然剛剛講的那個《我獨自升級》有點規格外啦，"
+  },
+  {
+   "start": 1553.2,
+   "end": 1555.54,
+   "speaker": "Kalan",
+   "text": "但我真的想要強調的是那個專業能力。"
+  },
+  {
+   "start": 1557.1,
+   "end": 1562.24,
+   "speaker": "Kalan",
+   "text": "那你的專業能力會是決定你影響力的一個基礎，"
+  },
+  {
+   "start": 1562.24,
+   "end": 1563.08,
+   "speaker": "Kalan",
+   "text": "但是，"
+  },
+  {
+   "start": 1564.44,
+   "end": 1567.18,
+   "speaker": "Kalan",
+   "text": "其實也可以發現說，有時候，"
+  },
+  {
+   "start": 1567.18,
+   "end": 1575.1,
+   "speaker": "Kalan",
+   "text": "或者是在很多情況下，不是你專業能力超強就好了，"
+  },
+  {
+   "start": 1576.14,
+   "end": 1580.44,
+   "speaker": "Kalan",
+   "text": "這件事情，因為有時候可能別人真的覺得你很強，但是，"
+  },
+  {
+   "start": 1581.8,
+   "end": 1588.1,
+   "speaker": "Kalan",
+   "text": "你可能就不願意去配合，或者是覺得自己做的事情，或者是"
+  },
+  {
+   "start": 1589.76,
+   "end": 1592.68,
+   "speaker": "Kalan",
+   "text": "講的事情、講的意見等等都是對的，"
+  },
+  {
+   "start": 1592.68,
+   "end": 1593.66,
+   "speaker": "Kalan",
+   "text": "其他人都是"
+  },
+  {
+   "start": 1594.44,
+   "end": 1595.06,
+   "speaker": "Kalan",
+   "text": "笨蛋，"
+  },
+  {
+   "start": 1595.62,
+   "end": 1596.42,
+   "speaker": "Mooly",
+   "text": "不好合作，"
+  },
+  {
+   "start": 1596.42,
+   "end": 1598.5,
+   "speaker": "Kalan",
+   "text": "那這樣子其實就是一個"
+  },
+  {
+   "start": 1598.5,
+   "end": 1601.46,
+   "speaker": "Kalan",
+   "text": "不太好的事情。"
+  },
+  {
+   "start": 1603.36,
+   "end": 1606.84,
+   "speaker": "Kalan",
+   "text": "那也會帶到"
+  },
+  {
+   "start": 1606.84,
+   "end": 1610.08,
+   "speaker": "Kalan",
+   "text": "Mooly 講的那個「把團隊放在心上」，"
+  },
+  {
+   "start": 1610.08,
+   "end": 1615.6,
+   "speaker": "Kalan",
+   "text": "那我覺得再延伸一點，就是有所謂的信任和合作關係，"
+  },
+  {
+   "start": 1616.36,
+   "end": 1619.24,
+   "speaker": "Kalan",
+   "text": "也就是說，你會主動去協助同事，"
+  },
+  {
+   "start": 1619.24,
+   "end": 1621.1,
+   "speaker": "Kalan",
+   "text": "然後分享資訊。"
+  },
+  {
+   "start": 1621.74,
+   "end": 1622.18,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 1622.86,
+   "end": 1624.2,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 1624.7,
+   "end": 1625.14,
+   "speaker": "Mooly",
+   "text": "嗯，"
+  },
+  {
+   "start": 1625.14,
+   "end": 1625.9,
+   "speaker": "Mooly",
+   "text": "確實。"
+  },
+  {
+   "start": 1625.9,
+   "end": 1627.1,
+   "speaker": "Mooly",
+   "text": "基本上，"
+  },
+  {
+   "start": 1627.1,
+   "end": 1629.72,
+   "speaker": "Mooly",
+   "text": "其實還是以團隊合作為前提，"
+  },
+  {
+   "start": 1629.72,
+   "end": 1632.98,
+   "speaker": "Mooly",
+   "text": "畢竟剛才講的，你就算個人能力再強，"
+  },
+  {
+   "start": 1633.42,
+   "end": 1639.38,
+   "speaker": "Mooly",
+   "text": "你在公司裡面沒辦法跟別人合作的話，其實也是不行的。"
+  },
+  {
+   "start": 1639.38,
+   "end": 1641.7,
+   "speaker": "Mooly",
+   "text": "除非你是《我獨自升級》，"
+  },
+  {
+   "start": 1641.7,
+   "end": 1644.02,
+   "speaker": "Mooly",
+   "text": "你一個人，不需要 PM、不需要設計，"
+  },
+  {
+   "start": 1644.02,
+   "end": 1647.76,
+   "speaker": "Mooly",
+   "text": "你一個人就可以把產品一條龍全部自己搞定，"
+  },
+  {
+   "start": 1647.76,
+   "end": 1648.96,
+   "speaker": "Mooly",
+   "text": "那就另當別論。"
+  },
+  {
+   "start": 1650.62,
+   "end": 1651.6,
+   "speaker": "Kalan",
+   "text": "另當別論。"
+  },
+  {
+   "start": 1651.6,
+   "end": 1652.46,
+   "speaker": "Kalan",
+   "text": "但我覺得，"
+  },
+  {
+   "start": 1653.18,
+   "end": 1657.8,
+   "speaker": "Kalan",
+   "text": "他其實如果真的可以自己全部做完等等什麼的，"
+  },
+  {
+   "start": 1658.8,
+   "end": 1662.56,
+   "speaker": "Kalan",
+   "text": "或許在某個層級來講，他也是一種影響力吧。"
+  },
+  {
+   "start": 1662.56,
+   "end": 1664.2,
+   "speaker": "Kalan",
+   "text": "別人看到他會覺得說："
+  },
+  {
+   "start": 1664.68,
+   "end": 1667.66,
+   "speaker": "Kalan",
+   "text": "「哇，他可以把事情都做好。」這樣子，"
+  },
+  {
+   "start": 1668.24,
+   "end": 1672.64,
+   "speaker": "Kalan",
+   "text": "那可能會間接地影響到別人去思考說，"
+  },
+  {
+   "start": 1674.12,
+   "end": 1677.54,
+   "speaker": "Kalan",
+   "text": "我應該要怎麼做才可以加強自己的能力這樣子。"
+  },
+  {
+   "start": 1677.54,
+   "end": 1678.52,
+   "speaker": "Mooly",
+   "text": "確實。"
+  },
+  {
+   "start": 1678.52,
+   "end": 1680.4,
+   "speaker": "Mooly",
+   "text": "那聽你這樣一講，"
+  },
+  {
+   "start": 1680.88,
+   "end": 1686.18,
+   "speaker": "Mooly",
+   "text": "反正影響力、impact 這個東西，確實通常取決於你的結果，"
+  },
+  {
+   "start": 1686.18,
+   "end": 1689.18,
+   "speaker": "Mooly",
+   "text": "你的結果可以造成多少影響力。"
+  },
+  {
+   "start": 1689.18,
+   "end": 1690.48,
+   "speaker": "Mooly",
+   "text": "那這個影響力，它可能"
+  },
+  {
+   "start": 1691.0,
+   "end": 1694.48,
+   "speaker": "Mooly",
+   "text": "你用客觀數字來看的話，它對公司來講可能是營收，"
+  },
+  {
+   "start": 1694.92,
+   "end": 1696.52,
+   "speaker": "Mooly",
+   "text": "你做出了一個什麼產品，"
+  },
+  {
+   "start": 1696.52,
+   "end": 1697.6,
+   "speaker": "Mooly",
+   "text": "或是一個什麼東西，"
+  },
+  {
+   "start": 1697.6,
+   "end": 1700.24,
+   "speaker": "Mooly",
+   "text": "為公司帶來一些新的營收，"
+  },
+  {
+   "start": 1700.84,
+   "end": 1704.32,
+   "speaker": "Mooly",
+   "text": "這個就很明顯是影響力的一個部分。"
+  },
+  {
+   "start": 1704.74,
+   "end": 1705.14,
+   "speaker": "Mooly",
+   "text": "但是，"
+  },
+  {
+   "start": 1705.7,
+   "end": 1707.74,
+   "speaker": "Mooly",
+   "text": "你一個人要做到這件事情可能會有點"
+  },
+  {
+   "start": 1707.74,
+   "end": 1708.66,
+   "speaker": "Mooly",
+   "text": "困難，"
+  },
+  {
+   "start": 1708.66,
+   "end": 1713.8,
+   "speaker": "Mooly",
+   "text": "因為你一個人可能沒有這麼多的能力獨自去搞定，所以你需要團隊。"
+  },
+  {
+   "start": 1714.52,
+   "end": 1717.82,
+   "speaker": "Mooly",
+   "text": "除非你一個人就可以做到，那你可能不需要團隊。"
+  },
+  {
+   "start": 1717.82,
+   "end": 1724.88,
+   "speaker": "Mooly",
+   "text": "如果你需要團隊的話，你就需要另外一種影響力，是你需要去帶著團隊，可以影響他們，讓他們願意跟你一起做這件事情，"
+  },
+  {
+   "start": 1725.4,
+   "end": 1728.2,
+   "speaker": "Mooly",
+   "text": "這個也是另一種影響力的部分。"
+  },
+  {
+   "start": 1734.13,
+   "end": 1736.81,
+   "speaker": "Kalan",
+   "text": "當然，專業能力是蠻重要的一點。"
+  },
+  {
+   "start": 1737.51,
+   "end": 1744.17,
+   "speaker": "Kalan",
+   "text": "我會覺得影響力這件事情，它跟偶像嘛，"
+  },
+  {
+   "start": 1744.59,
+   "end": 1748.95,
+   "speaker": "Kalan",
+   "text": "或者說所謂的 role model 是有關聯的。"
+  },
+  {
+   "start": 1749.55,
+   "end": 1751.65,
+   "speaker": "Kalan",
+   "text": "你可能在職場裡面，"
+  },
+  {
+   "start": 1753.55,
+   "end": 1755.53,
+   "speaker": "Kalan",
+   "text": "大家會想要成為你，"
+  },
+  {
+   "start": 1755.53,
+   "end": 1761.53,
+   "speaker": "Kalan",
+   "text": "或者是你有一些特質是值得對方欣賞的。"
+  },
+  {
+   "start": 1762.75,
+   "end": 1765.19,
+   "speaker": "Kalan",
+   "text": "其實就是有點像 role model 的感覺。"
+  },
+  {
+   "start": 1766.49,
+   "end": 1768.15,
+   "speaker": "Mooly",
+   "text": "確實有點像，"
+  },
+  {
+   "start": 1768.15,
+   "end": 1771.65,
+   "speaker": "Mooly",
+   "text": "你有些特質是別人會欣賞的，"
+  },
+  {
+   "start": 1771.65,
+   "end": 1774.11,
+   "speaker": "Mooly",
+   "text": "別人會想要的。"
+  },
+  {
+   "start": 1775.89,
+   "end": 1776.41,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1780.31,
+   "end": 1782.23,
+   "speaker": "Kalan",
+   "text": "那我們剛剛講了那麼多，"
+  },
+  {
+   "start": 1782.23,
+   "end": 1783.79,
+   "speaker": "Kalan",
+   "text": "那你覺得"
+  },
+  {
+   "start": 1785.51,
+   "end": 1788.07,
+   "speaker": "Kalan",
+   "text": "應該如何發揮你的影響力？"
+  },
+  {
+   "start": 1788.07,
+   "end": 1789.31,
+   "speaker": "Kalan",
+   "text": "就是我們剛剛有講到，"
+  },
+  {
+   "start": 1792.48,
+   "end": 1794.56,
+   "speaker": "Kalan",
+   "text": "影響力應該有一些特質吧，"
+  },
+  {
+   "start": 1794.56,
+   "end": 1796.76,
+   "speaker": "Kalan",
+   "text": "或者是有一些要件存在。"
+  },
+  {
+   "start": 1796.76,
+   "end": 1797.38,
+   "speaker": "Kalan",
+   "text": "那你覺得"
+  },
+  {
+   "start": 1797.38,
+   "end": 1803.16,
+   "speaker": "Kalan",
+   "text": "一個開發者他要怎麼去發揮這些影響力？"
+  },
+  {
+   "start": 1804.6,
+   "end": 1811.22,
+   "speaker": "Mooly",
+   "text": "我自己覺得通常可能是，比如說帶動團隊的成長。"
+  },
+  {
+   "start": 1814.28,
+   "end": 1825.26,
+   "speaker": "Mooly",
+   "text": "你影響力，你可能最終的目的是你希望能夠在職場上發揮更大的價值，"
+  },
+  {
+   "start": 1825.26,
+   "end": 1826.98,
+   "speaker": "Mooly",
+   "text": "當你需要有更大的價值的話，"
+  },
+  {
+   "start": 1827.38,
+   "end": 1829.88,
+   "speaker": "Mooly",
+   "text": "你就必須要做出一些什麼東西嘛。"
+  },
+  {
+   "start": 1830.9,
+   "end": 1831.58,
+   "speaker": "Mooly",
+   "text": "就我覺得，"
+  },
+  {
+   "start": 1832.06,
+   "end": 1835.54,
+   "speaker": "Mooly",
+   "text": "在職場上的影響力這件事情，它某種程度上其實就是一個權力，"
+  },
+  {
+   "start": 1836.26,
+   "end": 1836.62,
+   "speaker": "Mooly",
+   "text": "對吧？"
+  },
+  {
+   "start": 1836.62,
+   "end": 1838.1,
+   "speaker": "Mooly",
+   "text": "假設你很有影響力的話，"
+  },
+  {
+   "start": 1838.1,
+   "end": 1840.52,
+   "speaker": "Mooly",
+   "text": "你其實就握有某種程度的權力，"
+  },
+  {
+   "start": 1840.52,
+   "end": 1843.18,
+   "speaker": "Mooly",
+   "text": "甚至你可能不是主管，"
+  },
+  {
+   "start": 1843.18,
+   "end": 1845.84,
+   "speaker": "Mooly",
+   "text": "你沒有真的組織意義上的權力，"
+  },
+  {
+   "start": 1845.84,
+   "end": 1849.42,
+   "speaker": "Mooly",
+   "text": "但你可以運用你的影響力去讓同事幫你做事。"
+  },
+  {
+   "start": 1850.88,
+   "end": 1853.26,
+   "speaker": "Mooly",
+   "text": "它其實是某部分的"
+  },
+  {
+   "start": 1854.2,
+   "end": 1855.78,
+   "speaker": "Mooly",
+   "text": "看不見的權力。"
+  },
+  {
+   "start": 1856.28,
+   "end": 1857.18,
+   "speaker": "Mooly",
+   "text": "看不見的權力。"
+  },
+  {
+   "start": 1857.18,
+   "end": 1860.14,
+   "speaker": "Mooly",
+   "text": "那當然權力的使用有好有壞，"
+  },
+  {
+   "start": 1860.14,
+   "end": 1863.0,
+   "speaker": "Mooly",
+   "text": "你如果想要真的做一點事情的話，"
+  },
+  {
+   "start": 1863.0,
+   "end": 1866.68,
+   "speaker": "Mooly",
+   "text": "假設你可能覺得大家同事的技術能力不是很好，"
+  },
+  {
+   "start": 1866.68,
+   "end": 1871.48,
+   "speaker": "Mooly",
+   "text": "你可能就會說，那不然我們來弄個讀書會、技術討論會，"
+  },
+  {
+   "start": 1871.48,
+   "end": 1875.48,
+   "speaker": "Mooly",
+   "text": "大家分享一些新的東西，大家一起教學相長什麼的，"
+  },
+  {
+   "start": 1875.48,
+   "end": 1879.06,
+   "speaker": "Mooly",
+   "text": "這個其實就是一個好的影響力的發揮。"
+  },
+  {
+   "start": 1879.06,
+   "end": 1880.3,
+   "speaker": "Mooly",
+   "text": "或是說，"
+  },
+  {
+   "start": 1880.3,
+   "end": 1882.9,
+   "speaker": "Mooly",
+   "text": "在團隊士氣低落的時候，"
+  },
+  {
+   "start": 1882.9,
+   "end": 1889.9,
+   "speaker": "Mooly",
+   "text": "你可能身為一個類似隊長的角色，你就可以發揮你的影響力。"
+  },
+  {
+   "start": 1890.36,
+   "end": 1892.54,
+   "speaker": "Mooly",
+   "text": "之所以講發揮，是因為你講話大家會聽嘛，"
+  },
+  {
+   "start": 1892.54,
+   "end": 1897.24,
+   "speaker": "Mooly",
+   "text": "因為他們本來就覺得你是那樣子的一個角色，"
+  },
+  {
+   "start": 1897.24,
+   "end": 1899.74,
+   "speaker": "Mooly",
+   "text": "讓你可能帶動大家的士氣或什麼的，"
+  },
+  {
+   "start": 1900.32,
+   "end": 1901.28,
+   "speaker": "Mooly",
+   "text": "類似這種的吧。"
+  },
+  {
+   "start": 1903.22,
+   "end": 1903.42,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 1906.42,
+   "end": 1912.92,
+   "speaker": "Kalan",
+   "text": "我剛剛聽到的發揮影響力這一塊，好像其實仔細想想，"
+  },
+  {
+   "start": 1913.42,
+   "end": 1916.82,
+   "speaker": "Kalan",
+   "text": "可能 Mooly 在前一段就有提到了，"
+  },
+  {
+   "start": 1916.82,
+   "end": 1919.3,
+   "speaker": "Kalan",
+   "text": "就是如何發揮影響力。"
+  },
+  {
+   "start": 1920.64,
+   "end": 1922.18,
+   "speaker": "Kalan",
+   "text": "把團隊放在心上，"
+  },
+  {
+   "start": 1924.2,
+   "end": 1926.44,
+   "speaker": "Kalan",
+   "text": "把團隊放在心上比較像是一個原則，"
+  },
+  {
+   "start": 1926.44,
+   "end": 1929.78,
+   "speaker": "Kalan",
+   "text": "那你要怎麼發揮，就是剛剛有提到的，"
+  },
+  {
+   "start": 1932.28,
+   "end": 1934.14,
+   "speaker": "Kalan",
+   "text": "嘗試著去信任，"
+  },
+  {
+   "start": 1934.14,
+   "end": 1938.04,
+   "speaker": "Kalan",
+   "text": "然後多多去跟你的團隊合作。"
+  },
+  {
+   "start": 1938.58,
+   "end": 1942.4,
+   "speaker": "Kalan",
+   "text": "還有剛剛有提到的專業能力，"
+  },
+  {
+   "start": 1942.4,
+   "end": 1944.04,
+   "speaker": "Kalan",
+   "text": "那專業能力也是個要件嘛，"
+  },
+  {
+   "start": 1944.04,
+   "end": 1945.6,
+   "speaker": "Kalan",
+   "text": "那如何發揮，那就是"
+  },
+  {
+   "start": 1949.21,
+   "end": 1951.81,
+   "speaker": "Kalan",
+   "text": "你的專業能力是團隊的前幾趴這樣子，"
+  },
+  {
+   "start": 1951.81,
+   "end": 1955.57,
+   "speaker": "Kalan",
+   "text": "讓團隊他們是願意信任你的判斷。"
+  },
+  {
+   "start": 1957.65,
+   "end": 1959.19,
+   "speaker": "Kalan",
+   "text": "還有剛剛提到的，"
+  },
+  {
+   "start": 1959.19,
+   "end": 1962.77,
+   "speaker": "Kalan",
+   "text": "它其實也多少有點個人魅力的成分存在。"
+  },
+  {
+   "start": 1962.77,
+   "end": 1967.27,
+   "speaker": "Kalan",
+   "text": "那至於展現個人魅力這件事情，它當然就比較屬於個人，"
+  },
+  {
+   "start": 1967.27,
+   "end": 1968.69,
+   "speaker": "Kalan",
+   "text": "它比較沒辦法去複製。"
+  },
+  {
+   "start": 1968.69,
+   "end": 1971.83,
+   "speaker": "Mooly",
+   "text": "對，比較難一點。"
+  },
+  {
+   "start": 1975.16,
+   "end": 1976.44,
+   "speaker": "Kalan",
+   "text": "大概是這樣吧。"
+  },
+  {
+   "start": 1977.74,
+   "end": 1986.08,
+   "speaker": "Mooly",
+   "text": "但其實我剛想一下，是不是技術能力有種比較極端的狀況，是你技術能力不一定要真的好的，"
+  },
+  {
+   "start": 1986.08,
+   "end": 1989.38,
+   "speaker": "Mooly",
+   "text": "你可能是有基本的，或甚至是差的，"
+  },
+  {
+   "start": 1989.38,
+   "end": 1992.7,
+   "speaker": "Mooly",
+   "text": "你只要個人魅力夠好。"
+  },
+  {
+   "start": 1993.23,
+   "end": 1996.88,
+   "speaker": "Mooly",
+   "text": "就像我剛講的，比如在體育賽事裡面，你隊長不一定是最厲害的，"
+  },
+  {
+   "start": 1997.54,
+   "end": 2000.26,
+   "speaker": "Mooly",
+   "text": "你甚至不一定是厲害的，"
+  },
+  {
+   "start": 2000.26,
+   "end": 2003.56,
+   "speaker": "Mooly",
+   "text": "你可能是中間或是中間偏下，"
+  },
+  {
+   "start": 2003.56,
+   "end": 2006.56,
+   "speaker": "Mooly",
+   "text": "你可能也可以成為隊長嗎？"
+  },
+  {
+   "start": 2007.02,
+   "end": 2010.58,
+   "speaker": "Mooly",
+   "text": "假設你是可以帶動團隊的氣氛，讓整個團隊變得更好，"
+  },
+  {
+   "start": 2010.58,
+   "end": 2013.96,
+   "speaker": "Mooly",
+   "text": "你可能是可以讓團隊成員發揮更多功力的，"
+  },
+  {
+   "start": 2013.96,
+   "end": 2016.08,
+   "speaker": "Mooly",
+   "text": "你的技術能力不一定要是好的，"
+  },
+  {
+   "start": 2016.08,
+   "end": 2022.12,
+   "speaker": "Mooly",
+   "text": "你的技能點可能是點在團隊溝通或是影響力的部分。"
+  },
+  {
+   "start": 2022.12,
+   "end": 2025.62,
+   "speaker": "Mooly",
+   "text": "雖然你可能有別種方式創造出你的影響力，比如說，"
+  },
+  {
+   "start": 2026.12,
+   "end": 2028.2,
+   "speaker": "Mooly",
+   "text": "你很會跟 PM 溝通，"
+  },
+  {
+   "start": 2028.2,
+   "end": 2031.14,
+   "speaker": "Mooly",
+   "text": "或是你很會把不合理的需求擋掉，"
+  },
+  {
+   "start": 2031.14,
+   "end": 2032.72,
+   "speaker": "Mooly",
+   "text": "這些其實也都是……"
+  },
+  {
+   "start": 2032.72,
+   "end": 2037.2,
+   "speaker": "Mooly",
+   "text": "一種……感覺技術能力是需要有，"
+  },
+  {
+   "start": 2037.2,
+   "end": 2041.76,
+   "speaker": "Mooly",
+   "text": "但它不一定是一個影響力的必備條件。"
+  },
+  {
+   "start": 2044.64,
+   "end": 2047.08,
+   "speaker": "Kalan",
+   "text": "是不是有點像六角形？"
+  },
+  {
+   "start": 2047.08,
+   "end": 2049.98,
+   "speaker": "Mooly",
+   "text": "就六邊形戰士那種，"
+  },
+  {
+   "start": 2051.38,
+   "end": 2056.0,
+   "speaker": "Kalan",
+   "text": "就是每一個它都是一個參數，是可以調整的，然後假設"
+  },
+  {
+   "start": 2056.72,
+   "end": 2060.84,
+   "speaker": "Kalan",
+   "text": "你可能專業能力那一個是比較凹一點的，"
+  },
+  {
+   "start": 2061.7,
+   "end": 2068.88,
+   "speaker": "Kalan",
+   "text": "但是反而你在其他地方是有突出來，那這時候綜合起來，你還是一個可以發揮影響力的人這樣子。"
+  },
+  {
+   "start": 2069.34,
+   "end": 2073.44,
+   "speaker": "Mooly",
+   "text": "但我覺得之所以我們前面一直在講專業能力，是因為在職場上，可能"
+  },
+  {
+   "start": 2074.1,
+   "end": 2081.68,
+   "speaker": "Mooly",
+   "text": "我剛剛講的那種人可能比較少，或是說就算有那種人，他可能通常也不一定能夠讓人信服嗎？"
+  },
+  {
+   "start": 2082.48,
+   "end": 2088.76,
+   "speaker": "Kalan",
+   "text": "他需要其他特質一起補上來，你不能只有專業能力是尖的這樣。"
+  },
+  {
+   "start": 2088.76,
+   "end": 2090.68,
+   "speaker": "Mooly",
+   "text": "或是我說反過來，"
+  },
+  {
+   "start": 2090.68,
+   "end": 2093.22,
+   "speaker": "Mooly",
+   "text": "就是說你可能沒有什麼專業能力，"
+  },
+  {
+   "start": 2093.22,
+   "end": 2095.74,
+   "speaker": "Mooly",
+   "text": "就算你團隊協作看起來很好，"
+  },
+  {
+   "start": 2095.74,
+   "end": 2100.18,
+   "speaker": "Mooly",
+   "text": "是不是也會有些人覺得說，你好像可能沒什麼料，或是"
+  },
+  {
+   "start": 2100.18,
+   "end": 2102.3,
+   "speaker": "Mooly",
+   "text": "他都不懂或什麼的。"
+  },
+  {
+   "start": 2103.02,
+   "end": 2105.14,
+   "speaker": "Kalan",
+   "text": "這的確也是有可能發生的。"
+  },
+  {
+   "start": 2105.68,
+   "end": 2108.44,
+   "speaker": "Kalan",
+   "text": "所以理想上當然就是越像六角形越好。"
+  },
+  {
+   "start": 2109.18,
+   "end": 2111.86,
+   "speaker": "Mooly",
+   "text": "理想上越厲害越好。"
+  },
+  {
+   "start": 2113.74,
+   "end": 2114.16,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 2115.22,
+   "end": 2119.16,
+   "speaker": "Kalan",
+   "text": "好，那這是我們對於這個影響力的一些討論。"
+  },
+  {
+   "start": 2119.16,
+   "end": 2122.78,
+   "speaker": "Kalan",
+   "text": "那我想今天我們聊的也夠多了。"
+  },
+  {
+   "start": 2123.72,
+   "end": 2129.86,
+   "speaker": "Kalan",
+   "text": "好，那本集的節目就到這邊結束了，如果喜歡的話，歡迎訂閱和分享。"
+  },
+  {
+   "start": 2129.86,
+   "end": 2136.06,
+   "speaker": "Kalan",
+   "text": "那如果有任何問題的話，都可以透過下面的表單或者是 email 直接給我們喔！"
+  },
+  {
+   "start": 2136.06,
+   "end": 2136.84,
+   "speaker": "Kalan",
+   "text": "我是 Kalan。"
+  },
+  {
+   "start": 2136.84,
+   "end": 2137.3,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 2138.07,
+   "end": 2139.38,
+   "speaker": "Kalan",
+   "text": "我們下次見，"
+  },
+  {
+   "start": 2139.38,
+   "end": 2140.1,
+   "speaker": "Mooly",
+   "text": "拜拜！"
+  }
+ ]
+}

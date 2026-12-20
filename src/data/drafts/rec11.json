@@ -1,0 +1,5550 @@
+{
+ "recording": "rec11",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 和 Mooly 討論寶寶監控新創 CuboAi 的董事長在技術長離職當下持刀殺害對方的事件，並細讀技術長公開的離職信，談職場霸凌、職場性騷擾，以及技術長在雲端成本、AI 和硬體上的投入。最後兩人延伸討論消費者會不會抵制、抵制取決於什麼，以及別人沒有跟著抵制時該不該譴責對方。",
+  "points": [
+   "CuboAi 董事長在技術長離職時持刀殺害對方，技術長遇害前一天曾發表長篇離職信，提到在公司內部遭受職場霸凌。",
+   "這樣的悲劇發生在被認為相對理性的科技公司辦公室，讓兩人十分震驚；網路上則分別從老闆、員工的角度討論，也有人認為這些都是事後諸葛。",
+   "技術長在裝置數從 6 萬台成長到 22 萬台時，讓 GCP 每月費用維持在約 4.65 萬美金，Kalan 和 Mooly 推測可能靠 K8s 更細的資源分配加上架構調整做到。",
+   "技術長 50 多歲、出身硬體，仍去學 Node.js、用 Keras 手刻 YOLO，涵蓋電路、光學、聲學、RF 等領域，展現深厚的技術熱忱。",
+   "技術能發揮多少很大一部分取決於溝通，Mooly 建議進入新職場時先搞懂工作文化，再決定要融入、改變還是離開。",
+   "Kalan 提出假說：人會不會抵制，取決於抵制要付出的成本；Mooly 則認為有實際行動的抵制者，不該因為沒有抵制得很徹底而受到道德譴責。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與 CuboAi 命案"
+   },
+   {
+    "start": 114.0,
+    "title": "CuboAi 公司背景"
+   },
+   {
+    "start": 202.0,
+    "title": "科技業發生命案的震驚"
+   },
+   {
+    "start": 611.0,
+    "title": "離職信與職場霸凌"
+   },
+   {
+    "start": 965.0,
+    "title": "科技業的職場性騷擾"
+   },
+   {
+    "start": 1205.0,
+    "title": "離職信中的技術細節"
+   },
+   {
+    "start": 1799.0,
+    "title": "職場溝通與離職信文化"
+   },
+   {
+    "start": 2408.0,
+    "title": "抵制產品的成本與道德"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 2.24,
+   "speaker": "Kalan",
+   "text": "哈囉大家好，我是 Kalan。"
+  },
+  {
+   "start": 2.7,
+   "end": 3.44,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 4.0,
+   "end": 6.1,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 11.33,
+   "end": 13.79,
+   "speaker": "Kalan",
+   "text": "然後發生了一件，"
+  },
+  {
+   "start": 20.01,
+   "end": 25.93,
+   "speaker": "Kalan",
+   "text": "今天要來跟大家分享一個，前天吧，"
+  },
+  {
+   "start": 25.93,
+   "end": 29.83,
+   "speaker": "Kalan",
+   "text": "算是蠻大的一個新聞，是這個 CuboAi，"
+  },
+  {
+   "start": 30.89,
+   "end": 33.33,
+   "speaker": "Kalan",
+   "text": "它發生了一個命案。"
+  },
+  {
+   "start": 33.91,
+   "end": 38.99,
+   "speaker": "Kalan",
+   "text": "是公司的技術長跟董事長，"
+  },
+  {
+   "start": 39.55,
+   "end": 41.45,
+   "speaker": "Kalan",
+   "text": "他們有糾紛，"
+  },
+  {
+   "start": 42.17,
+   "end": 50.29,
+   "speaker": "Kalan",
+   "text": "這個董事長在技術長要離職的那個當下，他就拿刀砍了他，"
+  },
+  {
+   "start": 50.85,
+   "end": 51.73,
+   "speaker": "Kalan",
+   "text": "直接死亡。"
+  },
+  {
+   "start": 54.05,
+   "end": 57.09,
+   "speaker": "Kalan",
+   "text": "這事件除了這個帳面上，"
+  },
+  {
+   "start": 57.77,
+   "end": 59.43,
+   "speaker": "Kalan",
+   "text": "技術長遇害"
+  },
+  {
+   "start": 59.43,
+   "end": 63.25,
+   "speaker": "Kalan",
+   "text": "之外，其實在技術長遇害的前一天，"
+  },
+  {
+   "start": 63.25,
+   "end": 67.93,
+   "speaker": "Kalan",
+   "text": "他還有發表一個很長的離職信，"
+  },
+  {
+   "start": 68.57,
+   "end": 71.51,
+   "speaker": "Kalan",
+   "text": "這個內容也有透露一些，比如說，"
+  },
+  {
+   "start": 72.15,
+   "end": 74.13,
+   "speaker": "Kalan",
+   "text": "他有遭受到一些職場霸凌，"
+  },
+  {
+   "start": 75.05,
+   "end": 76.09,
+   "speaker": "Kalan",
+   "text": "或者是，"
+  },
+  {
+   "start": 77.03,
+   "end": 80.31,
+   "speaker": "Kalan",
+   "text": "反正就是他在公司內部的一些遭遇等等。"
+  },
+  {
+   "start": 81.29,
+   "end": 81.81,
+   "speaker": "Mooly",
+   "text": "是。"
+  },
+  {
+   "start": 83.37,
+   "end": 83.89,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 85.61,
+   "end": 89.39,
+   "speaker": "Kalan",
+   "text": "Mooly 你知道這個事件嗎？"
+  },
+  {
+   "start": 89.39,
+   "end": 89.71,
+   "speaker": "Mooly",
+   "text": "有。"
+  },
+  {
+   "start": 90.57,
+   "end": 93.73,
+   "speaker": "Mooly",
+   "text": "CuboAi 的圈子，因為畢竟算新創公司，"
+  },
+  {
+   "start": 93.73,
+   "end": 98.63,
+   "speaker": "Mooly",
+   "text": "所以跟我們這圈子其實多多少少有重疊，"
+  },
+  {
+   "start": 99.14,
+   "end": 108.13,
+   "speaker": "Mooly",
+   "text": "所以可能在滑社群媒體的時候，會看到一些朋友跟那位技術長是有直接交集的那種，"
+  },
+  {
+   "start": 108.13,
+   "end": 111.75,
+   "speaker": "Mooly",
+   "text": "所以大概知道發生什麼事情。"
+  },
+  {
+   "start": 114.21,
+   "end": 119.13,
+   "speaker": "Kalan",
+   "text": "好，那我們首先來稍微講一下 CuboAi。"
+  },
+  {
+   "start": 119.13,
+   "end": 124.23,
+   "speaker": "Kalan",
+   "text": "CuboAi 其實是做寶寶監控，"
+  },
+  {
+   "start": 124.23,
+   "end": 126.67,
+   "speaker": "Kalan",
+   "text": "算是蠻有名的一個公司。"
+  },
+  {
+   "start": 128.83,
+   "end": 135.09,
+   "speaker": "Kalan",
+   "text": "我覺得其實從公司來講，這塊他們做得蠻厲害的，"
+  },
+  {
+   "start": 135.09,
+   "end": 141.17,
+   "speaker": "Kalan",
+   "text": "因為第一個是監控，雖然說可能一般人想的不就是"
+  },
+  {
+   "start": 141.17,
+   "end": 143.77,
+   "speaker": "Kalan",
+   "text": "把攝影機放上去，"
+  },
+  {
+   "start": 143.77,
+   "end": 144.43,
+   "speaker": "Kalan",
+   "text": "但是"
+  },
+  {
+   "start": 145.11,
+   "end": 147.73,
+   "speaker": "Kalan",
+   "text": "你如果要做到監控這件事情的話，"
+  },
+  {
+   "start": 148.59,
+   "end": 153.63,
+   "speaker": "Kalan",
+   "text": "它背後所需要的技術能力其實是蠻高的。"
+  },
+  {
+   "start": 153.63,
+   "end": 158.55,
+   "speaker": "Kalan",
+   "text": "因為比如說，你要怎麼去管理這些在各個地方、"
+  },
+  {
+   "start": 158.55,
+   "end": 160.87,
+   "speaker": "Kalan",
+   "text": "各個家庭裡面的監視器，"
+  },
+  {
+   "start": 161.59,
+   "end": 164.65,
+   "speaker": "Kalan",
+   "text": "你可能要去監控它們的，"
+  },
+  {
+   "start": 165.23,
+   "end": 169.05,
+   "speaker": "Kalan",
+   "text": "比如說這台監視器到底現在是好的還是壞的，"
+  },
+  {
+   "start": 169.05,
+   "end": 171.37,
+   "speaker": "Kalan",
+   "text": "然後跟，比如說，"
+  },
+  {
+   "start": 171.89,
+   "end": 174.99,
+   "speaker": "Kalan",
+   "text": "因為它除了監控之外，它還會去，比如說，"
+  },
+  {
+   "start": 174.99,
+   "end": 178.49,
+   "speaker": "Kalan",
+   "text": "去偵測這個睡眠的狀況，"
+  },
+  {
+   "start": 178.49,
+   "end": 180.47,
+   "speaker": "Kalan",
+   "text": "方便這個家長去，"
+  },
+  {
+   "start": 181.03,
+   "end": 185.37,
+   "speaker": "Kalan",
+   "text": "比如說如果有狀況的話，會即時通知家長之類的。"
+  },
+  {
+   "start": 187.97,
+   "end": 192.83,
+   "speaker": "Kalan",
+   "text": "所以在寶寶監控這一塊，它應該算是一個蠻有名的公司喔。"
+  },
+  {
+   "start": 194.59,
+   "end": 198.55,
+   "speaker": "Kalan",
+   "text": "好，這個是關於一些公司背景和這個事件背景的一些"
+  },
+  {
+   "start": 198.55,
+   "end": 200.55,
+   "speaker": "Kalan",
+   "text": "介紹。"
+  },
+  {
+   "start": 202.39,
+   "end": 209.43,
+   "speaker": "Kalan",
+   "text": "我覺得這件事情對我來說算是蠻震驚的一塊。"
+  },
+  {
+   "start": 209.43,
+   "end": 212.85,
+   "speaker": "Kalan",
+   "text": "第一個，它是一個科技公司，"
+  },
+  {
+   "start": 214.41,
+   "end": 216.11,
+   "speaker": "Kalan",
+   "text": "那照理來說，"
+  },
+  {
+   "start": 217.11,
+   "end": 219.65,
+   "speaker": "Kalan",
+   "text": "以我們自己的認知來講，"
+  },
+  {
+   "start": 221.23,
+   "end": 224.57,
+   "speaker": "Kalan",
+   "text": "它是一個相對理性比較高的地方，"
+  },
+  {
+   "start": 224.57,
+   "end": 225.07,
+   "speaker": "Kalan",
+   "text": "所以"
+  },
+  {
+   "start": 225.65,
+   "end": 228.09,
+   "speaker": "Kalan",
+   "text": "我們會預設說，當你今天遇到什麼"
+  },
+  {
+   "start": 228.09,
+   "end": 229.85,
+   "speaker": "Kalan",
+   "text": "樣的事情，"
+  },
+  {
+   "start": 230.41,
+   "end": 231.77,
+   "speaker": "Kalan",
+   "text": "我們會預期的是，"
+  },
+  {
+   "start": 231.77,
+   "end": 235.81,
+   "speaker": "Kalan",
+   "text": "可能在言語上會有一些比較激烈的討論，"
+  },
+  {
+   "start": 235.81,
+   "end": 236.49,
+   "speaker": "Kalan",
+   "text": "但是"
+  },
+  {
+   "start": 238.35,
+   "end": 239.55,
+   "speaker": "Kalan",
+   "text": "這個場景啊，"
+  },
+  {
+   "start": 239.55,
+   "end": 243.77,
+   "speaker": "Kalan",
+   "text": "就是實際拿刀出來直接把人砍死，"
+  },
+  {
+   "start": 243.77,
+   "end": 248.03,
+   "speaker": "Kalan",
+   "text": "這件事情發生在一個科技公司的辦公室裡面，"
+  },
+  {
+   "start": 248.03,
+   "end": 250.23,
+   "speaker": "Kalan",
+   "text": "對我來說是非常難想像的。"
+  },
+  {
+   "start": 250.23,
+   "end": 253.33,
+   "speaker": "Mooly",
+   "text": "喔，對，這個確實是這樣沒錯。"
+  },
+  {
+   "start": 254.05,
+   "end": 256.47,
+   "speaker": "Mooly",
+   "text": "首先第一件其實就是，"
+  },
+  {
+   "start": 257.01,
+   "end": 262.27,
+   "speaker": "Mooly",
+   "text": "老闆拿刀出來砍死人這件事情本身就蠻難以想像的，"
+  },
+  {
+   "start": 262.27,
+   "end": 266.73,
+   "speaker": "Mooly",
+   "text": "再搭配上科技公司，可能是因為我們在這個圈子裡，"
+  },
+  {
+   "start": 266.73,
+   "end": 274.19,
+   "speaker": "Mooly",
+   "text": "就算你想像得到這件事情，你也想像不到它會在科技業裡面發生。"
+  },
+  {
+   "start": 276.47,
+   "end": 279.79,
+   "speaker": "Kalan",
+   "text": "當然這個東西不能類比，但我覺得同樣，"
+  },
+  {
+   "start": 280.33,
+   "end": 282.27,
+   "speaker": "Kalan",
+   "text": "那時候讓我蠻震驚的是，"
+  },
+  {
+   "start": 282.27,
+   "end": 283.71,
+   "speaker": "Kalan",
+   "text": "京阿尼喔，"
+  },
+  {
+   "start": 283.71,
+   "end": 285.53,
+   "speaker": "Kalan",
+   "text": "京阿尼被燒，"
+  },
+  {
+   "start": 285.53,
+   "end": 286.63,
+   "speaker": "Kalan",
+   "text": "這些事情。"
+  },
+  {
+   "start": 287.19,
+   "end": 290.25,
+   "speaker": "Kalan",
+   "text": "你在一個動畫製作公司裡面，"
+  },
+  {
+   "start": 290.89,
+   "end": 292.61,
+   "speaker": "Kalan",
+   "text": "你不是在那個加油站裡面，"
+  },
+  {
+   "start": 293.2,
+   "end": 294.01,
+   "speaker": "Kalan",
+   "text": "建築物就這樣，"
+  },
+  {
+   "start": 294.01,
+   "end": 297.83,
+   "speaker": "Kalan",
+   "text": "然後被一個人縱火，然後燒光光，"
+  },
+  {
+   "start": 298.99,
+   "end": 301.61,
+   "speaker": "Kalan",
+   "text": "造成那麼多受害者什麼的，"
+  },
+  {
+   "start": 301.61,
+   "end": 303.47,
+   "speaker": "Kalan",
+   "text": "這對我來說很難想像。"
+  },
+  {
+   "start": 303.47,
+   "end": 303.83,
+   "speaker": "Kalan",
+   "text": "但是，"
+  },
+  {
+   "start": 304.34,
+   "end": 307.13,
+   "speaker": "Kalan",
+   "text": "欸，你看到這樣的新聞，你就會開始反思說，"
+  },
+  {
+   "start": 307.13,
+   "end": 307.97,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 307.97,
+   "end": 309.97,
+   "speaker": "Kalan",
+   "text": "那我今天看到這樣的新聞了，"
+  },
+  {
+   "start": 309.97,
+   "end": 315.25,
+   "speaker": "Kalan",
+   "text": "那它會不會有可能發生在我們的生活，"
+  },
+  {
+   "start": 315.25,
+   "end": 317.59,
+   "speaker": "Kalan",
+   "text": "或者是工作裡面？"
+  },
+  {
+   "start": 322.88,
+   "end": 324.04,
+   "speaker": "Kalan",
+   "text": "關於這點，"
+  },
+  {
+   "start": 324.04,
+   "end": 326.52,
+   "speaker": "Kalan",
+   "text": "Mooly 你有什麼想法嗎？"
+  },
+  {
+   "start": 327.64,
+   "end": 328.6,
+   "speaker": "Mooly",
+   "text": "我覺得其實，"
+  },
+  {
+   "start": 329.74,
+   "end": 332.0,
+   "speaker": "Mooly",
+   "text": "感覺要分幾個東西去看。"
+  },
+  {
+   "start": 332.0,
+   "end": 332.78,
+   "speaker": "Mooly",
+   "text": "畢竟，"
+  },
+  {
+   "start": 333.48,
+   "end": 336.86,
+   "speaker": "Mooly",
+   "text": "其實因為事件發生到現在過了兩三天，"
+  },
+  {
+   "start": 336.86,
+   "end": 339.64,
+   "speaker": "Mooly",
+   "text": "其實在網路上也有蠻多討論嘛。"
+  },
+  {
+   "start": 339.64,
+   "end": 343.06,
+   "speaker": "Mooly",
+   "text": "那當然蠻多討論的方向不太一樣，"
+  },
+  {
+   "start": 343.5,
+   "end": 345.58,
+   "speaker": "Mooly",
+   "text": "比如說有人的方向是，"
+  },
+  {
+   "start": 346.12,
+   "end": 347.6,
+   "speaker": "Mooly",
+   "text": "他可能自己身為一個"
+  },
+  {
+   "start": 347.6,
+   "end": 349.34,
+   "speaker": "Mooly",
+   "text": "創業者、身為老闆，"
+  },
+  {
+   "start": 349.86,
+   "end": 353.54,
+   "speaker": "Mooly",
+   "text": "他去想說這整件事情裡面，對老闆來說"
+  },
+  {
+   "start": 354.0,
+   "end": 356.3,
+   "speaker": "Mooly",
+   "text": "看的角度是什麼樣子，"
+  },
+  {
+   "start": 356.86,
+   "end": 357.4,
+   "speaker": "Mooly",
+   "text": "這個是一種。"
+  },
+  {
+   "start": 358.14,
+   "end": 362.06,
+   "speaker": "Mooly",
+   "text": "第二種當然是從員工的角度來看，"
+  },
+  {
+   "start": 362.06,
+   "end": 366.16,
+   "speaker": "Mooly",
+   "text": "從員工角度來看，可能做什麼事情"
+  },
+  {
+   "start": 367.1,
+   "end": 372.52,
+   "speaker": "Mooly",
+   "text": "能夠去盡量避免這些悲劇的發生，"
+  },
+  {
+   "start": 373.16,
+   "end": 373.86,
+   "speaker": "Mooly",
+   "text": "這個是另外一種。"
+  },
+  {
+   "start": 374.48,
+   "end": 376.52,
+   "speaker": "Mooly",
+   "text": "那當然也會有第三種，"
+  },
+  {
+   "start": 376.52,
+   "end": 378.06,
+   "speaker": "Mooly",
+   "text": "第三種就是說，"
+  },
+  {
+   "start": 379.44,
+   "end": 382.08,
+   "speaker": "Mooly",
+   "text": "前兩種都是事後諸葛，"
+  },
+  {
+   "start": 382.08,
+   "end": 385.64,
+   "speaker": "Mooly",
+   "text": "可能這些東西根本就沒什麼用之類的，"
+  },
+  {
+   "start": 385.64,
+   "end": 386.7,
+   "speaker": "Mooly",
+   "text": "大概會有這三種。"
+  },
+  {
+   "start": 387.11,
+   "end": 388.34,
+   "speaker": "Mooly",
+   "text": "那我自己其實覺得，"
+  },
+  {
+   "start": 388.98,
+   "end": 390.68,
+   "speaker": "Mooly",
+   "text": "首先當然要看的是，"
+  },
+  {
+   "start": 391.38,
+   "end": 394.1,
+   "speaker": "Mooly",
+   "text": "但這個你其實也很難評估，"
+  },
+  {
+   "start": 394.1,
+   "end": 400.98,
+   "speaker": "Mooly",
+   "text": "比如說，可能有些人說離職的時候你可能盡量避免做些什麼事，可以提高一些"
+  },
+  {
+   "start": 402.22,
+   "end": 404.38,
+   "speaker": "Mooly",
+   "text": "讓整件事情變好的機率，"
+  },
+  {
+   "start": 404.38,
+   "end": 410.2,
+   "speaker": "Mooly",
+   "text": "但這個其實也蠻看老闆本身的個性。"
+  },
+  {
+   "start": 410.76,
+   "end": 416.22,
+   "speaker": "Mooly",
+   "text": "有些討論會覺得說，第一種會想的是，"
+  },
+  {
+   "start": 416.22,
+   "end": 422.78,
+   "speaker": "Mooly",
+   "text": "這個老闆他可能，如果別人沒有做哪些哪些事情，可能就不會被刺激得這麼嚴重，就沒有事，"
+  },
+  {
+   "start": 422.78,
+   "end": 424.08,
+   "speaker": "Mooly",
+   "text": "這是第一種想法，"
+  },
+  {
+   "start": 424.08,
+   "end": 428.54,
+   "speaker": "Mooly",
+   "text": "也是蠻多討論會基於的一個前提，"
+  },
+  {
+   "start": 428.54,
+   "end": 430.44,
+   "speaker": "Mooly",
+   "text": "雖然他們可能不一定有注意到這個前提。"
+  },
+  {
+   "start": 430.44,
+   "end": 432.42,
+   "speaker": "Mooly",
+   "text": "那第二種想法就是說，"
+  },
+  {
+   "start": 432.42,
+   "end": 435.92,
+   "speaker": "Mooly",
+   "text": "這個老闆其實不管你做什麼事情，"
+  },
+  {
+   "start": 435.92,
+   "end": 436.62,
+   "speaker": "Mooly",
+   "text": "他可能，"
+  },
+  {
+   "start": 437.14,
+   "end": 441.72,
+   "speaker": "Mooly",
+   "text": "他的心理上還是會選擇做出最後的事。"
+  },
+  {
+   "start": 441.72,
+   "end": 445.3,
+   "speaker": "Mooly",
+   "text": "就是這個不是員工自己本身可以盡量去避免的，"
+  },
+  {
+   "start": 445.3,
+   "end": 447.44,
+   "speaker": "Mooly",
+   "text": "無論他有沒有寫那封離職信，"
+  },
+  {
+   "start": 447.44,
+   "end": 450.76,
+   "speaker": "Mooly",
+   "text": "無論他有沒有對公司做一些什麼東西，"
+  },
+  {
+   "start": 450.76,
+   "end": 453.2,
+   "speaker": "Mooly",
+   "text": "他可能都沒辦法避免這個結果。"
+  },
+  {
+   "start": 453.2,
+   "end": 455.58,
+   "speaker": "Mooly",
+   "text": "就有點像是有些"
+  },
+  {
+   "start": 457.42,
+   "end": 460.4,
+   "speaker": "Mooly",
+   "text": "變態或什麼，就可能你不管是怎樣，"
+  },
+  {
+   "start": 460.92,
+   "end": 462.26,
+   "speaker": "Mooly",
+   "text": "他都會導致結果。"
+  },
+  {
+   "start": 462.26,
+   "end": 463.2,
+   "speaker": "Mooly",
+   "text": "就它不是一個"
+  },
+  {
+   "start": 463.72,
+   "end": 467.54,
+   "speaker": "Mooly",
+   "text": "你身為一個人可以防禦的一件事情。"
+  },
+  {
+   "start": 468.04,
+   "end": 471.26,
+   "speaker": "Mooly",
+   "text": "所以大概有這兩種可能性，"
+  },
+  {
+   "start": 471.26,
+   "end": 474.64,
+   "speaker": "Mooly",
+   "text": "但我自己其實還沒有一個定論，"
+  },
+  {
+   "start": 474.64,
+   "end": 478.12,
+   "speaker": "Mooly",
+   "text": "就我覺得兩個說法都可以稍微參考，"
+  },
+  {
+   "start": 478.12,
+   "end": 483.76,
+   "speaker": "Mooly",
+   "text": "那就拿自己覺得對自己稍微有用的一些部分出來學習。"
+  },
+  {
+   "start": 483.76,
+   "end": 484.62,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 487.14,
+   "end": 487.74,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 488.42,
+   "end": 489.22,
+   "speaker": "Kalan",
+   "text": "對，的確。"
+  },
+  {
+   "start": 490.02,
+   "end": 491.06,
+   "speaker": "Kalan",
+   "text": "就比如說，"
+  },
+  {
+   "start": 491.06,
+   "end": 494.08,
+   "speaker": "Kalan",
+   "text": "就算假設你什麼都不說好了，"
+  },
+  {
+   "start": 495.19,
+   "end": 499.9,
+   "speaker": "Kalan",
+   "text": "你也沒辦法保證說你就不會遇到這樣的事情。"
+  },
+  {
+   "start": 500.41,
+   "end": 501.5,
+   "speaker": "Kalan",
+   "text": "或者是，"
+  },
+  {
+   "start": 502.99,
+   "end": 504.28,
+   "speaker": "Kalan",
+   "text": "那反過來講也是，"
+  },
+  {
+   "start": 505.61,
+   "end": 510.8,
+   "speaker": "Kalan",
+   "text": "假設今天你的老闆就是一個不正常的人，"
+  },
+  {
+   "start": 510.8,
+   "end": 514.24,
+   "speaker": "Kalan",
+   "text": "或者是他的心理狀態有些問題的話，"
+  },
+  {
+   "start": 514.63,
+   "end": 516.42,
+   "speaker": "Kalan",
+   "text": "那可能不管你做了什麼，"
+  },
+  {
+   "start": 516.91,
+   "end": 519.8,
+   "speaker": "Kalan",
+   "text": "或許也會是不好的結果。"
+  },
+  {
+   "start": 519.8,
+   "end": 521.5,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 522.6,
+   "end": 524.46,
+   "speaker": "Kalan",
+   "text": "所以的確，"
+  },
+  {
+   "start": 524.46,
+   "end": 534.96,
+   "speaker": "Kalan",
+   "text": "這個事件給在科技業工作的我們帶來蠻多可以討論的東西。"
+  },
+  {
+   "start": 540.96,
+   "end": 541.76,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 541.76,
+   "end": 542.86,
+   "speaker": "Kalan",
+   "text": "那我想要，"
+  },
+  {
+   "start": 543.26,
+   "end": 546.68,
+   "speaker": "Kalan",
+   "text": "因為其實那個離職信喔，"
+  },
+  {
+   "start": 546.68,
+   "end": 550.16,
+   "speaker": "Kalan",
+   "text": "是有公開在網路上的。"
+  },
+  {
+   "start": 551.12,
+   "end": 557.86,
+   "speaker": "Mooly",
+   "text": "但其實我不是很確定這個公開在網路上是他自己公開還是別人幫他公開，"
+  },
+  {
+   "start": 560.22,
+   "end": 561.86,
+   "speaker": "Kalan",
+   "text": "不過他的離職信，"
+  },
+  {
+   "start": 563.2,
+   "end": 565.8,
+   "speaker": "Kalan",
+   "text": "反正在網路上其實都找得到這樣子。"
+  },
+  {
+   "start": 566.9,
+   "end": 569.02,
+   "speaker": "Kalan",
+   "text": "其實這一個技術長，"
+  },
+  {
+   "start": 571.64,
+   "end": 580.66,
+   "speaker": "Kalan",
+   "text": "我記得已經 50 多歲了，"
+  },
+  {
+   "start": 581.9,
+   "end": 586.4,
+   "speaker": "Kalan",
+   "text": "他其實是有寫一個部落格的，"
+  },
+  {
+   "start": 589.04,
+   "end": 592.72,
+   "speaker": "Kalan",
+   "text": "而且他這個部落格裡面其實東西還蠻多的，"
+  },
+  {
+   "start": 593.86,
+   "end": 596.92,
+   "speaker": "Kalan",
+   "text": "大家如果有興趣的話也可以查一下。"
+  },
+  {
+   "start": 596.92,
+   "end": 598.7,
+   "speaker": "Kalan",
+   "text": "他裡面寫的內容都，"
+  },
+  {
+   "start": 600.24,
+   "end": 604.48,
+   "speaker": "Kalan",
+   "text": "我覺得就是一個對技術有熱忱的工程師"
+  },
+  {
+   "start": 605.06,
+   "end": 607.16,
+   "speaker": "Kalan",
+   "text": "會寫出來的那種部落格。"
+  },
+  {
+   "start": 607.16,
+   "end": 607.88,
+   "speaker": "Mooly",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 609.46,
+   "end": 609.98,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 610.78,
+   "end": 615.68,
+   "speaker": "Kalan",
+   "text": "我們接下來就討論一下這個技術長的離職信裡面的一些內容好了。"
+  },
+  {
+   "start": 618.5,
+   "end": 620.52,
+   "speaker": "Kalan",
+   "text": "首先第一個就是喔，"
+  },
+  {
+   "start": 620.52,
+   "end": 623.54,
+   "speaker": "Kalan",
+   "text": "他其實有提到所謂的職場霸凌。"
+  },
+  {
+   "start": 624.12,
+   "end": 625.1,
+   "speaker": "Kalan",
+   "text": "不曉得"
+  },
+  {
+   "start": 625.76,
+   "end": 626.16,
+   "speaker": "Kalan",
+   "text": "Mooly，"
+  },
+  {
+   "start": 628.26,
+   "end": 634.72,
+   "speaker": "Kalan",
+   "text": "不管是直接的還是間接的也好，你有遇過職場霸凌的現象嗎？"
+  },
+  {
+   "start": 635.38,
+   "end": 638.9,
+   "speaker": "Mooly",
+   "text": "我自己好像是沒有，"
+  },
+  {
+   "start": 638.9,
+   "end": 643.06,
+   "speaker": "Mooly",
+   "text": "不管是看過或是自己參與在其中，"
+  },
+  {
+   "start": 643.06,
+   "end": 644.36,
+   "speaker": "Mooly",
+   "text": "都沒有。"
+  },
+  {
+   "start": 647.1,
+   "end": 652.3,
+   "speaker": "Kalan",
+   "text": "我的話其實也沒有。"
+  },
+  {
+   "start": 653.48,
+   "end": 658.12,
+   "speaker": "Kalan",
+   "text": "我就不直接指明到底是什麼公司好了，"
+  },
+  {
+   "start": 660.28,
+   "end": 662.48,
+   "speaker": "Kalan",
+   "text": "我的確之前有在公司裡面"
+  },
+  {
+   "start": 662.48,
+   "end": 663.86,
+   "speaker": "Kalan",
+   "text": "比如說，"
+  },
+  {
+   "start": 664.76,
+   "end": 668.24,
+   "speaker": "Kalan",
+   "text": "就有一位主管，他雖然帳面上是說，"
+  },
+  {
+   "start": 669.84,
+   "end": 672.92,
+   "speaker": "Kalan",
+   "text": "你如果有任何想法都歡迎提出來討論，"
+  },
+  {
+   "start": 672.92,
+   "end": 678.98,
+   "speaker": "Kalan",
+   "text": "但是當我今天真的提出了一些想法，或想要討論某些東西的時候呢，"
+  },
+  {
+   "start": 679.48,
+   "end": 680.46,
+   "speaker": "Kalan",
+   "text": "他就會說，"
+  },
+  {
+   "start": 681.02,
+   "end": 684.94,
+   "speaker": "Kalan",
+   "text": "現在這樣不就是已經很好了嗎？為什麼還要改什麼的。"
+  },
+  {
+   "start": 685.68,
+   "end": 690.12,
+   "speaker": "Kalan",
+   "text": "我給出了一些我的理由之後，他就說這只是你的個人喜好問題。"
+  },
+  {
+   "start": 691.66,
+   "end": 697.06,
+   "speaker": "Kalan",
+   "text": "我那時候的感受就是，你把我講的這些理由都講成是什麼"
+  },
+  {
+   "start": 697.06,
+   "end": 698.18,
+   "speaker": "Kalan",
+   "text": "個人喜好的問題，"
+  },
+  {
+   "start": 698.18,
+   "end": 701.82,
+   "speaker": "Kalan",
+   "text": "但是你講的這些理由或者是東西，"
+  },
+  {
+   "start": 701.82,
+   "end": 704.2,
+   "speaker": "Kalan",
+   "text": "那它就不是一個個人喜好啊。"
+  },
+  {
+   "start": 704.2,
+   "end": 707.22,
+   "speaker": "Kalan",
+   "text": "就是其實有很多討論，它會是變成，"
+  },
+  {
+   "start": 707.22,
+   "end": 709.92,
+   "speaker": "Kalan",
+   "text": "你今天就算有引經據典，"
+  },
+  {
+   "start": 709.92,
+   "end": 711.6,
+   "speaker": "Kalan",
+   "text": "它在某種層面上，"
+  },
+  {
+   "start": 712.25,
+   "end": 715.52,
+   "speaker": "Kalan",
+   "text": "或許還是會摻雜著一些所謂個人的，"
+  },
+  {
+   "start": 716.42,
+   "end": 719.56,
+   "speaker": "Kalan",
+   "text": "也不能說是喜好，或者是個人的品味存在，"
+  },
+  {
+   "start": 719.56,
+   "end": 723.54,
+   "speaker": "Kalan",
+   "text": "所以你要去完全排除這件事情是有困難的。"
+  },
+  {
+   "start": 724.02,
+   "end": 726.5,
+   "speaker": "Kalan",
+   "text": "但這位主管他就是一直用這樣的"
+  },
+  {
+   "start": 726.5,
+   "end": 728.3,
+   "speaker": "Kalan",
+   "text": "理由來壓我。"
+  },
+  {
+   "start": 729.84,
+   "end": 733.46,
+   "speaker": "Kalan",
+   "text": "但我覺得它沒有到霸凌，它就只是一個，"
+  },
+  {
+   "start": 734.16,
+   "end": 738.18,
+   "speaker": "Kalan",
+   "text": "算是意見不合嗎？或者是"
+  },
+  {
+   "start": 739.4,
+   "end": 742.52,
+   "speaker": "Kalan",
+   "text": "雙方的認知落差太大而已，"
+  },
+  {
+   "start": 743.12,
+   "end": 745.3,
+   "speaker": "Kalan",
+   "text": "它沒有進階到說，"
+  },
+  {
+   "start": 746.44,
+   "end": 752.72,
+   "speaker": "Kalan",
+   "text": "其他人都做了類似的事情，然後開始數落我之類的，它沒有延伸到這樣子。"
+  },
+  {
+   "start": 753.62,
+   "end": 755.78,
+   "speaker": "Mooly",
+   "text": "我大概能懂你講的"
+  },
+  {
+   "start": 755.78,
+   "end": 756.92,
+   "speaker": "Mooly",
+   "text": "這個事情，"
+  },
+  {
+   "start": 757.92,
+   "end": 763.32,
+   "speaker": "Mooly",
+   "text": "因為我可能曾經在的位置是偏向那個主管的位置。"
+  },
+  {
+   "start": 763.32,
+   "end": 766.92,
+   "speaker": "Mooly",
+   "text": "但我覺得這個背後其實很看，"
+  },
+  {
+   "start": 767.56,
+   "end": 769.54,
+   "speaker": "Mooly",
+   "text": "就是很 case by case，對吧？"
+  },
+  {
+   "start": 769.54,
+   "end": 769.84,
+   "speaker": "Mooly",
+   "text": "就是，"
+  },
+  {
+   "start": 769.84,
+   "end": 771.8,
+   "speaker": "Kalan",
+   "text": "它絕對是 case by case，"
+  },
+  {
+   "start": 771.8,
+   "end": 774.3,
+   "speaker": "Mooly",
+   "text": "因為它最後其實真的要看的是，"
+  },
+  {
+   "start": 774.9,
+   "end": 784.26,
+   "speaker": "Mooly",
+   "text": "到底那個客觀的東西是不是存在，還是其實全部都只是一些主觀的品味偏好上的選擇。"
+  },
+  {
+   "start": 784.9,
+   "end": 786.1,
+   "speaker": "Mooly",
+   "text": "這一個通常，"
+  },
+  {
+   "start": 786.56,
+   "end": 787.44,
+   "speaker": "Mooly",
+   "text": "通常這種事情，"
+  },
+  {
+   "start": 788.26,
+   "end": 792.14,
+   "speaker": "Mooly",
+   "text": "大多數應該都會是兩方都覺得自己可能是有道理的那一個。"
+  },
+  {
+   "start": 792.14,
+   "end": 793.72,
+   "speaker": "Mooly",
+   "text": "像剛剛愷愷講的，"
+  },
+  {
+   "start": 793.72,
+   "end": 798.66,
+   "speaker": "Mooly",
+   "text": "你可能會覺得說，我提的那些理由其實應該都是很好的，"
+  },
+  {
+   "start": 798.66,
+   "end": 801.34,
+   "speaker": "Mooly",
+   "text": "都是確實有這個問題存在，"
+  },
+  {
+   "start": 801.34,
+   "end": 803.68,
+   "speaker": "Mooly",
+   "text": "那為什麼我的主管用一些感覺、"
+  },
+  {
+   "start": 804.34,
+   "end": 808.98,
+   "speaker": "Mooly",
+   "text": "一些個人偏好，而不是客觀的東西來壓我說怎麼怎麼。"
+  },
+  {
+   "start": 809.5,
+   "end": 811.6,
+   "speaker": "Mooly",
+   "text": "他會覺得你提的那些東西都不合理，"
+  },
+  {
+   "start": 811.6,
+   "end": 812.4,
+   "speaker": "Mooly",
+   "text": "那它當然，"
+  },
+  {
+   "start": 812.4,
+   "end": 814.64,
+   "speaker": "Mooly",
+   "text": "根據這個不同的狀況，"
+  },
+  {
+   "start": 815.12,
+   "end": 817.96,
+   "speaker": "Mooly",
+   "text": "可能你對，或有可能是主管才對的，"
+  },
+  {
+   "start": 817.96,
+   "end": 818.74,
+   "speaker": "Mooly",
+   "text": "這個都是有可能。"
+  },
+  {
+   "start": 818.74,
+   "end": 820.22,
+   "speaker": "Mooly",
+   "text": "那我碰到的狀況，"
+  },
+  {
+   "start": 820.7,
+   "end": 824.4,
+   "speaker": "Mooly",
+   "text": "在我的立場來看，其實是跟你的故事有點相反的。"
+  },
+  {
+   "start": 824.4,
+   "end": 825.98,
+   "speaker": "Mooly",
+   "text": "可能有人提說，"
+  },
+  {
+   "start": 826.52,
+   "end": 829.66,
+   "speaker": "Mooly",
+   "text": "這個東西怎麼不改成這樣啊？然後那個東西怎麼不改成這樣啊？"
+  },
+  {
+   "start": 829.66,
+   "end": 831.72,
+   "speaker": "Mooly",
+   "text": "我就跟他講說，這個現在可能，"
+  },
+  {
+   "start": 832.64,
+   "end": 836.9,
+   "speaker": "Mooly",
+   "text": "你說的我都知道，它在某個情境上是好的，"
+  },
+  {
+   "start": 836.9,
+   "end": 839.34,
+   "speaker": "Mooly",
+   "text": "但不是我們現在的這個情境，"
+  },
+  {
+   "start": 839.34,
+   "end": 840.72,
+   "speaker": "Mooly",
+   "text": "因為什麼什麼什麼的，"
+  },
+  {
+   "start": 840.72,
+   "end": 844.36,
+   "speaker": "Mooly",
+   "text": "我自己覺得我可能有給出那個理由這樣子。"
+  },
+  {
+   "start": 844.96,
+   "end": 846.3,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 847.34,
+   "end": 849.28,
+   "speaker": "Kalan",
+   "text": "它比較有趣的地方是，"
+  },
+  {
+   "start": 849.28,
+   "end": 853.16,
+   "speaker": "Kalan",
+   "text": "後來其他人也做了類似的提案，"
+  },
+  {
+   "start": 853.94,
+   "end": 856.02,
+   "speaker": "Kalan",
+   "text": "結果它被採用了。"
+  },
+  {
+   "start": 856.02,
+   "end": 859.42,
+   "speaker": "Kalan",
+   "text": "我就覺得說，那當初我講的這些"
+  },
+  {
+   "start": 859.82,
+   "end": 860.98,
+   "speaker": "Kalan",
+   "text": "你不知道說是什麼，"
+  },
+  {
+   "start": 860.98,
+   "end": 863.54,
+   "speaker": "Kalan",
+   "text": "因為個人喜好的東西，"
+  },
+  {
+   "start": 863.54,
+   "end": 864.86,
+   "speaker": "Kalan",
+   "text": "現在別人講了，"
+  },
+  {
+   "start": 864.86,
+   "end": 866.08,
+   "speaker": "Kalan",
+   "text": "你就接受了。"
+  },
+  {
+   "start": 866.76,
+   "end": 869.02,
+   "speaker": "Kalan",
+   "text": "那當時當然就會覺得有一些，"
+  },
+  {
+   "start": 870.16,
+   "end": 873.1,
+   "speaker": "Kalan",
+   "text": "算是小小的不滿吧。"
+  },
+  {
+   "start": 873.1,
+   "end": 875.44,
+   "speaker": "Mooly",
+   "text": "喔，這個聽起來蠻正常的。"
+  },
+  {
+   "start": 875.44,
+   "end": 877.52,
+   "speaker": "Mooly",
+   "text": "有種差別待遇的感覺嗎？"
+  },
+  {
+   "start": 877.52,
+   "end": 878.28,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 878.28,
+   "end": 880.92,
+   "speaker": "Kalan",
+   "text": "但的確它沒有，"
+  },
+  {
+   "start": 881.5,
+   "end": 882.14,
+   "speaker": "Mooly",
+   "text": "像霸凌那麼，"
+  },
+  {
+   "start": 882.14,
+   "end": 884.54,
+   "speaker": "Kalan",
+   "text": "你不會感受到那個是一種霸凌，"
+  },
+  {
+   "start": 884.54,
+   "end": 888.42,
+   "speaker": "Kalan",
+   "text": "頂多會是一個對意見不合，或者是，"
+  },
+  {
+   "start": 888.42,
+   "end": 891.34,
+   "speaker": "Kalan",
+   "text": "就是那時候有些不滿的感覺而已，"
+  },
+  {
+   "start": 892.04,
+   "end": 893.98,
+   "speaker": "Kalan",
+   "text": "大概是體現在這個地方。"
+  },
+  {
+   "start": 896.06,
+   "end": 897.62,
+   "speaker": "Kalan",
+   "text": "那這位技術長，"
+  },
+  {
+   "start": 899.68,
+   "end": 903.08,
+   "speaker": "Kalan",
+   "text": "比如說現在網路上很多一些反饋就是說，"
+  },
+  {
+   "start": 903.08,
+   "end": 904.74,
+   "speaker": "Kalan",
+   "text": "那你身為一個員工，"
+  },
+  {
+   "start": 904.74,
+   "end": 909.9,
+   "speaker": "Kalan",
+   "text": "你離職的時候，你其實就不需要講那麼多，離職之後你跟公司就是無緣的人了。"
+  },
+  {
+   "start": 909.9,
+   "end": 913.9,
+   "speaker": "Kalan",
+   "text": "但我覺得這個事情會滿不一樣的地方是，"
+  },
+  {
+   "start": 914.42,
+   "end": 915.92,
+   "speaker": "Kalan",
+   "text": "他是一位 CTO，"
+  },
+  {
+   "start": 917.34,
+   "end": 919.52,
+   "speaker": "Kalan",
+   "text": "那他在這個位置上，"
+  },
+  {
+   "start": 920.22,
+   "end": 924.38,
+   "speaker": "Kalan",
+   "text": "因為當然可能大家對 CTO 的定義可能還是，"
+  },
+  {
+   "start": 926.02,
+   "end": 928.86,
+   "speaker": "Kalan",
+   "text": "或每家公司對 CTO 的定義可能會不太一樣，"
+  },
+  {
+   "start": 928.86,
+   "end": 932.14,
+   "speaker": "Kalan",
+   "text": "但如果你真的到這個 CTO 的位置的話，"
+  },
+  {
+   "start": 932.14,
+   "end": 937.52,
+   "speaker": "Kalan",
+   "text": "其實你要扛的責任當然會比一般的員工多一些，"
+  },
+  {
+   "start": 938.04,
+   "end": 939.58,
+   "speaker": "Kalan",
+   "text": "或甚至是多很多。"
+  },
+  {
+   "start": 941.0,
+   "end": 943.14,
+   "speaker": "Kalan",
+   "text": "那在這個情況下，"
+  },
+  {
+   "start": 943.64,
+   "end": 945.8,
+   "speaker": "Kalan",
+   "text": "你做一些事情，"
+  },
+  {
+   "start": 946.36,
+   "end": 949.74,
+   "speaker": "Kalan",
+   "text": "可能它是會跟公司未來要走的方向，"
+  },
+  {
+   "start": 949.74,
+   "end": 950.96,
+   "speaker": "Kalan",
+   "text": "或者是決策，"
+  },
+  {
+   "start": 951.54,
+   "end": 953.48,
+   "speaker": "Kalan",
+   "text": "它是高度綁定的。"
+  },
+  {
+   "start": 953.48,
+   "end": 955.44,
+   "speaker": "Kalan",
+   "text": "那這個時候我們就不能用這種，"
+  },
+  {
+   "start": 955.98,
+   "end": 959.22,
+   "speaker": "Kalan",
+   "text": "一般員工的視角來看待它。"
+  },
+  {
+   "start": 961.34,
+   "end": 961.88,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 964.74,
+   "end": 968.08,
+   "speaker": "Kalan",
+   "text": "我沒有直接遇過職場霸凌，"
+  },
+  {
+   "start": 968.45,
+   "end": 973.76,
+   "speaker": "Kalan",
+   "text": "但我有間接遇過職場性騷擾。"
+  },
+  {
+   "start": 977.56,
+   "end": 979.72,
+   "speaker": "Kalan",
+   "text": "雖然它是有點題外話的東西，"
+  },
+  {
+   "start": 979.72,
+   "end": 983.32,
+   "speaker": "Kalan",
+   "text": "但就今天順便一起拿出來聊一聊。"
+  },
+  {
+   "start": 984.86,
+   "end": 988.48,
+   "speaker": "Kalan",
+   "text": "在科技業，或者是至少在軟體開發這一塊，"
+  },
+  {
+   "start": 989.26,
+   "end": 997.74,
+   "speaker": "Kalan",
+   "text": "工程師相對來說，女性是相對少數的一個環境，"
+  },
+  {
+   "start": 997.74,
+   "end": 1000.44,
+   "speaker": "Mooly",
+   "text": "從數字上看起來絕對是這樣沒錯。"
+  },
+  {
+   "start": 1000.44,
+   "end": 1005.24,
+   "speaker": "Kalan",
+   "text": "我可能從加入職場到現在，"
+  },
+  {
+   "start": 1005.96,
+   "end": 1013.5,
+   "speaker": "Kalan",
+   "text": "合作過的女性軟體工程師可能還不到 10 位。"
+  },
+  {
+   "start": 1014.9,
+   "end": 1016.4,
+   "speaker": "Mooly",
+   "text": "聽你這樣一講，"
+  },
+  {
+   "start": 1016.4,
+   "end": 1017.08,
+   "speaker": "Mooly",
+   "text": "我想一下，"
+  },
+  {
+   "start": 1017.08,
+   "end": 1018.38,
+   "speaker": "Mooly",
+   "text": "我合作過的，"
+  },
+  {
+   "start": 1019.02,
+   "end": 1021.4,
+   "speaker": "Mooly",
+   "text": "好像也差不多。"
+  },
+  {
+   "start": 1021.4,
+   "end": 1022.5,
+   "speaker": "Kalan",
+   "text": "對吧？"
+  },
+  {
+   "start": 1022.94,
+   "end": 1027.14,
+   "speaker": "Kalan",
+   "text": "就真的這個數量差距蠻大的。"
+  },
+  {
+   "start": 1029.24,
+   "end": 1033.34,
+   "speaker": "Kalan",
+   "text": "當然這不是一個合理化性騷擾的原因，"
+  },
+  {
+   "start": 1034.04,
+   "end": 1035.98,
+   "speaker": "Kalan",
+   "text": "但它的確會，"
+  },
+  {
+   "start": 1035.98,
+   "end": 1038.32,
+   "speaker": "Kalan",
+   "text": "比如說當你身為一位女性，"
+  },
+  {
+   "start": 1038.32,
+   "end": 1042.48,
+   "speaker": "Kalan",
+   "text": "那你加入這個軟體開發的時候，"
+  },
+  {
+   "start": 1042.98,
+   "end": 1044.86,
+   "speaker": "Kalan",
+   "text": "你的確會是少數的一員。"
+  },
+  {
+   "start": 1045.5,
+   "end": 1047.44,
+   "speaker": "Kalan",
+   "text": "我知道在科技業這一塊，"
+  },
+  {
+   "start": 1047.44,
+   "end": 1055.24,
+   "speaker": "Kalan",
+   "text": "很多男性他們是在一個相對女性較少的環境下成長，"
+  },
+  {
+   "start": 1056.88,
+   "end": 1062.18,
+   "speaker": "Kalan",
+   "text": "加上有些工程師他們對這個技術有極大熱情，"
+  },
+  {
+   "start": 1062.18,
+   "end": 1063.22,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 1063.22,
+   "end": 1064.62,
+   "speaker": "Kalan",
+   "text": "除此以外的地方，"
+  },
+  {
+   "start": 1065.54,
+   "end": 1066.92,
+   "speaker": "Kalan",
+   "text": "這個一塌糊塗，"
+  },
+  {
+   "start": 1068.1,
+   "end": 1074.26,
+   "speaker": "Kalan",
+   "text": "不管是生活或者是服裝儀容也好，"
+  },
+  {
+   "start": 1074.26,
+   "end": 1075.12,
+   "speaker": "Kalan",
+   "text": "或者是，"
+  },
+  {
+   "start": 1075.9,
+   "end": 1079.54,
+   "speaker": "Kalan",
+   "text": "最重要應該就是怎麼和異性相處這件事，"
+  },
+  {
+   "start": 1080.62,
+   "end": 1082.48,
+   "speaker": "Kalan",
+   "text": "他們拿捏得不是很好，"
+  },
+  {
+   "start": 1083.1,
+   "end": 1086.32,
+   "speaker": "Kalan",
+   "text": "那這時候就很容易出現職場性騷擾。"
+  },
+  {
+   "start": 1088.7,
+   "end": 1092.56,
+   "speaker": "Kalan",
+   "text": "那我的確就有間接遇過這樣的事情。"
+  },
+  {
+   "start": 1092.56,
+   "end": 1094.62,
+   "speaker": "Kalan",
+   "text": "當然剛剛講的那些，"
+  },
+  {
+   "start": 1095.36,
+   "end": 1098.3,
+   "speaker": "Kalan",
+   "text": "不是要為了這些男生開脫，"
+  },
+  {
+   "start": 1098.3,
+   "end": 1106.88,
+   "speaker": "Kalan",
+   "text": "而是這個現象它的確蠻容易存在在這個行業當中。"
+  },
+  {
+   "start": 1107.7,
+   "end": 1115.66,
+   "speaker": "Kalan",
+   "text": "不過這樣說起來，感覺男生占多數的這個行業，好像都很容易有這種職場性騷擾的存在。"
+  },
+  {
+   "start": 1116.78,
+   "end": 1122.08,
+   "speaker": "Mooly",
+   "text": "聽你這樣一講，好像確實是這樣。"
+  },
+  {
+   "start": 1122.72,
+   "end": 1123.18,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 1123.18,
+   "end": 1126.22,
+   "speaker": "Kalan",
+   "text": "因為我覺得至少從我的經驗來看，"
+  },
+  {
+   "start": 1126.22,
+   "end": 1130.66,
+   "speaker": "Kalan",
+   "text": "我待的公司不太會出現這樣的事情，"
+  },
+  {
+   "start": 1131.18,
+   "end": 1133.02,
+   "speaker": "Kalan",
+   "text": "但也有可能是因為，"
+  },
+  {
+   "start": 1133.63,
+   "end": 1137.12,
+   "speaker": "Kalan",
+   "text": "比如說你聽一聽覺得這公司不對勁的話，"
+  },
+  {
+   "start": 1137.12,
+   "end": 1144.94,
+   "speaker": "Kalan",
+   "text": "那可能有機率它在那個職場下也比較容易出現這個職場性騷擾。"
+  },
+  {
+   "start": 1145.94,
+   "end": 1149.88,
+   "speaker": "Mooly",
+   "text": "這個事情畢竟還是看公司、看人嘛，"
+  },
+  {
+   "start": 1149.88,
+   "end": 1151.64,
+   "speaker": "Mooly",
+   "text": "也不一定是每個公司裡面"
+  },
+  {
+   "start": 1151.64,
+   "end": 1159.0,
+   "speaker": "Mooly",
+   "text": "都會碰到，像我自己待過的好像也沒聽過類似的事情。"
+  },
+  {
+   "start": 1159.0,
+   "end": 1162.1,
+   "speaker": "Kalan",
+   "text": "不過我覺得這個比較尷尬的地方在於，"
+  },
+  {
+   "start": 1162.56,
+   "end": 1166.36,
+   "speaker": "Kalan",
+   "text": "你身為一個男性，你其實是有點難看出來"
+  },
+  {
+   "start": 1166.96,
+   "end": 1172.54,
+   "speaker": "Kalan",
+   "text": "跟你合作的這個同事，他私底下是不是有在騷擾異性這件事的。"
+  },
+  {
+   "start": 1172.98,
+   "end": 1176.84,
+   "speaker": "Kalan",
+   "text": "其實你滿難看出來，除非你今天是一位女生，"
+  },
+  {
+   "start": 1177.34,
+   "end": 1181.46,
+   "speaker": "Mooly",
+   "text": "或是說除非那個性騷擾明顯到是在工作上的時候，"
+  },
+  {
+   "start": 1181.46,
+   "end": 1186.94,
+   "speaker": "Kalan",
+   "text": "他真的明目張膽地在大家都在的情況下做這件事情。"
+  },
+  {
+   "start": 1187.88,
+   "end": 1190.08,
+   "speaker": "Mooly",
+   "text": "但我反而覺得比較常見的是，"
+  },
+  {
+   "start": 1191.36,
+   "end": 1195.26,
+   "speaker": "Mooly",
+   "text": "可能那個男生在性騷擾，但他沒有自覺，"
+  },
+  {
+   "start": 1195.82,
+   "end": 1197.6,
+   "speaker": "Kalan",
+   "text": "這可能也會是一個……"
+  },
+  {
+   "start": 1200.66,
+   "end": 1203.8,
+   "speaker": "Kalan",
+   "text": "順便就一起講到職場性騷擾的部分。"
+  },
+  {
+   "start": 1204.76,
+   "end": 1207.28,
+   "speaker": "Kalan",
+   "text": "回到技術長李子興，"
+  },
+  {
+   "start": 1207.28,
+   "end": 1210.78,
+   "speaker": "Kalan",
+   "text": "他其實前面講一些職場霸凌的東西之後，"
+  },
+  {
+   "start": 1210.78,
+   "end": 1215.26,
+   "speaker": "Kalan",
+   "text": "他後面講了很多這個開發的故事，"
+  },
+  {
+   "start": 1215.76,
+   "end": 1218.88,
+   "speaker": "Kalan",
+   "text": "那我覺得其實是蠻值得一看的。"
+  },
+  {
+   "start": 1218.88,
+   "end": 1221.0,
+   "speaker": "Kalan",
+   "text": "因為你從這個離職信，"
+  },
+  {
+   "start": 1221.88,
+   "end": 1227.62,
+   "speaker": "Kalan",
+   "text": "你可以非常明確地感受到這個技術長對技術的熱忱，"
+  },
+  {
+   "start": 1228.18,
+   "end": 1230.64,
+   "speaker": "Kalan",
+   "text": "而且他這個對技術的熱忱不是說"
+  },
+  {
+   "start": 1231.26,
+   "end": 1233.92,
+   "speaker": "Kalan",
+   "text": "「我對技術很熱忱」，"
+  },
+  {
+   "start": 1233.92,
+   "end": 1235.36,
+   "speaker": "Kalan",
+   "text": "他不是只有這樣的敘述而已，"
+  },
+  {
+   "start": 1235.36,
+   "end": 1238.98,
+   "speaker": "Kalan",
+   "text": "他是講得非常深。"
+  },
+  {
+   "start": 1238.98,
+   "end": 1240.8,
+   "speaker": "Kalan",
+   "text": "關於什麼技術上的細節，"
+  },
+  {
+   "start": 1240.8,
+   "end": 1243.8,
+   "speaker": "Kalan",
+   "text": "他其實都有在這一封離職信上面提到。"
+  },
+  {
+   "start": 1243.8,
+   "end": 1244.46,
+   "speaker": "Kalan",
+   "text": "那首先，"
+  },
+  {
+   "start": 1244.95,
+   "end": 1248.0,
+   "speaker": "Kalan",
+   "text": "第一個我們先來聊一下 GCP。"
+  },
+  {
+   "start": 1248.0,
+   "end": 1249.26,
+   "speaker": "Kalan",
+   "text": "他有提到說，"
+  },
+  {
+   "start": 1249.26,
+   "end": 1252.54,
+   "speaker": "Kalan",
+   "text": "他幫 GCP 省錢。"
+  },
+  {
+   "start": 1253.8,
+   "end": 1254.88,
+   "speaker": "Kalan",
+   "text": "那個時候，"
+  },
+  {
+   "start": 1255.51,
+   "end": 1259.46,
+   "speaker": "Kalan",
+   "text": "他這邊寫的數據是 6 萬台裝置在線上，"
+  },
+  {
+   "start": 1259.46,
+   "end": 1263.86,
+   "speaker": "Kalan",
+   "text": "GCP 一個月是美金 46."
+  },
+  {
+   "start": 1264.65,
+   "end": 1266.9,
+   "speaker": "Kalan",
+   "text": "5K 美金左右，"
+  },
+  {
+   "start": 1266.9,
+   "end": 1268.72,
+   "speaker": "Kalan",
+   "text": "所以換算成台幣就是"
+  },
+  {
+   "start": 1268.72,
+   "end": 1269.6,
+   "speaker": "Mooly",
+   "text": "150……"
+  },
+  {
+   "start": 1270.26,
+   "end": 1271.1,
+   "speaker": "Kalan",
+   "text": "150 萬。"
+  },
+  {
+   "start": 1273.82,
+   "end": 1277.92,
+   "speaker": "Kalan",
+   "text": "他們現在是 22 萬台裝置在線上，"
+  },
+  {
+   "start": 1278.44,
+   "end": 1280.46,
+   "speaker": "Mooly",
+   "text": "大概是原本的 4 倍，"
+  },
+  {
+   "start": 1282.38,
+   "end": 1286.58,
+   "speaker": "Kalan",
+   "text": "但是 GCP 那邊依然是同樣的費用。"
+  },
+  {
+   "start": 1287.46,
+   "end": 1289.44,
+   "speaker": "Kalan",
+   "text": "這個我真的覺得超級厲害。"
+  },
+  {
+   "start": 1289.44,
+   "end": 1293.74,
+   "speaker": "Kalan",
+   "text": "如果你有經手過這種大流量、大規模的東西，你就知道，"
+  },
+  {
+   "start": 1294.58,
+   "end": 1298.22,
+   "speaker": "Kalan",
+   "text": "伺服器的費用其實很可觀的。"
+  },
+  {
+   "start": 1302.46,
+   "end": 1305.16,
+   "speaker": "Kalan",
+   "text": "我在之前的一間公司，"
+  },
+  {
+   "start": 1305.5,
+   "end": 1308.08,
+   "speaker": "Kalan",
+   "text": "的確也是有做類似的事情，"
+  },
+  {
+   "start": 1308.08,
+   "end": 1309.62,
+   "speaker": "Kalan",
+   "text": "我不是實作的人，"
+  },
+  {
+   "start": 1309.62,
+   "end": 1313.7,
+   "speaker": "Kalan",
+   "text": "但我們有在做這件事情，就是控制成本。"
+  },
+  {
+   "start": 1314.3,
+   "end": 1320.16,
+   "speaker": "Kalan",
+   "text": "但我們控制成本的方式，可能也是比較江湖一點的感覺，"
+  },
+  {
+   "start": 1322.44,
+   "end": 1324.58,
+   "speaker": "Kalan",
+   "text": "全部都移到 K8s 上面，"
+  },
+  {
+   "start": 1325.34,
+   "end": 1325.86,
+   "speaker": "Mooly",
+   "text": "這樣。"
+  },
+  {
+   "start": 1325.86,
+   "end": 1328.6,
+   "speaker": "Mooly",
+   "text": "這樣就能控制成本嗎？"
+  },
+  {
+   "start": 1328.6,
+   "end": 1334.88,
+   "speaker": "Kalan",
+   "text": "因為你都會想要讓機器的資源最大化，"
+  },
+  {
+   "start": 1336.52,
+   "end": 1338.46,
+   "speaker": "Kalan",
+   "text": "上面的資源效益最大化，"
+  },
+  {
+   "start": 1338.46,
+   "end": 1347.44,
+   "speaker": "Kalan",
+   "text": "那你的用量到一定的量的話，其實用 K8s，它可以很有效地幫你去管理資源。"
+  },
+  {
+   "start": 1347.44,
+   "end": 1350.08,
+   "speaker": "Mooly",
+   "text": "我大概懂你的意思，"
+  },
+  {
+   "start": 1350.08,
+   "end": 1352.22,
+   "speaker": "Kalan",
+   "text": "管理機器的資源。"
+  },
+  {
+   "start": 1353.48,
+   "end": 1354.52,
+   "speaker": "Kalan",
+   "text": "不過這個，"
+  },
+  {
+   "start": 1354.52,
+   "end": 1357.76,
+   "speaker": "Kalan",
+   "text": "這個當然看每一家公司的取捨，"
+  },
+  {
+   "start": 1357.76,
+   "end": 1361.04,
+   "speaker": "Kalan",
+   "text": "比如說 K8s 它所帶來的複雜性，"
+  },
+  {
+   "start": 1361.04,
+   "end": 1367.56,
+   "speaker": "Kalan",
+   "text": "就絕對不值得用在這個要衝 MVP 的新創上面。"
+  },
+  {
+   "start": 1369.58,
+   "end": 1374.16,
+   "speaker": "Kalan",
+   "text": "但是當你的規模到達一定的程度之後，"
+  },
+  {
+   "start": 1374.16,
+   "end": 1378.34,
+   "speaker": "Kalan",
+   "text": "其實用 K8s 它能帶來的效益還蠻大的，"
+  },
+  {
+   "start": 1379.2,
+   "end": 1382.64,
+   "speaker": "Kalan",
+   "text": "尤其是你看到那成本真的有在降的時候。"
+  },
+  {
+   "start": 1384.78,
+   "end": 1387.22,
+   "speaker": "Mooly",
+   "text": "這樣我大概懂，"
+  },
+  {
+   "start": 1387.22,
+   "end": 1391.72,
+   "speaker": "Mooly",
+   "text": "感覺其中一個是資源有效的利用程度。"
+  },
+  {
+   "start": 1391.72,
+   "end": 1392.58,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 1393.48,
+   "end": 1396.22,
+   "speaker": "Mooly",
+   "text": "假設你只是要 auto scaling，"
+  },
+  {
+   "start": 1396.22,
+   "end": 1401.92,
+   "speaker": "Mooly",
+   "text": "你 scale up、scale down，就是你機器管理的什麼機制，"
+  },
+  {
+   "start": 1402.44,
+   "end": 1405.26,
+   "speaker": "Mooly",
+   "text": "你純粹用比如說 AWS 也可以做到這件事情，"
+  },
+  {
+   "start": 1405.26,
+   "end": 1406.86,
+   "speaker": "Mooly",
+   "text": "你可能可以開很多個，"
+  },
+  {
+   "start": 1407.46,
+   "end": 1410.64,
+   "speaker": "Mooly",
+   "text": "無論是 ECS 也好，或是 EC2 的機器也好，"
+  },
+  {
+   "start": 1410.64,
+   "end": 1411.84,
+   "speaker": "Mooly",
+   "text": "你其實可以做到這件事情。"
+  },
+  {
+   "start": 1411.84,
+   "end": 1413.82,
+   "speaker": "Mooly",
+   "text": "但比如說假設你開 EC2 的話，"
+  },
+  {
+   "start": 1414.3,
+   "end": 1416.02,
+   "speaker": "Mooly",
+   "text": "你可能那一台 instance 開起來，"
+  },
+  {
+   "start": 1416.02,
+   "end": 1419.48,
+   "speaker": "Mooly",
+   "text": "但你本身的應用沒有把它的資源給跑滿，"
+  },
+  {
+   "start": 1419.48,
+   "end": 1421.28,
+   "speaker": "Mooly",
+   "text": "你可能跑了 80%，"
+  },
+  {
+   "start": 1421.28,
+   "end": 1424.22,
+   "speaker": "Mooly",
+   "text": "那那 20% 你可能就浪費掉了。"
+  },
+  {
+   "start": 1424.22,
+   "end": 1425.68,
+   "speaker": "Mooly",
+   "text": "那就算你有 auto scaling，"
+  },
+  {
+   "start": 1425.68,
+   "end": 1429.04,
+   "speaker": "Mooly",
+   "text": "你 scale 得越多，你可能浪費的 20% 就會越多。"
+  },
+  {
+   "start": 1429.42,
+   "end": 1431.18,
+   "speaker": "Mooly",
+   "text": "但如果你今天換成 K8s，"
+  },
+  {
+   "start": 1431.18,
+   "end": 1433.08,
+   "speaker": "Mooly",
+   "text": "你把一個 pod 跑起來，"
+  },
+  {
+   "start": 1433.08,
+   "end": 1434.88,
+   "speaker": "Mooly",
+   "text": "pod 跑在那個 container 裡面，"
+  },
+  {
+   "start": 1434.88,
+   "end": 1437.38,
+   "speaker": "Mooly",
+   "text": "你可以盡量跑多一點 pod 在裡面，"
+  },
+  {
+   "start": 1437.38,
+   "end": 1439.82,
+   "speaker": "Mooly",
+   "text": "它的 CPU 可以設得更小一點，"
+  },
+  {
+   "start": 1439.82,
+   "end": 1444.5,
+   "speaker": "Mooly",
+   "text": "比如說我只要 0.1 個 CPU，或是我 memory 也可以更精確一點，"
+  },
+  {
+   "start": 1444.5,
+   "end": 1446.52,
+   "speaker": "Mooly",
+   "text": "那你就可以在一個 container，"
+  },
+  {
+   "start": 1447.16,
+   "end": 1450.1,
+   "speaker": "Mooly",
+   "text": "一個 instance 裡面塞盡量多的 pod 去跑，"
+  },
+  {
+   "start": 1450.1,
+   "end": 1455.96,
+   "speaker": "Mooly",
+   "text": "把資源利用的粒度切得更小一點，就可以更有效地利用。"
+  },
+  {
+   "start": 1455.96,
+   "end": 1458.5,
+   "speaker": "Mooly",
+   "text": "剛剛愷愷講的應該差不多是這個意思，對吧？"
+  },
+  {
+   "start": 1459.1,
+   "end": 1460.32,
+   "speaker": "Kalan",
+   "text": "對，大概是這樣子。"
+  },
+  {
+   "start": 1460.32,
+   "end": 1462.92,
+   "speaker": "Mooly",
+   "text": "對對，然後還有另外一種應該就是，"
+  },
+  {
+   "start": 1462.92,
+   "end": 1465.46,
+   "speaker": "Mooly",
+   "text": "假設你今天已經用了 K8s，"
+  },
+  {
+   "start": 1465.46,
+   "end": 1469.0,
+   "speaker": "Mooly",
+   "text": "你已經把資源利用度切到最好了，"
+  },
+  {
+   "start": 1469.0,
+   "end": 1472.2,
+   "speaker": "Mooly",
+   "text": "可是今天問題是，你可能在架構方面，"
+  },
+  {
+   "start": 1472.6,
+   "end": 1474.32,
+   "speaker": "Mooly",
+   "text": "是會需要挑戰一些東西的。"
+  },
+  {
+   "start": 1474.32,
+   "end": 1476.04,
+   "speaker": "Mooly",
+   "text": "比如說你可能原本架構設計得不好，"
+  },
+  {
+   "start": 1476.54,
+   "end": 1480.56,
+   "speaker": "Mooly",
+   "text": "你每一台裝置或是什麼，你都要隨時有一個連線在，"
+  },
+  {
+   "start": 1480.56,
+   "end": 1481.6,
+   "speaker": "Mooly",
+   "text": "那比如說你"
+  },
+  {
+   "start": 1482.02,
+   "end": 1484.42,
+   "speaker": "Mooly",
+   "text": "6 萬台裝置，你就同時要有 6 萬個 connection，"
+  },
+  {
+   "start": 1484.88,
+   "end": 1486.18,
+   "speaker": "Mooly",
+   "text": "那你 6 萬個 connection 的話，"
+  },
+  {
+   "start": 1486.18,
+   "end": 1490.54,
+   "speaker": "Mooly",
+   "text": "你每一台可以扛的 connection 理論上是有限制的，"
+  },
+  {
+   "start": 1490.54,
+   "end": 1494.1,
+   "speaker": "Mooly",
+   "text": "那今天當你沒有特別做一些什麼最佳化的時候，"
+  },
+  {
+   "start": 1494.1,
+   "end": 1496.54,
+   "speaker": "Mooly",
+   "text": "你可能就需要那麼多台機器。"
+  },
+  {
+   "start": 1496.54,
+   "end": 1497.86,
+   "speaker": "Mooly",
+   "text": "你可能沒有辦法省那個錢，"
+  },
+  {
+   "start": 1497.86,
+   "end": 1502.58,
+   "speaker": "Mooly",
+   "text": "那你可能架構上去做一些變化，它可能就可以帶來成本的降低。"
+  },
+  {
+   "start": 1502.58,
+   "end": 1507.28,
+   "speaker": "Mooly",
+   "text": "所以可能還有，當你的 user base 變成 3 倍、4 倍的時候，"
+  },
+  {
+   "start": 1507.28,
+   "end": 1514.1,
+   "speaker": "Mooly",
+   "text": "我猜你可能會需要在架構上也做一些調整，才有辦法把成本壓得這麼低。"
+  },
+  {
+   "start": 1514.64,
+   "end": 1519.7,
+   "speaker": "Kalan",
+   "text": "對，所以當然我們只有看到這個描述，"
+  },
+  {
+   "start": 1520.18,
+   "end": 1525.2,
+   "speaker": "Kalan",
+   "text": "不知道細節，所以當然也不知道他們是不是真的用這個 k8s 神功。"
+  },
+  {
+   "start": 1525.2,
+   "end": 1526.5,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 1527.0,
+   "end": 1527.68,
+   "speaker": "Kalan",
+   "text": "能省錢，"
+  },
+  {
+   "start": 1527.68,
+   "end": 1529.04,
+   "speaker": "Kalan",
+   "text": "這件事情真的很厲害。"
+  },
+  {
+   "start": 1529.04,
+   "end": 1530.92,
+   "speaker": "Kalan",
+   "text": "而且當你規模大的時候，"
+  },
+  {
+   "start": 1530.92,
+   "end": 1532.58,
+   "speaker": "Kalan",
+   "text": "你根據公司的需求，"
+  },
+  {
+   "start": 1532.58,
+   "end": 1538.66,
+   "speaker": "Kalan",
+   "text": "你真的會開始想各種妙招來做這件事情，"
+  },
+  {
+   "start": 1538.66,
+   "end": 1540.68,
+   "speaker": "Kalan",
+   "text": "會是一個蠻有趣的。"
+  },
+  {
+   "start": 1540.68,
+   "end": 1542.16,
+   "speaker": "Kalan",
+   "text": "好，那這是一個。"
+  },
+  {
+   "start": 1542.16,
+   "end": 1546.5,
+   "speaker": "Kalan",
+   "text": "那下一個，這位技術長，而且這位技術長"
+  },
+  {
+   "start": 1547.54,
+   "end": 1551.4,
+   "speaker": "Kalan",
+   "text": "至少他是硬體方面那一塊，跟"
+  },
+  {
+   "start": 1553.76,
+   "end": 1555.46,
+   "speaker": "Kalan",
+   "text": "就是 firmware 那一塊，"
+  },
+  {
+   "start": 1555.46,
+   "end": 1556.1,
+   "speaker": "Kalan",
+   "text": "嗯，"
+  },
+  {
+   "start": 1556.76,
+   "end": 1557.92,
+   "speaker": "Kalan",
+   "text": "比較擅長，"
+  },
+  {
+   "start": 1557.92,
+   "end": 1562.48,
+   "speaker": "Kalan",
+   "text": "那他也能跳下來做這件事情，我覺得很厲害。"
+  },
+  {
+   "start": 1562.48,
+   "end": 1566.96,
+   "speaker": "Kalan",
+   "text": "後來他其實也有來幫忙看 backend 的東西。"
+  },
+  {
+   "start": 1567.78,
+   "end": 1568.6,
+   "speaker": "Kalan",
+   "text": "他說呢，"
+  },
+  {
+   "start": 1568.6,
+   "end": 1571.82,
+   "speaker": "Kalan",
+   "text": "我剛接 CTO 的第一件事就是學 Node.js。"
+  },
+  {
+   "start": 1572.64,
+   "end": 1574.8,
+   "speaker": "Kalan",
+   "text": "你要想說這是一位"
+  },
+  {
+   "start": 1574.8,
+   "end": 1578.54,
+   "speaker": "Kalan",
+   "text": "硬體 based 的人，而且他 50 多歲，"
+  },
+  {
+   "start": 1579.62,
+   "end": 1583.6,
+   "speaker": "Kalan",
+   "text": "但是他還是願意去做這樣的技術學習，"
+  },
+  {
+   "start": 1583.94,
+   "end": 1584.8,
+   "speaker": "Kalan",
+   "text": "你就可以知道，"
+  },
+  {
+   "start": 1584.8,
+   "end": 1586.7,
+   "speaker": "Kalan",
+   "text": "跟這樣的技術者合作，"
+  },
+  {
+   "start": 1586.7,
+   "end": 1590.7,
+   "speaker": "Kalan",
+   "text": "一定會是一個可以學到很多東西的體驗。"
+  },
+  {
+   "start": 1591.54,
+   "end": 1595.58,
+   "speaker": "Kalan",
+   "text": "你可以知道他一定會是一個很罩的人這樣子。"
+  },
+  {
+   "start": 1595.58,
+   "end": 1596.46,
+   "speaker": "Mooly",
+   "text": "對對，沒錯。"
+  },
+  {
+   "start": 1598.98,
+   "end": 1600.58,
+   "speaker": "Kalan",
+   "text": "後來是，"
+  },
+  {
+   "start": 1601.72,
+   "end": 1605.36,
+   "speaker": "Kalan",
+   "text": "他們有開始做那些 AI 的東西嗎？比如說"
+  },
+  {
+   "start": 1607.32,
+   "end": 1610.78,
+   "speaker": "Kalan",
+   "text": "可以用這個 Keras 手刻整個 YOLO，"
+  },
+  {
+   "start": 1611.32,
+   "end": 1613.88,
+   "speaker": "Kalan",
+   "text": "從這個 Darknet 到參數給它跑，"
+  },
+  {
+   "start": 1615.44,
+   "end": 1618.08,
+   "speaker": "Kalan",
+   "text": "這些就是有關於一些 AI training 的部分。"
+  },
+  {
+   "start": 1619.78,
+   "end": 1621.72,
+   "speaker": "Kalan",
+   "text": "還有比如說，"
+  },
+  {
+   "start": 1623.18,
+   "end": 1625.2,
+   "speaker": "Kalan",
+   "text": "為了搞懂這個模型，"
+  },
+  {
+   "start": 1625.2,
+   "end": 1627.94,
+   "speaker": "Kalan",
+   "text": "還去買一些貝氏機率的書來看。"
+  },
+  {
+   "start": 1631.2,
+   "end": 1632.16,
+   "speaker": "Kalan",
+   "text": "這些都是"
+  },
+  {
+   "start": 1633.68,
+   "end": 1635.62,
+   "speaker": "Kalan",
+   "text": "你都是要花時間去研究，"
+  },
+  {
+   "start": 1636.38,
+   "end": 1638.62,
+   "speaker": "Kalan",
+   "text": "雖然現在可能有 AI 的幫助，"
+  },
+  {
+   "start": 1638.62,
+   "end": 1641.42,
+   "speaker": "Kalan",
+   "text": "但這些東西可能都會是"
+  },
+  {
+   "start": 1641.98,
+   "end": 1643.7,
+   "speaker": "Kalan",
+   "text": "相對你可能用"
+  },
+  {
+   "start": 1643.7,
+   "end": 1645.34,
+   "speaker": "Kalan",
+   "text": "AI 寫不太出來，"
+  },
+  {
+   "start": 1645.34,
+   "end": 1650.38,
+   "speaker": "Kalan",
+   "text": "加上你要花時間去研究跟微調它，"
+  },
+  {
+   "start": 1650.38,
+   "end": 1654.12,
+   "speaker": "Kalan",
+   "text": "才能漸漸得出好結果的這件事情。"
+  },
+  {
+   "start": 1656.2,
+   "end": 1661.36,
+   "speaker": "Kalan",
+   "text": "因為這其實跟我最近在幫忙的一些東西很像，"
+  },
+  {
+   "start": 1661.36,
+   "end": 1663.12,
+   "speaker": "Kalan",
+   "text": "我們也是在一個"
+  },
+  {
+   "start": 1665.36,
+   "end": 1667.2,
+   "speaker": "Kalan",
+   "text": "條件限制很多，"
+  },
+  {
+   "start": 1669.58,
+   "end": 1672.9,
+   "speaker": "Kalan",
+   "text": "跟你怎麼去更有效的"
+  },
+  {
+   "start": 1673.68,
+   "end": 1675.92,
+   "speaker": "Kalan",
+   "text": "優化整個演算法，"
+  },
+  {
+   "start": 1676.66,
+   "end": 1678.66,
+   "speaker": "Kalan",
+   "text": "這件事情是有關的。"
+  },
+  {
+   "start": 1679.28,
+   "end": 1680.86,
+   "speaker": "Kalan",
+   "text": "我最近就在做這件事情，"
+  },
+  {
+   "start": 1682.28,
+   "end": 1687.68,
+   "speaker": "Kalan",
+   "text": "所以跟這個技術長裡面講到的地方其實有點類似。"
+  },
+  {
+   "start": 1688.64,
+   "end": 1689.2,
+   "speaker": "Kalan",
+   "text": "我覺得，"
+  },
+  {
+   "start": 1690.04,
+   "end": 1695.6,
+   "speaker": "Mooly",
+   "text": "其實從他那個描述可以看得出來，這個算是我自己覺得"
+  },
+  {
+   "start": 1696.18,
+   "end": 1699.16,
+   "speaker": "Mooly",
+   "text": "一個好的技術長會需要做到的事情，"
+  },
+  {
+   "start": 1700.42,
+   "end": 1702.04,
+   "speaker": "Mooly",
+   "text": "不管是什麼技術，"
+  },
+  {
+   "start": 1702.04,
+   "end": 1705.52,
+   "speaker": "Mooly",
+   "text": "你都有辦法去研究、去搞定。"
+  },
+  {
+   "start": 1706.12,
+   "end": 1708.46,
+   "speaker": "Mooly",
+   "text": "不管你是硬體也好，"
+  },
+  {
+   "start": 1708.46,
+   "end": 1710.6,
+   "speaker": "Mooly",
+   "text": "你是軟體也好，"
+  },
+  {
+   "start": 1710.6,
+   "end": 1711.88,
+   "speaker": "Mooly",
+   "text": "你後端也好、前端也好，"
+  },
+  {
+   "start": 1711.88,
+   "end": 1713.78,
+   "speaker": "Mooly",
+   "text": "反正或是 AI 也好，"
+  },
+  {
+   "start": 1714.2,
+   "end": 1717.72,
+   "speaker": "Mooly",
+   "text": "只要碰到你在產品開發上、技術上有問題的地方，"
+  },
+  {
+   "start": 1718.22,
+   "end": 1720.42,
+   "speaker": "Mooly",
+   "text": "最後一道防線就是技術長自己，"
+  },
+  {
+   "start": 1720.42,
+   "end": 1723.76,
+   "speaker": "Mooly",
+   "text": "他必須要有辦法去學習、去把它搞定。"
+  },
+  {
+   "start": 1723.76,
+   "end": 1728.62,
+   "speaker": "Mooly",
+   "text": "這是我覺得一個算是蠻必要的特質吧。"
+  },
+  {
+   "start": 1728.62,
+   "end": 1731.24,
+   "speaker": "Mooly",
+   "text": "雖然不是每個技術長都做到這件事情，"
+  },
+  {
+   "start": 1731.24,
+   "end": 1735.86,
+   "speaker": "Mooly",
+   "text": "但我覺得能做到的話，就真的其實也蠻厲害的。"
+  },
+  {
+   "start": 1736.54,
+   "end": 1740.06,
+   "speaker": "Kalan",
+   "text": "後面的話，他的，也可能也算他的專業吧，"
+  },
+  {
+   "start": 1740.06,
+   "end": 1747.9,
+   "speaker": "Kalan",
+   "text": "他說他要一邊寫交接文件，一邊在極短的時間內看完 canary 所有的電路圖和 layout。"
+  },
+  {
+   "start": 1749.8,
+   "end": 1754.58,
+   "speaker": "Kalan",
+   "text": "關於硬體這邊跟這個電路圖的東西，"
+  },
+  {
+   "start": 1756.18,
+   "end": 1758.22,
+   "speaker": "Kalan",
+   "text": "甚至他前面有講到說什麼，"
+  },
+  {
+   "start": 1759.78,
+   "end": 1765.94,
+   "speaker": "Kalan",
+   "text": "所有的電子、電路、機構、光學、聲學、RF、製造什麼的，都是這個技術長來幫忙看，"
+  },
+  {
+   "start": 1767.04,
+   "end": 1772.86,
+   "speaker": "Kalan",
+   "text": "所以你真的可以發現他 cover 的範圍真的超級廣喔。"
+  },
+  {
+   "start": 1772.86,
+   "end": 1776.36,
+   "speaker": "Mooly",
+   "text": "對，我覺得這個真的又是蠻厲害的，"
+  },
+  {
+   "start": 1777.4,
+   "end": 1778.12,
+   "speaker": "Mooly",
+   "text": "畢竟，"
+  },
+  {
+   "start": 1778.12,
+   "end": 1785.48,
+   "speaker": "Mooly",
+   "text": "就你能夠軟體都會已經很厲害了，或是你能夠硬體都會很厲害了，那何況是硬體軟體都會，那就更厲害。"
+  },
+  {
+   "start": 1786.32,
+   "end": 1787.02,
+   "speaker": "Kalan",
+   "text": "對，所以，"
+  },
+  {
+   "start": 1788.64,
+   "end": 1796.9,
+   "speaker": "Kalan",
+   "text": "這個離職信呢，它有公開在網路上，所以如果聽到這邊有興趣的聽眾們，也可以找來看一看喔。"
+  },
+  {
+   "start": 1798.52,
+   "end": 1799.6,
+   "speaker": "Kalan",
+   "text": "好，那最後，"
+  },
+  {
+   "start": 1800.5,
+   "end": 1802.2,
+   "speaker": "Kalan",
+   "text": "他要離職了嘛，這樣子，"
+  },
+  {
+   "start": 1802.78,
+   "end": 1805.18,
+   "speaker": "Kalan",
+   "text": "除了技術的部分之外呢，"
+  },
+  {
+   "start": 1805.74,
+   "end": 1811.74,
+   "speaker": "Kalan",
+   "text": "他其實還有提到有關於很多跟人溝通的一些故事吧。"
+  },
+  {
+   "start": 1811.74,
+   "end": 1812.2,
+   "speaker": "Kalan",
+   "text": "嗯嗯。"
+  },
+  {
+   "start": 1813.76,
+   "end": 1817.2,
+   "speaker": "Kalan",
+   "text": "我覺得這真的是在職場裡面，"
+  },
+  {
+   "start": 1818.04,
+   "end": 1822.54,
+   "speaker": "Kalan",
+   "text": "身為軟體工程師你需要去適應的一件事情。"
+  },
+  {
+   "start": 1824.16,
+   "end": 1826.46,
+   "speaker": "Kalan",
+   "text": "你的技術能力不管如何，"
+  },
+  {
+   "start": 1827.22,
+   "end": 1832.94,
+   "speaker": "Kalan",
+   "text": "怎麼發揮這件事情，很大一部分會取決於你怎麼去做溝通。"
+  },
+  {
+   "start": 1835.1,
+   "end": 1838.36,
+   "speaker": "Kalan",
+   "text": "如果我們以這個李子欣來講，"
+  },
+  {
+   "start": 1839.08,
+   "end": 1841.2,
+   "speaker": "Kalan",
+   "text": "可以想見他，"
+  },
+  {
+   "start": 1842.32,
+   "end": 1844.08,
+   "speaker": "Kalan",
+   "text": "對待團隊這一塊，"
+  },
+  {
+   "start": 1844.08,
+   "end": 1846.8,
+   "speaker": "Kalan",
+   "text": "至少對待開發團隊這一塊，"
+  },
+  {
+   "start": 1847.66,
+   "end": 1851.08,
+   "speaker": "Kalan",
+   "text": "至少是他能夠搞定，而且應該也會，"
+  },
+  {
+   "start": 1851.08,
+   "end": 1855.1,
+   "speaker": "Kalan",
+   "text": "就是會是一個大家會喜歡、"
+  },
+  {
+   "start": 1855.1,
+   "end": 1857.98,
+   "speaker": "Kalan",
+   "text": "會想要跟他一起做事的技術長。"
+  },
+  {
+   "start": 1859.66,
+   "end": 1862.88,
+   "speaker": "Kalan",
+   "text": "但是他跟這個"
+  },
+  {
+   "start": 1864.8,
+   "end": 1869.28,
+   "speaker": "Kalan",
+   "text": "CEO 這一塊，可能溝通上就不是那麼的順利。"
+  },
+  {
+   "start": 1871.76,
+   "end": 1875.08,
+   "speaker": "Kalan",
+   "text": "那這邊我其實想要聊聊說，"
+  },
+  {
+   "start": 1877.06,
+   "end": 1879.08,
+   "speaker": "Kalan",
+   "text": "溝通的重要性嘛，"
+  },
+  {
+   "start": 1879.08,
+   "end": 1880.48,
+   "speaker": "Kalan",
+   "text": "我知道很重要，"
+  },
+  {
+   "start": 1880.48,
+   "end": 1884.0,
+   "speaker": "Kalan",
+   "text": "但是有時候又會覺得蠻惋惜的是，"
+  },
+  {
+   "start": 1884.57,
+   "end": 1888.52,
+   "speaker": "Kalan",
+   "text": "一個技術能力這麼深厚的人，"
+  },
+  {
+   "start": 1889.19,
+   "end": 1893.54,
+   "speaker": "Kalan",
+   "text": "就因為一些職場的，你說限制也好，"
+  },
+  {
+   "start": 1893.54,
+   "end": 1895.34,
+   "speaker": "Kalan",
+   "text": "或者是遇到的人也好，"
+  },
+  {
+   "start": 1895.34,
+   "end": 1898.82,
+   "speaker": "Kalan",
+   "text": "導致他沒有辦法很好的發揮。"
+  },
+  {
+   "start": 1901.84,
+   "end": 1903.12,
+   "speaker": "Kalan",
+   "text": "Mooly 你怎麼看？"
+  },
+  {
+   "start": 1903.12,
+   "end": 1904.64,
+   "speaker": "Kalan",
+   "text": "我有時候會覺得，"
+  },
+  {
+   "start": 1905.34,
+   "end": 1906.24,
+   "speaker": "Kalan",
+   "text": "它有點"
+  },
+  {
+   "start": 1909.02,
+   "end": 1910.74,
+   "speaker": "Kalan",
+   "text": "像是不存在的問題。"
+  },
+  {
+   "start": 1911.72,
+   "end": 1913.08,
+   "speaker": "Kalan",
+   "text": "假設啦，"
+  },
+  {
+   "start": 1913.08,
+   "end": 1915.88,
+   "speaker": "Kalan",
+   "text": "我今天如果不在這個公司裡面工作的話，"
+  },
+  {
+   "start": 1916.66,
+   "end": 1923.58,
+   "speaker": "Kalan",
+   "text": "那我就可以完完全全的控制我想要做怎樣的事情、用怎樣的技術等等。"
+  },
+  {
+   "start": 1924.1,
+   "end": 1927.6,
+   "speaker": "Kalan",
+   "text": "但今天因為我有公司跟職場的限制，"
+  },
+  {
+   "start": 1927.6,
+   "end": 1928.34,
+   "speaker": "Kalan",
+   "text": "導致我"
+  },
+  {
+   "start": 1928.34,
+   "end": 1930.76,
+   "speaker": "Kalan",
+   "text": "今天想要用這個技術，不行，"
+  },
+  {
+   "start": 1931.16,
+   "end": 1933.16,
+   "speaker": "Kalan",
+   "text": "我今天想要做這樣的改動，不行，"
+  },
+  {
+   "start": 1934.4,
+   "end": 1938.26,
+   "speaker": "Kalan",
+   "text": "你等於就要花很多時間去適應這樣的事。"
+  },
+  {
+   "start": 1938.9,
+   "end": 1939.34,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 1940.74,
+   "end": 1946.42,
+   "speaker": "Mooly",
+   "text": "我覺得這個算是職場上的一個必然吧。"
+  },
+  {
+   "start": 1946.94,
+   "end": 1950.7,
+   "speaker": "Mooly",
+   "text": "如果你公司人多的話，那畢竟大家互相溝通、互相需要合作。"
+  },
+  {
+   "start": 1951.2,
+   "end": 1955.16,
+   "speaker": "Mooly",
+   "text": "那當然有一種方式是你完全不需要管這些溝通問題的，就是你只有一個人，"
+  },
+  {
+   "start": 1955.16,
+   "end": 1956.6,
+   "speaker": "Mooly",
+   "text": "所謂的一人公司。"
+  },
+  {
+   "start": 1956.6,
+   "end": 1957.18,
+   "speaker": "Mooly",
+   "text": "你自己，"
+  },
+  {
+   "start": 1957.18,
+   "end": 1961.44,
+   "speaker": "Mooly",
+   "text": "你自己寫 code、自己行銷、自己賣產品、自己當 CEO，"
+  },
+  {
+   "start": 1961.44,
+   "end": 1964.28,
+   "speaker": "Mooly",
+   "text": "這個就是最沒有問題的，"
+  },
+  {
+   "start": 1964.28,
+   "end": 1966.22,
+   "speaker": "Mooly",
+   "text": "因為你就是只有自己一個人嘛。"
+  },
+  {
+   "start": 1966.22,
+   "end": 1968.08,
+   "speaker": "Mooly",
+   "text": "那當你人多了之後，"
+  },
+  {
+   "start": 1968.08,
+   "end": 1970.34,
+   "speaker": "Mooly",
+   "text": "理論上你做事情的人也變多，"
+  },
+  {
+   "start": 1970.34,
+   "end": 1972.84,
+   "speaker": "Mooly",
+   "text": "所以理論上東西會變快，"
+  },
+  {
+   "start": 1972.84,
+   "end": 1975.72,
+   "speaker": "Mooly",
+   "text": "但它同時也多了一種東西叫溝通成本。"
+  },
+  {
+   "start": 1975.72,
+   "end": 1978.08,
+   "speaker": "Mooly",
+   "text": "你人越多，溝通成本其實越高。"
+  },
+  {
+   "start": 1978.08,
+   "end": 1980.74,
+   "speaker": "Mooly",
+   "text": "甚至我有時候在職場上的時候，我會覺得說，"
+  },
+  {
+   "start": 1981.1,
+   "end": 1981.76,
+   "speaker": "Mooly",
+   "text": "你其實，"
+  },
+  {
+   "start": 1982.2,
+   "end": 1986.1,
+   "speaker": "Mooly",
+   "text": "你想讓這個產品開發得最快的方式，是全部讓我一個人來做，"
+  },
+  {
+   "start": 1986.1,
+   "end": 1988.8,
+   "speaker": "Mooly",
+   "text": "你把那些其他 thing 都拿掉，"
+  },
+  {
+   "start": 1988.8,
+   "end": 1990.08,
+   "speaker": "Mooly",
+   "text": "我自己做這塊。"
+  },
+  {
+   "start": 1990.08,
+   "end": 1992.48,
+   "speaker": "Mooly",
+   "text": "這個當然其實在，"
+  },
+  {
+   "start": 1993.08,
+   "end": 1995.1,
+   "speaker": "Mooly",
+   "text": "有些公司也是可以接受這種的，"
+  },
+  {
+   "start": 1995.1,
+   "end": 1997.9,
+   "speaker": "Mooly",
+   "text": "比如說如果你公司是完全以成果為導向的話，"
+  },
+  {
+   "start": 1998.26,
+   "end": 1999.46,
+   "speaker": "Mooly",
+   "text": "我可能就可以說，"
+  },
+  {
+   "start": 1999.46,
+   "end": 2005.24,
+   "speaker": "Mooly",
+   "text": "那我把這個東西給做出來，是不是其實我用什麼技術都可以？"
+  },
+  {
+   "start": 2005.8,
+   "end": 2007.9,
+   "speaker": "Mooly",
+   "text": "我有待過的某些公司是可以的。"
+  },
+  {
+   "start": 2007.9,
+   "end": 2009.92,
+   "speaker": "Mooly",
+   "text": "甚至我是直接問他說，"
+  },
+  {
+   "start": 2010.44,
+   "end": 2013.4,
+   "speaker": "Mooly",
+   "text": "今天我們要把這個東西重構做一版吧，"
+  },
+  {
+   "start": 2013.4,
+   "end": 2015.86,
+   "speaker": "Mooly",
+   "text": "那比如說它原本是用 React 好了，"
+  },
+  {
+   "start": 2015.86,
+   "end": 2017.1,
+   "speaker": "Mooly",
+   "text": "我可能就會問說，"
+  },
+  {
+   "start": 2017.56,
+   "end": 2019.76,
+   "speaker": "Mooly",
+   "text": "那如果你給我這一個月時間，"
+  },
+  {
+   "start": 2019.76,
+   "end": 2023.16,
+   "speaker": "Mooly",
+   "text": "我是不是只要把產品上線，我把它換成 Vue 什麼其實都可以？"
+  },
+  {
+   "start": 2023.16,
+   "end": 2024.92,
+   "speaker": "Mooly",
+   "text": "有些公司的彈性就會說，"
+  },
+  {
+   "start": 2024.92,
+   "end": 2027.94,
+   "speaker": "Mooly",
+   "text": "你都可以，反正我們最後在乎的是那個，"
+  },
+  {
+   "start": 2027.94,
+   "end": 2030.66,
+   "speaker": "Mooly",
+   "text": "產品只要能夠出來，你想做什麼都可以。"
+  },
+  {
+   "start": 2031.18,
+   "end": 2036.0,
+   "speaker": "Mooly",
+   "text": "這個就是不同公司會有的這個不同的文化跟不同調性。"
+  },
+  {
+   "start": 2036.0,
+   "end": 2040.82,
+   "speaker": "Mooly",
+   "text": "所以我覺得這個確實本來就是你在職場溝通上必經，"
+  },
+  {
+   "start": 2041.44,
+   "end": 2045.66,
+   "speaker": "Mooly",
+   "text": "你在職場上必經之路，就是會有這個溝通的問題。"
+  },
+  {
+   "start": 2045.66,
+   "end": 2050.42,
+   "speaker": "Mooly",
+   "text": "那當然溝通的方式，或是最後選擇的方式，可能每個人會不太一樣，"
+  },
+  {
+   "start": 2050.42,
+   "end": 2054.86,
+   "speaker": "Mooly",
+   "text": "但我自己是很建議大家在踏入一個新的職場的時候，"
+  },
+  {
+   "start": 2055.4,
+   "end": 2058.82,
+   "speaker": "Mooly",
+   "text": "第一步就是去搞懂這邊的工作文化是什麼，"
+  },
+  {
+   "start": 2058.82,
+   "end": 2060.2,
+   "speaker": "Mooly",
+   "text": "再決定你是不是要，"
+  },
+  {
+   "start": 2060.2,
+   "end": 2064.12,
+   "speaker": "Mooly",
+   "text": "就你要嘛融入這邊，你要嘛覺得你可以改變這邊，"
+  },
+  {
+   "start": 2064.12,
+   "end": 2065.86,
+   "speaker": "Mooly",
+   "text": "要嘛你就離開這邊，"
+  },
+  {
+   "start": 2065.86,
+   "end": 2067.46,
+   "speaker": "Mooly",
+   "text": "大概有這幾種選擇。"
+  },
+  {
+   "start": 2070.82,
+   "end": 2074.78,
+   "speaker": "Kalan",
+   "text": "講到這個，可以跟大家分享一個，"
+  },
+  {
+   "start": 2074.78,
+   "end": 2075.58,
+   "speaker": "Kalan",
+   "text": "這個，"
+  },
+  {
+   "start": 2077.74,
+   "end": 2080.52,
+   "speaker": "Kalan",
+   "text": "之前 Danny 有寫了一篇"
+  },
+  {
+   "start": 2080.52,
+   "end": 2085.9,
+   "speaker": "Kalan",
+   "text": "關於他當 staff engineer 的一些分享，"
+  },
+  {
+   "start": 2085.9,
+   "end": 2086.84,
+   "speaker": "Kalan",
+   "text": "在他的 Medium。"
+  },
+  {
+   "start": 2087.68,
+   "end": 2092.1,
+   "speaker": "Kalan",
+   "text": "我等一下會把那個連結放在我們的描述欄裡面，"
+  },
+  {
+   "start": 2092.1,
+   "end": 2094.06,
+   "speaker": "Kalan",
+   "text": "有興趣的話可以去看看。"
+  },
+  {
+   "start": 2094.06,
+   "end": 2095.46,
+   "speaker": "Kalan",
+   "text": "它裡面其實就有講到一個，"
+  },
+  {
+   "start": 2097.36,
+   "end": 2100.38,
+   "speaker": "Kalan",
+   "text": "你要去了解對方的 protocol。"
+  },
+  {
+   "start": 2101.98,
+   "end": 2103.52,
+   "speaker": "Kalan",
+   "text": "有些人的 protocol，"
+  },
+  {
+   "start": 2103.52,
+   "end": 2106.5,
+   "speaker": "Kalan",
+   "text": "你可能是很遺憾的，"
+  },
+  {
+   "start": 2106.5,
+   "end": 2109.28,
+   "speaker": "Kalan",
+   "text": "你可能是一輩子都沒辦法了解的。"
+  },
+  {
+   "start": 2111.46,
+   "end": 2114.32,
+   "speaker": "Kalan",
+   "text": "我覺得他這個講得蠻中肯的。"
+  },
+  {
+   "start": 2114.32,
+   "end": 2120.76,
+   "speaker": "Mooly",
+   "text": "這個又更細化到是跟人、跟公司裡面的每一個人溝通的 protocol。"
+  },
+  {
+   "start": 2123.22,
+   "end": 2127.9,
+   "speaker": "Kalan",
+   "text": "所以或許這位技術長跟這位董事長，"
+  },
+  {
+   "start": 2128.48,
+   "end": 2131.9,
+   "speaker": "Kalan",
+   "text": "他們的 protocol 可能就沒有對起來，"
+  },
+  {
+   "start": 2132.52,
+   "end": 2133.5,
+   "speaker": "Mooly",
+   "text": "有可能。"
+  },
+  {
+   "start": 2133.5,
+   "end": 2137.44,
+   "speaker": "Mooly",
+   "text": "但有可能是他已經做了所有他可以做的事情，"
+  },
+  {
+   "start": 2137.44,
+   "end": 2140.44,
+   "speaker": "Mooly",
+   "text": "就是最後還是這樣。"
+  },
+  {
+   "start": 2142.64,
+   "end": 2143.16,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 2144.48,
+   "end": 2149.76,
+   "speaker": "Kalan",
+   "text": "這個是關於他離職信裡面的一些討論。"
+  },
+  {
+   "start": 2150.68,
+   "end": 2157.54,
+   "speaker": "Kalan",
+   "text": "其實他的這個技術上的部落格，他叫做「笨鳥慢飛」，"
+  },
+  {
+   "start": 2159.16,
+   "end": 2160.8,
+   "speaker": "Kalan",
+   "text": "我有稍微看了一下，"
+  },
+  {
+   "start": 2160.8,
+   "end": 2163.08,
+   "speaker": "Kalan",
+   "text": "它裡面寫的，"
+  },
+  {
+   "start": 2163.7,
+   "end": 2166.92,
+   "speaker": "Kalan",
+   "text": "第一個有很多關於技術的東西，"
+  },
+  {
+   "start": 2167.54,
+   "end": 2176.96,
+   "speaker": "Kalan",
+   "text": "但是除此之外也有一些雜談或者是回顧什麼的，"
+  },
+  {
+   "start": 2178.62,
+   "end": 2180.98,
+   "speaker": "Kalan",
+   "text": "就還蠻有趣的，"
+  },
+  {
+   "start": 2182.56,
+   "end": 2185.34,
+   "speaker": "Mooly",
+   "text": "整個生活都在裡面，"
+  },
+  {
+   "start": 2185.72,
+   "end": 2187.38,
+   "speaker": "Mooly",
+   "text": "不光只是工作。"
+  },
+  {
+   "start": 2188.18,
+   "end": 2188.58,
+   "speaker": "Kalan",
+   "text": "欸，"
+  },
+  {
+   "start": 2189.16,
+   "end": 2192.04,
+   "speaker": "Kalan",
+   "text": "Mooly 你有寫部落格的習慣嗎？"
+  },
+  {
+   "start": 2192.8,
+   "end": 2194.94,
+   "speaker": "Mooly",
+   "text": "偶爾會寫一下。"
+  },
+  {
+   "start": 2194.94,
+   "end": 2195.38,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 2200.12,
+   "end": 2201.86,
+   "speaker": "Kalan",
+   "text": "我們也有在寫部落格，"
+  },
+  {
+   "start": 2201.86,
+   "end": 2206.1,
+   "speaker": "Kalan",
+   "text": "所以有興趣的聽眾也可以來參考一下。"
+  },
+  {
+   "start": 2209.85,
+   "end": 2214.67,
+   "speaker": "Mooly",
+   "text": "那我想順便聊一下離職信本身這件事情，"
+  },
+  {
+   "start": 2216.51,
+   "end": 2218.53,
+   "speaker": "Mooly",
+   "text": "之前愷在你待過的職場裡面，是有"
+  },
+  {
+   "start": 2218.53,
+   "end": 2221.05,
+   "speaker": "Mooly",
+   "text": "離職信的這個習慣嗎？"
+  },
+  {
+   "start": 2221.05,
+   "end": 2221.59,
+   "speaker": "Mooly",
+   "text": "就它分兩個，"
+  },
+  {
+   "start": 2221.59,
+   "end": 2225.25,
+   "speaker": "Mooly",
+   "text": "第一個是這整個職場是有離職信的習慣嗎？跟第二個是，"
+  },
+  {
+   "start": 2225.25,
+   "end": 2227.79,
+   "speaker": "Mooly",
+   "text": "愷愷之前有沒有主動寄過離職信？"
+  },
+  {
+   "start": 2228.91,
+   "end": 2231.59,
+   "speaker": "Kalan",
+   "text": "我沒有主動寄過離職信，"
+  },
+  {
+   "start": 2231.59,
+   "end": 2233.29,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 2233.89,
+   "end": 2236.69,
+   "speaker": "Kalan",
+   "text": "也是一樣，某一間公司裡面，"
+  },
+  {
+   "start": 2237.71,
+   "end": 2241.25,
+   "speaker": "Kalan",
+   "text": "但我不確定它是日本的習慣還是"
+  },
+  {
+   "start": 2242.03,
+   "end": 2244.35,
+   "speaker": "Kalan",
+   "text": "它是一個 overall 的習慣，"
+  },
+  {
+   "start": 2244.35,
+   "end": 2245.11,
+   "speaker": "Kalan",
+   "text": "那間公司，"
+  },
+  {
+   "start": 2246.47,
+   "end": 2247.51,
+   "speaker": "Kalan",
+   "text": "離職的時候，"
+  },
+  {
+   "start": 2247.51,
+   "end": 2252.45,
+   "speaker": "Kalan",
+   "text": "你有時候會收到這個「退職の挨拶」，"
+  },
+  {
+   "start": 2253.25,
+   "end": 2258.45,
+   "speaker": "Kalan",
+   "text": "他要離職的時候會寄一封給 all 的這個 email，"
+  },
+  {
+   "start": 2258.91,
+   "end": 2267.71,
+   "speaker": "Kalan",
+   "text": "然後他就會寫說，我來這邊多久多久，然後做了哪些事情，預計什麼時候離職，離職之後打算要做什麼的，"
+  },
+  {
+   "start": 2268.41,
+   "end": 2270.77,
+   "speaker": "Kalan",
+   "text": "就有收過蠻多的。"
+  },
+  {
+   "start": 2270.77,
+   "end": 2275.05,
+   "speaker": "Mooly",
+   "text": "好像是公司本身就會這樣耶。"
+  },
+  {
+   "start": 2275.83,
+   "end": 2277.59,
+   "speaker": "Mooly",
+   "text": "但我之前第一次收到的時候很驚訝，"
+  },
+  {
+   "start": 2277.59,
+   "end": 2281.77,
+   "speaker": "Mooly",
+   "text": "我第一次收到別人、同事寄給公司的離職信的時候，我才知道說，"
+  },
+  {
+   "start": 2282.25,
+   "end": 2284.17,
+   "speaker": "Mooly",
+   "text": "原來有些人會寄這種東西。"
+  },
+  {
+   "start": 2284.65,
+   "end": 2287.23,
+   "speaker": "Mooly",
+   "text": "結果我之前在台灣的時候，大概兩、三間公司都碰過，"
+  },
+  {
+   "start": 2287.23,
+   "end": 2290.29,
+   "speaker": "Mooly",
+   "text": "是有些人會寄這個東西的，"
+  },
+  {
+   "start": 2290.29,
+   "end": 2297.83,
+   "speaker": "Mooly",
+   "text": "在最後一天的時候就會寄給 all，或是比如說寄給 engineer，就是平常有在公司的人，就一樣說什麼，"
+  },
+  {
+   "start": 2298.55,
+   "end": 2300.97,
+   "speaker": "Mooly",
+   "text": "大概講一下在這邊的感想、待多久啊，"
+  },
+  {
+   "start": 2300.97,
+   "end": 2302.53,
+   "speaker": "Mooly",
+   "text": "然後有聯絡方式，"
+  },
+  {
+   "start": 2302.53,
+   "end": 2304.05,
+   "speaker": "Mooly",
+   "text": "說之後如果有想聯絡的話，"
+  },
+  {
+   "start": 2304.05,
+   "end": 2310.01,
+   "speaker": "Mooly",
+   "text": "這是我的 LinkedIn，這是我的 LINE、我的 Facebook 什麼的，希望以後能有機會再見什麼的。"
+  },
+  {
+   "start": 2310.01,
+   "end": 2312.05,
+   "speaker": "Mooly",
+   "text": "就我自己之前，"
+  },
+  {
+   "start": 2312.67,
+   "end": 2316.31,
+   "speaker": "Mooly",
+   "text": "但我自己是覺得，假設公司裡面你有收過這個信的話，"
+  },
+  {
+   "start": 2316.31,
+   "end": 2319.59,
+   "speaker": "Mooly",
+   "text": "在你離職的時候，你就更有可能去寄這個信，"
+  },
+  {
+   "start": 2319.59,
+   "end": 2321.93,
+   "speaker": "Mooly",
+   "text": "因為你有收過這個，你大概知道裡面會有什麼。"
+  },
+  {
+   "start": 2321.93,
+   "end": 2329.21,
+   "speaker": "Mooly",
+   "text": "所以在我前一間公司、前兩間公司，其實收到蠻多的，就蠻多同事會選擇寄這個東西。"
+  },
+  {
+   "start": 2329.99,
+   "end": 2330.43,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 2331.57,
+   "end": 2332.01,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 2333.27,
+   "end": 2336.35,
+   "speaker": "Kalan",
+   "text": "的確也是要看公司啦。"
+  },
+  {
+   "start": 2336.87,
+   "end": 2339.33,
+   "speaker": "Mooly",
+   "text": "但我自己也是沒有寄過，"
+  },
+  {
+   "start": 2340.47,
+   "end": 2341.79,
+   "speaker": "Kalan",
+   "text": "不過我在想，"
+  },
+  {
+   "start": 2342.67,
+   "end": 2345.79,
+   "speaker": "Kalan",
+   "text": "好像寄了也不錯。"
+  },
+  {
+   "start": 2346.87,
+   "end": 2348.61,
+   "speaker": "Kalan",
+   "text": "但它就會變成說，"
+  },
+  {
+   "start": 2348.61,
+   "end": 2352.33,
+   "speaker": "Kalan",
+   "text": "我們是以一般的正職員工的角度來看的話，"
+  },
+  {
+   "start": 2352.33,
+   "end": 2360.05,
+   "speaker": "Kalan",
+   "text": "你可能就不太適合用技術長寫離職信的這樣的方式來寫你的離職信。"
+  },
+  {
+   "start": 2360.05,
+   "end": 2361.59,
+   "speaker": "Kalan",
+   "text": "可能它會比較像是，"
+  },
+  {
+   "start": 2361.59,
+   "end": 2371.11,
+   "speaker": "Kalan",
+   "text": "一個「我來這間公司多久多久，然後學到了很多東西，謝謝大家一直以來的照顧」，"
+  },
+  {
+   "start": 2371.11,
+   "end": 2372.85,
+   "speaker": "Kalan",
+   "text": "大概就這樣就 OK 了。"
+  },
+  {
+   "start": 2373.57,
+   "end": 2375.23,
+   "speaker": "Mooly",
+   "text": "大概會是這種感覺。"
+  },
+  {
+   "start": 2375.77,
+   "end": 2377.37,
+   "speaker": "Kalan",
+   "text": "它就是有點制式，"
+  },
+  {
+   "start": 2377.37,
+   "end": 2378.65,
+   "speaker": "Kalan",
+   "text": "有點官腔。"
+  },
+  {
+   "start": 2378.65,
+   "end": 2379.13,
+   "speaker": "Kalan",
+   "text": "但是，"
+  },
+  {
+   "start": 2380.01,
+   "end": 2384.69,
+   "speaker": "Mooly",
+   "text": "它就是有點像是那種畢業紀念冊上面會寫的東西什麼的，"
+  },
+  {
+   "start": 2384.69,
+   "end": 2386.49,
+   "speaker": "Mooly",
+   "text": "畢業感言那種感覺。"
+  },
+  {
+   "start": 2391.8,
+   "end": 2392.32,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 2392.32,
+   "end": 2402.24,
+   "speaker": "Kalan",
+   "text": "那其實看到 CuboAI 這個，不管是這個新聞也好，跟發生的這件事情也好，"
+  },
+  {
+   "start": 2402.24,
+   "end": 2405.88,
+   "speaker": "Kalan",
+   "text": "我都會覺得蠻遺憾的。"
+  },
+  {
+   "start": 2407.52,
+   "end": 2410.56,
+   "speaker": "Kalan",
+   "text": "我還有一個議題想要聊的是，"
+  },
+  {
+   "start": 2411.26,
+   "end": 2418.28,
+   "speaker": "Kalan",
+   "text": "那你覺得這個事情發生之後，會有人去抵制他們家的產品嗎？"
+  },
+  {
+   "start": 2418.28,
+   "end": 2419.46,
+   "speaker": "Mooly",
+   "text": "我覺得，"
+  },
+  {
+   "start": 2422.16,
+   "end": 2424.84,
+   "speaker": "Mooly",
+   "text": "先不談要不要抵制這件事情，"
+  },
+  {
+   "start": 2424.84,
+   "end": 2428.68,
+   "speaker": "Mooly",
+   "text": "光是事情發生之後，會用他們產品的人應該就不多了。"
+  },
+  {
+   "start": 2428.68,
+   "end": 2433.66,
+   "speaker": "Mooly",
+   "text": "因為第一個是，你客觀來看，公司都搞成這樣了，"
+  },
+  {
+   "start": 2433.66,
+   "end": 2438.08,
+   "speaker": "Mooly",
+   "text": "那這東西之後會不會維護，或是會不會有下一代，你可能都是一個未知數。"
+  },
+  {
+   "start": 2438.08,
+   "end": 2446.24,
+   "speaker": "Mooly",
+   "text": "你可能不是從道德的觀點來抵制，你可能從自己的那個來說，你可能就會自然而然的不去用這個東西。"
+  },
+  {
+   "start": 2447.06,
+   "end": 2447.82,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 2447.82,
+   "end": 2455.76,
+   "speaker": "Kalan",
+   "text": "因為我剛剛想到的一個最近的案例，是這個台灣的麥當勞。"
+  },
+  {
+   "start": 2455.76,
+   "end": 2456.76,
+   "speaker": "Mooly",
+   "text": "麥當勞那個嗎？"
+  },
+  {
+   "start": 2457.58,
+   "end": 2459.8,
+   "speaker": "Kalan",
+   "text": "有工讀生遭主管性侵，"
+  },
+  {
+   "start": 2459.8,
+   "end": 2462.86,
+   "speaker": "Kalan",
+   "text": "導致這位工讀生自殺，"
+  },
+  {
+   "start": 2464.1,
+   "end": 2467.44,
+   "speaker": "Kalan",
+   "text": "最後大家開始抵制麥當勞這樣子。"
+  },
+  {
+   "start": 2467.76,
+   "end": 2468.72,
+   "speaker": "Kalan",
+   "text": "那我就在想，"
+  },
+  {
+   "start": 2468.72,
+   "end": 2471.1,
+   "speaker": "Kalan",
+   "text": "那今天這樣的事情發生了，"
+  },
+  {
+   "start": 2471.1,
+   "end": 2476.74,
+   "speaker": "Kalan",
+   "text": "那大家會開始去抵制這個 CuboAI 的產品嗎之類的。"
+  },
+  {
+   "start": 2477.76,
+   "end": 2478.16,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 2478.16,
+   "end": 2482.78,
+   "speaker": "Mooly",
+   "text": "我覺得這個算是比較不一樣的 case 嗎？"
+  },
+  {
+   "start": 2482.78,
+   "end": 2487.52,
+   "speaker": "Mooly",
+   "text": "因為比如說麥當勞那個，它可能抵制是因為公司沒有積極處理這件事情，"
+  },
+  {
+   "start": 2488.36,
+   "end": 2491.06,
+   "speaker": "Mooly",
+   "text": "但因為這次的這個事件是，"
+  },
+  {
+   "start": 2491.6,
+   "end": 2493.64,
+   "speaker": "Mooly",
+   "text": "公司本身就是那個涉案的人，"
+  },
+  {
+   "start": 2494.14,
+   "end": 2497.3,
+   "speaker": "Mooly",
+   "text": "所以它的角度看起來會不太一樣。"
+  },
+  {
+   "start": 2498.24,
+   "end": 2500.34,
+   "speaker": "Kalan",
+   "text": "角度看起來不太一樣的話，"
+  },
+  {
+   "start": 2500.34,
+   "end": 2502.0,
+   "speaker": "Kalan",
+   "text": "那它造成的結果是，"
+  },
+  {
+   "start": 2502.42,
+   "end": 2504.28,
+   "speaker": "Kalan",
+   "text": "台灣麥當勞應該抵制，"
+  },
+  {
+   "start": 2504.28,
+   "end": 2508.84,
+   "speaker": "Kalan",
+   "text": "CuboAI 不應該抵制的差別嗎？還是怎樣？"
+  },
+  {
+   "start": 2509.86,
+   "end": 2511.54,
+   "speaker": "Mooly",
+   "text": "呃，我想一下喔。"
+  },
+  {
+   "start": 2515.91,
+   "end": 2520.55,
+   "speaker": "Mooly",
+   "text": "台灣麥當勞抵制是因為公司沒有積極處理嘛，這個應該可以理解。"
+  },
+  {
+   "start": 2520.55,
+   "end": 2526.51,
+   "speaker": "Mooly",
+   "text": "CuboAI 這個抵不抵制嗎？我想一下喔。"
+  },
+  {
+   "start": 2526.51,
+   "end": 2530.39,
+   "speaker": "Mooly",
+   "text": "或是這樣講好了，如果他抵制的話，他抵制的理由會是什麼？"
+  },
+  {
+   "start": 2530.39,
+   "end": 2535.13,
+   "speaker": "Mooly",
+   "text": "就是說，因為 CEO 犯罪，所以我不該支持這樣的產品。"
+  },
+  {
+   "start": 2535.13,
+   "end": 2536.77,
+   "speaker": "Mooly",
+   "text": "這個好像也蠻合理的。"
+  },
+  {
+   "start": 2538.75,
+   "end": 2544.47,
+   "speaker": "Mooly",
+   "text": "如果是抵制的話，但好像也沒看到什麼特別的抵制，因為可能大家都覺得，"
+  },
+  {
+   "start": 2545.01,
+   "end": 2547.65,
+   "speaker": "Mooly",
+   "text": "公司高層都已經這樣了，好像，"
+  },
+  {
+   "start": 2548.49,
+   "end": 2551.31,
+   "speaker": "Mooly",
+   "text": "加上又是比較新創的公司，可能之後，"
+  },
+  {
+   "start": 2552.05,
+   "end": 2555.53,
+   "speaker": "Mooly",
+   "text": "現在本來就前途未卜。"
+  },
+  {
+   "start": 2556.57,
+   "end": 2563.33,
+   "speaker": "Kalan",
+   "text": "因為今天公司畢竟發生了這樣的事情，那一定會對他們之後的營運造成蠻大的影響的，"
+  },
+  {
+   "start": 2563.33,
+   "end": 2564.71,
+   "speaker": "Kalan",
+   "text": "這個是不可否認。"
+  },
+  {
+   "start": 2564.71,
+   "end": 2568.75,
+   "speaker": "Kalan",
+   "text": "在這個脈絡下，可能就不買了。"
+  },
+  {
+   "start": 2568.75,
+   "end": 2574.99,
+   "speaker": "Kalan",
+   "text": "我就想說，會不會用一用然後公司就不做了之類的。"
+  },
+  {
+   "start": 2575.53,
+   "end": 2577.63,
+   "speaker": "Kalan",
+   "text": "台灣麥當勞那個抵制，"
+  },
+  {
+   "start": 2577.63,
+   "end": 2578.97,
+   "speaker": "Kalan",
+   "text": "因為公司沒有積極處理，"
+  },
+  {
+   "start": 2578.97,
+   "end": 2581.95,
+   "speaker": "Kalan",
+   "text": "那我其實就有想到兩件事情。"
+  },
+  {
+   "start": 2584.73,
+   "end": 2587.63,
+   "speaker": "Kalan",
+   "text": "當然這個話題可能就牽涉更遠一點。"
+  },
+  {
+   "start": 2588.75,
+   "end": 2591.35,
+   "speaker": "Kalan",
+   "text": "之前全聯其實有一個，"
+  },
+  {
+   "start": 2591.35,
+   "end": 2596.85,
+   "speaker": "Kalan",
+   "text": "這個過勞的一個案例，"
+  },
+  {
+   "start": 2597.51,
+   "end": 2598.83,
+   "speaker": "Kalan",
+   "text": "其實還滿久的。"
+  },
+  {
+   "start": 2599.39,
+   "end": 2605.47,
+   "speaker": "Kalan",
+   "text": "有一位全聯的女員工，她因為一直被要求上班，"
+  },
+  {
+   "start": 2605.47,
+   "end": 2606.85,
+   "speaker": "Kalan",
+   "text": "一直被要求出勤，"
+  },
+  {
+   "start": 2607.65,
+   "end": 2612.99,
+   "speaker": "Kalan",
+   "text": "導致她在工作的時候"
+  },
+  {
+   "start": 2614.67,
+   "end": 2615.71,
+   "speaker": "Kalan",
+   "text": "出了狀況，"
+  },
+  {
+   "start": 2615.71,
+   "end": 2616.87,
+   "speaker": "Kalan",
+   "text": "然後之後過世。"
+  },
+  {
+   "start": 2618.01,
+   "end": 2618.61,
+   "speaker": "Kalan",
+   "text": "但是，"
+  },
+  {
+   "start": 2619.39,
+   "end": 2620.75,
+   "speaker": "Kalan",
+   "text": "比如說今天你說"
+  },
+  {
+   "start": 2620.75,
+   "end": 2622.81,
+   "speaker": "Kalan",
+   "text": "抵制全聯嗎？"
+  },
+  {
+   "start": 2622.81,
+   "end": 2631.49,
+   "speaker": "Kalan",
+   "text": "好像也沒有這麼多聲音，或者是跟台灣麥當勞這個事件比起來，好像也沒有這麼多的聲音。"
+  },
+  {
+   "start": 2634.09,
+   "end": 2642.07,
+   "speaker": "Mooly",
+   "text": "我是有看過抵制全聯的聲音，但確實可能沒有這麼大、這麼多。"
+  },
+  {
+   "start": 2642.07,
+   "end": 2643.67,
+   "speaker": "Kalan",
+   "text": "我就想到"
+  },
+  {
+   "start": 2644.49,
+   "end": 2647.77,
+   "speaker": "Kalan",
+   "text": "一個我自己覺得還蠻有趣的觀點，就是"
+  },
+  {
+   "start": 2648.63,
+   "end": 2651.27,
+   "speaker": "Kalan",
+   "text": "人們決定抵不抵制的"
+  },
+  {
+   "start": 2652.53,
+   "end": 2653.31,
+   "speaker": "Kalan",
+   "text": "理由，"
+  },
+  {
+   "start": 2654.21,
+   "end": 2656.77,
+   "speaker": "Kalan",
+   "text": "或者是要不要做出這樣的行動，"
+  },
+  {
+   "start": 2657.41,
+   "end": 2660.99,
+   "speaker": "Kalan",
+   "text": "很大一部分會取決於這個抵制的成本高低。"
+  },
+  {
+   "start": 2661.67,
+   "end": 2662.51,
+   "speaker": "Kalan",
+   "text": "舉例來說，"
+  },
+  {
+   "start": 2662.51,
+   "end": 2664.81,
+   "speaker": "Kalan",
+   "text": "如果你家旁邊就有一個全聯，"
+  },
+  {
+   "start": 2665.77,
+   "end": 2669.01,
+   "speaker": "Kalan",
+   "text": "今天它發生了這樣的過勞，"
+  },
+  {
+   "start": 2669.81,
+   "end": 2670.65,
+   "speaker": "Kalan",
+   "text": "這樣的事件，"
+  },
+  {
+   "start": 2670.65,
+   "end": 2672.27,
+   "speaker": "Kalan",
+   "text": "那你會從此就抵制全聯，"
+  },
+  {
+   "start": 2672.27,
+   "end": 2674.75,
+   "speaker": "Kalan",
+   "text": "然後以後都不進全聯買菜、買東西嗎？"
+  },
+  {
+   "start": 2676.31,
+   "end": 2679.73,
+   "speaker": "Kalan",
+   "text": "它可能會是一個相對你要付出的成本比較高的事情，"
+  },
+  {
+   "start": 2680.33,
+   "end": 2680.73,
+   "speaker": "Kalan",
+   "text": "因為"
+  },
+  {
+   "start": 2681.33,
+   "end": 2682.31,
+   "speaker": "Kalan",
+   "text": "假設"
+  },
+  {
+   "start": 2682.31,
+   "end": 2685.19,
+   "speaker": "Kalan",
+   "text": "另外一間菜市場你可能要開車"
+  },
+  {
+   "start": 2686.01,
+   "end": 2688.65,
+   "speaker": "Kalan",
+   "text": "十分鐘、二十分鐘才能到的話，"
+  },
+  {
+   "start": 2688.65,
+   "end": 2692.11,
+   "speaker": "Kalan",
+   "text": "那你可能就會選擇你樓下的全聯。"
+  },
+  {
+   "start": 2694.25,
+   "end": 2696.81,
+   "speaker": "Kalan",
+   "text": "但是麥當勞可能不太一樣，"
+  },
+  {
+   "start": 2697.57,
+   "end": 2700.15,
+   "speaker": "Kalan",
+   "text": "就算你沒有麥當勞，你可能有肯德基，"
+  },
+  {
+   "start": 2700.95,
+   "end": 2702.53,
+   "speaker": "Kalan",
+   "text": "雖然你不一定喜歡吃，"
+  },
+  {
+   "start": 2702.53,
+   "end": 2703.81,
+   "speaker": "Kalan",
+   "text": "那你可能有漢堡王，"
+  },
+  {
+   "start": 2704.41,
+   "end": 2707.79,
+   "speaker": "Kalan",
+   "text": "那你也可能去其他便當店，"
+  },
+  {
+   "start": 2707.79,
+   "end": 2710.53,
+   "speaker": "Kalan",
+   "text": "選擇是相對多的。"
+  },
+  {
+   "start": 2710.53,
+   "end": 2712.37,
+   "speaker": "Kalan",
+   "text": "所以我就在想這件事情。"
+  },
+  {
+   "start": 2713.69,
+   "end": 2714.53,
+   "speaker": "Mooly",
+   "text": "但其實，"
+  },
+  {
+   "start": 2715.15,
+   "end": 2717.91,
+   "speaker": "Mooly",
+   "text": "通常會認真抵制的人，他們是把"
+  },
+  {
+   "start": 2720.03,
+   "end": 2722.33,
+   "speaker": "Mooly",
+   "text": "這個算是個人的道德感，"
+  },
+  {
+   "start": 2722.33,
+   "end": 2723.63,
+   "speaker": "Mooly",
+   "text": "應該是放在最前面的。"
+  },
+  {
+   "start": 2724.29,
+   "end": 2727.35,
+   "speaker": "Mooly",
+   "text": "如果你真的真的想抵制的話，其實你"
+  },
+  {
+   "start": 2727.35,
+   "end": 2728.01,
+   "speaker": "Kalan",
+   "text": "抵制，"
+  },
+  {
+   "start": 2728.01,
+   "end": 2731.89,
+   "speaker": "Mooly",
+   "text": "有些人是覺得，"
+  },
+  {
+   "start": 2731.89,
+   "end": 2735.15,
+   "speaker": "Mooly",
+   "text": "其實這也蠻合理的，每次的消費都在為這個"
+  },
+  {
+   "start": 2735.15,
+   "end": 2737.35,
+   "speaker": "Mooly",
+   "text": "未來自己想要的世界做選擇。"
+  },
+  {
+   "start": 2737.83,
+   "end": 2741.37,
+   "speaker": "Mooly",
+   "text": "就你選擇你買什麼樣的東西，你選擇什麼樣的，"
+  },
+  {
+   "start": 2741.37,
+   "end": 2746.05,
+   "speaker": "Mooly",
+   "text": "其實都是花錢，其實也算是一種支持，"
+  },
+  {
+   "start": 2746.05,
+   "end": 2748.17,
+   "speaker": "Mooly",
+   "text": "就你促進他們的消費。"
+  },
+  {
+   "start": 2748.67,
+   "end": 2754.05,
+   "speaker": "Mooly",
+   "text": "所以通常真的想抵制的那些人，都是真的覺得說，"
+  },
+  {
+   "start": 2754.05,
+   "end": 2757.87,
+   "speaker": "Mooly",
+   "text": "就算我旁邊有全聯，我也不要進去這個無良公司。"
+  },
+  {
+   "start": 2759.15,
+   "end": 2762.07,
+   "speaker": "Mooly",
+   "text": "那當然可能有更多數的是，"
+  },
+  {
+   "start": 2762.63,
+   "end": 2764.69,
+   "speaker": "Mooly",
+   "text": "他們其實雖然知道這件事，"
+  },
+  {
+   "start": 2764.69,
+   "end": 2766.61,
+   "speaker": "Mooly",
+   "text": "但沒有到這麼 care，"
+  },
+  {
+   "start": 2767.12,
+   "end": 2767.73,
+   "speaker": "Mooly",
+   "text": "所以他們，"
+  },
+  {
+   "start": 2768.39,
+   "end": 2772.99,
+   "speaker": "Mooly",
+   "text": "有些人可能嘴巴上說要抵制，可能最後還是乖乖走了進去，"
+  },
+  {
+   "start": 2772.99,
+   "end": 2774.67,
+   "speaker": "Mooly",
+   "text": "因為實在是太近了。"
+  },
+  {
+   "start": 2775.29,
+   "end": 2777.45,
+   "speaker": "Kalan",
+   "text": "我又再想到一個"
+  },
+  {
+   "start": 2778.21,
+   "end": 2780.53,
+   "speaker": "Kalan",
+   "text": "可能會更 general 的例子吧，"
+  },
+  {
+   "start": 2781.04,
+   "end": 2783.49,
+   "speaker": "Kalan",
+   "text": "比如說長榮吧，"
+  },
+  {
+   "start": 2783.49,
+   "end": 2784.47,
+   "speaker": "Kalan",
+   "text": "長榮航空，"
+  },
+  {
+   "start": 2784.94,
+   "end": 2789.63,
+   "speaker": "Kalan",
+   "text": "但它可能其實也沒有到過勞，"
+  },
+  {
+   "start": 2789.63,
+   "end": 2794.25,
+   "speaker": "Kalan",
+   "text": "但他們的確是有，之前有為了這個薪水的問題，"
+  },
+  {
+   "start": 2794.25,
+   "end": 2796.67,
+   "speaker": "Kalan",
+   "text": "有走上街頭嘛，對不對？"
+  },
+  {
+   "start": 2797.27,
+   "end": 2807.63,
+   "speaker": "Kalan",
+   "text": "那我就在想，欸，如果發生這樣事情的話，那有人會選擇去抵制長榮，然後從此不搭長榮的飛機嗎？之類的。"
+  },
+  {
+   "start": 2807.63,
+   "end": 2807.97,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 2809.67,
+   "end": 2810.63,
+   "speaker": "Mooly",
+   "text": "確實，"
+  },
+  {
+   "start": 2810.63,
+   "end": 2814.95,
+   "speaker": "Mooly",
+   "text": "這個倒是好像比較少聽到這種案例。"
+  },
+  {
+   "start": 2814.95,
+   "end": 2815.17,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 2816.07,
+   "end": 2819.75,
+   "speaker": "Kalan",
+   "text": "對啊，剛剛那個是我的一個假說，"
+  },
+  {
+   "start": 2819.75,
+   "end": 2821.93,
+   "speaker": "Kalan",
+   "text": "就，但我不知道它是不是真的。就抵制，"
+  },
+  {
+   "start": 2821.93,
+   "end": 2828.25,
+   "speaker": "Kalan",
+   "text": "你會不會選擇抵制，是取決於它對你的成本高不高。"
+  },
+  {
+   "start": 2829.93,
+   "end": 2831.39,
+   "speaker": "Mooly",
+   "text": "我剛突然想到一個事，"
+  },
+  {
+   "start": 2832.53,
+   "end": 2837.77,
+   "speaker": "Mooly",
+   "text": "我知道為什麼我剛才說 CuboAI 的抵制問題的時候，我為什麼會覺得有點奇怪。"
+  },
+  {
+   "start": 2837.77,
+   "end": 2840.83,
+   "speaker": "Mooly",
+   "text": "因為通常抵制是要，比如說，"
+  },
+  {
+   "start": 2841.39,
+   "end": 2843.23,
+   "speaker": "Mooly",
+   "text": "我本來會買那個東西，"
+  },
+  {
+   "start": 2843.23,
+   "end": 2844.67,
+   "speaker": "Mooly",
+   "text": "但我選擇不去買，"
+  },
+  {
+   "start": 2844.67,
+   "end": 2846.05,
+   "speaker": "Mooly",
+   "text": "這個叫抵制嘛，"
+  },
+  {
+   "start": 2846.05,
+   "end": 2846.37,
+   "speaker": "Mooly",
+   "text": "對吧？"
+  },
+  {
+   "start": 2847.51,
+   "end": 2849.59,
+   "speaker": "Mooly",
+   "text": "但我本來會買這個東西，"
+  },
+  {
+   "start": 2849.59,
+   "end": 2852.05,
+   "speaker": "Mooly",
+   "text": "在這個事件發生之後，"
+  },
+  {
+   "start": 2852.49,
+   "end": 2854.39,
+   "speaker": "Mooly",
+   "text": "你考慮到產品的未來性的話，"
+  },
+  {
+   "start": 2854.39,
+   "end": 2856.75,
+   "speaker": "Mooly",
+   "text": "你可能本來就不會去買這個東西。"
+  },
+  {
+   "start": 2856.75,
+   "end": 2857.75,
+   "speaker": "Mooly",
+   "text": "所以我才會覺得，"
+  },
+  {
+   "start": 2858.53,
+   "end": 2860.25,
+   "speaker": "Mooly",
+   "text": "就它還沒到抵制那一步。"
+  },
+  {
+   "start": 2860.25,
+   "end": 2861.07,
+   "speaker": "Kalan",
+   "text": "了解，了解。"
+  },
+  {
+   "start": 2861.61,
+   "end": 2866.91,
+   "speaker": "Kalan",
+   "text": "但它會取決於它是不是一個獨佔市場吧？"
+  },
+  {
+   "start": 2866.91,
+   "end": 2869.03,
+   "speaker": "Kalan",
+   "text": "就如果假設它真的很好用的話，"
+  },
+  {
+   "start": 2870.07,
+   "end": 2871.69,
+   "speaker": "Kalan",
+   "text": "感覺是不是還是會買？"
+  },
+  {
+   "start": 2872.47,
+   "end": 2874.75,
+   "speaker": "Mooly",
+   "text": "如果你沒有其他選擇的話，你可能……"
+  },
+  {
+   "start": 2875.57,
+   "end": 2879.21,
+   "speaker": "Mooly",
+   "text": "這個就是每個利益的衡量，"
+  },
+  {
+   "start": 2879.21,
+   "end": 2880.93,
+   "speaker": "Mooly",
+   "text": "所以到底要把哪一個放在前面。"
+  },
+  {
+   "start": 2880.93,
+   "end": 2884.29,
+   "speaker": "Kalan",
+   "text": "好，那我今天再舉一個更極端的例子好了，"
+  },
+  {
+   "start": 2884.29,
+   "end": 2886.13,
+   "speaker": "Kalan",
+   "text": "就來一起思考一下。"
+  },
+  {
+   "start": 2886.6,
+   "end": 2887.61,
+   "speaker": "Kalan",
+   "text": "假設"
+  },
+  {
+   "start": 2888.19,
+   "end": 2890.07,
+   "speaker": "Kalan",
+   "text": "NVIDIA"
+  },
+  {
+   "start": 2892.19,
+   "end": 2894.09,
+   "speaker": "Kalan",
+   "text": "發生了一件事情好了，"
+  },
+  {
+   "start": 2894.09,
+   "end": 2897.09,
+   "speaker": "Kalan",
+   "text": "我們就不要具體的講是什麼事，"
+  },
+  {
+   "start": 2897.09,
+   "end": 2901.99,
+   "speaker": "Kalan",
+   "text": "就它是一個客觀上會是道德有瑕疵的一些問題，"
+  },
+  {
+   "start": 2901.99,
+   "end": 2907.61,
+   "speaker": "Kalan",
+   "text": "那你會從此抵制它，不買它們家的 GPU 嗎？"
+  },
+  {
+   "start": 2907.61,
+   "end": 2907.91,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 2909.59,
+   "end": 2911.13,
+   "speaker": "Kalan",
+   "text": "它就會牽扯到更多。"
+  },
+  {
+   "start": 2911.13,
+   "end": 2916.93,
+   "speaker": "Kalan",
+   "text": "就比如說 OpenAI，它的背後可能是用很多很多的這個 NVIDIA 的 GPU 在做，"
+  },
+  {
+   "start": 2916.93,
+   "end": 2919.37,
+   "speaker": "Kalan",
+   "text": "所以你也要一起抵制 OpenAI 嗎？"
+  },
+  {
+   "start": 2920.65,
+   "end": 2923.31,
+   "speaker": "Kalan",
+   "text": "它會延伸到這些東西，"
+  },
+  {
+   "start": 2923.31,
+   "end": 2927.37,
+   "speaker": "Mooly",
+   "text": "就到底你的抵制要多徹底的那種感覺。"
+  },
+  {
+   "start": 2928.75,
+   "end": 2931.57,
+   "speaker": "Kalan",
+   "text": "我發現我這樣一想下去會沒完沒了。"
+  },
+  {
+   "start": 2932.13,
+   "end": 2933.83,
+   "speaker": "Mooly",
+   "text": "對對對，基本上是。"
+  },
+  {
+   "start": 2935.11,
+   "end": 2936.31,
+   "speaker": "Kalan",
+   "text": "所以就會變成，"
+  },
+  {
+   "start": 2936.31,
+   "end": 2942.49,
+   "speaker": "Kalan",
+   "text": "比如說像這種 big tech 的公司，如果他們有出問題的話，"
+  },
+  {
+   "start": 2943.11,
+   "end": 2945.57,
+   "speaker": "Kalan",
+   "text": "那好像我們沒辦法抵制耶。"
+  },
+  {
+   "start": 2946.19,
+   "end": 2948.45,
+   "speaker": "Kalan",
+   "text": "因為你如果真的要抵制的話，"
+  },
+  {
+   "start": 2948.45,
+   "end": 2949.63,
+   "speaker": "Kalan",
+   "text": "那假設比如說今天"
+  },
+  {
+   "start": 2950.27,
+   "end": 2953.63,
+   "speaker": "Kalan",
+   "text": "Apple 有出一些道德上的瑕疵的話，"
+  },
+  {
+   "start": 2953.63,
+   "end": 2955.35,
+   "speaker": "Kalan",
+   "text": "那你是不是也不能用 iOS，"
+  },
+  {
+   "start": 2955.35,
+   "end": 2956.91,
+   "speaker": "Kalan",
+   "text": "也不能用 macOS，"
+  },
+  {
+   "start": 2957.53,
+   "end": 2960.37,
+   "speaker": "Kalan",
+   "text": "也不能用耳機，"
+  },
+  {
+   "start": 2960.37,
+   "end": 2961.87,
+   "speaker": "Kalan",
+   "text": "他們家的產品什麼都不能用？"
+  },
+  {
+   "start": 2961.87,
+   "end": 2963.81,
+   "speaker": "Kalan",
+   "text": "是這樣子嗎？還是怎樣？"
+  },
+  {
+   "start": 2966.07,
+   "end": 2967.59,
+   "speaker": "Mooly",
+   "text": "大概懂你意思。"
+  },
+  {
+   "start": 2967.59,
+   "end": 2973.73,
+   "speaker": "Mooly",
+   "text": "因為假設今天有一個人宣稱說，他的道德感讓他覺得要抵制那些東西，"
+  },
+  {
+   "start": 2973.73,
+   "end": 2977.51,
+   "speaker": "Mooly",
+   "text": "那比如說，假設跟之前你講的一樣，比如說蘋果出事了，"
+  },
+  {
+   "start": 2977.51,
+   "end": 2980.69,
+   "speaker": "Mooly",
+   "text": "但他卻還是用 iOS 手機。"
+  },
+  {
+   "start": 2980.69,
+   "end": 2991.87,
+   "speaker": "Mooly",
+   "text": "那這個時候當然就會有人跳出來說：「你不是說好要抵制所有這些有道德瑕疵的東西嗎？你怎麼沒有去做到？」"
+  },
+  {
+   "start": 2991.87,
+   "end": 2993.57,
+   "speaker": "Mooly",
+   "text": "他可能就會面臨這樣的質疑。"
+  },
+  {
+   "start": 2994.33,
+   "end": 2998.11,
+   "speaker": "Mooly",
+   "text": "但我自己剛想了一下，其實是覺得這樣子的質疑是"
+  },
+  {
+   "start": 3000.11,
+   "end": 3002.31,
+   "speaker": "Mooly",
+   "text": "比較沒有道理的嘛。"
+  },
+  {
+   "start": 3003.15,
+   "end": 3005.57,
+   "speaker": "Mooly",
+   "text": "他那個人確實有抵制了某一些東西，"
+  },
+  {
+   "start": 3005.57,
+   "end": 3010.75,
+   "speaker": "Mooly",
+   "text": "那他也有可能對於這些生活必需品，他是想抵制，"
+  },
+  {
+   "start": 3010.75,
+   "end": 3015.69,
+   "speaker": "Mooly",
+   "text": "卻沒有辦法，或是說他可能沒有覺得這麼需要抵制。"
+  },
+  {
+   "start": 3015.69,
+   "end": 3017.09,
+   "speaker": "Mooly",
+   "text": "但無論如何，他"
+  },
+  {
+   "start": 3017.09,
+   "end": 3021.39,
+   "speaker": "Mooly",
+   "text": "其實在整個故事裡面，他都是真的實際做出"
+  },
+  {
+   "start": 3021.39,
+   "end": 3023.67,
+   "speaker": "Mooly",
+   "text": "選擇、去做事情的那一方，"
+  },
+  {
+   "start": 3023.67,
+   "end": 3027.49,
+   "speaker": "Mooly",
+   "text": "而不是在旁邊質疑他雙重標準的那些人。"
+  },
+  {
+   "start": 3027.49,
+   "end": 3028.67,
+   "speaker": "Mooly",
+   "text": "那些人可能什麼都沒有做，"
+  },
+  {
+   "start": 3028.67,
+   "end": 3030.93,
+   "speaker": "Mooly",
+   "text": "只是出一張嘴去質疑他而已。"
+  },
+  {
+   "start": 3030.93,
+   "end": 3033.95,
+   "speaker": "Mooly",
+   "text": "身為一個在故事中唯一有做事的人，"
+  },
+  {
+   "start": 3033.95,
+   "end": 3037.63,
+   "speaker": "Mooly",
+   "text": "他其實是不應該受到這種道德上的譴責的。"
+  },
+  {
+   "start": 3037.63,
+   "end": 3038.53,
+   "speaker": "Kalan",
+   "text": "的確。"
+  },
+  {
+   "start": 3039.53,
+   "end": 3043.33,
+   "speaker": "Kalan",
+   "text": "所以我這邊的結論就是剛剛那個假設，"
+  },
+  {
+   "start": 3043.89,
+   "end": 3050.41,
+   "speaker": "Kalan",
+   "text": "會不會做出抵制這個行動，會取決於它對你的影響、成本高不高，"
+  },
+  {
+   "start": 3050.41,
+   "end": 3052.83,
+   "speaker": "Kalan",
+   "text": "你付出抵制的這個成本高不高。"
+  },
+  {
+   "start": 3053.47,
+   "end": 3056.25,
+   "speaker": "Kalan",
+   "text": "我自己最後做出的結論是這樣。"
+  },
+  {
+   "start": 3056.25,
+   "end": 3059.57,
+   "speaker": "Mooly",
+   "text": "聽起來確實會跟這個有關。"
+  },
+  {
+   "start": 3060.29,
+   "end": 3060.53,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 3060.53,
+   "end": 3066.33,
+   "speaker": "Kalan",
+   "text": "因為好像比如說，有很多人說想要抵制中國的一些產品，"
+  },
+  {
+   "start": 3067.59,
+   "end": 3069.39,
+   "speaker": "Kalan",
+   "text": "以這個蘋果手機來講，"
+  },
+  {
+   "start": 3069.39,
+   "end": 3072.59,
+   "speaker": "Kalan",
+   "text": "它可能就是在中國做代工的，"
+  },
+  {
+   "start": 3072.59,
+   "end": 3075.61,
+   "speaker": "Kalan",
+   "text": "那這樣的東西你要不要去抵制它？"
+  },
+  {
+   "start": 3076.19,
+   "end": 3079.73,
+   "speaker": "Kalan",
+   "text": "那它就會是一個蠻難去衡量的問題。"
+  },
+  {
+   "start": 3079.73,
+   "end": 3085.87,
+   "speaker": "Kalan",
+   "text": "或者是有一些機器裡面，它可能也有很多是來自中國的一些電子零件等等，"
+  },
+  {
+   "start": 3086.99,
+   "end": 3089.61,
+   "speaker": "Kalan",
+   "text": "甚至是中國的 IC 等等，"
+  },
+  {
+   "start": 3089.61,
+   "end": 3096.69,
+   "speaker": "Kalan",
+   "text": "它是你很難避免的，或者是現在在市場上就是中國做得最好、最便宜等等，"
+  },
+  {
+   "start": 3097.55,
+   "end": 3102.59,
+   "speaker": "Kalan",
+   "text": "那這時候你要去抵制它，就不是一個這麼單純的問題了。"
+  },
+  {
+   "start": 3103.85,
+   "end": 3104.33,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 3105.15,
+   "end": 3106.67,
+   "speaker": "Mooly",
+   "text": "我也是這樣覺得。"
+  },
+  {
+   "start": 3106.67,
+   "end": 3109.11,
+   "speaker": "Mooly",
+   "text": "就我只能說，我的看法應該會是"
+  },
+  {
+   "start": 3109.67,
+   "end": 3112.05,
+   "speaker": "Mooly",
+   "text": "要不要抵制會跟成本那些有關，"
+  },
+  {
+   "start": 3112.05,
+   "end": 3118.17,
+   "speaker": "Mooly",
+   "text": "但他們自己應該會在某個地方畫一條線，說我可能就抵制到這個地步。"
+  },
+  {
+   "start": 3118.17,
+   "end": 3120.43,
+   "speaker": "Mooly",
+   "text": "我不覺得這樣是錯的，"
+  },
+  {
+   "start": 3120.43,
+   "end": 3122.23,
+   "speaker": "Mooly",
+   "text": "畢竟他們還是要過生活。"
+  },
+  {
+   "start": 3122.23,
+   "end": 3126.57,
+   "speaker": "Mooly",
+   "text": "你也不可能，像剛剛講的，現在很多東西背後的供應鏈、產業鏈這麼長一條，"
+  },
+  {
+   "start": 3126.57,
+   "end": 3130.61,
+   "speaker": "Mooly",
+   "text": "你最後追溯到源頭，可能都會是你想抵制的那些東西。"
+  },
+  {
+   "start": 3130.61,
+   "end": 3131.93,
+   "speaker": "Mooly",
+   "text": "他們畢竟還是要過生活，"
+  },
+  {
+   "start": 3131.93,
+   "end": 3137.93,
+   "speaker": "Mooly",
+   "text": "所以還是必須某種程度上去選擇這個東西，"
+  },
+  {
+   "start": 3138.53,
+   "end": 3144.65,
+   "speaker": "Mooly",
+   "text": "但這不應該是別人去道德譴責他們的一個理由。"
+  },
+  {
+   "start": 3144.65,
+   "end": 3144.95,
+   "speaker": "Mooly",
+   "text": "對。"
+  },
+  {
+   "start": 3148.75,
+   "end": 3152.85,
+   "speaker": "Kalan",
+   "text": "對，我覺得 Mooly 這個總結做得很棒。"
+  },
+  {
+   "start": 3153.45,
+   "end": 3157.17,
+   "speaker": "Kalan",
+   "text": "今天如果有人要去抵制某某東西的話呢，"
+  },
+  {
+   "start": 3157.17,
+   "end": 3161.29,
+   "speaker": "Kalan",
+   "text": "他是為了他想要看到的世界在做選擇，"
+  },
+  {
+   "start": 3162.85,
+   "end": 3167.65,
+   "speaker": "Kalan",
+   "text": "那當然就做到自己能力所及的範圍就好了嘛。"
+  },
+  {
+   "start": 3168.77,
+   "end": 3171.11,
+   "speaker": "Kalan",
+   "text": "但可能就會變得比較難說，"
+  },
+  {
+   "start": 3171.69,
+   "end": 3175.91,
+   "speaker": "Kalan",
+   "text": "今天如果別人沒有跟你做同樣的選擇的話，"
+  },
+  {
+   "start": 3176.81,
+   "end": 3180.81,
+   "speaker": "Kalan",
+   "text": "那你可能也不太適合去譴責他。"
+  },
+  {
+   "start": 3181.47,
+   "end": 3187.89,
+   "speaker": "Kalan",
+   "text": "什麼意思啊？就比如說，假設我今天抵制了 A，但是另外一個人沒有去抵制 A，所以……"
+  },
+  {
+   "start": 3189.09,
+   "end": 3194.27,
+   "speaker": "Kalan",
+   "text": "假設今天有一個 A，他去抵制了某某商品，"
+  },
+  {
+   "start": 3195.17,
+   "end": 3196.13,
+   "speaker": "Kalan",
+   "text": "但是 B"
+  },
+  {
+   "start": 3196.13,
+   "end": 3198.35,
+   "speaker": "Kalan",
+   "text": "沒有去抵制這個某某商品，"
+  },
+  {
+   "start": 3198.35,
+   "end": 3200.57,
+   "speaker": "Kalan",
+   "text": "A 就說 B 這個人有問題，"
+  },
+  {
+   "start": 3200.57,
+   "end": 3203.09,
+   "speaker": "Kalan",
+   "text": "道德有問題、道德有缺陷，"
+  },
+  {
+   "start": 3203.75,
+   "end": 3205.79,
+   "speaker": "Kalan",
+   "text": "這樣的話好像也不太對吧？"
+  },
+  {
+   "start": 3206.47,
+   "end": 3210.39,
+   "speaker": "Mooly",
+   "text": "確實，他可能有點站不住腳。"
+  },
+  {
+   "start": 3211.49,
+   "end": 3215.85,
+   "speaker": "Kalan",
+   "text": "就是他反過來可能也不太好，"
+  },
+  {
+   "start": 3218.39,
+   "end": 3219.79,
+   "speaker": "Kalan",
+   "text": "大概是這樣子。"
+  },
+  {
+   "start": 3221.67,
+   "end": 3222.17,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 3222.91,
+   "end": 3229.47,
+   "speaker": "Kalan",
+   "text": "那這一集我們聊了很多東西，我們聊了 CuboAI 的事件，"
+  },
+  {
+   "start": 3229.47,
+   "end": 3233.13,
+   "speaker": "Kalan",
+   "text": "然後聊了這位技術長的一些離職信，還有一些，"
+  },
+  {
+   "start": 3233.63,
+   "end": 3236.79,
+   "speaker": "Kalan",
+   "text": "他離職信裡面提到的一些技術細節，"
+  },
+  {
+   "start": 3236.79,
+   "end": 3239.07,
+   "speaker": "Kalan",
+   "text": "也聊了一些職場霸凌的東西，"
+  },
+  {
+   "start": 3239.07,
+   "end": 3246.05,
+   "speaker": "Kalan",
+   "text": "最後聊一聊這個抵制的一些想法等等。"
+  },
+  {
+   "start": 3248.21,
+   "end": 3250.21,
+   "speaker": "Kalan",
+   "text": "今天聊了蠻多的。"
+  },
+  {
+   "start": 3261.78,
+   "end": 3263.88,
+   "speaker": "Kalan",
+   "text": "那今天的節目就到這邊啦！"
+  },
+  {
+   "start": 3263.88,
+   "end": 3265.82,
+   "speaker": "Kalan",
+   "text": "喜歡的話歡迎訂閱、分享，"
+  },
+  {
+   "start": 3265.82,
+   "end": 3270.16,
+   "speaker": "Kalan",
+   "text": "有任何回饋的話，都歡迎透過說明欄的表單或寄信給我們喔！"
+  },
+  {
+   "start": 3270.16,
+   "end": 3271.1,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 3271.84,
+   "end": 3272.42,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 3272.42,
+   "end": 3273.86,
+   "speaker": "Kalan",
+   "text": "我們下次見，"
+  },
+  {
+   "start": 3273.86,
+   "end": 3274.68,
+   "speaker": "Kalan",
+   "text": "掰掰！"
+  }
+ ]
+}

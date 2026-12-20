@@ -1,0 +1,5082 @@
+{
+ "recording": "rec22",
+ "speakers": [
+  "Kalan",
+  "Mooly"
+ ],
+ "summary": {
+  "overview": "Kalan 與 Mooly 在這集從一般人常遇到的資安問題講起，包括惡意程式、釣魚信件與社交工程，以及帳號密碼被盜。接著談到密碼雜湊、passkey、多因素驗證、資安 CIA 三角和端到端加密，最後討論信任、自架服務，以及合規是否等於安全。",
+  "points": [
+   "一般人最常遇到的三種資安問題是下載惡意程式中毒、釣魚信件詐騙，以及因為密碼重複使用而被撞庫攻擊盜走帳號。",
+   "防毒軟體主要用病毒特徵碼和行為偵測找出惡意程式，但資安本質上是風險管理，只能盡量把風險降低，例如在 VM 裡執行不信任的程式。",
+   "email 寄件人地址可以偽造，要靠 domain 的 DNS 設定和郵件服務商的驗證機制，判斷信件是不是真的來自那個寄件人。",
+   "北韓駭客等社交工程手法會假冒求職者或業配合作，利用人急的時候不會多想的心理，騙對方安裝惡意程式。",
+   "網站應該把密碼雜湊後再儲存；使用者應該在每個服務設定不同的隨機密碼，再搭配 passkey 或多因素驗證提高安全性。",
+   "要驗證服務商有沒有真的做好端到端加密很難，最後還是信任問題；合規不等於安全，但代表公司確實在資安上投入了資源。"
+  ],
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "開場與資安主題介紹"
+   },
+   {
+    "start": 75.0,
+    "title": "三大常見資安問題"
+   },
+   {
+    "start": 186.0,
+    "title": "惡意程式與防毒原理"
+   },
+   {
+    "start": 548.0,
+    "title": "釣魚信件與寄件人驗證"
+   },
+   {
+    "start": 850.0,
+    "title": "社交工程詐騙手法"
+   },
+   {
+    "start": 1124.0,
+    "title": "密碼雜湊與多因素驗證"
+   },
+   {
+    "start": 1776.0,
+    "title": "機器被駭與 CIA 三角"
+   },
+   {
+    "start": 1931.0,
+    "title": "端到端加密、信任與合規"
+   }
+  ]
+ },
+ "lines": [
+  {
+   "start": 0.0,
+   "end": 1.56,
+   "speaker": "Kalan",
+   "text": "哈囉，大家好，我是 Kalan。"
+  },
+  {
+   "start": 1.56,
+   "end": 2.22,
+   "speaker": "Mooly",
+   "text": "我是 Mooly。"
+  },
+  {
+   "start": 3.06,
+   "end": 5.66,
+   "speaker": "Kalan",
+   "text": "歡迎收聽八百屋 Boys。"
+  },
+  {
+   "start": 10.52,
+   "end": 14.4,
+   "speaker": "Kalan",
+   "text": "好，這一期我們要來聊一下，"
+  },
+  {
+   "start": 15.36,
+   "end": 21.24,
+   "speaker": "Kalan",
+   "text": "可能大家有點熟悉又有點陌生的一個話題，"
+  },
+  {
+   "start": 21.24,
+   "end": 22.66,
+   "speaker": "Kalan",
+   "text": "叫做資訊安全。"
+  },
+  {
+   "start": 24.0,
+   "end": 26.48,
+   "speaker": "Kalan",
+   "text": "為什麼說有點熟悉呢？"
+  },
+  {
+   "start": 26.48,
+   "end": 29.02,
+   "speaker": "Kalan",
+   "text": "因為我想在這個時代，"
+  },
+  {
+   "start": 29.02,
+   "end": 31.18,
+   "speaker": "Kalan",
+   "text": "應該每個人都需要上網，"
+  },
+  {
+   "start": 31.74,
+   "end": 35.08,
+   "speaker": "Kalan",
+   "text": "或是你會去用各個公司的服務，"
+  },
+  {
+   "start": 35.56,
+   "end": 37.68,
+   "speaker": "Kalan",
+   "text": "我們這邊指的是 SaaS 服務等等。"
+  },
+  {
+   "start": 38.58,
+   "end": 43.66,
+   "speaker": "Kalan",
+   "text": "那麼你要怎麼去儲存資料，甚至去溝通，就是一個蠻重要的問題。"
+  },
+  {
+   "start": 43.66,
+   "end": 45.72,
+   "speaker": "Kalan",
+   "text": "那你要怎麼安全地做到這件事情，"
+  },
+  {
+   "start": 45.72,
+   "end": 48.96,
+   "speaker": "Kalan",
+   "text": "又是一個很重要的話題。"
+  },
+  {
+   "start": 48.96,
+   "end": 50.7,
+   "speaker": "Kalan",
+   "text": "那至於有點陌生是怎樣？"
+  },
+  {
+   "start": 50.7,
+   "end": 54.22,
+   "speaker": "Kalan",
+   "text": "就是大家對資安這件事情雖然大概有個概念，"
+  },
+  {
+   "start": 54.22,
+   "end": 58.86,
+   "speaker": "Kalan",
+   "text": "但是詳細它到底在做什麼，或是有哪些地方需要考慮的，"
+  },
+  {
+   "start": 58.86,
+   "end": 61.5,
+   "speaker": "Kalan",
+   "text": "可能就不是這麼清楚。"
+  },
+  {
+   "start": 61.5,
+   "end": 63.08,
+   "speaker": "Kalan",
+   "text": "所以我想說我們今天就來，"
+  },
+  {
+   "start": 63.6,
+   "end": 66.08,
+   "speaker": "Kalan",
+   "text": "不管是比較大眾層面也好，"
+  },
+  {
+   "start": 66.08,
+   "end": 69.02,
+   "speaker": "Kalan",
+   "text": "或是比較技術細節的部分也好，"
+  },
+  {
+   "start": 69.02,
+   "end": 71.14,
+   "speaker": "Kalan",
+   "text": "反正剛好都有些經驗嘛，"
+  },
+  {
+   "start": 71.14,
+   "end": 72.44,
+   "speaker": "Kalan",
+   "text": "那我們就一起來聊聊看。"
+  },
+  {
+   "start": 74.0,
+   "end": 74.44,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 74.96,
+   "end": 80.92,
+   "speaker": "Kalan",
+   "text": "那麼我就先從常見的一些資安問題開始好了。"
+  },
+  {
+   "start": 82.4,
+   "end": 86.88,
+   "speaker": "Kalan",
+   "text": "Mooly，你這邊覺得一般常見的資安問題大概會有哪一些？"
+  },
+  {
+   "start": 87.98,
+   "end": 90.52,
+   "speaker": "Mooly",
+   "text": "一般大眾最常見的可能就三個吧。"
+  },
+  {
+   "start": 90.52,
+   "end": 99.92,
+   "speaker": "Mooly",
+   "text": "第一個是在網路上亂下載一些東西，然後中毒或什麼的，反正就是下載到一個惡意程式，然後打開你就中毒了。"
+  },
+  {
+   "start": 99.92,
+   "end": 106.08,
+   "speaker": "Mooly",
+   "text": "那這個就是你自己下載、自己點開，所以除了防毒軟體以外，好像沒有什麼可以救你。"
+  },
+  {
+   "start": 106.08,
+   "end": 108.52,
+   "speaker": "Mooly",
+   "text": "然後，"
+  },
+  {
+   "start": 109.14,
+   "end": 110.96,
+   "speaker": "Mooly",
+   "text": "第二個是釣魚信件，"
+  },
+  {
+   "start": 110.96,
+   "end": 114.52,
+   "speaker": "Mooly",
+   "text": "或是你現在講的類似詐騙郵件那種感覺。"
+  },
+  {
+   "start": 114.52,
+   "end": 120.78,
+   "speaker": "Mooly",
+   "text": "就寄一個 email 來跟你說你的罰單過期了，然後你要去繳費什麼的。"
+  },
+  {
+   "start": 120.78,
+   "end": 123.36,
+   "speaker": "Mooly",
+   "text": "他信件做得很逼真，如果你沒有仔細看的話，"
+  },
+  {
+   "start": 123.89,
+   "end": 126.12,
+   "speaker": "Mooly",
+   "text": "你點進去那個網站，你會以為是真的網站，"
+  },
+  {
+   "start": 126.12,
+   "end": 133.32,
+   "speaker": "Mooly",
+   "text": "然後你可能就被騙，要嘛被騙個資，要嘛被騙錢，你可能輸入了你的卡號什麼的，他就把你的卡刷走了。"
+  },
+  {
+   "start": 133.76,
+   "end": 134.7,
+   "speaker": "Mooly",
+   "text": "這個是第二種，"
+  },
+  {
+   "start": 134.7,
+   "end": 135.98,
+   "speaker": "Mooly",
+   "text": "我覺得最常見的。"
+  },
+  {
+   "start": 135.98,
+   "end": 138.48,
+   "speaker": "Mooly",
+   "text": "第三種就比較有趣，第三種是帳號被盜，"
+  },
+  {
+   "start": 138.48,
+   "end": 140.24,
+   "speaker": "Mooly",
+   "text": "帳號密碼被盜，"
+  },
+  {
+   "start": 140.64,
+   "end": 141.76,
+   "speaker": "Mooly",
+   "text": "帳號被登入。"
+  },
+  {
+   "start": 142.27,
+   "end": 143.78,
+   "speaker": "Mooly",
+   "text": "這有時候不一定是你的"
+  },
+  {
+   "start": 143.78,
+   "end": 146.0,
+   "speaker": "Mooly",
+   "text": "密碼自己流出去，"
+  },
+  {
+   "start": 146.5,
+   "end": 149.62,
+   "speaker": "Mooly",
+   "text": "有可能是比如說你在不同服務裡面都用同一個密碼，"
+  },
+  {
+   "start": 150.12,
+   "end": 152.76,
+   "speaker": "Mooly",
+   "text": "然後其中一個服務被駭客打下來了，"
+  },
+  {
+   "start": 153.3,
+   "end": 154.7,
+   "speaker": "Mooly",
+   "text": "所以他看到了你的密碼，"
+  },
+  {
+   "start": 154.7,
+   "end": 161.68,
+   "speaker": "Mooly",
+   "text": "那他就可以用這個密碼去其他服務，用相同的帳號、相同的密碼，"
+  },
+  {
+   "start": 161.68,
+   "end": 163.64,
+   "speaker": "Mooly",
+   "text": "去嘗試做登入。"
+  },
+  {
+   "start": 163.64,
+   "end": 167.0,
+   "speaker": "Mooly",
+   "text": "那假設你每個帳號都用同一個密碼的話，"
+  },
+  {
+   "start": 167.56,
+   "end": 171.88,
+   "speaker": "Mooly",
+   "text": "你在其他服務的帳號也會一起被登入。"
+  },
+  {
+   "start": 171.88,
+   "end": 173.2,
+   "speaker": "Mooly",
+   "text": "這個專有名詞叫做"
+  },
+  {
+   "start": 173.2,
+   "end": 174.6,
+   "speaker": "Mooly",
+   "text": "撞庫攻擊，"
+  },
+  {
+   "start": 174.6,
+   "end": 179.16,
+   "speaker": "Mooly",
+   "text": "拿你其中一組密碼去撞其他服務的帳號。"
+  },
+  {
+   "start": 179.72,
+   "end": 184.98,
+   "speaker": "Mooly",
+   "text": "那這三個是我覺得一般大眾最常會碰到的三個不同的問題。"
+  },
+  {
+   "start": 186.0,
+   "end": 189.6,
+   "speaker": "Kalan",
+   "text": "好，那我們就來個別談一下好了。"
+  },
+  {
+   "start": 189.6,
+   "end": 191.42,
+   "speaker": "Kalan",
+   "text": "下載東西中毒啊，"
+  },
+  {
+   "start": 191.42,
+   "end": 192.42,
+   "speaker": "Kalan",
+   "text": "中毒這件事情，"
+  },
+  {
+   "start": 193.0,
+   "end": 195.32,
+   "speaker": "Kalan",
+   "text": "它有一個明確的定義在嗎？"
+  },
+  {
+   "start": 195.32,
+   "end": 200.62,
+   "speaker": "Kalan",
+   "text": "或者是說，只要你去執行了一個不受信任的程式或者是腳本，"
+  },
+  {
+   "start": 200.62,
+   "end": 203.04,
+   "speaker": "Kalan",
+   "text": "理論上來說它就算是中毒這樣子？"
+  },
+  {
+   "start": 203.96,
+   "end": 205.62,
+   "speaker": "Mooly",
+   "text": "中毒感覺還是要看，"
+  },
+  {
+   "start": 206.44,
+   "end": 212.96,
+   "speaker": "Mooly",
+   "text": "因為通常會講中毒，這會代表說你安裝或你執行的東西，它一定要有惡意存在，"
+  },
+  {
+   "start": 213.42,
+   "end": 219.06,
+   "speaker": "Mooly",
+   "text": "所以就應該是你下載安裝了一個原本就具有惡意的程式，"
+  },
+  {
+   "start": 219.06,
+   "end": 221.78,
+   "speaker": "Mooly",
+   "text": "它本來就是要偷你東西或什麼的這樣子。"
+  },
+  {
+   "start": 222.24,
+   "end": 229.82,
+   "speaker": "Kalan",
+   "text": "那通常他們這種方式會怎麼進行？比如說監聽你的某個設備嗎？還是說……"
+  },
+  {
+   "start": 230.38,
+   "end": 231.4,
+   "speaker": "Kalan",
+   "text": "大概會是這樣，"
+  },
+  {
+   "start": 231.4,
+   "end": 231.66,
+   "speaker": "Kalan",
+   "text": "說，"
+  },
+  {
+   "start": 231.66,
+   "end": 234.96,
+   "speaker": "Mooly",
+   "text": "它惡意程式打開之後會發生什麼事？"
+  },
+  {
+   "start": 234.96,
+   "end": 238.16,
+   "speaker": "Mooly",
+   "text": "以前最常見的就是那些勒索軟體，"
+  },
+  {
+   "start": 238.68,
+   "end": 242.82,
+   "speaker": "Mooly",
+   "text": "你一打開之後，你電腦裡面的檔案就全部被加密，"
+  },
+  {
+   "start": 243.4,
+   "end": 244.82,
+   "speaker": "Mooly",
+   "text": "被加密完之後你檔案就沒辦法開，"
+  },
+  {
+   "start": 244.82,
+   "end": 248.02,
+   "speaker": "Mooly",
+   "text": "然後它就跳一個提示說，你要付它比特幣什麼的，"
+  },
+  {
+   "start": 248.02,
+   "end": 249.72,
+   "speaker": "Kalan",
+   "text": "才能解鎖。"
+  },
+  {
+   "start": 250.4,
+   "end": 252.18,
+   "speaker": "Mooly",
+   "text": "你就只能付錢，不然也不能怎麼辦。"
+  },
+  {
+   "start": 253.62,
+   "end": 258.04,
+   "speaker": "Kalan",
+   "text": "這種 case 有遇過付完錢真的被解鎖的案例嗎？"
+  },
+  {
+   "start": 258.04,
+   "end": 259.84,
+   "speaker": "Mooly",
+   "text": "有些有良心的會解。"
+  },
+  {
+   "start": 260.72,
+   "end": 267.86,
+   "speaker": "Mooly",
+   "text": "我是不太確定實際上怎麼樣，但有些比較舊的勒索軟體本身已經被破解了。"
+  },
+  {
+   "start": 267.86,
+   "end": 269.08,
+   "speaker": "Mooly",
+   "text": "我破解你的破解。"
+  },
+  {
+   "start": 269.08,
+   "end": 277.92,
+   "speaker": "Mooly",
+   "text": "有些勒索軟體被破解，你就可以在網路上找到一些公開的演算法或是公開的金鑰，輸入進去你就可以解鎖，"
+  },
+  {
+   "start": 277.92,
+   "end": 279.02,
+   "speaker": "Mooly",
+   "text": "你就不需要付它錢，"
+  },
+  {
+   "start": 279.02,
+   "end": 280.54,
+   "speaker": "Mooly",
+   "text": "這也是一種。"
+  },
+  {
+   "start": 282.38,
+   "end": 286.74,
+   "speaker": "Mooly",
+   "text": "但勒索軟體是一個蠻常見的，因為它把你檔案全部加密起來嘛。"
+  },
+  {
+   "start": 287.12,
+   "end": 288.08,
+   "speaker": "Mooly",
+   "text": "第二種就是，"
+  },
+  {
+   "start": 288.08,
+   "end": 290.84,
+   "speaker": "Mooly",
+   "text": "它直接去偷你電腦裡面的東西。"
+  },
+  {
+   "start": 290.84,
+   "end": 292.46,
+   "speaker": "Mooly",
+   "text": "因為你已經裝了惡意程式，"
+  },
+  {
+   "start": 292.46,
+   "end": 293.54,
+   "speaker": "Mooly",
+   "text": "所以理論上，"
+  },
+  {
+   "start": 293.54,
+   "end": 297.42,
+   "speaker": "Mooly",
+   "text": "你如果有給它權限的話，它可以讀取你的任何檔案，"
+  },
+  {
+   "start": 297.42,
+   "end": 299.46,
+   "speaker": "Mooly",
+   "text": "它就會讀你的 cookie 啊，"
+  },
+  {
+   "start": 299.46,
+   "end": 301.28,
+   "speaker": "Mooly",
+   "text": "讀你電腦裡的檔案。"
+  },
+  {
+   "start": 301.28,
+   "end": 304.94,
+   "speaker": "Mooly",
+   "text": "如果你把你的什麼加密貨幣的 key 或助記詞，"
+  },
+  {
+   "start": 305.38,
+   "end": 309.26,
+   "speaker": "Mooly",
+   "text": "明文存在電腦裡的某個檔案，被它找到的話，你的東西就被偷走了，"
+  },
+  {
+   "start": 310.02,
+   "end": 310.72,
+   "speaker": "Mooly",
+   "text": "之類的。"
+  },
+  {
+   "start": 310.72,
+   "end": 312.08,
+   "speaker": "Kalan",
+   "text": "喔，原來是這樣。"
+  },
+  {
+   "start": 314.3,
+   "end": 314.66,
+   "speaker": "Mooly",
+   "text": "好，"
+  },
+  {
+   "start": 314.66,
+   "end": 317.26,
+   "speaker": "Kalan",
+   "text": "那這個東西的話，防範"
+  },
+  {
+   "start": 317.26,
+   "end": 320.08,
+   "speaker": "Kalan",
+   "text": "就是只有防毒軟體嗎？"
+  },
+  {
+   "start": 320.72,
+   "end": 327.66,
+   "speaker": "Mooly",
+   "text": "防毒軟體多少可以幫你即時偵測到它會做一些奇怪的事情。"
+  },
+  {
+   "start": 328.18,
+   "end": 331.7,
+   "speaker": "Mooly",
+   "text": "防毒軟體的原理基本上大概有兩個，"
+  },
+  {
+   "start": 332.14,
+   "end": 335.06,
+   "speaker": "Mooly",
+   "text": "一個就是所謂的病毒特徵碼，"
+  },
+  {
+   "start": 335.06,
+   "end": 335.96,
+   "speaker": "Mooly",
+   "text": "這個特徵碼就是說，"
+  },
+  {
+   "start": 336.4,
+   "end": 340.36,
+   "speaker": "Mooly",
+   "text": "最後的 binary 程式裡面會有一些特別的特徵，"
+  },
+  {
+   "start": 340.36,
+   "end": 345.52,
+   "speaker": "Mooly",
+   "text": "你可以偵測到有那個特徵，它就有很高的機率是這個惡意軟體，"
+  },
+  {
+   "start": 345.52,
+   "end": 348.2,
+   "speaker": "Mooly",
+   "text": "所以他們有一個 database 去記這件事情。"
+  },
+  {
+   "start": 349.12,
+   "end": 351.22,
+   "speaker": "Mooly",
+   "text": "當你打開的時候，它如果偵測到"
+  },
+  {
+   "start": 351.22,
+   "end": 354.76,
+   "speaker": "Mooly",
+   "text": "你看起來像是惡意程式，它就會跳一個警告出來。"
+  },
+  {
+   "start": 355.28,
+   "end": 357.3,
+   "speaker": "Mooly",
+   "text": "第二個是所謂的行為偵測，"
+  },
+  {
+   "start": 357.3,
+   "end": 362.42,
+   "speaker": "Mooly",
+   "text": "它是藉由偵測你電腦裡面的行為，去判定某一個程式是不是惡意軟體，"
+  },
+  {
+   "start": 362.42,
+   "end": 366.22,
+   "speaker": "Mooly",
+   "text": "比如說它一直在讀你某一些特定檔案或是什麼的，"
+  },
+  {
+   "start": 366.22,
+   "end": 372.36,
+   "speaker": "Mooly",
+   "text": "它藉由這個方式去決定你的這個是不是惡意軟體。"
+  },
+  {
+   "start": 372.36,
+   "end": 372.68,
+   "speaker": "Mooly",
+   "text": "所以，"
+  },
+  {
+   "start": 372.68,
+   "end": 379.26,
+   "speaker": "Mooly",
+   "text": "有些善良的程式也可能會因為它剛好跟那個特徵碼撞到，或是說"
+  },
+  {
+   "start": 379.26,
+   "end": 382.68,
+   "speaker": "Mooly",
+   "text": "它某個行為看起來像惡意軟體，而被跳出那個警告，"
+  },
+  {
+   "start": 382.68,
+   "end": 384.44,
+   "speaker": "Mooly",
+   "text": "儘管它可能沒有惡意。"
+  },
+  {
+   "start": 384.44,
+   "end": 387.36,
+   "speaker": "Mooly",
+   "text": "但這個是一般防毒軟體背後的，"
+  },
+  {
+   "start": 387.84,
+   "end": 392.12,
+   "speaker": "Mooly",
+   "text": "就是我自己知道的兩個運作方式。"
+  },
+  {
+   "start": 392.6,
+   "end": 394.74,
+   "speaker": "Kalan",
+   "text": "嗯，OK OK。"
+  },
+  {
+   "start": 401.98,
+   "end": 403.28,
+   "speaker": "Kalan",
+   "text": "那我想要問一下，"
+  },
+  {
+   "start": 403.28,
+   "end": 406.62,
+   "speaker": "Kalan",
+   "text": "我之前好像有看到一個新聞，它是寫說"
+  },
+  {
+   "start": 406.62,
+   "end": 410.46,
+   "speaker": "Kalan",
+   "text": "Steam 上面最近好像有發布一款遊戲，"
+  },
+  {
+   "start": 410.46,
+   "end": 414.84,
+   "speaker": "Kalan",
+   "text": "被發現說有惡意軟體，導致說有一個實況主"
+  },
+  {
+   "start": 414.84,
+   "end": 419.08,
+   "speaker": "Kalan",
+   "text": "他的加密貨幣錢包被偷走了。"
+  },
+  {
+   "start": 419.44,
+   "end": 421.98,
+   "speaker": "Kalan",
+   "text": "那這個也是類似的範疇，"
+  },
+  {
+   "start": 422.52,
+   "end": 426.14,
+   "speaker": "Kalan",
+   "text": "也就是說下載之後讓你去執行某個程式。"
+  },
+  {
+   "start": 426.14,
+   "end": 429.02,
+   "speaker": "Mooly",
+   "text": "基本上你只要執行任何程式，其實都是，"
+  },
+  {
+   "start": 429.68,
+   "end": 431.16,
+   "speaker": "Mooly",
+   "text": "本來就都是有風險的。"
+  },
+  {
+   "start": 431.16,
+   "end": 433.22,
+   "speaker": "Mooly",
+   "text": "你從官方網站下載的，"
+  },
+  {
+   "start": 433.22,
+   "end": 435.6,
+   "speaker": "Mooly",
+   "text": "也有可能是被駭客調包過了，"
+  },
+  {
+   "start": 435.6,
+   "end": 437.6,
+   "speaker": "Mooly",
+   "text": "如果你那個官方網站被入侵的話。"
+  },
+  {
+   "start": 438.08,
+   "end": 450.66,
+   "speaker": "Mooly",
+   "text": "尤其是你身為開發者，你可能裝某個 npm 套件的時候，也有可能那個套件已經被駭客攻擊過，所以它已經是一個沒辦法信任的東西，這都是有可能的。"
+  },
+  {
+   "start": 450.66,
+   "end": 450.94,
+   "speaker": "Mooly",
+   "text": "所以，"
+  },
+  {
+   "start": 451.5,
+   "end": 454.26,
+   "speaker": "Mooly",
+   "text": "就是我們只能盡可能讓那個風險更小。"
+  },
+  {
+   "start": 454.26,
+   "end": 456.44,
+   "speaker": "Mooly",
+   "text": "通常你談資安這塊的時候，"
+  },
+  {
+   "start": 456.44,
+   "end": 458.76,
+   "speaker": "Mooly",
+   "text": "你如果更往外面談更大的範疇，"
+  },
+  {
+   "start": 458.76,
+   "end": 460.86,
+   "speaker": "Mooly",
+   "text": "它本質上就是一個風險"
+  },
+  {
+   "start": 460.86,
+   "end": 462.04,
+   "speaker": "Mooly",
+   "text": "管理的東西，"
+  },
+  {
+   "start": 462.04,
+   "end": 463.8,
+   "speaker": "Mooly",
+   "text": "所以你只能讓你的風險盡量小。"
+  },
+  {
+   "start": 463.8,
+   "end": 467.88,
+   "speaker": "Mooly",
+   "text": "那當然有更安全的做法，你如果真的要做到很安全，我知道有些人他"
+  },
+  {
+   "start": 467.88,
+   "end": 469.94,
+   "speaker": "Mooly",
+   "text": "開一些東西的時候，"
+  },
+  {
+   "start": 470.56,
+   "end": 472.2,
+   "speaker": "Mooly",
+   "text": "他會開一個 virtual machine 出來，"
+  },
+  {
+   "start": 472.2,
+   "end": 474.96,
+   "speaker": "Mooly",
+   "text": "他的東西都在那個 VM 裡面執行，"
+  },
+  {
+   "start": 474.96,
+   "end": 476.82,
+   "speaker": "Mooly",
+   "text": "它基本上就可以保證，"
+  },
+  {
+   "start": 477.64,
+   "end": 480.98,
+   "speaker": "Mooly",
+   "text": "你就算能影響到我，範圍也只有在那個 VM 裡面。"
+  },
+  {
+   "start": 481.38,
+   "end": 486.48,
+   "speaker": "Mooly",
+   "text": "VM 裡面盡量不要放太多敏感資料，我都放在外面我自己的地方，"
+  },
+  {
+   "start": 486.48,
+   "end": 489.26,
+   "speaker": "Mooly",
+   "text": "藉由這個方式來控制它的風險。"
+  },
+  {
+   "start": 490.68,
+   "end": 493.72,
+   "speaker": "Kalan",
+   "text": "可是我聽剛剛 Mooly 講的那個，"
+  },
+  {
+   "start": 493.72,
+   "end": 497.68,
+   "speaker": "Kalan",
+   "text": "你的意思是說，就算我從 Steam 上面下載一個遊戲，"
+  },
+  {
+   "start": 497.68,
+   "end": 499.54,
+   "speaker": "Kalan",
+   "text": "然後我執行那個遊戲，"
+  },
+  {
+   "start": 499.54,
+   "end": 504.68,
+   "speaker": "Kalan",
+   "text": "那個遊戲假設它本身有惡意，或者是沒有被偵測到，"
+  },
+  {
+   "start": 504.68,
+   "end": 509.54,
+   "speaker": "Kalan",
+   "text": "或者是就像你剛剛講的，可能機器被駭什麼的，"
+  },
+  {
+   "start": 509.54,
+   "end": 513.02,
+   "speaker": "Kalan",
+   "text": "也有可能會導致一樣的情形發生囉？"
+  },
+  {
+   "start": 513.02,
+   "end": 516.26,
+   "speaker": "Mooly",
+   "text": "聽起來是這樣沒錯。"
+  },
+  {
+   "start": 516.26,
+   "end": 518.84,
+   "speaker": "Mooly",
+   "text": "雖然我相信現在有些平台，"
+  },
+  {
+   "start": 518.84,
+   "end": 522.0,
+   "speaker": "Mooly",
+   "text": "比如說 Steam 或什麼，它可能會有基本的掃描，"
+  },
+  {
+   "start": 522.0,
+   "end": 526.88,
+   "speaker": "Mooly",
+   "text": "你這個遊戲要上架之前，可能要先經過基本的掃描，"
+  },
+  {
+   "start": 527.32,
+   "end": 537.04,
+   "speaker": "Mooly",
+   "text": "但如果真的是厲害的駭客的話，它也是可以想辦法去繞過這個掃描，讓它不要被偵測到，但它確實是一個惡意的程式。"
+  },
+  {
+   "start": 538.06,
+   "end": 541.38,
+   "speaker": "Kalan",
+   "text": "Mooly 你的意思是說，打遊戲也要開 VM 嗎？"
+  },
+  {
+   "start": 541.38,
+   "end": 543.18,
+   "speaker": "Mooly",
+   "text": "就防不勝防。"
+  },
+  {
+   "start": 545.68,
+   "end": 546.48,
+   "speaker": "Kalan",
+   "text": "OK，好。"
+  },
+  {
+   "start": 547.68,
+   "end": 552.52,
+   "speaker": "Kalan",
+   "text": "那我們來聊一下釣魚網站，或者是說釣魚信件這件事情好了。"
+  },
+  {
+   "start": 552.52,
+   "end": 556.04,
+   "speaker": "Kalan",
+   "text": "那他的手法是，比如說他去模仿一個，"
+  },
+  {
+   "start": 556.6,
+   "end": 559.8,
+   "speaker": "Kalan",
+   "text": "把東西做得跟官方網站很像，"
+  },
+  {
+   "start": 559.8,
+   "end": 561.88,
+   "speaker": "Kalan",
+   "text": "你去填了一些個資，"
+  },
+  {
+   "start": 561.88,
+   "end": 565.44,
+   "speaker": "Kalan",
+   "text": "然後把你的個資拿走，這樣的感覺嗎？"
+  },
+  {
+   "start": 566.01,
+   "end": 566.26,
+   "speaker": "Mooly",
+   "text": "對，"
+  },
+  {
+   "start": 566.26,
+   "end": 567.68,
+   "speaker": "Mooly",
+   "text": "這個是一種嘛。"
+  },
+  {
+   "start": 567.68,
+   "end": 568.54,
+   "speaker": "Mooly",
+   "text": "剛講的，"
+  },
+  {
+   "start": 568.54,
+   "end": 571.94,
+   "speaker": "Mooly",
+   "text": "因為他寄一個釣魚信件到你的信箱，"
+  },
+  {
+   "start": 571.94,
+   "end": 573.42,
+   "speaker": "Mooly",
+   "text": "像剛講的，他可能說，"
+  },
+  {
+   "start": 573.91,
+   "end": 574.46,
+   "speaker": "Mooly",
+   "text": "假設是，"
+  },
+  {
+   "start": 574.46,
+   "end": 580.26,
+   "speaker": "Mooly",
+   "text": "假裝自己是某一個銀行或某一個什麼，然後去欺騙你。"
+  },
+  {
+   "start": 580.26,
+   "end": 583.74,
+   "speaker": "Mooly",
+   "text": "這個更廣的叫做社交工程，social engineering，"
+  },
+  {
+   "start": 583.74,
+   "end": 590.36,
+   "speaker": "Mooly",
+   "text": "就是利用這種你平常會碰到的事情去偽造，然後取得你的信任。"
+  },
+  {
+   "start": 591.3,
+   "end": 596.88,
+   "speaker": "Mooly",
+   "text": "被偷個資是相對來講還好，反正就是個資不見。"
+  },
+  {
+   "start": 596.88,
+   "end": 602.2,
+   "speaker": "Mooly",
+   "text": "那還有另外一種，比如說他騙了你的卡號，或是一些刷卡的資訊，"
+  },
+  {
+   "start": 602.2,
+   "end": 603.38,
+   "speaker": "Mooly",
+   "text": "那你的錢就直接"
+  },
+  {
+   "start": 603.38,
+   "end": 604.86,
+   "speaker": "Mooly",
+   "text": "被刷走了。"
+  },
+  {
+   "start": 605.24,
+   "end": 606.42,
+   "speaker": "Mooly",
+   "text": "盜刷。"
+  },
+  {
+   "start": 606.42,
+   "end": 607.46,
+   "speaker": "Kalan",
+   "text": "這種的話，"
+  },
+  {
+   "start": 608.24,
+   "end": 610.12,
+   "speaker": "Kalan",
+   "text": "通常會怎麼做防範？"
+  },
+  {
+   "start": 610.64,
+   "end": 612.02,
+   "speaker": "Mooly",
+   "text": "怎麼做防範喔？"
+  },
+  {
+   "start": 613.2,
+   "end": 614.7,
+   "speaker": "Mooly",
+   "text": "第一個最常見的就是，"
+  },
+  {
+   "start": 615.4,
+   "end": 617.36,
+   "speaker": "Mooly",
+   "text": "你就不要點那個釣魚信件就可以。"
+  },
+  {
+   "start": 617.36,
+   "end": 621.78,
+   "speaker": "Mooly",
+   "text": "所以通常你的收件的 service，"
+  },
+  {
+   "start": 621.78,
+   "end": 624.34,
+   "speaker": "Mooly",
+   "text": "比如說 Gmail 啊，或是 Outlook 或什麼的，"
+  },
+  {
+   "start": 624.88,
+   "end": 628.98,
+   "speaker": "Mooly",
+   "text": "有些會掃描一次你的信件，看有沒有一些，"
+  },
+  {
+   "start": 628.98,
+   "end": 632.84,
+   "speaker": "Mooly",
+   "text": "比如說郵件的附加檔案是不是一些惡意軟體，"
+  },
+  {
+   "start": 632.84,
+   "end": 634.24,
+   "speaker": "Mooly",
+   "text": "如果是的話就不讓你傳。"
+  },
+  {
+   "start": 634.24,
+   "end": 638.14,
+   "speaker": "Mooly",
+   "text": "所以你有時候把東西用 Gmail 當附件傳的時候，你傳上去，"
+  },
+  {
+   "start": 638.6,
+   "end": 643.42,
+   "speaker": "Mooly",
+   "text": "它會寫什麼掃描中或什麼之類的，它會先幫你做掃描，"
+  },
+  {
+   "start": 643.42,
+   "end": 644.84,
+   "speaker": "Mooly",
+   "text": "看有沒有惡意的東西。"
+  },
+  {
+   "start": 644.84,
+   "end": 647.22,
+   "speaker": "Mooly",
+   "text": "那包含信件內容本身，它也會，"
+  },
+  {
+   "start": 647.7,
+   "end": 652.9,
+   "speaker": "Mooly",
+   "text": "有時候會跳一個提示出來嘛，說這個什麼疑似惡意軟體，或是疑似什麼什麼，"
+  },
+  {
+   "start": 652.9,
+   "end": 653.86,
+   "speaker": "Mooly",
+   "text": "這個也是一種。"
+  },
+  {
+   "start": 654.58,
+   "end": 655.98,
+   "speaker": "Mooly",
+   "text": "那還有一種是，"
+  },
+  {
+   "start": 656.56,
+   "end": 659.26,
+   "speaker": "Mooly",
+   "text": "通常你看到一個郵件，你會去點它連結，"
+  },
+  {
+   "start": 659.26,
+   "end": 662.26,
+   "speaker": "Mooly",
+   "text": "有些人可能會去看那個寄件人的"
+  },
+  {
+   "start": 662.26,
+   "end": 663.22,
+   "speaker": "Mooly",
+   "text": "地址是不是對的。"
+  },
+  {
+   "start": 663.22,
+   "end": 664.08,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 664.08,
+   "end": 667.38,
+   "speaker": "Mooly",
+   "text": "如果你是要寄給我什麼 Google 的重設密碼，"
+  },
+  {
+   "start": 667.38,
+   "end": 671.98,
+   "speaker": "Mooly",
+   "text": "但你寄來的那個 email 的寄件人是一個完全不相干的 domain，"
+  },
+  {
+   "start": 672.38,
+   "end": 675.04,
+   "speaker": "Mooly",
+   "text": "比較有警覺性的人就會知道說這個怪怪的。"
+  },
+  {
+   "start": 675.04,
+   "end": 683.18,
+   "speaker": "Mooly",
+   "text": "但因為 email 這個機制本身，它其實寄件人的地址是可以自己寫的，"
+  },
+  {
+   "start": 683.18,
+   "end": 687.32,
+   "speaker": "Mooly",
+   "text": "所以寄件人理論上是不能相信的。"
+  },
+  {
+   "start": 688.14,
+   "end": 689.82,
+   "speaker": "Mooly",
+   "text": "當然為了因應這個問題，"
+  },
+  {
+   "start": 689.82,
+   "end": 691.68,
+   "speaker": "Mooly",
+   "text": "它有一個驗證的機制"
+  },
+  {
+   "start": 692.2,
+   "end": 693.4,
+   "speaker": "Mooly",
+   "text": "可以去做這件事情。"
+  },
+  {
+   "start": 693.4,
+   "end": 695.82,
+   "speaker": "Mooly",
+   "text": "所以假設你那個驗證機制沒有過的話，"
+  },
+  {
+   "start": 696.36,
+   "end": 698.86,
+   "speaker": "Mooly",
+   "text": "那 Gmail 一樣就會跳提醒出來說，"
+  },
+  {
+   "start": 698.86,
+   "end": 704.22,
+   "speaker": "Mooly",
+   "text": "欸，這個來自可疑的寄件人，會把它直接放到垃圾郵件那邊去。"
+  },
+  {
+   "start": 704.22,
+   "end": 707.78,
+   "speaker": "Mooly",
+   "text": "所以在驗證寄件人這件事情上，"
+  },
+  {
+   "start": 707.78,
+   "end": 710.4,
+   "speaker": "Mooly",
+   "text": "它是有一個協定去專門處理這件事情。"
+  },
+  {
+   "start": 711.48,
+   "end": 712.36,
+   "speaker": "Kalan",
+   "text": "喔，OK。"
+  },
+  {
+   "start": 713.2,
+   "end": 713.64,
+   "speaker": "Kalan",
+   "text": "喔。"
+  },
+  {
+   "start": 713.64,
+   "end": 716.14,
+   "speaker": "Kalan",
+   "text": "Mooly 講到一個蠻重要的，"
+  },
+  {
+   "start": 716.68,
+   "end": 720.84,
+   "speaker": "Kalan",
+   "text": "就是 email 寄件人的地址這件事情，其實是"
+  },
+  {
+   "start": 720.84,
+   "end": 722.9,
+   "speaker": "Kalan",
+   "text": "你可以隨便亂寫的。"
+  },
+  {
+   "start": 724.2,
+   "end": 729.9,
+   "speaker": "Kalan",
+   "text": "比如說，假設我是用某個 domain 好了，"
+  },
+  {
+   "start": 730.48,
+   "end": 735.44,
+   "speaker": "Kalan",
+   "text": "儘管我沒有擁有這個 domain，我還是可以用這個 domain 來寄信給你。"
+  },
+  {
+   "start": 735.44,
+   "end": 741.5,
+   "speaker": "Kalan",
+   "text": "假設是 YouTube 好了，我今天可以說我這個是 contact，"
+  },
+  {
+   "start": 741.5,
+   "end": 744.9,
+   "speaker": "Kalan",
+   "text": "然後小老鼠 youtube.com 這樣子，"
+  },
+  {
+   "start": 744.9,
+   "end": 748.28,
+   "speaker": "Kalan",
+   "text": "我可以把我的地址改成這樣子，然後寄信給你。"
+  },
+  {
+   "start": 748.9,
+   "end": 749.3,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 749.84,
+   "end": 754.22,
+   "speaker": "Kalan",
+   "text": "Mooly 剛剛講到，為了防止這件事情，有做一個機制是說，"
+  },
+  {
+   "start": 754.66,
+   "end": 759.58,
+   "speaker": "Kalan",
+   "text": "你今天是用這個地址寄信給我，那我要去驗證，我要問說到底這個"
+  },
+  {
+   "start": 760.36,
+   "end": 761.52,
+   "speaker": "Kalan",
+   "text": "真的是你嗎？"
+  },
+  {
+   "start": 761.52,
+   "end": 764.26,
+   "speaker": "Kalan",
+   "text": "反正有一些驗證的機制可以做到這件事情。"
+  },
+  {
+   "start": 764.26,
+   "end": 768.8,
+   "speaker": "Kalan",
+   "text": "那一般的 email 服務應該都會有做這件事情，"
+  },
+  {
+   "start": 769.28,
+   "end": 773.64,
+   "speaker": "Kalan",
+   "text": "那如果沒有過的話，它就會說它可能有仿冒的嫌疑等等這樣子。"
+  },
+  {
+   "start": 773.64,
+   "end": 776.28,
+   "speaker": "Mooly",
+   "text": "它這個其實有分兩段，一個是 email"
+  },
+  {
+   "start": 776.28,
+   "end": 778.48,
+   "speaker": "Mooly",
+   "text": "的 service provider 會驗嘛，"
+  },
+  {
+   "start": 778.48,
+   "end": 781.14,
+   "speaker": "Mooly",
+   "text": "一個是這個機制本身其實是"
+  },
+  {
+   "start": 781.6,
+   "end": 783.9,
+   "speaker": "Mooly",
+   "text": "你每一個 domain 要自己配的。"
+  },
+  {
+   "start": 783.9,
+   "end": 789.24,
+   "speaker": "Mooly",
+   "text": "它其實如果講得更技術一點，就是你要在那個 domain 裡面配一個 DNS 的 record，"
+  },
+  {
+   "start": 789.8,
+   "end": 794.78,
+   "speaker": "Mooly",
+   "text": "去指定說你有哪一些 IP 可以幫我這個 domain 寄信，"
+  },
+  {
+   "start": 794.78,
+   "end": 799.24,
+   "speaker": "Mooly",
+   "text": "還有去設定一個規則，是如果條件不符合的話我要怎麼做，"
+  },
+  {
+   "start": 799.24,
+   "end": 804.54,
+   "speaker": "Mooly",
+   "text": "我要直接把信件丟掉，還是把它放到垃圾郵件或什麼等等的，"
+  },
+  {
+   "start": 804.54,
+   "end": 806.8,
+   "speaker": "Mooly",
+   "text": "這個規則也是你可以指定的。"
+  },
+  {
+   "start": 806.8,
+   "end": 812.0,
+   "speaker": "Mooly",
+   "text": "還有一個是驗證什麼數位簽章，什麼，反正有三個不同的規則可以設定。"
+  },
+  {
+   "start": 812.5,
+   "end": 817.52,
+   "speaker": "Mooly",
+   "text": "通常你的郵件服務提供商，如果某一些規則沒有設，"
+  },
+  {
+   "start": 818.24,
+   "end": 819.84,
+   "speaker": "Mooly",
+   "text": "你的 domain 沒有設定的話，"
+  },
+  {
+   "start": 820.3,
+   "end": 823.9,
+   "speaker": "Mooly",
+   "text": "他就沒辦法做檢查嘛，因為你沒有配置這件事情，"
+  },
+  {
+   "start": 823.9,
+   "end": 829.0,
+   "speaker": "Mooly",
+   "text": "他可能就會先跳出一個警告，說這個可能來自不安全的東西。"
+  },
+  {
+   "start": 829.0,
+   "end": 831.52,
+   "speaker": "Mooly",
+   "text": "那如果你有設了，他也檢查了，"
+  },
+  {
+   "start": 831.52,
+   "end": 832.5,
+   "speaker": "Mooly",
+   "text": "反正檢查沒有過，"
+  },
+  {
+   "start": 832.5,
+   "end": 833.6,
+   "speaker": "Mooly",
+   "text": "他就會直接說，"
+  },
+  {
+   "start": 833.6,
+   "end": 835.0,
+   "speaker": "Mooly",
+   "text": "你這個就是"
+  },
+  {
+   "start": 835.46,
+   "end": 837.54,
+   "speaker": "Mooly",
+   "text": "可疑的信件，丟到垃圾信件夾下去。"
+  },
+  {
+   "start": 837.98,
+   "end": 840.42,
+   "speaker": "Mooly",
+   "text": "那甚至有一些，如果你全部都通過了的話，"
+  },
+  {
+   "start": 840.88,
+   "end": 847.08,
+   "speaker": "Mooly",
+   "text": "他可能會幫你打個勾勾啊或什麼的，就說這個是他們有驗證過，確實來自於安全的地方。"
+  },
+  {
+   "start": 847.56,
+   "end": 848.0,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 848.0,
+   "end": 849.48,
+   "speaker": "Kalan",
+   "text": "對，大概是這樣吧。"
+  },
+  {
+   "start": 850.14,
+   "end": 851.08,
+   "speaker": "Kalan",
+   "text": "的確。那"
+  },
+  {
+   "start": 851.7,
+   "end": 852.88,
+   "speaker": "Kalan",
+   "text": "關於釣魚"
+  },
+  {
+   "start": 852.88,
+   "end": 857.9,
+   "speaker": "Kalan",
+   "text": "這件事情，我還可以分享一個可能跟社交工程比較有關的，"
+  },
+  {
+   "start": 857.9,
+   "end": 859.66,
+   "speaker": "Kalan",
+   "text": "就是釣魚網站。"
+  },
+  {
+   "start": 861.74,
+   "end": 864.7,
+   "speaker": "Kalan",
+   "text": "反正我看 YouTube 影片，有些在介紹，"
+  },
+  {
+   "start": 864.7,
+   "end": 867.2,
+   "speaker": "Kalan",
+   "text": "比較常發生在歐美那邊。"
+  },
+  {
+   "start": 867.2,
+   "end": 875.04,
+   "speaker": "Kalan",
+   "text": "他覺得，比如說有些人會去打電話，或是在網上搜尋說他的電腦好像壞掉了，然後需要一些協助等等，"
+  },
+  {
+   "start": 875.62,
+   "end": 877.92,
+   "speaker": "Kalan",
+   "text": "他們搜尋就會看到一些釣魚網站。"
+  },
+  {
+   "start": 877.92,
+   "end": 880.22,
+   "speaker": "Kalan",
+   "text": "然後這個釣魚網站進去，他就會說，"
+  },
+  {
+   "start": 881.14,
+   "end": 885.88,
+   "speaker": "Kalan",
+   "text": "有幾種方式，一個就是請他直接去打電話到那個客服，"
+  },
+  {
+   "start": 886.36,
+   "end": 888.98,
+   "speaker": "Kalan",
+   "text": "這個釣魚網站的、他們的客服；"
+  },
+  {
+   "start": 889.56,
+   "end": 896.08,
+   "speaker": "Kalan",
+   "text": "或者是你點進去這個網站，它就直接跳一大堆有的沒的 pop-up，跟你說你中毒了。"
+  },
+  {
+   "start": 896.9,
+   "end": 897.98,
+   "speaker": "Kalan",
+   "text": "這種也是有，"
+  },
+  {
+   "start": 897.98,
+   "end": 901.78,
+   "speaker": "Kalan",
+   "text": "然後也是一樣叫你直接去打電話給這些客服。"
+  },
+  {
+   "start": 901.78,
+   "end": 903.96,
+   "speaker": "Kalan",
+   "text": "然後之後它會……"
+  },
+  {
+   "start": 904.46,
+   "end": 907.14,
+   "speaker": "Kalan",
+   "text": "通常是印度人，"
+  },
+  {
+   "start": 907.7,
+   "end": 909.08,
+   "speaker": "Kalan",
+   "text": "那邊有一個部門，"
+  },
+  {
+   "start": 909.08,
+   "end": 912.44,
+   "speaker": "Kalan",
+   "text": "就是他們這種詐騙的集團，他們都做得蠻大的，"
+  },
+  {
+   "start": 913.0,
+   "end": 916.84,
+   "speaker": "Kalan",
+   "text": "會有一個部門會要你去下載 AnyDesk，"
+  },
+  {
+   "start": 917.86,
+   "end": 921.44,
+   "speaker": "Kalan",
+   "text": "他會從 AnyDesk 去幫你 login，"
+  },
+  {
+   "start": 921.44,
+   "end": 925.56,
+   "speaker": "Kalan",
+   "text": "就是說：「我用這個 AnyDesk 幫你去排查問題喔」這樣子，"
+  },
+  {
+   "start": 926.58,
+   "end": 928.48,
+   "speaker": "Kalan",
+   "text": "請他們去登入銀行，"
+  },
+  {
+   "start": 929.1,
+   "end": 930.6,
+   "speaker": "Kalan",
+   "text": "請他們匯錢。"
+  },
+  {
+   "start": 932.64,
+   "end": 934.74,
+   "speaker": "Kalan",
+   "text": "然後到這邊又有幾個手法，"
+  },
+  {
+   "start": 935.34,
+   "end": 937.96,
+   "speaker": "Kalan",
+   "text": "他說他可能會說一些東西，比如說："
+  },
+  {
+   "start": 938.6,
+   "end": 943.38,
+   "speaker": "Kalan",
+   "text": "「這個我接下來要匯錢給你啊，請你幫我輸入 1 萬啊」什麼的，"
+  },
+  {
+   "start": 943.38,
+   "end": 945.18,
+   "speaker": "Kalan",
+   "text": "他就假裝匯錢過去。"
+  },
+  {
+   "start": 945.18,
+   "end": 951.3,
+   "speaker": "Kalan",
+   "text": "我看過更扯的是，他們直接在受害者的 HTML 裡面去修改他們的餘額，"
+  },
+  {
+   "start": 951.3,
+   "end": 953.38,
+   "speaker": "Kalan",
+   "text": "然後就說匯錢給你了這樣子。"
+  },
+  {
+   "start": 954.08,
+   "end": 955.76,
+   "speaker": "Kalan",
+   "text": "有些受害者他們看到說："
+  },
+  {
+   "start": 955.76,
+   "end": 963.56,
+   "speaker": "Kalan",
+   "text": "「欸，你是不是有多匯？」或者是那個 operator 操作人員會說：「不好意思，我多匯了。」"
+  },
+  {
+   "start": 963.56,
+   "end": 968.5,
+   "speaker": "Kalan",
+   "text": "就說要還錢啊，然後就再請這些受害者去買點數卡給他們，"
+  },
+  {
+   "start": 968.98,
+   "end": 973.56,
+   "speaker": "Kalan",
+   "text": "到這段才算是真正完全達到他們想要的那個效果這樣子。"
+  },
+  {
+   "start": 973.56,
+   "end": 974.06,
+   "speaker": "Mooly",
+   "text": "嗯。"
+  },
+  {
+   "start": 975.16,
+   "end": 976.64,
+   "speaker": "Kalan",
+   "text": "我覺得這件事情，"
+  },
+  {
+   "start": 977.84,
+   "end": 979.9,
+   "speaker": "Kalan",
+   "text": "第一個就是挺可惡的，"
+  },
+  {
+   "start": 980.46,
+   "end": 982.1,
+   "speaker": "Kalan",
+   "text": "但是又想到說，"
+  },
+  {
+   "start": 983.24,
+   "end": 985.06,
+   "speaker": "Kalan",
+   "text": "它其實也很好防範，"
+  },
+  {
+   "start": 985.06,
+   "end": 987.12,
+   "speaker": "Kalan",
+   "text": "你不要去下載 AnyDesk，"
+  },
+  {
+   "start": 987.12,
+   "end": 992.2,
+   "speaker": "Kalan",
+   "text": "你不要讓他們登入到你的電腦這樣子。"
+  },
+  {
+   "start": 992.2,
+   "end": 994.78,
+   "speaker": "Kalan",
+   "text": "算是社交攻擊的一塊嗎？"
+  },
+  {
+   "start": 996.78,
+   "end": 1002.36,
+   "speaker": "Mooly",
+   "text": "現在其實這種社交攻擊玩最厲害的，應該是一些"
+  },
+  {
+   "start": 1002.72,
+   "end": 1004.2,
+   "speaker": "Mooly",
+   "text": "北韓的駭客，"
+  },
+  {
+   "start": 1004.2,
+   "end": 1007.48,
+   "speaker": "Mooly",
+   "text": "他們在這個部分是非常知名的。"
+  },
+  {
+   "start": 1007.48,
+   "end": 1011.6,
+   "speaker": "Mooly",
+   "text": "最常見的受害者是那些加密貨幣相關的公司，"
+  },
+  {
+   "start": 1011.6,
+   "end": 1017.02,
+   "speaker": "Mooly",
+   "text": "原因是因為通常他掌握你的電腦之後，他就直接把你那些加密貨幣直接偷走了，"
+  },
+  {
+   "start": 1017.02,
+   "end": 1019.04,
+   "speaker": "Mooly",
+   "text": "他也不需要你自己匯錢給他，"
+  },
+  {
+   "start": 1019.04,
+   "end": 1020.42,
+   "speaker": "Mooly",
+   "text": "比較難追蹤。"
+  },
+  {
+   "start": 1021.22,
+   "end": 1023.32,
+   "speaker": "Mooly",
+   "text": "他們的手法，比如說有一個是"
+  },
+  {
+   "start": 1023.32,
+   "end": 1027.82,
+   "speaker": "Mooly",
+   "text": "他們以一個假身分來應徵公司的開發者，"
+  },
+  {
+   "start": 1028.42,
+   "end": 1030.14,
+   "speaker": "Mooly",
+   "text": "甚至還可以通過你的面試，"
+  },
+  {
+   "start": 1031.08,
+   "end": 1032.96,
+   "speaker": "Mooly",
+   "text": "然後他就進來這間公司了。"
+  },
+  {
+   "start": 1032.96,
+   "end": 1035.0,
+   "speaker": "Kalan",
+   "text": "然後他……這個太難防了吧！"
+  },
+  {
+   "start": 1035.0,
+   "end": 1036.76,
+   "speaker": "Mooly",
+   "text": "對，然後他就慢慢做，"
+  },
+  {
+   "start": 1037.36,
+   "end": 1039.34,
+   "speaker": "Mooly",
+   "text": "要嘛是直接把東西偷走，"
+  },
+  {
+   "start": 1039.34,
+   "end": 1041.56,
+   "speaker": "Mooly",
+   "text": "要嘛是慢慢潛伏在裡面，"
+  },
+  {
+   "start": 1041.56,
+   "end": 1045.92,
+   "speaker": "Mooly",
+   "text": "可能假裝當個好員工三個月、六個月，等到時機到的時候，"
+  },
+  {
+   "start": 1045.92,
+   "end": 1047.12,
+   "speaker": "Mooly",
+   "text": "再發動攻擊。"
+  },
+  {
+   "start": 1047.66,
+   "end": 1049.8,
+   "speaker": "Mooly",
+   "text": "這個是針對公司的，這個很難防，"
+  },
+  {
+   "start": 1049.8,
+   "end": 1053.54,
+   "speaker": "Mooly",
+   "text": "因為他連面試都通過了，你還能說什麼呢？"
+  },
+  {
+   "start": 1055.16,
+   "end": 1057.28,
+   "speaker": "Mooly",
+   "text": "另外一種是針對個人的，"
+  },
+  {
+   "start": 1057.28,
+   "end": 1057.96,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 1058.54,
+   "end": 1063.58,
+   "speaker": "Mooly",
+   "text": "一個之前聽過的說法，我覺得蠻厲害的，是比如說他就寫信給愷愷，"
+  },
+  {
+   "start": 1063.58,
+   "end": 1071.6,
+   "speaker": "Mooly",
+   "text": "說他是某某公司的什麼東西，想要找你合作推廣什麼東西，就一個業配的邀約，想要約你開個會。"
+  },
+  {
+   "start": 1072.16,
+   "end": 1074.9,
+   "speaker": "Mooly",
+   "text": "這個時候我們可能就會覺得說，好，可以聊聊看。"
+  },
+  {
+   "start": 1075.46,
+   "end": 1077.7,
+   "speaker": "Mooly",
+   "text": "他就給了你一個 Zoom 的連結，"
+  },
+  {
+   "start": 1077.7,
+   "end": 1080.56,
+   "speaker": "Mooly",
+   "text": "實際到會議的時候，你用那個 Zoom 打開之後，"
+  },
+  {
+   "start": 1081.14,
+   "end": 1082.24,
+   "speaker": "Mooly",
+   "text": "他們可能就"
+  },
+  {
+   "start": 1084.74,
+   "end": 1087.74,
+   "speaker": "Mooly",
+   "text": "假裝鏡頭壞掉或聲音聽不到，"
+  },
+  {
+   "start": 1088.48,
+   "end": 1091.52,
+   "speaker": "Mooly",
+   "text": "跟你說：「我們這邊那個 Zoom 壞了，"
+  },
+  {
+   "start": 1091.52,
+   "end": 1093.86,
+   "speaker": "Mooly",
+   "text": "那可能是你的 Zoom 版本有問題。」"
+  },
+  {
+   "start": 1093.86,
+   "end": 1098.5,
+   "speaker": "Mooly",
+   "text": "他就發一個連結給你說：「這個是那個 Zoom 的更新檔，你幫我裝一下。」"
+  },
+  {
+   "start": 1098.5,
+   "end": 1103.42,
+   "speaker": "Mooly",
+   "text": "你在那個情境之下，你可能根本不會想到這個東西是有問題的，"
+  },
+  {
+   "start": 1103.42,
+   "end": 1104.32,
+   "speaker": "Mooly",
+   "text": "就裝了。"
+  },
+  {
+   "start": 1104.32,
+   "end": 1105.76,
+   "speaker": "Mooly",
+   "text": "那你裝了就被盜了，這樣子。"
+  },
+  {
+   "start": 1106.28,
+   "end": 1106.68,
+   "speaker": "Kalan",
+   "text": "喔！"
+  },
+  {
+   "start": 1108.26,
+   "end": 1111.36,
+   "speaker": "Mooly",
+   "text": "他對於那個社交工程、對於人性的理解，"
+  },
+  {
+   "start": 1111.36,
+   "end": 1116.04,
+   "speaker": "Mooly",
+   "text": "你在比較急或比較什麼的時候會做什麼事情，都剖析得非常深刻，"
+  },
+  {
+   "start": 1116.04,
+   "end": 1116.58,
+   "speaker": "Mooly",
+   "text": "所以……"
+  },
+  {
+   "start": 1116.58,
+   "end": 1117.38,
+   "speaker": "Kalan",
+   "text": "對對對。"
+  },
+  {
+   "start": 1117.38,
+   "end": 1119.62,
+   "speaker": "Mooly",
+   "text": "你就會一步一步掉入那個陷阱裡面。"
+  },
+  {
+   "start": 1120.22,
+   "end": 1120.58,
+   "speaker": "Kalan",
+   "text": "哇！"
+  },
+  {
+   "start": 1120.58,
+   "end": 1122.74,
+   "speaker": "Kalan",
+   "text": "這種的確是蠻難防的。"
+  },
+  {
+   "start": 1122.74,
+   "end": 1123.54,
+   "speaker": "Mooly",
+   "text": "對，沒錯。"
+  },
+  {
+   "start": 1124.06,
+   "end": 1124.5,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1125.72,
+   "end": 1128.3,
+   "speaker": "Kalan",
+   "text": "那我們來聊聊下一個，"
+  },
+  {
+   "start": 1128.3,
+   "end": 1131.36,
+   "speaker": "Kalan",
+   "text": "帳號密碼被盜用這件事情好了。首先，"
+  },
+  {
+   "start": 1133.72,
+   "end": 1137.38,
+   "speaker": "Kalan",
+   "text": "我想要聊聊密碼這件事情。"
+  },
+  {
+   "start": 1140.06,
+   "end": 1141.44,
+   "speaker": "Kalan",
+   "text": "通常啊，"
+  },
+  {
+   "start": 1141.44,
+   "end": 1143.02,
+   "speaker": "Kalan",
+   "text": "比如說，"
+  },
+  {
+   "start": 1143.02,
+   "end": 1145.34,
+   "speaker": "Kalan",
+   "text": "我在輸入帳號密碼之後，"
+  },
+  {
+   "start": 1145.34,
+   "end": 1150.38,
+   "speaker": "Kalan",
+   "text": "因為我要去登入，或者是我如果有這個網站會員的話，我通常都要去登入，"
+  },
+  {
+   "start": 1151.3,
+   "end": 1156.18,
+   "speaker": "Kalan",
+   "text": "那這些帳號密碼通常會怎麼被存起來啊？"
+  },
+  {
+   "start": 1156.18,
+   "end": 1159.28,
+   "speaker": "Mooly",
+   "text": "通常帳號就存帳號，密碼，"
+  },
+  {
+   "start": 1159.74,
+   "end": 1161.1,
+   "speaker": "Mooly",
+   "text": "因為"
+  },
+  {
+   "start": 1162.48,
+   "end": 1165.52,
+   "speaker": "Mooly",
+   "text": "網站的人本身通常也不希望知道你的密碼是什麼，"
+  },
+  {
+   "start": 1165.52,
+   "end": 1167.0,
+   "speaker": "Mooly",
+   "text": "因為被偷的時候，"
+  },
+  {
+   "start": 1167.6,
+   "end": 1168.76,
+   "speaker": "Mooly",
+   "text": "你的密碼會直接被偷走，"
+  },
+  {
+   "start": 1168.76,
+   "end": 1172.96,
+   "speaker": "Mooly",
+   "text": "所以通常會做一個叫做 hash，雜湊的東西。"
+  },
+  {
+   "start": 1172.96,
+   "end": 1174.42,
+   "speaker": "Mooly",
+   "text": "簡單來講，它就是"
+  },
+  {
+   "start": 1175.46,
+   "end": 1179.5,
+   "speaker": "Mooly",
+   "text": "應用一些數學規則，把你的密碼變成某一個字串，"
+  },
+  {
+   "start": 1180.2,
+   "end": 1182.14,
+   "speaker": "Mooly",
+   "text": "你從那個字串是還原不回來的。"
+  },
+  {
+   "start": 1182.14,
+   "end": 1186.24,
+   "speaker": "Mooly",
+   "text": "這個就有點像是，假設你今天有一個 1 到 1 萬的數字好了，"
+  },
+  {
+   "start": 1186.24,
+   "end": 1192.52,
+   "speaker": "Mooly",
+   "text": "然後他把它全部都除以 3256，"
+  },
+  {
+   "start": 1193.2,
+   "end": 1195.16,
+   "speaker": "Mooly",
+   "text": "去取它的餘數，"
+  },
+  {
+   "start": 1195.64,
+   "end": 1197.76,
+   "speaker": "Mooly",
+   "text": "把這個餘數存在資料庫裡面，"
+  },
+  {
+   "start": 1197.76,
+   "end": 1201.64,
+   "speaker": "Mooly",
+   "text": "所以你這餘數可能是 1，可能是 10，可能是 100，"
+  },
+  {
+   "start": 1201.64,
+   "end": 1203.58,
+   "speaker": "Mooly",
+   "text": "但你不會知道它的"
+  },
+  {
+   "start": 1203.58,
+   "end": 1204.32,
+   "speaker": "Mooly",
+   "text": "原始值是什麼。"
+  },
+  {
+   "start": 1204.32,
+   "end": 1208.02,
+   "speaker": "Mooly",
+   "text": "因為原始值有 5 千多，你有 5 千多個數值，"
+  },
+  {
+   "start": 1208.02,
+   "end": 1210.14,
+   "speaker": "Mooly",
+   "text": "但它經過一個取餘數的動作之後，"
+  },
+  {
+   "start": 1210.82,
+   "end": 1213.48,
+   "speaker": "Mooly",
+   "text": "你最終的結果就沒辦法推回前面。"
+  },
+  {
+   "start": 1213.48,
+   "end": 1215.88,
+   "speaker": "Mooly",
+   "text": "那當然它有別的碰撞的問題，"
+  },
+  {
+   "start": 1215.88,
+   "end": 1219.78,
+   "speaker": "Mooly",
+   "text": "但反正經過這樣儲存之後，它就只能驗證你的密碼是不是對的，"
+  },
+  {
+   "start": 1219.78,
+   "end": 1222.16,
+   "speaker": "Mooly",
+   "text": "但不知道你原本的密碼是什麼。"
+  },
+  {
+   "start": 1222.16,
+   "end": 1223.16,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1223.74,
+   "end": 1228.06,
+   "speaker": "Kalan",
+   "text": "欸，那為什麼公司要做這些事情？"
+  },
+  {
+   "start": 1228.06,
+   "end": 1230.22,
+   "speaker": "Kalan",
+   "text": "你說它不想要知道我們的密碼，"
+  },
+  {
+   "start": 1230.22,
+   "end": 1231.74,
+   "speaker": "Kalan",
+   "text": "那為什麼會不想要知道？"
+  },
+  {
+   "start": 1233.56,
+   "end": 1235.66,
+   "speaker": "Mooly",
+   "text": "第一個是它其實不需要知道你的密碼，"
+  },
+  {
+   "start": 1237.06,
+   "end": 1240.32,
+   "speaker": "Mooly",
+   "text": "它只需要知道你是不是知道這個密碼，"
+  },
+  {
+   "start": 1241.06,
+   "end": 1242.9,
+   "speaker": "Mooly",
+   "text": "它不需要知道你的密碼是什麼。"
+  },
+  {
+   "start": 1242.9,
+   "end": 1244.22,
+   "speaker": "Mooly",
+   "text": "那如果有一個方法，"
+  },
+  {
+   "start": 1244.74,
+   "end": 1248.88,
+   "speaker": "Mooly",
+   "text": "它可以在不知道你密碼的前提下，去驗證你知不知道這個密碼的話，"
+  },
+  {
+   "start": 1249.48,
+   "end": 1251.54,
+   "speaker": "Mooly",
+   "text": "那它就可以不用存你的密碼。"
+  },
+  {
+   "start": 1251.54,
+   "end": 1254.46,
+   "speaker": "Mooly",
+   "text": "那存你的密碼有一些問題，包含說合規上的問題，"
+  },
+  {
+   "start": 1254.46,
+   "end": 1259.92,
+   "speaker": "Mooly",
+   "text": "例如說有一些資安上的規範，可能就有規範說你密碼不能存明碼這件事情。"
+  },
+  {
+   "start": 1259.92,
+   "end": 1264.56,
+   "speaker": "Mooly",
+   "text": "因為你假設你這個東西被 hacker 偷走了，"
+  },
+  {
+   "start": 1264.56,
+   "end": 1268.0,
+   "speaker": "Mooly",
+   "text": "那使用者的密碼就一起被拿走了。"
+  },
+  {
+   "start": 1268.0,
+   "end": 1268.74,
+   "speaker": "Mooly",
+   "text": "等於說，"
+  },
+  {
+   "start": 1268.74,
+   "end": 1272.54,
+   "speaker": "Mooly",
+   "text": "既然你密碼只是為了驗證使用者是不是本人的話，"
+  },
+  {
+   "start": 1273.38,
+   "end": 1277.5,
+   "speaker": "Mooly",
+   "text": "那你如果能夠不儲存密碼就達成這件事情的話，"
+  },
+  {
+   "start": 1277.5,
+   "end": 1281.04,
+   "speaker": "Mooly",
+   "text": "那當然是你擁有的資訊越少越好。"
+  },
+  {
+   "start": 1281.04,
+   "end": 1282.12,
+   "speaker": "Kalan",
+   "text": "喔，OK。"
+  },
+  {
+   "start": 1283.54,
+   "end": 1286.4,
+   "speaker": "Kalan",
+   "text": "我剛剛聽到密碼這個東西，"
+  },
+  {
+   "start": 1288.04,
+   "end": 1292.48,
+   "speaker": "Kalan",
+   "text": "所以你的意思是說，假設我的密碼是 abcde，"
+  },
+  {
+   "start": 1293.08,
+   "end": 1297.76,
+   "speaker": "Kalan",
+   "text": "那我存在資料庫，首先會經過一個叫做雜湊的過程是不是？"
+  },
+  {
+   "start": 1298.24,
+   "end": 1303.08,
+   "speaker": "Kalan",
+   "text": "可能變成完全不一樣的東西存在資料庫，"
+  },
+  {
+   "start": 1303.08,
+   "end": 1304.34,
+   "speaker": "Kalan",
+   "text": "然後你說它沒有辦法被，"
+  },
+  {
+   "start": 1304.34,
+   "end": 1305.6,
+   "speaker": "Kalan",
+   "text": "反推回來。"
+  },
+  {
+   "start": 1306.5,
+   "end": 1308.0,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 1308.0,
+   "end": 1308.64,
+   "speaker": "Mooly",
+   "text": "欸，"
+  },
+  {
+   "start": 1309.34,
+   "end": 1312.68,
+   "speaker": "Kalan",
+   "text": "那假設我忘記密碼的話怎麼辦？"
+  },
+  {
+   "start": 1313.36,
+   "end": 1315.88,
+   "speaker": "Mooly",
+   "text": "所以這通常也是為什麼忘記密碼的時候，"
+  },
+  {
+   "start": 1315.88,
+   "end": 1318.1,
+   "speaker": "Mooly",
+   "text": "它通常不會跟你講你的密碼是什麼。"
+  },
+  {
+   "start": 1318.1,
+   "end": 1320.24,
+   "speaker": "Mooly",
+   "text": "如果它直接跟你講你的密碼是什麼的話，"
+  },
+  {
+   "start": 1320.24,
+   "end": 1323.84,
+   "speaker": "Mooly",
+   "text": "代表說它在資料庫裡面一定是存密碼，"
+  },
+  {
+   "start": 1323.84,
+   "end": 1326.54,
+   "speaker": "Mooly",
+   "text": "它才會知道你的密碼是什麼。"
+  },
+  {
+   "start": 1326.54,
+   "end": 1330.36,
+   "speaker": "Mooly",
+   "text": "通常最常見的就是你忘記密碼的時候，你填你的 email，"
+  },
+  {
+   "start": 1330.36,
+   "end": 1332.88,
+   "speaker": "Mooly",
+   "text": "按個按鍵，它就發一封信到你的 email 去，"
+  },
+  {
+   "start": 1333.28,
+   "end": 1336.94,
+   "speaker": "Mooly",
+   "text": "你從 email 再打開一個連結之後，再重新設定密碼。"
+  },
+  {
+   "start": 1337.38,
+   "end": 1341.24,
+   "speaker": "Mooly",
+   "text": "這個是一個正常、最常見的流程，代表說它也不知道你的密碼，"
+  },
+  {
+   "start": 1341.24,
+   "end": 1343.82,
+   "speaker": "Mooly",
+   "text": "所以它才需要你重設密碼，"
+  },
+  {
+   "start": 1343.82,
+   "end": 1345.2,
+   "speaker": "Mooly",
+   "text": "而不是把密碼給你。"
+  },
+  {
+   "start": 1346.46,
+   "end": 1350.52,
+   "speaker": "Kalan",
+   "text": "那我就蠻好奇的，我要怎麼知道這間公司，"
+  },
+  {
+   "start": 1350.52,
+   "end": 1361.04,
+   "speaker": "Kalan",
+   "text": "它到底是好好做事的公司，有真的把我的密碼給 hash 雜湊起來，還是它是一個不好的公司，它直接存我的密碼？"
+  },
+  {
+   "start": 1361.04,
+   "end": 1362.64,
+   "speaker": "Kalan",
+   "text": "我要怎麼知道這件事情？"
+  },
+  {
+   "start": 1362.64,
+   "end": 1365.46,
+   "speaker": "Mooly",
+   "text": "這個你通常是不會知道的。"
+  },
+  {
+   "start": 1366.58,
+   "end": 1368.74,
+   "speaker": "Kalan",
+   "text": "那我可不可以換個方式講，"
+  },
+  {
+   "start": 1368.74,
+   "end": 1369.22,
+   "speaker": "Kalan",
+   "text": "就是，"
+  },
+  {
+   "start": 1369.94,
+   "end": 1373.42,
+   "speaker": "Kalan",
+   "text": "我有這個底氣存密碼，代表說我很安全，"
+  },
+  {
+   "start": 1373.42,
+   "end": 1374.68,
+   "speaker": "Kalan",
+   "text": "我不怕被攻破，"
+  },
+  {
+   "start": 1375.14,
+   "end": 1376.36,
+   "speaker": "Kalan",
+   "text": "所以我有存密碼。"
+  },
+  {
+   "start": 1376.36,
+   "end": 1378.86,
+   "speaker": "Mooly",
+   "text": "通常只是你沒有腦，所以你存密碼。"
+  },
+  {
+   "start": 1378.86,
+   "end": 1379.42,
+   "speaker": "Mooly",
+   "text": "哈哈。"
+  },
+  {
+   "start": 1379.42,
+   "end": 1381.32,
+   "speaker": "Kalan",
+   "text": "哈哈。"
+  },
+  {
+   "start": 1384.96,
+   "end": 1385.84,
+   "speaker": "Kalan",
+   "text": "OK，好。"
+  },
+  {
+   "start": 1385.84,
+   "end": 1386.3,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 1387.3,
+   "end": 1388.08,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1388.66,
+   "end": 1391.44,
+   "speaker": "Kalan",
+   "text": "但我覺得這件事情挺弔詭的耶，"
+  },
+  {
+   "start": 1391.44,
+   "end": 1400.2,
+   "speaker": "Kalan",
+   "text": "假設我沒有一個方式去知道說這間公司到底有沒有去存密碼，或者是它是有做雜湊的話，"
+  },
+  {
+   "start": 1401.36,
+   "end": 1403.12,
+   "speaker": "Kalan",
+   "text": "我應該依據怎樣的"
+  },
+  {
+   "start": 1404.1,
+   "end": 1409.16,
+   "speaker": "Kalan",
+   "text": "標準來說，我到底要不要信任這個服務或者是這家公司？"
+  },
+  {
+   "start": 1409.64,
+   "end": 1411.38,
+   "speaker": "Mooly",
+   "text": "或是換句話說好了，"
+  },
+  {
+   "start": 1411.9,
+   "end": 1415.98,
+   "speaker": "Mooly",
+   "text": "我們不希望他存密碼，是因為我們不想要密碼被別人知道嘛，"
+  },
+  {
+   "start": 1415.98,
+   "end": 1416.5,
+   "speaker": "Mooly",
+   "text": "對吧？"
+  },
+  {
+   "start": 1417.64,
+   "end": 1419.92,
+   "speaker": "Mooly",
+   "text": "那這個意思就是說，"
+  },
+  {
+   "start": 1420.82,
+   "end": 1424.0,
+   "speaker": "Mooly",
+   "text": "我們只要在不同網站上面使用不同的密碼的話，"
+  },
+  {
+   "start": 1424.0,
+   "end": 1430.1,
+   "speaker": "Mooly",
+   "text": "其實我們也不需要太擔心我們在那個網站上的密碼被別人知道。"
+  },
+  {
+   "start": 1430.1,
+   "end": 1430.48,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 1430.48,
+   "end": 1431.66,
+   "speaker": "Mooly",
+   "text": "所以這個就是為什麼"
+  },
+  {
+   "start": 1432.12,
+   "end": 1439.38,
+   "speaker": "Mooly",
+   "text": "現在會推廣大家使用一些，無論是瀏覽器內建的，或是作業系統內建的，或是第三方的也好，"
+  },
+  {
+   "start": 1439.38,
+   "end": 1440.68,
+   "speaker": "Mooly",
+   "text": "用一些密碼產生器，"
+  },
+  {
+   "start": 1441.78,
+   "end": 1443.7,
+   "speaker": "Mooly",
+   "text": "讓每個網站都有不同的密碼，"
+  },
+  {
+   "start": 1443.7,
+   "end": 1445.92,
+   "speaker": "Mooly",
+   "text": "這個是一個做法。"
+  },
+  {
+   "start": 1446.6,
+   "end": 1448.28,
+   "speaker": "Kalan",
+   "text": "目的想表達的就是說，"
+  },
+  {
+   "start": 1451.08,
+   "end": 1456.32,
+   "speaker": "Kalan",
+   "text": "我們要以密碼都被別人知道的前提去設密碼。"
+  },
+  {
+   "start": 1456.32,
+   "end": 1460.3,
+   "speaker": "Kalan",
+   "text": "要做到這件事情的一個方法，就是我每一個服務都用不同的密碼，"
+  },
+  {
+   "start": 1460.3,
+   "end": 1463.1,
+   "speaker": "Kalan",
+   "text": "而且盡量是越隨機越好，"
+  },
+  {
+   "start": 1463.1,
+   "end": 1468.72,
+   "speaker": "Kalan",
+   "text": "就是比如說剛剛提到一些密碼產生器啊什麼的。"
+  },
+  {
+   "start": 1470.72,
+   "end": 1471.22,
+   "speaker": "Kalan",
+   "text": "好，"
+  },
+  {
+   "start": 1471.22,
+   "end": 1474.24,
+   "speaker": "Kalan",
+   "text": "所以這邊我覺得學到一個蠻重要的就是，"
+  },
+  {
+   "start": 1474.24,
+   "end": 1477.16,
+   "speaker": "Kalan",
+   "text": "密碼盡量每個服務都不一樣。"
+  },
+  {
+   "start": 1477.63,
+   "end": 1481.04,
+   "speaker": "Kalan",
+   "text": "那除了讓密碼都設不一樣之外，"
+  },
+  {
+   "start": 1481.04,
+   "end": 1484.32,
+   "speaker": "Kalan",
+   "text": "還有沒有其他提高安全性的方法？"
+  },
+  {
+   "start": 1484.32,
+   "end": 1486.46,
+   "speaker": "Mooly",
+   "text": "有，現在時代在進步，"
+  },
+  {
+   "start": 1486.46,
+   "end": 1489.28,
+   "speaker": "Mooly",
+   "text": "最近有一個東西已經開始慢慢流行起來，"
+  },
+  {
+   "start": 1489.78,
+   "end": 1491.18,
+   "speaker": "Mooly",
+   "text": "叫做 passkey。"
+  },
+  {
+   "start": 1491.68,
+   "end": 1496.7,
+   "speaker": "Mooly",
+   "text": "passkey 它的原理基本上就是，"
+  },
+  {
+   "start": 1497.2,
+   "end": 1498.62,
+   "speaker": "Mooly",
+   "text": "它不用密碼了，"
+  },
+  {
+   "start": 1498.62,
+   "end": 1499.92,
+   "speaker": "Mooly",
+   "text": "也不是說不用密碼，"
+  },
+  {
+   "start": 1499.92,
+   "end": 1501.62,
+   "speaker": "Mooly",
+   "text": "你的密碼還在，"
+  },
+  {
+   "start": 1501.62,
+   "end": 1504.48,
+   "speaker": "Mooly",
+   "text": "但它變成不是那種傳統的文字密碼，"
+  },
+  {
+   "start": 1504.48,
+   "end": 1508.98,
+   "speaker": "Mooly",
+   "text": "而是它幫你生成一組 key，"
+  },
+  {
+   "start": 1508.98,
+   "end": 1511.5,
+   "speaker": "Mooly",
+   "text": "就是公鑰私鑰。"
+  },
+  {
+   "start": 1511.5,
+   "end": 1513.92,
+   "speaker": "Mooly",
+   "text": "那這公鑰私鑰指的就是說，"
+  },
+  {
+   "start": 1514.7,
+   "end": 1517.06,
+   "speaker": "Mooly",
+   "text": "它透過一些神奇的數學特性，"
+  },
+  {
+   "start": 1517.06,
+   "end": 1519.36,
+   "speaker": "Mooly",
+   "text": "它生成兩個數字。"
+  },
+  {
+   "start": 1520.28,
+   "end": 1526.36,
+   "speaker": "Mooly",
+   "text": "你可以想成你有你個人的一個非常機密的，我們叫做私鑰的一個東西，"
+  },
+  {
+   "start": 1526.36,
+   "end": 1531.34,
+   "speaker": "Mooly",
+   "text": "從這個私鑰，你可以透過一些數學特性推導出你的公鑰，你的 public key，"
+  },
+  {
+   "start": 1532.0,
+   "end": 1534.88,
+   "speaker": "Mooly",
+   "text": "就是一個你可以公開使用的一個 key。"
+  },
+  {
+   "start": 1535.7,
+   "end": 1539.38,
+   "speaker": "Mooly",
+   "text": "但如果別人知道這個公開的 key，沒辦法推回你的這個 private key，"
+  },
+  {
+   "start": 1539.82,
+   "end": 1541.64,
+   "speaker": "Mooly",
+   "text": "但你的 private key 可以推回 public key，"
+  },
+  {
+   "start": 1541.64,
+   "end": 1545.38,
+   "speaker": "Mooly",
+   "text": "它就是這樣的一個透過數學性質滿足的一個東西。"
+  },
+  {
+   "start": 1545.84,
+   "end": 1546.24,
+   "speaker": "Mooly",
+   "text": "那"
+  },
+  {
+   "start": 1546.24,
+   "end": 1550.34,
+   "speaker": "Mooly",
+   "text": "透過 passkey 這個東西，它會在你的裝置上面，"
+  },
+  {
+   "start": 1550.34,
+   "end": 1552.64,
+   "speaker": "Mooly",
+   "text": "比如說在 Android 或 iOS 上面，"
+  },
+  {
+   "start": 1552.64,
+   "end": 1554.58,
+   "speaker": "Mooly",
+   "text": "它就幫你生成一個，"
+  },
+  {
+   "start": 1554.58,
+   "end": 1557.76,
+   "speaker": "Mooly",
+   "text": "每個服務一個不同的 private key，"
+  },
+  {
+   "start": 1558.44,
+   "end": 1561.16,
+   "speaker": "Mooly",
+   "text": "然後把你的 public key 傳給那個網站。"
+  },
+  {
+   "start": 1561.16,
+   "end": 1563.36,
+   "speaker": "Mooly",
+   "text": "所以以後你要登入的時候，"
+  },
+  {
+   "start": 1563.96,
+   "end": 1567.0,
+   "speaker": "Mooly",
+   "text": "這個網站就可以用它的 public key 去驗證"
+  },
+  {
+   "start": 1567.0,
+   "end": 1569.88,
+   "speaker": "Mooly",
+   "text": "你是不是真的有某一個 private key 這樣子。"
+  },
+  {
+   "start": 1569.88,
+   "end": 1570.58,
+   "speaker": "Kalan",
+   "text": "喔，"
+  },
+  {
+   "start": 1571.14,
+   "end": 1575.84,
+   "speaker": "Kalan",
+   "text": "Mooly 講這個，我好像最近的確有開始"
+  },
+  {
+   "start": 1576.38,
+   "end": 1578.94,
+   "speaker": "Kalan",
+   "text": "感受到，然後又開始在使用。"
+  },
+  {
+   "start": 1578.94,
+   "end": 1581.88,
+   "speaker": "Kalan",
+   "text": "這個是不是有一個名詞叫做什麼"
+  },
+  {
+   "start": 1582.41,
+   "end": 1584.28,
+   "speaker": "Mooly",
+   "text": "FIDO 什麼的？"
+  },
+  {
+   "start": 1584.69,
+   "end": 1586.76,
+   "speaker": "Kalan",
+   "text": "比如說我在 GitHub 的時候，"
+  },
+  {
+   "start": 1587.32,
+   "end": 1588.76,
+   "speaker": "Kalan",
+   "text": "首先我會先輸入密碼，"
+  },
+  {
+   "start": 1589.31,
+   "end": 1592.48,
+   "speaker": "Kalan",
+   "text": "輸入完密碼之後，它會再跟我要一個 passkey。"
+  },
+  {
+   "start": 1592.48,
+   "end": 1595.06,
+   "speaker": "Kalan",
+   "text": "我在做 Google 登入的時候好像也是一樣，"
+  },
+  {
+   "start": 1595.06,
+   "end": 1597.92,
+   "speaker": "Kalan",
+   "text": "就是我先輸入密碼，然後它就跟我講要 passkey。"
+  },
+  {
+   "start": 1598.49,
+   "end": 1602.38,
+   "speaker": "Mooly",
+   "text": "喔對，這個是看你網站怎麼設定，像這個就，"
+  },
+  {
+   "start": 1602.38,
+   "end": 1604.22,
+   "speaker": "Mooly",
+   "text": "它就是用兩層。"
+  },
+  {
+   "start": 1604.22,
+   "end": 1605.88,
+   "speaker": "Mooly",
+   "text": "這個剛剛忘了提到，是"
+  },
+  {
+   "start": 1605.88,
+   "end": 1610.98,
+   "speaker": "Mooly",
+   "text": "除了這個使用密碼保護之外，還有另外一種是叫做"
+  },
+  {
+   "start": 1610.98,
+   "end": 1615.28,
+   "speaker": "Mooly",
+   "text": "2FA 或是 MFA，就是多階段驗證或是二階段驗證，"
+  },
+  {
+   "start": 1615.28,
+   "end": 1617.0,
+   "speaker": "Mooly",
+   "text": "就是說你密碼通過之後，"
+  },
+  {
+   "start": 1617.0,
+   "end": 1619.14,
+   "speaker": "Mooly",
+   "text": "它還不相信你真的是這個人喔，"
+  },
+  {
+   "start": 1619.14,
+   "end": 1624.3,
+   "speaker": "Mooly",
+   "text": "你還要透過可能 email 或手機，或是別的什麼驗證碼，"
+  },
+  {
+   "start": 1624.3,
+   "end": 1624.9,
+   "speaker": "Mooly",
+   "text": "你要這一……"
+  },
+  {
+   "start": 1624.9,
+   "end": 1626.66,
+   "speaker": "Kalan",
+   "text": "Passkey 是不是也，剛剛講的，是不是也算？"
+  },
+  {
+   "start": 1626.66,
+   "end": 1631.26,
+   "speaker": "Mooly",
+   "text": "Passkey 也算，但有些服務會把 passkey 直接當作"
+  },
+  {
+   "start": 1631.26,
+   "end": 1632.3,
+   "speaker": "Kalan",
+   "text": "就第一關，"
+  },
+  {
+   "start": 1632.3,
+   "end": 1634.68,
+   "speaker": "Mooly",
+   "text": "就它沒有第二關，它就兩個綁在一起。"
+  },
+  {
+   "start": 1637.66,
+   "end": 1639.42,
+   "speaker": "Mooly",
+   "text": "它通常背後有分，"
+  },
+  {
+   "start": 1639.42,
+   "end": 1643.4,
+   "speaker": "Mooly",
+   "text": "在密碼學上面有一個專有的名詞是，"
+  },
+  {
+   "start": 1643.4,
+   "end": 1646.78,
+   "speaker": "Mooly",
+   "text": "你在做這個身份驗證的時候，"
+  },
+  {
+   "start": 1647.28,
+   "end": 1649.84,
+   "speaker": "Mooly",
+   "text": "你有三個東西可以去驗證。"
+  },
+  {
+   "start": 1649.84,
+   "end": 1651.26,
+   "speaker": "Mooly",
+   "text": "第一個我記得好像是什麼，"
+  },
+  {
+   "start": 1653.46,
+   "end": 1654.7,
+   "speaker": "Mooly",
+   "text": "who you are，"
+  },
+  {
+   "start": 1654.86,
+   "end": 1655.8,
+   "speaker": "Mooly",
+   "text": "就是你是誰。"
+  },
+  {
+   "start": 1655.8,
+   "end": 1658.16,
+   "speaker": "Mooly",
+   "text": "這個就你可能用指紋，"
+  },
+  {
+   "start": 1658.66,
+   "end": 1661.9,
+   "speaker": "Mooly",
+   "text": "或是聲音，或是臉部辨識，"
+  },
+  {
+   "start": 1661.9,
+   "end": 1662.88,
+   "speaker": "Mooly",
+   "text": "就這個"
+  },
+  {
+   "start": 1662.88,
+   "end": 1664.66,
+   "speaker": "Mooly",
+   "text": "作為一個 factor，"
+  },
+  {
+   "start": 1664.66,
+   "end": 1668.04,
+   "speaker": "Mooly",
+   "text": "就是說作為一個決定你是不是某個人的依據。"
+  },
+  {
+   "start": 1668.64,
+   "end": 1670.7,
+   "speaker": "Mooly",
+   "text": "第二個是 what you know 吧，"
+  },
+  {
+   "start": 1670.7,
+   "end": 1672.26,
+   "speaker": "Mooly",
+   "text": "就是你知道什麼東西。"
+  },
+  {
+   "start": 1672.26,
+   "end": 1673.56,
+   "speaker": "Mooly",
+   "text": "那這個就包含說，"
+  },
+  {
+   "start": 1673.56,
+   "end": 1675.92,
+   "speaker": "Mooly",
+   "text": "你的密碼可能只有你知道啊，"
+  },
+  {
+   "start": 1675.92,
+   "end": 1680.66,
+   "speaker": "Mooly",
+   "text": "然後什麼生日啊，或什麼可能只有你知道啊什麼的。"
+  },
+  {
+   "start": 1680.66,
+   "end": 1682.02,
+   "speaker": "Mooly",
+   "text": "第三個是，"
+  },
+  {
+   "start": 1682.58,
+   "end": 1683.86,
+   "speaker": "Mooly",
+   "text": "應該是 what you have 吧，"
+  },
+  {
+   "start": 1683.86,
+   "end": 1685.06,
+   "speaker": "Mooly",
+   "text": "就是你有什麼東西，"
+  },
+  {
+   "start": 1685.06,
+   "end": 1687.96,
+   "speaker": "Mooly",
+   "text": "那可能你有 email，你有手機，"
+  },
+  {
+   "start": 1687.96,
+   "end": 1691.04,
+   "speaker": "Mooly",
+   "text": "你有這個 passkey，你有驗證碼的 app。"
+  },
+  {
+   "start": 1691.04,
+   "end": 1694.42,
+   "speaker": "Mooly",
+   "text": "那這三個不同類別，"
+  },
+  {
+   "start": 1694.42,
+   "end": 1697.02,
+   "speaker": "Mooly",
+   "text": "就你可以在裡面各取一個出來，"
+  },
+  {
+   "start": 1697.46,
+   "end": 1700.98,
+   "speaker": "Mooly",
+   "text": "它就會作為一個多階段驗證的依據。"
+  },
+  {
+   "start": 1701.74,
+   "end": 1704.82,
+   "speaker": "Mooly",
+   "text": "所以比如說你的密碼就是 what you know 嘛，"
+  },
+  {
+   "start": 1704.82,
+   "end": 1705.22,
+   "speaker": "Mooly",
+   "text": "就是說欸，"
+  },
+  {
+   "start": 1705.22,
+   "end": 1706.84,
+   "speaker": "Mooly",
+   "text": "通常你的密碼只有你知道，"
+  },
+  {
+   "start": 1706.84,
+   "end": 1710.0,
+   "speaker": "Mooly",
+   "text": "所以如果你輸入，我就先相信你是本人。"
+  },
+  {
+   "start": 1710.0,
+   "end": 1712.18,
+   "speaker": "Mooly",
+   "text": "但因為我還覺得這個有點風險，"
+  },
+  {
+   "start": 1712.18,
+   "end": 1716.68,
+   "speaker": "Mooly",
+   "text": "所以我再從另外一個類別，從 what you have 裡面拿出一個東西，是 email。"
+  },
+  {
+   "start": 1717.32,
+   "end": 1719.5,
+   "speaker": "Mooly",
+   "text": "那如果你能證明說，"
+  },
+  {
+   "start": 1720.34,
+   "end": 1722.66,
+   "speaker": "Mooly",
+   "text": "這個 email 你確實有，"
+  },
+  {
+   "start": 1722.66,
+   "end": 1724.2,
+   "speaker": "Mooly",
+   "text": "然後這個密碼你也確實有，"
+  },
+  {
+   "start": 1724.2,
+   "end": 1727.76,
+   "speaker": "Mooly",
+   "text": "那我就有足夠的信心相信你就是那個人。"
+  },
+  {
+   "start": 1727.76,
+   "end": 1729.06,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 1730.2,
+   "end": 1731.3,
+   "speaker": "Kalan",
+   "text": "有點像是"
+  },
+  {
+   "start": 1732.48,
+   "end": 1735.3,
+   "speaker": "Kalan",
+   "text": "你去辦手機門號要雙證件？"
+  },
+  {
+   "start": 1736.28,
+   "end": 1737.16,
+   "speaker": "Mooly",
+   "text": "有點類似，"
+  },
+  {
+   "start": 1737.16,
+   "end": 1742.48,
+   "speaker": "Mooly",
+   "text": "但如果你從這角度看，它雙證件可能會是從同一個類別裡面拿出來的，"
+  },
+  {
+   "start": 1742.48,
+   "end": 1746.34,
+   "speaker": "Mooly",
+   "text": "這個通常在某些地方也會覺得不夠安全。"
+  },
+  {
+   "start": 1747.78,
+   "end": 1748.52,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 1748.52,
+   "end": 1749.58,
+   "speaker": "Kalan",
+   "text": "好。"
+  },
+  {
+   "start": 1750.38,
+   "end": 1752.28,
+   "speaker": "Kalan",
+   "text": "喔，對，所以這邊，"
+  },
+  {
+   "start": 1753.28,
+   "end": 1758.94,
+   "speaker": "Kalan",
+   "text": "我覺得有一些值得參考的部分，"
+  },
+  {
+   "start": 1759.65,
+   "end": 1761.18,
+   "speaker": "Kalan",
+   "text": "像是密碼，"
+  },
+  {
+   "start": 1761.55,
+   "end": 1765.34,
+   "speaker": "Kalan",
+   "text": "密碼盡可能不要每個服務都共用，"
+  },
+  {
+   "start": 1765.34,
+   "end": 1770.76,
+   "speaker": "Kalan",
+   "text": "跟剛剛提到的，比如說用 passkey 啊，或者說多因素的驗證方式，"
+  },
+  {
+   "start": 1770.76,
+   "end": 1775.12,
+   "speaker": "Kalan",
+   "text": "讓你的這個服務安全性更高一點這樣子。"
+  },
+  {
+   "start": 1776.14,
+   "end": 1777.92,
+   "speaker": "Kalan",
+   "text": "不過提到這個齁，"
+  },
+  {
+   "start": 1777.92,
+   "end": 1779.9,
+   "speaker": "Kalan",
+   "text": "這些我們都是在防範說，"
+  },
+  {
+   "start": 1779.9,
+   "end": 1782.84,
+   "speaker": "Kalan",
+   "text": "以帳號的層級防止被盜。"
+  },
+  {
+   "start": 1783.8,
+   "end": 1788.44,
+   "speaker": "Kalan",
+   "text": "假設今天是服務商，比如說公司的機器被 hack 了，"
+  },
+  {
+   "start": 1789.74,
+   "end": 1793.82,
+   "speaker": "Kalan",
+   "text": "的話，是不是剛剛講到這些都沒效了？沒有效果啦？"
+  },
+  {
+   "start": 1793.82,
+   "end": 1797.76,
+   "speaker": "Kalan",
+   "text": "首先我先來問一下，機器被 hack 到底是什麼意思？"
+  },
+  {
+   "start": 1798.34,
+   "end": 1799.92,
+   "speaker": "Mooly",
+   "text": "機器被 hack 基本上，"
+  },
+  {
+   "start": 1799.92,
+   "end": 1803.38,
+   "speaker": "Mooly",
+   "text": "你可以想像是有一個駭客擁有，"
+  },
+  {
+   "start": 1803.38,
+   "end": 1805.36,
+   "speaker": "Mooly",
+   "text": "就是他可以在那台機器上面，"
+  },
+  {
+   "start": 1806.24,
+   "end": 1816.48,
+   "speaker": "Mooly",
+   "text": "執行指令或是偷東西出來，這個都是被 hack 的一種。或是說用更專業一點的角度講好了，"
+  },
+  {
+   "start": 1816.48,
+   "end": 1823.58,
+   "speaker": "Mooly",
+   "text": "被 hack 通常是你要有這個 impact，你才叫被 hack，它一定是對你的服務造成某一些影響，"
+  },
+  {
+   "start": 1823.58,
+   "end": 1824.92,
+   "speaker": "Mooly",
+   "text": "你才叫被 hack，對吧？"
+  },
+  {
+   "start": 1824.92,
+   "end": 1828.74,
+   "speaker": "Mooly",
+   "text": "因為它如果對你沒有影響的話，它根本就不是被 hack 嘛，"
+  },
+  {
+   "start": 1828.74,
+   "end": 1832.68,
+   "speaker": "Mooly",
+   "text": "它就沒有造成任何實際上的損失，"
+  },
+  {
+   "start": 1832.68,
+   "end": 1834.54,
+   "speaker": "Mooly",
+   "text": "或是實際上的一些，"
+  },
+  {
+   "start": 1835.52,
+   "end": 1836.62,
+   "speaker": "Mooly",
+   "text": "一些作為。"
+  },
+  {
+   "start": 1837.4,
+   "end": 1841.94,
+   "speaker": "Mooly",
+   "text": "這個影響這件事情，通常我們會用三個不同的角度來定義，"
+  },
+  {
+   "start": 1841.94,
+   "end": 1845.68,
+   "speaker": "Mooly",
+   "text": "這就是所謂的資安金三角，叫做 CIA。"
+  },
+  {
+   "start": 1846.7,
+   "end": 1849.64,
+   "speaker": "Mooly",
+   "text": "C 是機密性，"
+  },
+  {
+   "start": 1849.64,
+   "end": 1852.6,
+   "speaker": "Mooly",
+   "text": "它是某一個很長的英文，Confidentiality，機密性。"
+  },
+  {
+   "start": 1852.6,
+   "end": 1856.46,
+   "speaker": "Mooly",
+   "text": "那這個機密性指的就是你的一些資料被別人偷走，"
+  },
+  {
+   "start": 1856.46,
+   "end": 1857.6,
+   "speaker": "Mooly",
+   "text": "或是被別人可以看到，"
+  },
+  {
+   "start": 1857.6,
+   "end": 1859.44,
+   "speaker": "Mooly",
+   "text": "你的機密性就會受損害。"
+  },
+  {
+   "start": 1859.44,
+   "end": 1861.96,
+   "speaker": "Mooly",
+   "text": "比如說你可以看到別人的訂單，"
+  },
+  {
+   "start": 1861.96,
+   "end": 1864.84,
+   "speaker": "Mooly",
+   "text": "或是 hacker 可以看到你整個資料庫裡面的資料，"
+  },
+  {
+   "start": 1864.84,
+   "end": 1867.02,
+   "speaker": "Mooly",
+   "text": "你的機密性就受到損害了。"
+  },
+  {
+   "start": 1867.02,
+   "end": 1870.64,
+   "speaker": "Mooly",
+   "text": "第二個，這個 I 是 integrity，"
+  },
+  {
+   "start": 1870.64,
+   "end": 1872.7,
+   "speaker": "Mooly",
+   "text": "就是你的資料的完整性。"
+  },
+  {
+   "start": 1872.7,
+   "end": 1875.18,
+   "speaker": "Mooly",
+   "text": "假設 hacker 可以修改別人的訂單，"
+  },
+  {
+   "start": 1875.18,
+   "end": 1876.88,
+   "speaker": "Mooly",
+   "text": "或是可以修改你的 database，"
+  },
+  {
+   "start": 1877.64,
+   "end": 1880.34,
+   "speaker": "Mooly",
+   "text": "那你的資料的完整性就會被破壞了，"
+  },
+  {
+   "start": 1880.34,
+   "end": 1882.0,
+   "speaker": "Mooly",
+   "text": "因為有別人可以來改你的資料。"
+  },
+  {
+   "start": 1882.0,
+   "end": 1884.06,
+   "speaker": "Mooly",
+   "text": "那第三個 A 是 availability，"
+  },
+  {
+   "start": 1884.06,
+   "end": 1885.6,
+   "speaker": "Mooly",
+   "text": "就是你的可用性。"
+  },
+  {
+   "start": 1885.6,
+   "end": 1887.76,
+   "speaker": "Mooly",
+   "text": "假設你的這個服務掛了，"
+  },
+  {
+   "start": 1887.76,
+   "end": 1889.52,
+   "speaker": "Mooly",
+   "text": "別人沒辦法用，"
+  },
+  {
+   "start": 1889.52,
+   "end": 1891.82,
+   "speaker": "Mooly",
+   "text": "它一樣是會受到影響，"
+  },
+  {
+   "start": 1891.82,
+   "end": 1893.14,
+   "speaker": "Mooly",
+   "text": "因為正常人沒辦法使用，"
+  },
+  {
+   "start": 1893.14,
+   "end": 1894.68,
+   "speaker": "Mooly",
+   "text": "所以它的可用性就會受影響。"
+  },
+  {
+   "start": 1894.68,
+   "end": 1900.32,
+   "speaker": "Mooly",
+   "text": "所以通常你的 impact 會從這個 CIA 的三個角度去切入。"
+  },
+  {
+   "start": 1902.04,
+   "end": 1903.54,
+   "speaker": "Kalan",
+   "text": "那我可以這樣講，"
+  },
+  {
+   "start": 1903.54,
+   "end": 1904.58,
+   "speaker": "Kalan",
+   "text": "假設我今天，"
+  },
+  {
+   "start": 1905.18,
+   "end": 1909.16,
+   "speaker": "Kalan",
+   "text": "我可以登入這台公司的機器好了，"
+  },
+  {
+   "start": 1909.16,
+   "end": 1912.88,
+   "speaker": "Kalan",
+   "text": "但是我什麼事都做不了的話，是不是也不算被 hack？"
+  },
+  {
+   "start": 1912.88,
+   "end": 1913.88,
+   "speaker": "Kalan",
+   "text": "你的意思是這樣嗎？"
+  },
+  {
+   "start": 1913.88,
+   "end": 1916.3,
+   "speaker": "Kalan",
+   "text": "就是我如果沒有滿足這個 CIA 的話。"
+  },
+  {
+   "start": 1916.82,
+   "end": 1920.08,
+   "speaker": "Mooly",
+   "text": "如果你能登入，但什麼事都做不了的話，"
+  },
+  {
+   "start": 1920.82,
+   "end": 1922.36,
+   "speaker": "Mooly",
+   "text": "這倒是好問題喔，"
+  },
+  {
+   "start": 1924.1,
+   "end": 1925.58,
+   "speaker": "Mooly",
+   "text": "我覺得是這樣沒錯。"
+  },
+  {
+   "start": 1925.58,
+   "end": 1927.62,
+   "speaker": "Kalan",
+   "text": "喔，了解。"
+  },
+  {
+   "start": 1930.74,
+   "end": 1935.02,
+   "speaker": "Kalan",
+   "text": "那我想這部分的話題就先到這邊告一段落好了。"
+  },
+  {
+   "start": 1935.02,
+   "end": 1936.88,
+   "speaker": "Kalan",
+   "text": "接下來我想要聊一個，"
+  },
+  {
+   "start": 1937.48,
+   "end": 1944.76,
+   "speaker": "Kalan",
+   "text": "也算是最近蠻常見的一個東西，叫做端到端或是端對端加密。"
+  },
+  {
+   "start": 1945.76,
+   "end": 1946.32,
+   "speaker": "Kalan",
+   "text": "那，"
+  },
+  {
+   "start": 1946.66,
+   "end": 1950.2,
+   "speaker": "Kalan",
+   "text": "Mooly，你知道這個東西大概是在講什麼嗎？"
+  },
+  {
+   "start": 1950.2,
+   "end": 1953.5,
+   "speaker": "Mooly",
+   "text": "嗯，這我大概小有研究。"
+  },
+  {
+   "start": 1953.5,
+   "end": 1954.62,
+   "speaker": "Kalan",
+   "text": "喔，小有研究，好。"
+  },
+  {
+   "start": 1955.7,
+   "end": 1958.66,
+   "speaker": "Mooly",
+   "text": "因為它是端到端嘛，所以我們就假設是 A 跟 B 好了，"
+  },
+  {
+   "start": 1958.66,
+   "end": 1960.76,
+   "speaker": "Mooly",
+   "text": "A 就在其中一端，B 在另外一端，"
+  },
+  {
+   "start": 1960.76,
+   "end": 1964.4,
+   "speaker": "Mooly",
+   "text": "那 A 跟 B 之間的加密就是端到端的加密。"
+  },
+  {
+   "start": 1964.4,
+   "end": 1969.0,
+   "speaker": "Mooly",
+   "text": "那端到端的加密比較常用到的，我舉個例子，比如說是聊天軟體好了，"
+  },
+  {
+   "start": 1969.36,
+   "end": 1972.0,
+   "speaker": "Mooly",
+   "text": "可能有一些聊天軟體標榜它有端到端加密。"
+  },
+  {
+   "start": 1972.0,
+   "end": 1974.16,
+   "speaker": "Mooly",
+   "text": "端到端加密指的就是，"
+  },
+  {
+   "start": 1974.16,
+   "end": 1977.0,
+   "speaker": "Mooly",
+   "text": "你從 A 發給 B 的訊息只有你們兩個人知道，"
+  },
+  {
+   "start": 1977.46,
+   "end": 1979.24,
+   "speaker": "Mooly",
+   "text": "包含說中間的任何人，"
+  },
+  {
+   "start": 1979.24,
+   "end": 1981.8,
+   "speaker": "Mooly",
+   "text": "包含說那個服務本身也不知道。"
+  },
+  {
+   "start": 1982.32,
+   "end": 1983.18,
+   "speaker": "Mooly",
+   "text": "舉例來講好了，"
+  },
+  {
+   "start": 1983.18,
+   "end": 1987.42,
+   "speaker": "Mooly",
+   "text": "前一陣子那個 Facebook Messenger 就有推出這個端到端加密的功能，"
+  },
+  {
+   "start": 1987.42,
+   "end": 1991.16,
+   "speaker": "Mooly",
+   "text": "那你如果有開啟這個端到端加密的話，"
+  },
+  {
+   "start": 1991.16,
+   "end": 1994.66,
+   "speaker": "Mooly",
+   "text": "你就可以保證你跟別人的這個聊天訊息，"
+  },
+  {
+   "start": 1994.66,
+   "end": 1996.16,
+   "speaker": "Mooly",
+   "text": "只有你跟他看得到，"
+  },
+  {
+   "start": 1996.16,
+   "end": 1999.2,
+   "speaker": "Mooly",
+   "text": "就算連 Facebook 本身也看不到"
+  },
+  {
+   "start": 1999.2,
+   "end": 2000.76,
+   "speaker": "Mooly",
+   "text": "你們到底聊了什麼。"
+  },
+  {
+   "start": 2001.32,
+   "end": 2001.98,
+   "speaker": "Mooly",
+   "text": "所以這就是"
+  },
+  {
+   "start": 2001.98,
+   "end": 2004.24,
+   "speaker": "Mooly",
+   "text": "端到端加密厲害的地方。"
+  },
+  {
+   "start": 2005.08,
+   "end": 2005.48,
+   "speaker": "Kalan",
+   "text": "嗯，"
+  },
+  {
+   "start": 2005.92,
+   "end": 2007.22,
+   "speaker": "Kalan",
+   "text": "你這個意思是說，"
+  },
+  {
+   "start": 2007.22,
+   "end": 2010.24,
+   "speaker": "Kalan",
+   "text": "假設沒有做端到端加密的話，"
+  },
+  {
+   "start": 2012.5,
+   "end": 2015.16,
+   "speaker": "Kalan",
+   "text": "比如說我傳了一個訊息，"
+  },
+  {
+   "start": 2015.72,
+   "end": 2017.96,
+   "speaker": "Kalan",
+   "text": "一些敏感訊息給你，"
+  },
+  {
+   "start": 2019.02,
+   "end": 2021.62,
+   "speaker": "Kalan",
+   "text": "這個 Facebook 的員工都看得到嗎？"
+  },
+  {
+   "start": 2022.46,
+   "end": 2027.58,
+   "speaker": "Mooly",
+   "text": "如果你沒有端到端加密，它一定是以某個方式被存在 database 裡面，"
+  },
+  {
+   "start": 2029.2,
+   "end": 2031.46,
+   "speaker": "Mooly",
+   "text": "那 Facebook 員工理論上是看得到，"
+  },
+  {
+   "start": 2031.46,
+   "end": 2033.86,
+   "speaker": "Mooly",
+   "text": "但當然公司內部一定會有一些規範，"
+  },
+  {
+   "start": 2033.86,
+   "end": 2036.12,
+   "speaker": "Mooly",
+   "text": "包含說他們不一定能碰到 database 或什麼的，"
+  },
+  {
+   "start": 2036.12,
+   "end": 2041.64,
+   "speaker": "Mooly",
+   "text": "但是如果他們沒有規範的話，他們確實是有機會可以看到的。"
+  },
+  {
+   "start": 2042.78,
+   "end": 2045.64,
+   "speaker": "Kalan",
+   "text": "假設有一個公司，他們也是做通訊軟體，"
+  },
+  {
+   "start": 2046.26,
+   "end": 2052.96,
+   "speaker": "Kalan",
+   "text": "他們可能公司比較小一點，沒有這種流程的話，你的意思是說內部的員工也看得到？"
+  },
+  {
+   "start": 2055.2,
+   "end": 2056.0,
+   "speaker": "Kalan",
+   "text": "那這樣子，"
+  },
+  {
+   "start": 2057.2,
+   "end": 2060.52,
+   "speaker": "Kalan",
+   "text": "我覺得端到端加密對我來說挺重要的耶。"
+  },
+  {
+   "start": 2060.52,
+   "end": 2069.16,
+   "speaker": "Kalan",
+   "text": "你傳的訊息其實算是很 private 的一個東西，怎麼可以這樣子給一個員工或者是公司的內部員工看到這樣。"
+  },
+  {
+   "start": 2069.16,
+   "end": 2071.44,
+   "speaker": "Mooly",
+   "text": "了解。"
+  },
+  {
+   "start": 2071.44,
+   "end": 2074.28,
+   "speaker": "Kalan",
+   "text": "那你剛剛講到的是文字訊息會被加密，"
+  },
+  {
+   "start": 2074.28,
+   "end": 2080.64,
+   "speaker": "Kalan",
+   "text": "那檔案，或者是說我傳了一個比較性感的照片給 Mooly 的話，"
+  },
+  {
+   "start": 2081.18,
+   "end": 2082.72,
+   "speaker": "Kalan",
+   "text": "他們也看得到的意思嗎？"
+  },
+  {
+   "start": 2083.28,
+   "end": 2085.18,
+   "speaker": "Mooly",
+   "text": "對，如果你沒有端到端加密的話，"
+  },
+  {
+   "start": 2085.86,
+   "end": 2087.54,
+   "speaker": "Mooly",
+   "text": "鐵定也是看得到的。"
+  },
+  {
+   "start": 2089.32,
+   "end": 2089.72,
+   "speaker": "Kalan",
+   "text": "哇！"
+  },
+  {
+   "start": 2091.84,
+   "end": 2095.2,
+   "speaker": "Kalan",
+   "text": "這個的確想一想還挺合理的。"
+  },
+  {
+   "start": 2095.2,
+   "end": 2100.72,
+   "speaker": "Kalan",
+   "text": "所以大家在傳這種比較機密的訊息或者是檔案的時候，"
+  },
+  {
+   "start": 2100.72,
+   "end": 2103.72,
+   "speaker": "Kalan",
+   "text": "要嘛你去注意他們有沒有做端到端加密，"
+  },
+  {
+   "start": 2104.68,
+   "end": 2111.06,
+   "speaker": "Kalan",
+   "text": "首先第一個要看有沒有端到端加密，再來就是看你在傳照片、圖片的時候是不是也有做端到端加密。"
+  },
+  {
+   "start": 2111.76,
+   "end": 2114.46,
+   "speaker": "Kalan",
+   "text": "因為剛剛這樣聽起來像是，"
+  },
+  {
+   "start": 2114.46,
+   "end": 2117.98,
+   "speaker": "Kalan",
+   "text": "會不會有那種文字有做端到端加密，"
+  },
+  {
+   "start": 2117.98,
+   "end": 2120.28,
+   "speaker": "Kalan",
+   "text": "但是圖片什麼都沒有做的情況？"
+  },
+  {
+   "start": 2120.8,
+   "end": 2126.5,
+   "speaker": "Mooly",
+   "text": "好，感覺也是有可能，主要還是看每個服務本身吧。"
+  },
+  {
+   "start": 2127.1,
+   "end": 2133.72,
+   "speaker": "Kalan",
+   "text": "所以不一定說他標榜端到端加密，就是說你傳什麼都一定是端到端加密這樣。"
+  },
+  {
+   "start": 2133.72,
+   "end": 2136.76,
+   "speaker": "Mooly",
+   "text": "或是說你這樣講好了，就如果從一個懷疑的眼光來看，"
+  },
+  {
+   "start": 2136.76,
+   "end": 2139.32,
+   "speaker": "Mooly",
+   "text": "就算某一個服務宣稱它有端到端加密，"
+  },
+  {
+   "start": 2139.86,
+   "end": 2143.66,
+   "speaker": "Mooly",
+   "text": "你也很難相信它是不是真的有端到端加密。"
+  },
+  {
+   "start": 2143.66,
+   "end": 2145.44,
+   "speaker": "Mooly",
+   "text": "的確。"
+  },
+  {
+   "start": 2146.2,
+   "end": 2148.56,
+   "speaker": "Kalan",
+   "text": "Mooly 好像提到一個蠻重要的，"
+  },
+  {
+   "start": 2148.56,
+   "end": 2150.62,
+   "speaker": "Kalan",
+   "text": "就是我說我有做，"
+  },
+  {
+   "start": 2150.62,
+   "end": 2151.58,
+   "speaker": "Kalan",
+   "text": "但是呢，"
+  },
+  {
+   "start": 2152.2,
+   "end": 2153.76,
+   "speaker": "Kalan",
+   "text": "你也不知道我到底有沒有做，"
+  },
+  {
+   "start": 2153.76,
+   "end": 2154.08,
+   "speaker": "Mooly",
+   "text": "對，"
+  },
+  {
+   "start": 2154.66,
+   "end": 2155.9,
+   "speaker": "Mooly",
+   "text": "該怎麼驗證這件事情？"
+  },
+  {
+   "start": 2155.9,
+   "end": 2159.02,
+   "speaker": "Kalan",
+   "text": "那這種情況下該怎麼辦呢？"
+  },
+  {
+   "start": 2159.02,
+   "end": 2161.94,
+   "speaker": "Mooly",
+   "text": "這種情況，這其實就是一個信任的問題，"
+  },
+  {
+   "start": 2161.94,
+   "end": 2165.62,
+   "speaker": "Mooly",
+   "text": "這個是在網路世界中一定會碰到的一個問題。"
+  },
+  {
+   "start": 2166.32,
+   "end": 2171.52,
+   "speaker": "Mooly",
+   "text": "那通常信任這個問題，你鐵定是沒有辦法徹底去解決它的，"
+  },
+  {
+   "start": 2172.18,
+   "end": 2173.1,
+   "speaker": "Mooly",
+   "text": "那你只能，"
+  },
+  {
+   "start": 2173.56,
+   "end": 2178.14,
+   "speaker": "Mooly",
+   "text": "你只能盡可能蒐集更多證據去相信它。"
+  },
+  {
+   "start": 2178.14,
+   "end": 2179.12,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 2179.12,
+   "end": 2180.82,
+   "speaker": "Mooly",
+   "text": "你可能出於對這間公司的信任，"
+  },
+  {
+   "start": 2180.82,
+   "end": 2182.36,
+   "speaker": "Mooly",
+   "text": "比如說你可能相信 Facebook，"
+  },
+  {
+   "start": 2182.85,
+   "end": 2184.5,
+   "speaker": "Mooly",
+   "text": "它這麼大的公司又上市，"
+  },
+  {
+   "start": 2184.5,
+   "end": 2185.82,
+   "speaker": "Mooly",
+   "text": "然後又有很多法規監管，"
+  },
+  {
+   "start": 2185.82,
+   "end": 2190.16,
+   "speaker": "Mooly",
+   "text": "它不可能幹這種蠢事，說它有端到端加密但沒有做，"
+  },
+  {
+   "start": 2190.16,
+   "end": 2192.62,
+   "speaker": "Mooly",
+   "text": "你可以依照這個角度去相信它。"
+  },
+  {
+   "start": 2193.1,
+   "end": 2194.8,
+   "speaker": "Mooly",
+   "text": "那當然你也可以，比如說，"
+  },
+  {
+   "start": 2195.46,
+   "end": 2198.4,
+   "speaker": "Mooly",
+   "text": "看他們有沒有提出一些第三方的審核報告，"
+  },
+  {
+   "start": 2198.4,
+   "end": 2205.66,
+   "speaker": "Mooly",
+   "text": "說我們找一間第三方公正的公司來審核我的端到端加密機制，"
+  },
+  {
+   "start": 2205.66,
+   "end": 2209.88,
+   "speaker": "Mooly",
+   "text": "那他們審核的結果是這個加密機制確實有，檔案有，文字也有。"
+  },
+  {
+   "start": 2209.88,
+   "end": 2211.82,
+   "speaker": "Mooly",
+   "text": "這個也是一種，"
+  },
+  {
+   "start": 2211.82,
+   "end": 2213.7,
+   "speaker": "Mooly",
+   "text": "它就有點類似於那種，"
+  },
+  {
+   "start": 2213.7,
+   "end": 2218.44,
+   "speaker": "Mooly",
+   "text": "公司找第三方的會計事務所來驗證公司的財務狀況，"
+  },
+  {
+   "start": 2219.84,
+   "end": 2221.0,
+   "speaker": "Kalan",
+   "text": "懂意思？"
+  },
+  {
+   "start": 2222.18,
+   "end": 2224.86,
+   "speaker": "Kalan",
+   "text": "我剛剛想到一個，就是，"
+  },
+  {
+   "start": 2225.6,
+   "end": 2228.14,
+   "speaker": "Kalan",
+   "text": "最近不是說什麼 vibe coding，"
+  },
+  {
+   "start": 2228.6,
+   "end": 2231.8,
+   "speaker": "Kalan",
+   "text": "那就要不要自己 vibe coding 聊"
+  },
+  {
+   "start": 2231.8,
+   "end": 2234.92,
+   "speaker": "Kalan",
+   "text": "天軟體，"
+  },
+  {
+   "start": 2236.72,
+   "end": 2240.8,
+   "speaker": "Kalan",
+   "text": "這個機器自己買、自己架，"
+  },
+  {
+   "start": 2240.8,
+   "end": 2241.68,
+   "speaker": "Kalan",
+   "text": "然後自己用，"
+  },
+  {
+   "start": 2242.37,
+   "end": 2243.2,
+   "speaker": "Kalan",
+   "text": "這樣的話是不是，"
+  },
+  {
+   "start": 2243.96,
+   "end": 2248.26,
+   "speaker": "Kalan",
+   "text": "就是你不相信別人，那你總該相信自己了吧的感覺。"
+  },
+  {
+   "start": 2248.82,
+   "end": 2249.08,
+   "speaker": "Mooly",
+   "text": "對，"
+  },
+  {
+   "start": 2249.72,
+   "end": 2251.6,
+   "speaker": "Mooly",
+   "text": "這個也是一種。"
+  },
+  {
+   "start": 2252.08,
+   "end": 2257.18,
+   "speaker": "Mooly",
+   "text": "我猜有些大公司搞不好真的確實內部會自己架一些這種東西，"
+  },
+  {
+   "start": 2257.18,
+   "end": 2257.68,
+   "speaker": "Mooly",
+   "text": "因為他們，"
+  },
+  {
+   "start": 2257.68,
+   "end": 2258.98,
+   "speaker": "Kalan",
+   "text": "甚至不相信外部。"
+  },
+  {
+   "start": 2261.05,
+   "end": 2269.65,
+   "speaker": "Kalan",
+   "text": "這倒是也有可能。我最近有在慢慢用的是一個 Synology 的那個 Chat，"
+  },
+  {
+   "start": 2270.59,
+   "end": 2272.49,
+   "speaker": "Kalan",
+   "text": "因為我有他們的 NAS 嘛，"
+  },
+  {
+   "start": 2272.49,
+   "end": 2272.83,
+   "speaker": "Kalan",
+   "text": "然後，"
+  },
+  {
+   "start": 2273.41,
+   "end": 2276.73,
+   "speaker": "Kalan",
+   "text": "就是聊天都是放在我的 NAS 那邊。"
+  },
+  {
+   "start": 2277.27,
+   "end": 2278.31,
+   "speaker": "Kalan",
+   "text": "所以等於說，"
+  },
+  {
+   "start": 2279.31,
+   "end": 2282.89,
+   "speaker": "Kalan",
+   "text": "我傳訊息的時候，假設我現在是在外面好了，"
+  },
+  {
+   "start": 2282.89,
+   "end": 2284.19,
+   "speaker": "Kalan",
+   "text": "我不在家的話，"
+  },
+  {
+   "start": 2284.19,
+   "end": 2286.09,
+   "speaker": "Kalan",
+   "text": "它會先，"
+  },
+  {
+   "start": 2286.09,
+   "end": 2289.45,
+   "speaker": "Kalan",
+   "text": "反正我 NAS 它有一個外網的機制，"
+  },
+  {
+   "start": 2289.45,
+   "end": 2292.51,
+   "speaker": "Kalan",
+   "text": "所以你傳過來，它會傳到我的 NAS，"
+  },
+  {
+   "start": 2292.51,
+   "end": 2294.03,
+   "speaker": "Kalan",
+   "text": "然後我的 NAS 再把它存起來，"
+  },
+  {
+   "start": 2295.97,
+   "end": 2297.21,
+   "speaker": "Kalan",
+   "text": "傳到對象那邊。"
+  },
+  {
+   "start": 2297.21,
+   "end": 2300.81,
+   "speaker": "Mooly",
+   "text": "所以你的那個 NAS 是有公開在外網的是不是？"
+  },
+  {
+   "start": 2302.51,
+   "end": 2302.91,
+   "speaker": "Kalan",
+   "text": "對，"
+  },
+  {
+   "start": 2303.55,
+   "end": 2307.45,
+   "speaker": "Kalan",
+   "text": "但是會有做一些保護，但是是有在外網沒錯。"
+  },
+  {
+   "start": 2307.45,
+   "end": 2311.91,
+   "speaker": "Mooly",
+   "text": "保護像是什麼類型的保護？它有 IP 白名單還是，"
+  },
+  {
+   "start": 2312.57,
+   "end": 2313.37,
+   "speaker": "Kalan",
+   "text": "防火牆？"
+  },
+  {
+   "start": 2314.91,
+   "end": 2316.67,
+   "speaker": "Kalan",
+   "text": "我不確定有沒有白名單耶，"
+  },
+  {
+   "start": 2316.67,
+   "end": 2318.55,
+   "speaker": "Kalan",
+   "text": "這個，對，我可能要翻一下設定，"
+  },
+  {
+   "start": 2318.55,
+   "end": 2321.07,
+   "speaker": "Kalan",
+   "text": "但我記得這些都是可以從設定去調的。"
+  },
+  {
+   "start": 2321.07,
+   "end": 2322.85,
+   "speaker": "Mooly",
+   "text": "特別提醒一下，這個，"
+  },
+  {
+   "start": 2322.85,
+   "end": 2324.15,
+   "speaker": "Mooly",
+   "text": "NAS 外網，"
+  },
+  {
+   "start": 2324.93,
+   "end": 2327.67,
+   "speaker": "Mooly",
+   "text": "根據品牌，它有些風險也會很高。"
+  },
+  {
+   "start": 2327.67,
+   "end": 2328.41,
+   "speaker": "Kalan",
+   "text": "OK。"
+  },
+  {
+   "start": 2328.41,
+   "end": 2329.27,
+   "speaker": "Kalan",
+   "text": "了解。"
+  },
+  {
+   "start": 2329.27,
+   "end": 2330.41,
+   "speaker": "Kalan",
+   "text": "好，那我再去"
+  },
+  {
+   "start": 2330.87,
+   "end": 2331.83,
+   "speaker": "Kalan",
+   "text": "盤點一下。"
+  },
+  {
+   "start": 2332.77,
+   "end": 2334.69,
+   "speaker": "Kalan",
+   "text": "大概是這種感覺，不過呢，"
+  },
+  {
+   "start": 2335.27,
+   "end": 2337.59,
+   "speaker": "Kalan",
+   "text": "因為它會先到你的 NAS，"
+  },
+  {
+   "start": 2338.41,
+   "end": 2339.79,
+   "speaker": "Kalan",
+   "text": "所以會很慢，"
+  },
+  {
+   "start": 2340.35,
+   "end": 2343.45,
+   "speaker": "Kalan",
+   "text": "就是你傳一個訊息，可能要過了一分鐘之後才會……"
+  },
+  {
+   "start": 2343.45,
+   "end": 2345.11,
+   "speaker": "Mooly",
+   "text": "一分鐘也太慢了吧！"
+  },
+  {
+   "start": 2345.11,
+   "end": 2347.07,
+   "speaker": "Kalan",
+   "text": "要看你現在人在哪裡，跟……"
+  },
+  {
+   "start": 2348.13,
+   "end": 2349.99,
+   "speaker": "Kalan",
+   "text": "假設如果你是在家的話，"
+  },
+  {
+   "start": 2349.99,
+   "end": 2351.53,
+   "speaker": "Kalan",
+   "text": "因為是走 network，所以就比較快。"
+  },
+  {
+   "start": 2351.53,
+   "end": 2353.39,
+   "speaker": "Kalan",
+   "text": "大概是會有這種缺點出現。"
+  },
+  {
+   "start": 2353.39,
+   "end": 2356.51,
+   "speaker": "Kalan",
+   "text": "可是你就沒有漂亮的貼圖了嘛。"
+  },
+  {
+   "start": 2356.51,
+   "end": 2358.23,
+   "speaker": "Mooly",
+   "text": "對對對。"
+  },
+  {
+   "start": 2358.23,
+   "end": 2360.29,
+   "speaker": "Kalan",
+   "text": "有些人非常重視這個東西。"
+  },
+  {
+   "start": 2360.29,
+   "end": 2362.65,
+   "speaker": "Mooly",
+   "text": "對，沒有貼圖，感覺就少了一些什麼。"
+  },
+  {
+   "start": 2362.65,
+   "end": 2364.53,
+   "speaker": "Kalan",
+   "text": "對，大概是這種感覺。"
+  },
+  {
+   "start": 2364.53,
+   "end": 2365.09,
+   "speaker": "Kalan",
+   "text": "所以呢，"
+  },
+  {
+   "start": 2365.85,
+   "end": 2368.49,
+   "speaker": "Kalan",
+   "text": "如果你都不相信外面的通訊軟體的話，"
+  },
+  {
+   "start": 2369.27,
+   "end": 2370.13,
+   "speaker": "Kalan",
+   "text": "自己做一個，"
+  },
+  {
+   "start": 2370.13,
+   "end": 2375.29,
+   "speaker": "Kalan",
+   "text": "或者說其實也不一定要自己做，應該有很多開源的，只是我們不知道，"
+  },
+  {
+   "start": 2375.89,
+   "end": 2377.01,
+   "speaker": "Kalan",
+   "text": "可以使用，這樣子。"
+  },
+  {
+   "start": 2377.01,
+   "end": 2381.25,
+   "speaker": "Mooly",
+   "text": "喔對，是有一些開源的沒錯。"
+  },
+  {
+   "start": 2381.25,
+   "end": 2385.75,
+   "speaker": "Mooly",
+   "text": "就你可以自己架一個或自己寫一個，如果你真的不相信其他人的話。"
+  },
+  {
+   "start": 2386.31,
+   "end": 2386.83,
+   "speaker": "Kalan",
+   "text": "對。"
+  },
+  {
+   "start": 2387.35,
+   "end": 2391.35,
+   "speaker": "Kalan",
+   "text": "我反而覺得這會是挺重要的一點，"
+  },
+  {
+   "start": 2391.93,
+   "end": 2398.61,
+   "speaker": "Kalan",
+   "text": "假設你都是用這個公司的軟體的話，你很容易被他們的一些功能或者是"
+  },
+  {
+   "start": 2399.99,
+   "end": 2402.65,
+   "speaker": "Kalan",
+   "text": "他們的架構給綁住，"
+  },
+  {
+   "start": 2402.65,
+   "end": 2405.31,
+   "speaker": "Kalan",
+   "text": "我們有時候會講說所謂的 vendor lock-in"
+  },
+  {
+   "start": 2406.35,
+   "end": 2407.31,
+   "speaker": "Kalan",
+   "text": "的感覺。"
+  },
+  {
+   "start": 2407.31,
+   "end": 2409.35,
+   "speaker": "Kalan",
+   "text": "那這也是一個選擇，"
+  },
+  {
+   "start": 2409.35,
+   "end": 2411.61,
+   "speaker": "Kalan",
+   "text": "但是多少要做一些犧牲。"
+  },
+  {
+   "start": 2412.05,
+   "end": 2415.67,
+   "speaker": "Kalan",
+   "text": "多少要做一些犧牲，可能是架機器你就要考慮，"
+  },
+  {
+   "start": 2416.27,
+   "end": 2419.71,
+   "speaker": "Kalan",
+   "text": "假設你是架在你家，你可能要考慮電費划不划算的問題，"
+  },
+  {
+   "start": 2420.21,
+   "end": 2421.89,
+   "speaker": "Kalan",
+   "text": "你可能要考慮可用性的問題。"
+  },
+  {
+   "start": 2422.69,
+   "end": 2429.47,
+   "speaker": "Kalan",
+   "text": "如果你只有兩個人的話就是沒差，就是你可能平常跟你的老婆，或是女朋友或男朋友什麼的，"
+  },
+  {
+   "start": 2429.97,
+   "end": 2431.31,
+   "speaker": "Kalan",
+   "text": "當然是沒差，這樣子。"
+  },
+  {
+   "start": 2432.59,
+   "end": 2434.59,
+   "speaker": "Mooly",
+   "text": "講到這個，我想要舉另一個例子是，"
+  },
+  {
+   "start": 2434.99,
+   "end": 2438.41,
+   "speaker": "Mooly",
+   "text": "現在更貼切的應該是，比如說 AI 好了，"
+  },
+  {
+   "start": 2438.41,
+   "end": 2441.09,
+   "speaker": "Mooly",
+   "text": "你可能用 ChatGPT，你用各種 AI，你寫 code，"
+  },
+  {
+   "start": 2441.09,
+   "end": 2442.35,
+   "speaker": "Mooly",
+   "text": "那你問它問題，"
+  },
+  {
+   "start": 2442.35,
+   "end": 2446.03,
+   "speaker": "Mooly",
+   "text": "那你要怎麼保證那些公司不會偷你的資料，"
+  },
+  {
+   "start": 2446.03,
+   "end": 2450.07,
+   "speaker": "Mooly",
+   "text": "不會拿你的資料去訓練，或是之後賣你廣告或什麼的？"
+  },
+  {
+   "start": 2450.07,
+   "end": 2454.21,
+   "speaker": "Mooly",
+   "text": "那大多數人可能就是，反正公司說他沒有收集，"
+  },
+  {
+   "start": 2454.21,
+   "end": 2455.09,
+   "speaker": "Mooly",
+   "text": "你就相信他。"
+  },
+  {
+   "start": 2455.09,
+   "end": 2462.15,
+   "speaker": "Mooly",
+   "text": "但有一些完全不想被收集的，可能就只能選擇自己買一個 GPU，"
+  },
+  {
+   "start": 2462.15,
+   "end": 2463.77,
+   "speaker": "Mooly",
+   "text": "然後自己在上面 fine-tune 一個模型，"
+  },
+  {
+   "start": 2463.77,
+   "end": 2465.91,
+   "speaker": "Mooly",
+   "text": "自己用上面的模型去做一些事情。"
+  },
+  {
+   "start": 2466.53,
+   "end": 2466.93,
+   "speaker": "Kalan",
+   "text": "嗯。"
+  },
+  {
+   "start": 2466.93,
+   "end": 2468.03,
+   "speaker": "Kalan",
+   "text": "我覺得這個是"
+  },
+  {
+   "start": 2469.27,
+   "end": 2473.75,
+   "speaker": "Kalan",
+   "text": "值得考慮的一件事情，雖然它的確比較麻煩，它可能要你，"
+  },
+  {
+   "start": 2473.75,
+   "end": 2477.35,
+   "speaker": "Kalan",
+   "text": "欸，我要輸入這個指令，我要裝這個驅動軟體，"
+  },
+  {
+   "start": 2478.39,
+   "end": 2481.11,
+   "speaker": "Kalan",
+   "text": "但是第一個就是，動手的過程很好玩，"
+  },
+  {
+   "start": 2481.11,
+   "end": 2487.93,
+   "speaker": "Kalan",
+   "text": "另外一個就是，它是讓你去擺脫被大公司給綁架的一個蠻好的方式。"
+  },
+  {
+   "start": 2489.59,
+   "end": 2490.07,
+   "speaker": "Mooly",
+   "text": "沒錯。"
+  },
+  {
+   "start": 2491.25,
+   "end": 2497.23,
+   "speaker": "Kalan",
+   "text": "不過講到這個，就是合規不合規這件事情，我想問一下，就是"
+  },
+  {
+   "start": 2498.23,
+   "end": 2502.03,
+   "speaker": "Kalan",
+   "text": "我的意思是說，合規難道就等於安全嗎？"
+  },
+  {
+   "start": 2502.03,
+   "end": 2506.03,
+   "speaker": "Kalan",
+   "text": "那反過來問，不合規的話就等於不安全嗎？"
+  },
+  {
+   "start": 2506.03,
+   "end": 2510.37,
+   "speaker": "Mooly",
+   "text": "這個其實就延伸我剛剛講的吧。"
+  },
+  {
+   "start": 2510.37,
+   "end": 2511.43,
+   "speaker": "Mooly",
+   "text": "基本上，"
+  },
+  {
+   "start": 2511.43,
+   "end": 2516.83,
+   "speaker": "Mooly",
+   "text": "資訊安全這個東西，它很多時候是一個信任的問題，"
+  },
+  {
+   "start": 2517.5,
+   "end": 2522.95,
+   "speaker": "Mooly",
+   "text": "你擁有多少證據讓你去信任某一間公司是安全的。"
+  },
+  {
+   "start": 2522.95,
+   "end": 2524.05,
+   "speaker": "Mooly",
+   "text": "比如說，"
+  },
+  {
+   "start": 2524.05,
+   "end": 2528.61,
+   "speaker": "Mooly",
+   "text": "某一個上市公司的財務狀況怎麼樣啊，"
+  },
+  {
+   "start": 2528.61,
+   "end": 2531.51,
+   "speaker": "Mooly",
+   "text": "你可能除了公司自己發的財報之外，"
+  },
+  {
+   "start": 2531.51,
+   "end": 2533.31,
+   "speaker": "Mooly",
+   "text": "比如說你可能會相信，"
+  },
+  {
+   "start": 2534.03,
+   "end": 2536.51,
+   "speaker": "Mooly",
+   "text": "如果財報造假，可能監管會做一些事情。"
+  },
+  {
+   "start": 2536.51,
+   "end": 2539.35,
+   "speaker": "Mooly",
+   "text": "這個也是為什麼公司要找這個第三方，"
+  },
+  {
+   "start": 2539.87,
+   "end": 2545.37,
+   "speaker": "Mooly",
+   "text": "通常你會相信它是一個獨立、可以信任的機構，去幫你做財務審核這件事情，"
+  },
+  {
+   "start": 2545.37,
+   "end": 2547.95,
+   "speaker": "Mooly",
+   "text": "因為你相信它不會作假。"
+  },
+  {
+   "start": 2548.57,
+   "end": 2549.73,
+   "speaker": "Mooly",
+   "text": "它也有可能會作假，"
+  },
+  {
+   "start": 2549.73,
+   "end": 2553.11,
+   "speaker": "Mooly",
+   "text": "但是你有比較高的機率可以去相信它不會作假。"
+  },
+  {
+   "start": 2553.11,
+   "end": 2556.61,
+   "speaker": "Mooly",
+   "text": "那合規我覺得也有點類似這個東西，"
+  },
+  {
+   "start": 2557.23,
+   "end": 2559.03,
+   "speaker": "Mooly",
+   "text": "合規這種東西你通過了，"
+  },
+  {
+   "start": 2559.03,
+   "end": 2561.93,
+   "speaker": "Mooly",
+   "text": "其實也不代表你真的每個實作都很安全，"
+  },
+  {
+   "start": 2561.93,
+   "end": 2564.07,
+   "speaker": "Mooly",
+   "text": "因為主要看合規檢查什麼。"
+  },
+  {
+   "start": 2564.55,
+   "end": 2567.59,
+   "speaker": "Mooly",
+   "text": "合規有不同的合規，比如說針對醫療產業的合規、"
+  },
+  {
+   "start": 2567.59,
+   "end": 2571.87,
+   "speaker": "Mooly",
+   "text": "針對支付產業的合規，或是一個比較 general 的合規。"
+  },
+  {
+   "start": 2572.37,
+   "end": 2574.23,
+   "speaker": "Mooly",
+   "text": "那很多合規它只會檢查一些，"
+  },
+  {
+   "start": 2574.23,
+   "end": 2577.43,
+   "speaker": "Mooly",
+   "text": "比如說你公司的一些制度面的東西有沒有做好，"
+  },
+  {
+   "start": 2577.43,
+   "end": 2580.47,
+   "speaker": "Mooly",
+   "text": "或者說你有沒有制定一些資訊安全的 policy，"
+  },
+  {
+   "start": 2580.47,
+   "end": 2581.31,
+   "speaker": "Mooly",
+   "text": "你有沒有"
+  },
+  {
+   "start": 2582.39,
+   "end": 2586.03,
+   "speaker": "Mooly",
+   "text": "定期跟員工宣導資安的重要性什麼什麼的。"
+  },
+  {
+   "start": 2586.03,
+   "end": 2588.75,
+   "speaker": "Mooly",
+   "text": "那對於有些實務上的，當然也會檢查，比如說"
+  },
+  {
+   "start": 2590.23,
+   "end": 2592.55,
+   "speaker": "Mooly",
+   "text": "你的網路架構是不是有做好隔離，"
+  },
+  {
+   "start": 2592.55,
+   "end": 2594.77,
+   "speaker": "Mooly",
+   "text": "但他也不會看那麼細，"
+  },
+  {
+   "start": 2594.77,
+   "end": 2596.23,
+   "speaker": "Mooly",
+   "text": "比如說他也不會去看說"
+  },
+  {
+   "start": 2597.25,
+   "end": 2599.69,
+   "speaker": "Mooly",
+   "text": "你的系統是不是真的都沒有漏洞，"
+  },
+  {
+   "start": 2599.69,
+   "end": 2601.25,
+   "speaker": "Mooly",
+   "text": "畢竟這個也沒辦法保證。"
+  },
+  {
+   "start": 2601.63,
+   "end": 2605.59,
+   "speaker": "Mooly",
+   "text": "但他們可能會要求說，你可能每半年或是每一年"
+  },
+  {
+   "start": 2605.59,
+   "end": 2610.23,
+   "speaker": "Mooly",
+   "text": "要找資安廠商進來做一次弱點掃描，或做一次滲透測試，"
+  },
+  {
+   "start": 2610.23,
+   "end": 2611.59,
+   "speaker": "Mooly",
+   "text": "他們會要求這個東西。"
+  },
+  {
+   "start": 2612.03,
+   "end": 2616.47,
+   "speaker": "Mooly",
+   "text": "你可能有做這個的話，你才能拿到這個合規的證書。"
+  },
+  {
+   "start": 2616.99,
+   "end": 2620.25,
+   "speaker": "Mooly",
+   "text": "所以有拿到合規這件事情也不代表安全，"
+  },
+  {
+   "start": 2620.25,
+   "end": 2627.35,
+   "speaker": "Mooly",
+   "text": "但是它既然都拿到合規，你就可以相信它至少是有投入金錢跟心力在資安這件事情上。"
+  },
+  {
+   "start": 2629.11,
+   "end": 2635.53,
+   "speaker": "Kalan",
+   "text": "的確，如果請人來弱點掃描，然後掃一掃就放在那邊等著爛的話，"
+  },
+  {
+   "start": 2636.25,
+   "end": 2637.73,
+   "speaker": "Kalan",
+   "text": "好像的確挺不合理的，"
+  },
+  {
+   "start": 2637.73,
+   "end": 2638.37,
+   "speaker": "Kalan",
+   "text": "因為畢竟"
+  },
+  {
+   "start": 2638.37,
+   "end": 2642.67,
+   "speaker": "Kalan",
+   "text": "你做這件事情就是為了要知道有哪些弱點，然後想要把它補齊嘛。"
+  },
+  {
+   "start": 2642.67,
+   "end": 2642.93,
+   "speaker": "Mooly",
+   "text": "對，"
+  },
+  {
+   "start": 2642.93,
+   "end": 2646.55,
+   "speaker": "Mooly",
+   "text": "就至少他有表示他的心意啦，"
+  },
+  {
+   "start": 2649.31,
+   "end": 2651.41,
+   "speaker": "Mooly",
+   "text": "沒有功勞也有苦勞這種感覺。"
+  },
+  {
+   "start": 2653.19,
+   "end": 2653.63,
+   "speaker": "Kalan",
+   "text": "OK，"
+  },
+  {
+   "start": 2653.63,
+   "end": 2654.79,
+   "speaker": "Kalan",
+   "text": "大概是這樣。"
+  },
+  {
+   "start": 2656.69,
+   "end": 2659.07,
+   "speaker": "Kalan",
+   "text": "那我們今天聊的還蠻多的，"
+  },
+  {
+   "start": 2659.07,
+   "end": 2662.19,
+   "speaker": "Kalan",
+   "text": "不過我想資安其實還是有蠻多議題，"
+  },
+  {
+   "start": 2662.73,
+   "end": 2664.07,
+   "speaker": "Kalan",
+   "text": "還是蠻值得討論的，"
+  },
+  {
+   "start": 2664.65,
+   "end": 2668.21,
+   "speaker": "Kalan",
+   "text": "所以我們下一集會繼續來聊這個"
+  },
+  {
+   "start": 2668.37,
+   "end": 2669.65,
+   "speaker": "Kalan",
+   "text": "資安相關的東西，"
+  },
+  {
+   "start": 2669.65,
+   "end": 2672.17,
+   "speaker": "Kalan",
+   "text": "那也請大家敬請期待囉。"
+  },
+  {
+   "start": 2672.79,
+   "end": 2674.47,
+   "speaker": "Kalan",
+   "text": "好，那我們今天就先到這邊。"
+  },
+  {
+   "start": 2675.77,
+   "end": 2680.93,
+   "speaker": "Kalan",
+   "text": "如果喜歡這集節目的話呢，都可以在下方留言，或是直接來信給我們，"
+  },
+  {
+   "start": 2681.53,
+   "end": 2684.15,
+   "speaker": "Kalan",
+   "text": "那也記得分享給你身邊的好朋友知道喔。"
+  },
+  {
+   "start": 2684.15,
+   "end": 2684.73,
+   "speaker": "Kalan",
+   "text": "我是 Kalan，"
+  },
+  {
+   "start": 2684.73,
+   "end": 2685.47,
+   "speaker": "Mooly",
+   "text": "我是 Mooly，"
+  },
+  {
+   "start": 2685.47,
+   "end": 2686.89,
+   "speaker": "Kalan",
+   "text": "我們下次見，"
+  },
+  {
+   "start": 2686.89,
+   "end": 2687.49,
+   "speaker": "Kalan",
+   "text": "掰掰！"
+  }
+ ]
+}
