@@ -33,6 +33,28 @@ uv run python transcribe.py --device cpu    # every episode without a transcript
 
 With `--device cuda`, the script waits before each episode until the GPU is idle. Two workers, one per device, can run at once and never take the same episode.
 
+## Editing unpublished recordings
+
+`pipeline/edit.py` tightens an assembled recording before it is published, then transcribes the edited audio:
+
+1. Breeze-ASR-25 transcribes the raw recording, and Claude marks words to delete: the chatter and recording cues before the opening and after the goodbye, stutters and restarts, excess 然後、就是、那個, and sentences that only repeat a point.
+2. MMS forced alignment times every word. Cuts start and end at the quietest point before a word onset, and pauses longer than 0.8 seconds shrink to 0.5 seconds without touching a word.
+3. The edited WAV keeps the source format, with a 12 ms crossfade at every cut. It goes to `~/Downloads/Podcast-edited/` with a `.cuts.tsv` listing each cut, its reason and the removed text.
+4. The edited audio runs through the transcript stages above. The result goes to `src/data/drafts/<rec>.json`, which the site does not load.
+
+```sh
+cd pipeline
+uv run python edit.py ~/Podcast-assembled/未發布-rec24-退休.wav
+uv run python edit.py --plan-only ~/Podcast-assembled/未發布-*.wav   # only write the cut lists
+```
+
+Once an episode is published from the edited WAV, copy the cached stages to its number so `transcribe.py` reuses them instead of transcribing the feed MP3 again:
+
+```sh
+for stage in asr speakers corrected summary; do cp .context/pipeline/$stage/rec24.json .context/pipeline/$stage/15.json; done
+cd pipeline && uv run python transcribe.py 15
+```
+
 ## TODO
 
 - Fine-tune show notes
